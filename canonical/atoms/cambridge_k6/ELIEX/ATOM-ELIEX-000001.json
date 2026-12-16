@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELIEX-000001",
+ "cambridge_k6_mapping": {
+  "description": "Choose a size word at the right strength: big, large, huge, enormous",
+  "objective_code": "3Wv.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/bɪɡ/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Nuance atom: register and intensity grades are the payload; the set is ordered, not flat.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Graded synonym set for size: big -> large -> huge -> enormous, rising in intensity; opposite pole: small. 'Large' is neutral and formal; 'huge' and 'enormous' add emphasis. Choosing inside the set is choosing a strength, not a decoration."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000002",
+    "reinforcement_atom_id": "ATOM-ELIEX-000002",
+    "remedial_atom_id": "ATOM-ELIEX-000001"
+   },
+   "semantic_transformation_rules": [
+    "grade_intensity_before_choosing",
+    "match_register_to_context"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "REVISION_PASS"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000001"
+   ],
+   "trigger_patterns": [
+    "\\bbig\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used). Gap-closure pass 2026-12-15 additionally read: every member entry in Webster's 1913 in full (Gutenberg eBook #29765 GCIDE text), including the entries' Syn. lists and synonym-discrimination paragraphs; and the synonym/choice-of-words treatments in Genung, Practical Elements of Rhetoric (1886) (diction chapters), Nesfield (1898), Hill, Principles (1878) and Foundations (1893), Reed & Kellogg (1896), Harvey (1878) and Strunk (1918), searched in full text for a statement of this set or its ordering.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "FLAGGED, residue narrowed 2026-12-15. Carried by Webster's own entries: the opposite pole (Large, a. sense 1: 'Exceeding most other things of like kind in bulk... -- opposed to small'); the top steps' intensity (Huge: 'Very large; enormous; immense; excessive'; Enormous, discrimination paragraph: a thing is enormous when it 'far exceeds its proper average or standard, and becomes -- so to speak -- abnormal in its magnitude'). Still unsupported, exactly: (i) big -> large as a rising step -- Webster equates the two (Big, Syn.: 'Bulky; large; great'; Large sense 1 glosses itself 'big; great'), so no entry grades large above big; (ii) the register clause ('large' neutral and formal) -- no searched source states a register grading for this set; (iii) the set stated as an ordered scale. Genung's synonym doctrine (Practical Elements, diction chapters) carries only the general principle that synonyms differ in shade, not this ordering. The definition stands unchanged.",
+  "status": "FLAGGED",
+  "webster_1913_headword": "Big (graded set: no Webster headword for the set)",
+  "webster_1913_entry_evidence": "Large, a. sense 1: Exceeding most other things of like kind in bulk, capacity, quantity... big; great; capacious; extensive; -- opposed to small. Huge, a.: Very large; enormous; immense; excessive. Enormous, discrimination: We speak of a thing as enormous when it overpasses its ordinary law of existence or far exceeds its proper average or standard, and becomes -- so to speak -- abnormal in its magnitude, degree, etc."
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'big — graded size set' was checked for an entry in that source, and the entry was checked as carrying the record's material. The citation question is distinct from the definition question: the definition stands FLAGGED on the residue named in definition_verification (the big -> large rising step, the 'large' register clause, and the set stated as an ordered scale), which is outside the citation's support; the headword and member entries exist in the cited source and carry the set's members.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Big — Large, a. sense 1: Exceeding most other things of like kind in bulk, capacity, quantity... big; great; capacious; extensive; -- opposed to small. Huge, a.: Very large; enormous; immense; excessive. Enormous,...",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore and use synonyms for high frequency words, e.g. big, little, good Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "3Wv.02",
+  "covering_objective_text_a3": "Explore and use synonyms for high frequency words",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "big — graded size set"
+}

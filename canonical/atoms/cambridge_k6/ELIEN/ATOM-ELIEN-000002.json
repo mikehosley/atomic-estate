@@ -1,0 +1,178 @@
+{
+ "atom_id": "ATOM-ELIEN-000002",
+ "cambridge_k6_mapping": {
+  "description": "Apply consonant doubling before -ing: run -> running",
+  "objective_code": "3Ww.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈrʌnɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Pattern atom: contrast with drop-e (making) in the next atom.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "verified_definition": "Spelling pattern atom: when a short-vowel word ends in one consonant, double that consonant before -ing or -ed — run becomes running, stop becomes stopped. The doubling protects the short vowel."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000003",
+    "reinforcement_atom_id": "ATOM-ELIEN-000003",
+    "remedial_atom_id": "ATOM-ELIEN-000001"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000001",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\brunning\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. Lessons 136 (OF AFFIXES), 139 and 142, the Table of Vocals, and Lessons 2 and 5 read in full.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Lesson 139: 'The last letter is doubled when the word ends with a single consonant preceded by a single vowel', listing plan'ning, win'ning, stop'ping, gun'ning, bid'ding, rob'bing, with a contrast list that does not double (act'ing, fail'ing, mean'ing, build'ing); Lesson 142, of the affix -ed: 'the last letter is doubled in words of one syllable, or in words accented on the last syllable, when they end with a single consonant preceded by a single vowel; as, wed, wed'ded', listing tap'ped, rub'bed, fit'ted, o mit'ted; Lesson 2, Short Sound of U, lists rub, tug, run, sung; Lesson 5 lists stop among plod, drug, shut.",
+  "note": "Clause by clause: (i) 'when a short-vowel word ends in one consonant, double that consonant before -ing' — carried in prose: Lesson 139 states the doubling rule on exactly the record's conditions (a single consonant preceded by a single vowel) and lists stop'ping; run and stop both stand in the book's own short-vowel lists (Lesson 2, Short Sound of U; Lesson 5), and the Table of Vocals sets those short sounds against the long sounds. (ii) 'or -ed' — carried in prose: Lesson 142 states the same doubling rule for the affix -ed ('as, wed, wed'ded'). (iii) the example pairs — stop's doubled form is listed literally in its -ing shape (stop'ping); running and stopped are not themselves listed, and are the stated rule's direct applications to the book's listed base words run and stop. (iv) 'The doubling protects the short vowel' — carried in the rule's own form, not as a purpose sentence: both lessons make the single (short) vowel the condition of doubling, and Lesson 139's contrast list (act'ing, fail'ing, mean'ing) shows no doubling where the vowel is not single and short. Form of support named honestly: prose rule statements in Lessons 139 and 142, with graded lists; no clause left unsupported.",
+  "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "status": "VERIFIED"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'running — double the consonant' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 139: 'The last letter is doubled when the word ends with a single consonant preceded by a single vowel', listing plan'ning, win'ning, stop'ping, gun'ning, bid'ding, rob'bing, with a contrast list that...",
+  "status": "VERIFIED"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "VERIFIED_STRAND_ASSIGNED",
+  "evidence": "Every one of this family's 12 canonical records carries a verified 0058 objective in the single strand Ww (Writing — Word structure (spelling)): ATOM-ELIEN-000001=2Ww.02, ATOM-ELIEN-000002=3Ww.02, ATOM-ELIEN-000003=3Ww.02, ATOM-ELIEN-000004=4Ww.02, ATOM-ELIEN-000005=2Ww.01, ATOM-ELIEN-000006=4Ww.02, ATOM-ELIEN-000007=4Ww.02, ATOM-ELIEN-000008=4Ww.03, ATOM-ELIEN-000009=2Ww.06, ATOM-ELIEN-000010=3Ww.03, ATOM-ELIEN-000011=3Ww.03, ATOM-ELIEN-000012=3Ww.03. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+  "family": "ELIEN",
+  "family_name": "English Literacy - Encoding & Spelling Patterns",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELIEN-000001",
+    "objective_code": "2Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000002",
+    "objective_code": "3Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000003",
+    "objective_code": "3Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000004",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000005",
+    "objective_code": "2Ww.01",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000006",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000007",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000008",
+    "objective_code": "4Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000009",
+    "objective_code": "2Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000010",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000011",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000012",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Writing / Use of English",
+  "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+  "verified_0058_strand": "Writing — Word structure (spelling)",
+  "verified_0058_strand_code": "Ww"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Add -s, -ed and -ing to verbs, including doubling consonants where necessary; objective sits at Stage 3, the record at Stage 2 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 2 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 3.",
+  "covering_objective_code": "3Ww.02",
+  "covering_objective_text_a3": "Use recognition of long and short vowel sounds and spelling rules to add -s, -ed and -ing to verbs",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "CORRECTED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "Supplementary spelling authority added 2026-12-15 (gap-closure tranche, Workstream 1). The Spelling Book's affix lessons state the consonant-doubling rule this record states (run -> running, stop -> stopped) in prose (Lessons 139 and 142), which the Webster's 1913 headword entry for 'running' does not. Definition text NOT rewritten; definition_verification records a VERIFIED outcome against this authority in this pass.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "running — double the consonant"
+}

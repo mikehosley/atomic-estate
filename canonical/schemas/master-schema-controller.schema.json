@@ -1,0 +1,26 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "MasterSchemaControllerConfig",
+ "type": "object",
+ "required": ["config_id", "version", "compiled", "status", "sources", "repository", "canonical_families", "frameworks", "grade_stage_map", "linguistic_rules", "routing", "voice", "access_and_monetization", "exception_handling", "validation"],
+ "properties": {
+  "config_id": {"type": "string", "const": "master-schema-controller"},
+  "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+  "canonical_families": {
+   "type": "object",
+   "required": ["rule", "families", "superseded_gloss_sets"],
+   "properties": {
+    "families": {
+     "type": "array", "minItems": 13, "maxItems": 13,
+     "items": {"type": "object", "required": ["code", "canonical_name", "cambridge_strand"],
+               "properties": {"code": {"type": "string", "pattern": "^EL[A-Z]{2,4}$"}}}
+    }
+   }
+  },
+  "voice": {"type": "object", "required": ["teacher_voice", "pace_target_words_per_minute"],
+            "properties": {"pace_target_words_per_minute": {"type": "integer", "const": 150}}},
+  "routing": {"type": "object", "required": ["prerequisite_gate", "tri_level"],
+              "properties": {"tri_level": {"type": "array", "minItems": 3, "maxItems": 3}}}
+ },
+ "additionalProperties": true
+}

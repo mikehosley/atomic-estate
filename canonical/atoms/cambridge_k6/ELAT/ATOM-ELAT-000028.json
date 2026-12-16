@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAT-000028",
+ "cambridge_k6_mapping": {
+  "description": "Use paragraphs, sections and chapters to organise ideas and support the overall cohesion of a text",
+  "objective_code": "6Ws.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'chapter' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Chapter — A division of a book or treatise.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈtʃæptə/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ws.02; carrying line quoted in definition_verification. The objective's flashback example is not carried: no held source states the management of flashbacks or of events out of chronological sequence (see the residue reported for 6Rs.01 in this tranche); the record carries the objective's main clause only.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A division of a book or treatise; to divide a book into chapters. Chapters are the largest scale at which a writer organises ideas: paragraphs group sentences, sections group paragraphs, and chapters divide the whole book, so that a long text's parts hold together in close union — the cohesion of the whole."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000015",
+    "reinforcement_atom_id": "ATOM-ELAT-000025",
+    "remedial_atom_id": "ATOM-ELAT-000028"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000021",
+    "ATOM-ELAT-000025"
+   ],
+   "trigger_patterns": [
+    "\\bchapter\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster states the record definition's core: Chapter n. 1 (quoted as the entry evidence) and the verb, 'To divide into chapters, as a book.' The objective's cohesion clause stands in the same dictionary: Cohesion n. 1, 'The act or state of sticking together; close union', and n. 3, 'Logical agreement and dependence; as, the cohesion of ideas.' The paragraph and section scales of the same organisation stand at ATOM-ELAT-000003 and ATOM-ELAT-000021.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A division of a book or treatise; as, Genesis has fifty chapters.",
+  "webster_1913_headword": "Chapter"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "covering_objective_code": "6Ws.02",
+  "covering_objective_text_a3": "Use paragraphs, sections and chapters to organise ideas and support overall cohesion of a text, e.g. new chapters to manage flashbacks or events which are presented out of chronological sequence.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "chapter"
+}

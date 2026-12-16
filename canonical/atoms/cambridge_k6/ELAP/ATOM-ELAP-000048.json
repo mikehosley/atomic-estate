@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAP-000048",
+ "cambridge_k6_mapping": {
+  "description": "Read verbs carrying the endings -s, -ed and -ing: reads, loved and counted, loving",
+  "objective_code": "1Rw.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's Practical Grammar (https://archive.org/download/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the target unit 'reads' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Harvey's English Grammar, Revised Edition, 1878); the carrying lines for objective 1Rw.04 were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Harvey, Thomas W. A Practical Grammar of the English Language (Harvey's English Grammar), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note (Harvey §§87, 88, 111); dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Read').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/riːdz/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Harvey's English Grammar, Revised Edition (1878), carrying objective 1Rw.04; carrying lines quoted in definition_verification. Pattern atom: the three endings are the unit, exemplified on the record's face by reads (-s), loved/counted (-ed) and loving (-ing).",
+  "public_domain_source_citation": "Harvey, Thomas W. A Practical Grammar of the English Language (Harvey's English Grammar), Revised Edition (1878), §§87, 88, 111",
+  "verified_definition": "A verb is read whole with its ending, and the ending is part of what is read: -s (or -es) is the ending a verb takes with a third-person singular subject (Julia reads; the horse goes); -ed (d or ed added to the verb's simplest form) makes the past of a regular verb (love, loved; count, counted); -ing is the invariable ending of the present participle, which denotes the continuance of the action (loving)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000052",
+    "reinforcement_atom_id": "ATOM-ELAP-000045",
+    "remedial_atom_id": "ATOM-ELAP-000048"
+   },
+   "semantic_transformation_rules": [
+    "read_ending_with_stem",
+    "ending_marks_person_tense_or_continuance"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000033",
+    "ATOM-ELAP-000024",
+    "ATOM-ELAP-000039"
+   ],
+   "trigger_patterns": [
+    "\\b(reads|goes|loved|counted|loving)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's Practical Grammar (https://archive.org/download/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt), held in the company source library. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), held in the company source library.",
+  "cited_source": "Harvey, Thomas W. A Practical Grammar of the English Language (Harvey's English Grammar), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) -s — Harvey §111 (Person and Number), ¶3 (p. 94): 'A subject in the third person singular, generally requires the verb, or its auxiliary, to end in s, es, or eth; as, \"Julia reads;\" \"The horse goes;\" \"God loveth us.\"' (ii) -ed — Harvey §88 (Classes with Respect to Form), ¶2: 'A Regular Verb forms its past indicative and perfect participle by adding d or ed to the present indicative, or simplest form of the verb; as, love, loved, loved; count, counted, counted.' (iii) -ing — Harvey §87 (The Participle), ¶3 and Remark: 'The Present Participle denotes the continuance of action, being, or state; as, loving, being loved. Rem.—The present participle always ends in ing.' The reading act itself is the dictionary sense checked below: to read is to go over characters or words and utter them aloud, interpreting the characters with which the word is expressed — endings included. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To go over, as characters or words, and utter aloud, or recite to one's self inaudibly; to take in the sense of, as of language, by interpreting the characters with which it is expressed; to peruse; as, to read a discourse; to read the letters of an alphabet.",
+  "webster_1913_headword": "Read (rēd)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: Harvey's English Grammar, Revised Edition (1878), §§87, 88, 111; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "1Rw.04",
+  "covering_objective_text_a3": "Read verbs with endings -s, -ed and -ing.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "reads — verb endings -s, -ed and -ing"
+}

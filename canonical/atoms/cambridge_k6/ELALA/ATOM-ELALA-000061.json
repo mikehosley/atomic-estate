@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000061",
+ "cambridge_k6_mapping": {
+  "description": "Use apostrophes to mark omission of letters in shortened forms — the apostrophe denotes the omission of one or more letters, as in can't and don't",
+  "objective_code": "3Wg.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Harvey, Punctuation, §251 (Other Marks Used in Writing), I: 'The Apostrophe ['] is used to denote the omission of one or more letters, or to mark the possessive case. Ex.—1. You're...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/əˈpɒstrəfi/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878), carrying objective 3Wg.02; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "verified_definition": "The apostrophe is used to denote the omission of one or more letters in a shortened form (can't for cannot, don't for do not), or to mark the possessive case."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000062",
+    "reinforcement_atom_id": "ATOM-ELALA-000021",
+    "remedial_atom_id": "ATOM-ELALA-000061"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "apostrophe_marks_omission_or_possession"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001",
+    "ATOM-ELALA-000002"
+   ],
+   "trigger_patterns": [
+    "\\b\\w+['\\u2019]t\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "harvey_evidence": "Harvey, Punctuation, §251 (Other Marks Used in Writing), I: 'The Apostrophe ['] is used to denote the omission of one or more letters, or to mark the possessive case. Ex.—1. You're overwatched, my lord. 2. Variety's the very spice of life. 3. The King's English. 4. Webster's Dictionary.'",
+  "note": "Harvey §251 I states the omission use in terms — 'to denote the omission of one or more letters' — with shortened forms (You're, Variety's) among his examples; can't and don't are the objective's own instances of the same omission.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878).",
+  "covering_objective_code": "3Wg.02",
+  "covering_objective_text_a3": "Use apostrophes to mark omission of letters in shortened forms, e.g. can’t, don’t.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "apostrophe for omission — can't, don't"
+}

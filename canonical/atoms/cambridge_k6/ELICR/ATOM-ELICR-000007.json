@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICR-000007",
+ "cambridge_k6_mapping": {
+  "description": "Justify an answer with reasons taken from the text",
+  "objective_code": "5Ri.15",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈdʒʌstɪfaɪ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Skill atom: the classroom form of the evidence rule.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To give reasons that support a view or answer, drawn from the text. A justified answer can be disagreed with but cannot be dismissed as unfounded."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000008",
+    "reinforcement_atom_id": "ATOM-ELICR-000008",
+    "remedial_atom_id": "ATOM-ELICR-000006"
+   },
+   "semantic_transformation_rules": [
+    "require_pointable_evidence",
+    "grade_conclusion_strength"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000006",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bjustify\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 1 states the record definition's substance: to justify is to prove or show to be just — to give the reasons that support a view; the record's narrowing of the support to reasons drawn from the text is the classroom application, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To prove or show to be just; to vindicate; to maintain or defend as conformable to law, right, justice, propriety, or duty.",
+  "webster_1913_headword": "Justify"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Justify — To prove or show to be just; to vindicate; to maintain or defend as conformable to law, right, justice, propriety, or duty. Spot-checked in this pass: the justify entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/) and the entry confirmed as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Support answers to questions with reference to, or quotations from, one or more points in a text Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "5Ri.15",
+  "covering_objective_text_a3": "Support answers to questions with reference to, or quotations from, one or more points in a text",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "justify"
+}

@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELIEX-000027",
+ "cambridge_k6_mapping": {
+  "description": "Explore and comment on how adjectives and adverbs enhance meaning: different shades of meaning are expressed in near-synonymous words, and each added adjective or adverb enlarges the meaning it qualifies",
+  "objective_code": "4Rv.06",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §295, Note (2): 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.' §16: 'An adverb is a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ʃeɪdz əv ˈmiːnɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 4Rv.06. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), §§295, 12 and 16, quoted verbatim in definition_verification. The phrase 'shades of meaning' is the source's own, at §295. Crabb's discrimination of synonyms (the company source library; companion record ATOM-ELIEX-000017) is the same work at dictionary scale.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Shades of meaning are the small differences between words of near meaning: 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content' (Nesfield, Manual §295, Note). A writer enhances meaning by choosing at the right shade, and by adding the words that enlarge it: an adjective enlarges the meaning of its noun (§12), an adverb extends the meaning of the word it qualifies (§16). Commenting on shades is naming which shade was chosen and what it adds."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000028",
+    "reinforcement_atom_id": "ATOM-ELIEX-000017",
+    "remedial_atom_id": "ATOM-ELIEX-000027"
+   },
+   "semantic_transformation_rules": [
+    "discriminate_near_synonyms_by_shade",
+    "name_what_the_added_word_enlarges"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "REVISION_PASS"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000026",
+    "ATOM-ELIEX-000023"
+   ],
+   "trigger_patterns": [
+    "\\bshades? of meaning\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §295, Note (2): 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.' §16: 'An adverb is a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun.'",
+  "nesfield_manual_evidence": "Nesfield Manual §295, Note (2): 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.' §16: 'An adverb is a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun.'",
+  "note": "Clause by clause: (i) shades of meaning — §295 Note (2) uses the framework's exact phrase and exhibits it in two word groups (end/aim; good/pleasure/ease/content). (ii) adjectives and adverbs — both named inclusions are defined at §§12 and 16 by their meaning-work: enlarging and extending. (iii) enhances the meaning — enlarging/extending a word's meaning is the enhancement, stated in both definitions; choosing the right shade is the writer's act the comment examines. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXII §295 Note and Ch. II §§12, 16 (Adjective; Adverb); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "4Rv.06",
+  "covering_objective_text_a3": "Explore and comment on how a writer's choice of words, including adjectives and adverbs, enhances the meaning (shades of meaning).",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "shades of meaning"
+}

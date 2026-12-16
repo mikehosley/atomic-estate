@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELYC-000015",
+ "cambridge_k6_mapping": {
+  "description": "Build the circum- word family on the shared root circum- (around) and compare what each member means",
+  "objective_code": "4Rv.02",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'circum- \u2014 word family' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Circumnavigate \u2014 Circumnavigate, v. t.: [circum + navigare to navigate.] To sail completely round. Circumference, n. sense 1: The line that goes round or encompasses a circular figure.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8s\u025c\u02d0k\u0259m/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md, carrying objective 4Rv.02. Carrying line: the container's Fill supplement, 'The circum- family, from the dictionary's own etymologies': 'One prefix, five roots, and the prefix's spelling and sense never move: that is the rung's root-stability lesson with dictionary evidence under it.' Word-family atom, filed in ELYC with the family's existing word-family records (ATOM-ELYC-000010 to 000012).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Word family on the common Latin root circum- (around), each member's meaning compared against the root: circumference (the line that goes round or encompasses a circular figure), circumnavigate (circum + navigare \u2014 to sail completely round), circumlocution (circum + loqui, to speak \u2014 indirect or roundabout language), circumstance (circum + stare, to stand \u2014 that which attends or affects a fact or event), circumflex (circum + flectere, to bend \u2014 a bending round). The root's spelling and sense never move; the second element decides each member's own meaning."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000001",
+    "reinforcement_atom_id": "ATOM-ELYC-000015",
+    "remedial_atom_id": "ATOM-ELYC-000012"
+   },
+   "semantic_transformation_rules": [
+    "select_conventional_partner",
+    "block_free_substitution"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000012",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bcircum[a-z]+\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "AUXILIARY_VERB"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Circumference, n. sense 1: [Latin circumferentia.] The line that goes round or encompasses a circular figure; a periphery. Circumnavigate, v. t.: [Latin circumnavigatus, past participle of circumnavigare to sail round; circum + navigare to navigate.] To sail completely round. Circumlocution, n.: [Latin circumlocutio, from circumloqui, -locutus, to make use of circumlocution; circum + loqui to speak.] The use of many words to express an idea that might be expressed by few; indirect or roundabout language; a periphrase. Circumstance, n. sense 1: [Latin circumstantia, from circumstans, -antis, present participle of circumstare to stand around; circum + stare to stand.] That which attends, or relates to, or in some way affects, a fact or event; an attendant thing or state of things. Circumflex, n.: [Latin circumflexus a bending round, from circumflectere, circumflexum, to bend or turn about; circum + flectere to bend.]",
+  "note": "Clause by clause: every member's build stands in Webster's own etymology line, quoted above \u2014 circumference from circumferentia, glossed 'the line that goes round'; circumnavigate as circum + navigare, 'to sail completely round'; circumlocution as circum + loqui, roundabout language; circumstance as circum + stare, what stands around an event; circumflex as circum + flectere, a bending round. The common-root claim is therefore the dictionary's own, entry by entry, exactly as the held supplement assembles it. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Circumference, n. sense 1: [Latin circumferentia.] The line that goes round or encompasses a circular figure; a periphery. Circumnavigate, v. t.: [Latin circumnavigatus, past participle of circumnavigare to sail round; circum + navigare to navigate.] To sail completely round. Circumlocution, n.: [Latin circumlocutio, from circumloqui, -locutus, to make use of circumlocution; circum + loqui to speak.] The use of many words to express an idea that might be expressed by few; indirect or roundabout language; a periphrase. Circumstance, n. sense 1: [Latin circumstantia, from circumstans, -antis, present participle of circumstare to stand around; circum + stare to stand.] That which attends, or relates to, or in some way affects, a fact or event; an attendant thing or state of things. Circumflex, n.: [Latin circumflexus a bending round, from circumflectere, circumflexum, to bend or turn about; circum + flectere to bend.]",
+  "webster_1913_headword": "Circumference (family: Circumnavigate, Circumlocution, Circumstance, Circumflex)"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "4Rv.02",
+  "covering_objective_text_a3": "Explore words with common roots and compare their meanings.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "circum- \u2014 word family"
+}

@@ -1,0 +1,107 @@
+{
+ "atom_id": "ATOM-ELICO-000033",
+ "target_lexical_unit": "enjoy reading",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Enjoy independent and shared reading: read a text straight through for the sake of sheer enjoyment in the story, alone or with the class",
+  "objective_code": "3Ra.01",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Reading taken up for its own pleasure: Cook, The Play Way (Ch. II), sets the first reading of a play as one the class can carry through 'without a master being present', reading 'straight through from beginning to end for the sake of sheer enjoyment in the story, passing over all difficulties' — enjoyment is the aim of the reading, whether the reading is independent or shared.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "phonetics": {
+   "ipa": "/ɪnˈdʒɔɪ ˈriːdɪŋ/",
+   "syllable_count": 4,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 3Ra.01; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3). Scope note on the face: Cook's carrying lines state the enjoyment and the independent/shared modes for story and playscript reading; the framework's full range (fiction genres, poems, playscripts, non-fiction) is the stock read under that aim, not a list Cook enumerates."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000014"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ],
+   "trigger_patterns": [
+    "\\benjoy\\b.*\\bread"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "SPOKEN_RESPONSE"
+   ],
+   "semantic_transformation_rules": [
+    "pleasure_is_the_aim",
+    "read_straight_through_first"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELICO-000033",
+    "reinforcement_atom_id": "ATOM-ELICO-000014",
+    "advancement_atom_id": "ATOM-ELICO-000009"
+   }
+  }
+ },
+ "definition_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. II, General Method of the Play Way, pp. 31–32): a class that has worked through a play on the play-method could 'go through the first reading of \"Julius Caesar\" or \"Macbeth\" without a master being present at any one of the lessons' — independent reading; and the first of the plan's advantages: the boys would be doing 'First of all to read the play straight through from beginning to end for the sake of sheer enjoyment in the story, passing over all difficulties'; 'They would be sure to make the study an enjoyable one… and would thus discover for themselves the pleasant side of learning.' Shared reading is the same first reading carried on by the class together under a mister's direction.",
+  "status": "VERIFIED"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying lines for objective 3Ra.01 were read in that source at the chapter named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines quoted in definition_verification.note (Cook, Ch. II, pp. 31–32)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Ra.01",
+  "covering_objective_text_a3": "Enjoy independent and shared reading of fiction genres, poems, playscripts and non-fiction texts.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Ra.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Ra.01, 5Ra.01, 6Ra.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ra.01 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "4Ra.01",
+   "objective_text": "Enjoy independent and shared reading of fiction genres, poems, playscripts and non-fiction texts.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Ra.01: the framework repeats this objective text at Stage 4 as 4Ra.01.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Ra.01",
+   "objective_text": "Enjoy independent and shared reading of fiction genres, poems, playscripts and non-fiction texts.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 3Ra.01: the framework repeats this objective text at Stage 5 as 5Ra.01.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Ra.01",
+   "objective_text": "Enjoy independent and shared reading of fiction genres, poems, playscripts and non-fiction texts.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 3Ra.01: the framework repeats this objective text at Stage 6 as 6Ra.01.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELAI-000019",
+ "cambridge_k6_mapping": {
+  "description": "Take turns in a discussion, building on what others have said and synthesising both sides in one spoken sentence",
+  "objective_code": "5SLg.04",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'synthesize' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Synthesize \u2014 To combine by synthesis; to unite.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8s\u026an\u03b8\u0259sa\u026az/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s12.md, carrying objective 5SLg.04; carrying line quoted: \u201cDefend a claim aloud with timed two-second pauses after key evidence; as listener, record the speaker's claim and one exact short quote in a Cornell log and answer it aloud with a formal Socratic stem; under challenge, Student A (the defender) answers without dropping the claim; Student B (the listener) then synthesises both sides in one spoken sentence.\u201d",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To combine by synthesis; to unite. In discussion, synthesising is the turn that builds on what others have said: it holds the speaker's claim and an exact short quote from it, answers it, and unites both sides in one spoken sentence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000010",
+    "reinforcement_atom_id": "ATOM-ELAI-000009",
+    "remedial_atom_id": "ATOM-ELAI-000003"
+   },
+   "semantic_transformation_rules": [
+    "stance_requires_reason",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "BECAUSE_CLAUSE",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000009",
+    "ATOM-ELAI-000003"
+   ],
+   "trigger_patterns": [
+    "\\bsynthesi[sz]e\\b",
+    "\\bsynthesis\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "PARTNER_TURN",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 1 states the record definition's core exactly (to combine by synthesis; to unite); the record's claim-and-quote, spoken-sentence elaboration is the carrying stock's operation, not contradicted by the entry. The entry's headword spelling is the American 'synthesize'; the carrying stock uses the British 'synthesises' for the same verb.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To combine by synthesis; to unite.",
+  "webster_1913_headword": "Synthesize"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche (Phase 2 build, 2026-12-15): covering objective 5SLg.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s12.md, whose statement states the objective's skill (carrying line quoted in core_lexical_properties.pragmatic_notes).",
+  "covering_objective_code": "5SLg.04",
+  "covering_objective_text_a3": "Take turns in a discussion, building on what others have said.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "synthesize"
+}

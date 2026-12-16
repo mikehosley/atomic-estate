@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000026",
+ "cambridge_k6_mapping": {
+  "description": "Show awareness of different voices when reading aloud — keeping an impersonated voice distinct from the narrative voice",
+  "objective_code": "3SLp.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'impersonation' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 3SLp.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Impersonation').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ɪmˌpɜːrsəˈneɪʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), carrying objective 3SLp.02; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "verified_definition": "The act of impersonating; representation in a personal form."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000024",
+    "reinforcement_atom_id": "ATOM-ELAI-000025",
+    "remedial_atom_id": "ATOM-ELAI-000026"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000025"
+   ],
+   "trigger_patterns": [
+    "\\bimpersonation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Fulton & Trueblood, Practical Elements of Elocution, Part II, Ch. III, Change of Pitch, Case 4, p. 226): “When impersonation is interrupted by narrative, the principal slides given the narrative should have the same direction as that of the last word of the impersonation immediately preceding the narrative”; “The explanatory parts immediately associated with impersonation partake of the nature of the feeling of the person having just spoken.” Webster 1913 sense check: 'Impersonation' is representation in a personal form — the distinct character voice these pitch rules keep separate from narration in reading aloud.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The act of impersonating; personification; investment with personality; representation in a personal form.",
+  "webster_1913_headword": "Impersonation"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 3SLp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Part II, Chapter III, Change of Pitch, Case 4 (p. 226); carrying line quoted in definition_verification.",
+  "covering_objective_code": "3SLp.02",
+  "covering_objective_text_a3": "Show awareness of different voices when reading aloud.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None claimed: this record covers 3SLp.02 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "impersonation"
+}

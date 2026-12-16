@@ -1,0 +1,169 @@
+{
+ "atom_id": "ATOM-ELIEN-000001",
+ "cambridge_k6_mapping": {
+  "description": "Apply the magic-e pattern: cap -> cape",
+  "objective_code": "2Ww.02",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/keɪp/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Pattern atom: exemplar word carries the rule; links to ELAP /eɪ/ (ATOM-ELAP-000014).",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "verified_definition": "Spelling pattern atom: a final silent e after a single consonant makes the earlier vowel say its long name — cap becomes cape, /æ/ becomes /eɪ/. The e itself is never sounded."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000002",
+    "reinforcement_atom_id": "ATOM-ELIEN-000002",
+    "remedial_atom_id": "ATOM-ELIEN-000001"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bcape\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. Tables of vowel sounds, Lessons 1, 4, 11 and 24, and the Preface's silent-letter notation note read in full.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Lesson 24 is headed 'Words in which the final e is silent.'; Lesson 4, 'Long Sound of A', lists date, jade, came, cage, bane; late, fade, dame, page, lace; mate, rate, same, sage, wake; Lesson 1, 'Short Sound of A', lists cap among am, cat, gap, ban; Lesson 11 lists cape among the long-A words; the Table of Vocals gives the long sound of a as in 'ate' against the short sound of a as in 'am'.",
+  "note": "Clause by clause: (i) 'a final silent e after a single consonant' — carried: Lesson 24 is devoted to 'Words in which the final e is silent', and the Preface states the book's notation for exactly this status ('Instead of indicating silent letters by italics, as has hitherto been done, a new type has been made in which such letters are canceled, thus enabling the pupil to discover their status at a glance'); the Lesson 4 long-A words (date, came, cage, late, fade, dame, page, lace, mate, rate, same, sage, wake) are uniformly vowel + single consonant + final e. (ii) 'makes the earlier vowel say its long name' — carried by the book's own table-and-list method: the Table of Vocals sets the long sound of a ('ate') against the short sound ('am'), Lesson 1 drills the short sound with CVC words and Lesson 4 drills the long sound with the corresponding final-e words; the lengthening of the earlier vowel by final silent e is the pattern those paired tables and lessons teach. (iii) the example pair — carried literally: 'cap' appears in the Lesson 1 Short Sound of A list and 'cape' appears in the Lesson 11 long-A list. (iv) 'The e itself is never sounded' — carried by the same Lesson 24 heading and cancelled-letter notation. Form of support named honestly: the book carries the pattern as a taught spelling standard through its vowel-sound tables, its cancelled silent-letter notation and its graded paired lists, not through a prose rule sentence; every clause of the record's statement is nevertheless present on the book's face in that form. The record's phonetic values (/æ/ becomes /eɪ/) are the modern statement of the book's short-a/long-a contrast for this pair. No clause left unsupported.",
+  "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "status": "VERIFIED"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "VERIFIED_STRAND_ASSIGNED",
+  "evidence": "Every one of this family's 12 canonical records carries a verified 0058 objective in the single strand Ww (Writing — Word structure (spelling)): ATOM-ELIEN-000001=2Ww.02, ATOM-ELIEN-000002=3Ww.02, ATOM-ELIEN-000003=3Ww.02, ATOM-ELIEN-000004=4Ww.02, ATOM-ELIEN-000005=2Ww.01, ATOM-ELIEN-000006=4Ww.02, ATOM-ELIEN-000007=4Ww.02, ATOM-ELIEN-000008=4Ww.03, ATOM-ELIEN-000009=2Ww.06, ATOM-ELIEN-000010=3Ww.03, ATOM-ELIEN-000011=3Ww.03, ATOM-ELIEN-000012=3Ww.03. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+  "family": "ELIEN",
+  "family_name": "English Literacy - Encoding & Spelling Patterns",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELIEN-000001",
+    "objective_code": "2Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000002",
+    "objective_code": "3Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000003",
+    "objective_code": "3Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000004",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000005",
+    "objective_code": "2Ww.01",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000006",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000007",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000008",
+    "objective_code": "4Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000009",
+    "objective_code": "2Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000010",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000011",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000012",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Writing / Use of English",
+  "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+  "verified_0058_strand": "Writing — Word structure (spelling)",
+  "verified_0058_strand_code": "Ww"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Spellings of words with split digraphs (magic e); objective sits at Stage 2, the record at Stage 1 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 1 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 2.",
+  "covering_objective_code": "2Ww.02",
+  "covering_objective_text_a3": "Explore and use spellings of words with split digraphs",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "CORRECTED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "Supplementary spelling authority added 2026-12-15 (public-domain deep harvest, tranche 1). The Spelling Book's tables of the various sounds of the vowels and its notation cancelling silent letters carry the long-vowel / final-silent-e pattern this record states (cap -> cape) as a taught spelling standard, which the Webster's 1913 headword entry for 'cape' does not. Definition text NOT rewritten; definition_verification status remains FLAGGED pending a definition-level verification pass.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "cape — magic e"
+}

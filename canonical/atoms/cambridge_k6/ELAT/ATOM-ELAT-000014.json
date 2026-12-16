@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAT-000014",
+ "cambridge_k6_mapping": {
+  "description": "Develop a logical sequence of ideas, making the relationships between them clear",
+  "objective_code": "4Ws.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'coherence' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Coherence — Connection or dependence, proceeding from the subordination of the parts of a thing to one principle or purpose, as in the parts of a discourse.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kəʊˈhɪərəns/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Text atom: coherence is what makes a sequence of ideas one piece of writing. Distilled 2026-12-15 in the coverage-completion tranche from atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh07.md, carrying objective 4Ws.01; carrying line quoted: 'A composition has coherence when its parts are joined so that each follows from the one before: the reader never has to stop and supply a missing link, because the order of the thoughts is the order of their dependence.'",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The connection of a piece of writing's parts so that each follows from the one before in a logical, orderly relation: the sequence of ideas is the order of their dependence, so the reader never has to supply a missing link."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000015",
+    "reinforcement_atom_id": "ATOM-ELAT-000003",
+    "remedial_atom_id": "ATOM-ELAT-000014"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000003",
+    "ATOM-ELAT-000009"
+   ],
+   "trigger_patterns": [
+    "\\bcoheren",
+    "\\blogical sequence\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster sense 2 states the record definition's core exactly: connection and dependence of a discourse's parts in a logical and orderly relation. The record's missing-link test is the carrying stock's formulation, stated in pragmatic_notes.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Connection or dependence, proceeding from the subordination of the parts of a thing to one principle or purpose, as in the parts of a discourse; a logical and orderly and consistent relation of parts; consecutiveness.",
+  "webster_1913_headword": "Coherence"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15: covering objective 4Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); carrying stock atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh07.md, whose statement states the objective's skill. In 0058 an objective code's leading digit is its stage; the claimed stage agrees with the covering objective's stage.",
+  "covering_objective_code": "4Ws.01",
+  "covering_objective_text_a3": "Develop a logical sequence of ideas, making relationships between them clear.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "coherence"
+}

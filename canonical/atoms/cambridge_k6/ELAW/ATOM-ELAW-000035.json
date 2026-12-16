@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAW-000035",
+ "cambridge_k6_mapping": {
+  "description": "Write legibly, fluently and with increasing speed: a legible, flowing running hand whose rate of motion grows — rapid writing that stays capable of being read",
+  "objective_code": "4Wp.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Running hand — a style of rapid writing in which the letters are usually slanted and the words formed without lifting the pen.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈledʒəbəl ˈfluːənt ˈspiːdi hænd/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 4Wp.01; carrying lines quoted in definition_verification. Process atom: Stage 4 adds rate to the Stage 3 pair (ATOM-ELAW-000034); the record's rule, stated in definition_verification, is that speed never displaces legibility.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To write legibly, fluently and with increasing speed: to keep the handwriting legible — capable of being read, distinct to the eye, plain — and fluent, flowing and easy in the running hand, while the hand's rate of motion increases; the running hand is Webster's 'style of rapid writing', and speed is 'the act or state of moving swiftly... rate of motion; dispatch', raised by degrees without surrendering legibility."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000036",
+    "reinforcement_atom_id": "ATOM-ELAW-000034",
+    "remedial_atom_id": "ATOM-ELAW-000035"
+   },
+   "semantic_transformation_rules": [
+    "speed_added_to_legibility",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "HANDWRITTEN_TEXT",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000034"
+   ],
+   "trigger_patterns": [
+    "\\blegib",
+    "\\bfluent",
+    "\\bspeed\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "HANDWRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) legibly and fluently — carried as on ATOM-ELAW-000034 by 'Legible' sense 1 and the flowing, cursive running hand. (ii) with increasing speed — Webster's running hand is already 'a style of rapid writing', and 'Speed' sense 2 states what is increased: the hand's 'rate of motion'. The objective's order is the record's discipline: speed is added to a hand already legible and fluent (ATOM-ELAW-000034), never bought at legibility's expense. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Legible, sense 1: 'Capable of being read or deciphered; distinct to the eye; plain; -- used of writing or printing; as, a fair, legible manuscript.' Running, collocation 'Running hand': 'a style of rapid writing in which the letters are usually slanted and the words formed without lifting the pen.' Speed, noun sense 2: 'The act or state of moving swiftly; swiftness; velocity; ... rate of motion; dispatch; as, the speed a horse or a vessel.'",
+  "webster_1913_headword": "Legible"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Legible', 'Running' and 'Speed'; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "4Wp.01",
+  "covering_objective_text_a3": "Write legibly, fluently and with increasing speed.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "legible fluent speedy hand"
+}

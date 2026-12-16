@@ -1,0 +1,110 @@
+{
+ "atom_id": "ATOM-ELICR-000027",
+ "target_lexical_unit": "illustration",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Identify the contribution of visual elements in fiction, poems and playscripts: a picture designed to decorate a volume or elucidate the literary work",
+  "objective_code": "3Ri.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "A picture designed to decorate a volume or elucidate a literary work (Webster 1913, 'Illustration', n. 3). Its contribution to a text is the elucidating half of that sense: it makes the work clear to the reader, as in McGuffey's Fourth Reader (1879), 'liberally illustrated by the first artists of the country' alongside the notes given 'for a full understanding of the text'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "phonetics": {
+   "ipa": "/ˌɪləˈstreɪʃən/",
+   "syllable_count": 4,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 3Ri.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3). Scope note on the face: the objective's 'or multimedia' is the framework's modern alternative; no held source states it, and this record carries the visual-elements branch only, which Webster 1913 and the McGuffey apparatus state in quotable lines."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000036",
+    "ATOM-ELICR-000013"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ],
+   "trigger_patterns": [
+    "\\billustration\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "INTERPRETATION"
+   ],
+   "semantic_transformation_rules": [
+    "picture_elucidates_text",
+    "range_defines_exploration"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELICR-000027",
+    "reinforcement_atom_id": "ATOM-ELICO-000036",
+    "advancement_atom_id": "ATOM-ELICR-000028"
+   }
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying line (Webster 1913, 'Illustration', n., sense 3): 'A picture designed to decorate a volume or elucidate a literary work.' The visual element's contribution is stated in the sense itself: it elucidates — makes clear — the literary work. Held-stock instance: McGuffey's Fourth Eclectic Reader (1879), Preface — the book 'has been liberally illustrated by the first artists of the country', with brief notices, definitions and 'short explanatory notes… wherever required for a full understanding of the text'. The range read is Nesfield's (Manual, Ch. XXVIII §386 and §392; Ch. XXX §§421–431): fiction distinguished into allegory, romances, novels, idylls and fairy tales; poetry into epic, lyric and dramatic kinds — the playscript being dramatic composition, in which 'the whole of the story… is told in the conversations of the dramatis personae' (§398).",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Illustration",
+  "webster_1913_entry_evidence": "3. A picture designed to decorate a volume or elucidate a literary work."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'illustration' was checked for an entry in that source, and the entry was checked as carrying the record's material. Range evidence: Nesfield Manual (KB 033), Ch. XXVIII and Ch. XXX.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Illustration — A picture designed to decorate a volume or elucidate a literary work."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Ri.02",
+  "covering_objective_text_a3": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Ri.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Ri.02, 5Ri.02, 6Ri.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.02 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "4Ri.02",
+   "objective_text": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.02: the framework repeats this objective text at Stage 4 as 4Ri.02.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Ri.02",
+   "objective_text": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.02: the framework repeats this objective text at Stage 5 as 5Ri.02.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Ri.02",
+   "objective_text": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.02: the framework repeats this objective text at Stage 6 as 6Ri.02.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

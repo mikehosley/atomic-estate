@@ -1,0 +1,104 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "5Wp.05",
+   "objective_text": "Proofread for grammar, spelling and punctuation errors, and make corrections, including using on-screen tools.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 4Wp.05: the framework repeats this objective text at Stage 5 as 5Wp.05.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Wp.05",
+   "objective_text": "Proofread for grammar, spelling and punctuation errors, and make corrections, including using on-screen tools.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 4Wp.05: the framework repeats this objective text at Stage 6 as 6Wp.05.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELAW-000012",
+ "cambridge_k6_mapping": {
+  "description": "Proofread writing for grammar, spelling and punctuation errors and correct them, including with on-screen tools",
+  "objective_code": "4Wp.05",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'proofread' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Proof — Proof reader, one who reads, and marks correction in, proofs.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈpruːfriːd/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Process atom: proofreading is the accuracy pass between editing and publishing. Distilled 2026-12-15 in the coverage-completion tranche from atoms/year-08/elaw/atom--year-08--elaw--separable--wa8elaw1-b.md, carrying objective 4Wp.05; carrying line quoted: 'Apply strategies to maintain spelling accuracy — proofreading, checking an authority, using a spell check.' The carrying stock names the spelling flank of the objective; the record extends the same pass to grammar and punctuation as the objective requires, and that extension is stated here on the face.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To read a piece of writing the way a proof reader reads a proof: go over it for errors — in grammar, spelling and punctuation — and mark and make the corrections, checking an authority where unsure and using on-screen tools such as a spell check."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000004",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000012"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002",
+    "ATOM-ELAW-000003"
+   ],
+   "trigger_patterns": [
+    "\\bproofread",
+    "\\bproof-read"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "The 1913 edition carries no headword 'Proofread' (checked at the per-word GCIDE edition this pass; no entry returned); the unit is verified through the entry 'Proof', whose collocation 'Proof reader — one who reads, and marks correction in, proofs' and whose sense 5 (a trial impression taken for correction or examination) state the record definition's core exactly. The record's grammar/spelling/punctuation fields and on-screen tools are the objective's and carrying stock's elaboration.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Proof reader, one who reads, and marks correction in, proofs. (See def. 5: (Printing) A trial impression, as from type, taken for correction or examination.)",
+  "webster_1913_headword": "Proof"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15: covering objective 4Wp.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); carrying stock atoms/year-08/elaw/atom--year-08--elaw--separable--wa8elaw1-b.md, whose statement states the objective's skill. In 0058 an objective code's leading digit is its stage; the claimed stage agrees with the covering objective's stage.",
+  "covering_objective_code": "4Wp.05",
+  "covering_objective_text_a3": "Proofread for grammar, spelling and punctuation errors, and make corrections, including using on-screen tools.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objectives 5Wp.05 and 6Wp.05 are entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 4Wp.05 alone.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "proofread"
+}

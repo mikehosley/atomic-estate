@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELIEX-000026",
+ "cambridge_k6_mapping": {
+  "description": "Comment on how a writer's verb choice strengthens impact on the reader: 'rushed' instead of 'went' — to move forward with impetuosity and tumultuous rapidity, not merely to pass from one place to another",
+  "objective_code": "4Rv.05",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Rush, v. i. sense 1: To move forward with impetuosity, violence, and tumultuous rapidity or haste; as, armies rush to battle; waters rush down a precipice. Go, v. i. sense 1 (imperfect Went): To pass from one place to another; to be in motion; to be in a state not motionless or at rest; to proceed; to advance; to make progress.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/rʌʃt ɪnˈsted əv went/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 4Rv.05, including the framework's own example pair. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Rush' and 'Go', quoted verbatim in definition_verification. Reading-side record on the pattern of ATOM-ELIEX-000012: the payload is the discrimination between the two verbs, not either verb alone.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Went (Webster, Go v. i. sense 1) is motion in general: to pass from one place to another, to proceed, to advance. Rushed (Webster, Rush v. i. sense 1) is the same forward motion with its manner loaded into the verb: to move forward with impetuosity, violence, and tumultuous rapidity or haste. The writer who chooses rushed over went keeps the journey and adds the haste and force — that addition is the strengthening of the impact on the reader, and the two entries, read side by side, are the comment's whole evidence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000027",
+    "reinforcement_atom_id": "ATOM-ELIEX-000012",
+    "remedial_atom_id": "ATOM-ELIEX-000026"
+   },
+   "semantic_transformation_rules": [
+    "compare_verb_against_plain_motion",
+    "name_what_the_stronger_verb_adds"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "REVISION_PASS"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000025",
+    "ATOM-ELIEX-000012"
+   ],
+   "trigger_patterns": [
+    "\\brushed\\b",
+    "\\bwent\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Rush, v. i. sense 1: To move forward with impetuosity, violence, and tumultuous rapidity or haste; as, armies rush to battle; waters rush down a precipice. Go, v. i. sense 1 (imperfect Went): To pass from one place to another; to be in motion; to be in a state not motionless or at rest; to proceed; to advance; to make progress.",
+  "note": "Clause by clause: (i) the pair — the framework's example is 'rushed instead of went'; went is the imperfect of Go in Webster's entry, so the comparison is entry against entry. (ii) choice of verb — Go sense 1 states bare motion (pass, proceed, advance); Rush sense 1 states the same motion 'with impetuosity, violence, and tumultuous rapidity or haste'. (iii) strengthens the impact — everything Rush adds over Go (haste, force, tumult) is effect on the reader carried by the single chosen word; nothing in Rush's gloss is lost and nothing in Go's is contradicted. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Rush, v. i. sense 1: To move forward with impetuosity, violence, and tumultuous rapidity or haste; as, armies rush to battle; waters rush down a precipice. Go, v. i. sense 1 (imperfect Went): To pass from one place to another; to be in motion; to be in a state not motionless or at rest; to proceed; to advance; to make progress.",
+  "webster_1913_headword": "Rush (with Go)"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Webster's Revised Unabridged Dictionary (1913), entries 'Rush' and 'Go'; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "4Rv.05",
+  "covering_objective_text_a3": "Explore and comment on how a writer's choice of words, including verbs, strengthens the impact on the reader, e.g. rushed instead of went.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "rushed instead of went"
+}

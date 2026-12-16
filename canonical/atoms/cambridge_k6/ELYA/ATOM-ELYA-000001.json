@@ -1,0 +1,216 @@
+{
+ "atom_id": "ATOM-ELYA-000001",
+ "cambridge_k6_mapping": {
+  "description": "Distinguish homographs and homophones in context using syntactic cues",
+  "objective_code": "5Ww.06",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/liːd/ | /lɛd/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Requires syntactic POS disambiguation prior to TTS prosody selection.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913), p. 841",
+  "verified_definition": "Homograph pair: (1) verb /liːd/ to guide or direct on a course; (2) noun /lɛd/ heavy bluish-gray metallic element."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYI-000001",
+    "reinforcement_atom_id": "ATOM-ELYA-000002",
+    "remedial_atom_id": "ATOM-ELALA-000010"
+   },
+   "semantic_transformation_rules": [
+    "if_preceded_by_determiner_select_noun_lɛd",
+    "if_followed_by_direct_object_select_verb_liːd"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "DIRECT_OBJECT_NOUN_PHRASE",
+    "PREPOSITIONAL_PHRASE",
+    "NOUN_HEAD",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000001",
+    "ATOM-ELAP-000005",
+    "ATOM-ELALA-000010"
+   ],
+   "trigger_patterns": [
+    "\\blead\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "AUXILIARY_VERB",
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "PREPOSITION"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster carries both senses of the homograph pair on the one headword's face, under its two pronunciations: the verb /liːd/ 'to guide or direct' (v.t. senses 1–2) and the noun /lɛd/ the heavy bluish-grey metal (n. sense 1, Chemistry). Both halves of the record definition are stated by the cited entry (cited at p. 841 on the record's face).",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Lead (led), n. sense 1 (Chemistry): One of the elements, a heavy, pliable, inelastic metal, having a bright, bluish color; Lead (lēd), v.t. sense 1: To guide or conduct with the hand, or by means of some physical contact or connection; sense 2: To guide or conduct in a certain course, or to a certain place or end, by making the way known.",
+  "webster_1913_headword": "Lead"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913), p. 841",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source — the citation's p. 841 is the print-edition page locator for the same Lead entry, which carries both homograph senses.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Lead — Lead (led), n. sense 1 (Chemistry): One of the elements, a heavy, pliable, inelastic metal, having a bright, bluish color; Lead (lēd), v.t. Spot-checked in this pass: the lead entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/) and the entry confirmed as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "VERIFIED_STRAND_ASSIGNED",
+  "evidence": "Every one of this family's 19 canonical records carries a verified 0058 objective in the single strand Ww (Writing — Word structure (spelling)): ATOM-ELYA-000001=5Ww.06, ATOM-ELYA-000002=4Ww.05, ATOM-ELYA-000003=3Ww.04, ATOM-ELYA-000004=3Ww.04, ATOM-ELYA-000005=2Ww.07, ATOM-ELYA-000006=3Ww.04, ATOM-ELYA-000007=3Ww.04, ATOM-ELYA-000008=2Ww.07, ATOM-ELYA-000009=3Ww.04, ATOM-ELYA-000010=3Ww.04, ATOM-ELYA-000011=3Ww.04, ATOM-ELYA-000012=2Ww.07, ATOM-ELYA-000013=2Ww.07, ATOM-ELYA-000014=3Ww.04, ATOM-ELYA-000015=4Ww.05, ATOM-ELYA-000016=5Ww.06, ATOM-ELYA-000017=5Ww.06, ATOM-ELYA-000018=5Ww.06, ATOM-ELYA-000019=5Ww.06. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+  "family": "ELYA",
+  "family_name": "English Lexical & Vertical Silos - Homonyms/Homophones/Homographs",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELYA-000001",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000002",
+    "objective_code": "4Ww.05",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000003",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000004",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000005",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000006",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000007",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000008",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000009",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000010",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000011",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000012",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000013",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000014",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000015",
+    "objective_code": "4Ww.05",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000016",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000017",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000018",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000019",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Use of English / Vocabulary",
+  "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+  "verified_0058_strand": "Writing — Word structure (spelling)",
+  "verified_0058_strand_code": "Ww"
+ },
+ "linguistic_container_type": "VERTICAL_HOMOPHONE_HOMONYM",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Words that have the same spelling but different meanings (homonyms); objective sits at Stage 5, the record at Stage 4 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 4 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 5.",
+  "covering_objective_code": "5Ww.06",
+  "covering_objective_text_a3": "Explore and use accurately words that have the same spelling but different meanings (homonyms)",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "CORRECTED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "lead"
+}

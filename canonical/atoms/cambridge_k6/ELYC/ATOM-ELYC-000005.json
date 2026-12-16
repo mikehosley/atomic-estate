@@ -1,0 +1,183 @@
+{
+ "atom_id": "ATOM-ELYC-000005",
+ "cambridge_k6_mapping": {
+  "description": "Produce the collocation 'take a break' as one unit",
+  "no_direct_objective": true,
+  "objective_code": "3Wv.01",
+  "objective_coverage": {
+   "a3_basis": "Use specialised vocabulary accurately to match a familiar topic; 0058 names no collocation objective",
+   "a3_citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table)",
+   "a3_class": "code existed, objective did not cover the atom; no direct objective",
+   "direct_objective_in_0058": false,
+   "nearest_covering_objective_code": "3Wv.01",
+   "nearest_covering_objective_text": "Use specialised vocabulary accurately to match a familiar topic",
+   "note": "Cambridge Primary English 0058 v2.1 names no direct objective for this atom's skill. The objective cited on this record is the nearest covering objective, per A3. This flag stands on the record's own face; no other document need be opened to see it.",
+   "status": "NO_DIRECT_OBJECTIVE_IN_0058"
+  },
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/teɪk ə breɪk/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Collocation atom: cross-reference ELYA break/brake for the head noun's senses.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Fixed verb collocation: 'take' pairs with 'break' for a short rest from work. The noun 'break' here is the pause sense, not the damage sense (ELYA 'break / brake')."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000006",
+    "reinforcement_atom_id": "ATOM-ELYC-000006",
+    "remedial_atom_id": "ATOM-ELYC-000004"
+   },
+   "semantic_transformation_rules": [
+    "select_conventional_partner",
+    "block_free_substitution"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000004",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\btake\\s+a\\s+break\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "AUXILIARY_VERB"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used). Gap-closure pass 2026-12-15 additionally searched: Webster's 1913 member entries in full (Gutenberg eBook #29765 GCIDE text) and the full texts of Nesfield (1898), Harvey (1878), Reed & Kellogg (1896), Hill, Principles (1878) and Foundations (1893), Genung, Practical Elements (1886), Outlines (1893) and Handbook (1888), and Strunk (1918), for this pairing or a collocation-selection rule stating it.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "FLAGGED, residue narrowed 2026-12-15. Carried in part: the noun's pause sense as the prior flag recorded (Break, n. sense 3: 'An interruption; a pause'), and the verb's rest-from-labour pairing stands on the Take entry's own phrase list ('To take breath, to stop, as from labor, in order to breathe or rest' -- the Take entry's phrase section, at 'To take breath'). Still unsupported, exactly: the pairing itself, 'take a break' -- the phrase occurs in no Webster entry (the Take phrase list runs to some forty phrases and does not include it) and in none of the searched grammar/rhetoric full texts (Nesfield 1898; Harvey 1878; Reed & Kellogg 1896; Hill, Principles and Foundations; Genung, all three; Strunk 1918). A3 likewise notes 0058 names no collocation objective; the covering objective is 3Wv.01. The definition stands unchanged.",
+  "status": "FLAGGED",
+  "webster_1913_headword": "Take a break (no Webster headword for the collocation)",
+  "webster_1913_entry_evidence": "Break, n. sense 3: An interruption; a pause; as, a break in friendship; a break in the conversation. Take, phrase list: To take breath, to stop, as from labor, in order to breathe or rest."
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'take a break' was checked in that source: the phrase, in the record's rest sense, is entered nowhere in Webster 1913 — no headword for the collocation, and it occurs in neither the Take entry's phrase list nor the Break entry; the members are entered separately only, so the citation cannot carry the record's unit.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Evidence stands on this record's face in definition_verification: Break, n. sense 3: An interruption; a pause; and the Take phrase list's nearest line, 'To take breath, to stop, as from labor, in order to breathe or rest' — the pairing itself stands in no entry. Spot-check in this pass: the Gutenberg #29765 full text was searched for the phrase; its only 'take a break' occurrence is under Change ('To change step, to take a break in the regular succession of steps, in marching or walking'), a marching-step sense, not the record's rest collocation, and the Take entry's phrase list (some forty phrases) does not include it.",
+  "route": "Route: a supplementary authority from the held stratum that enters the phrase as a unit, or re-citation of the record to the Webster 1913 Take and Break entries jointly, as worked for composite units elsewhere in the estate.",
+  "status": "FLAGGED"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "HOUSE_LABEL_FLAGGED",
+  "evidence": "No single 0058 strand covers this family: its 12 records' verified objectives span Wv (Writing — Vocabulary and language) × 9, Ww (Writing — Word structure (spelling)) × 3. Per-atom strand mapping below is derived from each record's own verified objective code (A3), never by pattern.",
+  "family": "ELYC",
+  "family_name": "English Lexical & Vertical Silos - Collocations & Word Families",
+  "house_label": "Use of English / Vocabulary",
+  "house_label_status": "HOUSE LABEL — not a 0058 strand. 'Use of English' names no strand of Cambridge Primary English 0058 (verified strand set: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr, per A3). The family keeps its name as an explicitly flagged house label; it is not renamed or split.",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELYC-000001",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000002",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000003",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000004",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000005",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000006",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000007",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000008",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000009",
+    "objective_code": "2Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000010",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000011",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000012",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Use of English / Vocabulary",
+  "verified_0058_strand_code": null
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use specialised vocabulary accurately to match a familiar topic; 0058 names no collocation objective Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "3Wv.01",
+  "covering_objective_text_a3": "Use specialised vocabulary accurately to match a familiar topic",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "take a break"
+}

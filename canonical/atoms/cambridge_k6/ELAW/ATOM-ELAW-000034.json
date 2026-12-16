@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAW-000034",
+ "cambridge_k6_mapping": {
+  "description": "Begin to write legibly and fluently: handwriting capable of being read, distinct to the eye and plain, in a flowing, easy, cursive hand",
+  "objective_code": "3Wp.01",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Legible — Capable of being read or deciphered; distinct to the eye; plain; -- used of writing or printing;",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈledʒəbəl ənd ˈfluːənt hænd/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 3Wp.01; carrying lines quoted in definition_verification. Process atom: the Stage 3 joining of the two handwriting qualities — legibility for the reader, fluency in the hand — on the joined hand built at ATOM-ELAW-000031.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To begin to write legibly and fluently: to form handwriting that is legible — 'capable of being read or deciphered; distinct to the eye; plain', as in 'a fair, legible manuscript' — and fluent, the hand flowing and easy in the cursive, running manner, the pen moving without halting between letters and words."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000035",
+    "reinforcement_atom_id": "ATOM-ELAW-000031",
+    "remedial_atom_id": "ATOM-ELAW-000034"
+   },
+   "semantic_transformation_rules": [
+    "legibility_before_speed",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "HANDWRITTEN_TEXT",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000031"
+   ],
+   "trigger_patterns": [
+    "\\blegib",
+    "\\bfluent\\b",
+    "\\brunning hand\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "HANDWRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) legibly — Webster 'Legible' sense 1 states the quality in terms of writing itself: 'capable of being read or deciphered; distinct to the eye; plain; -- used of writing or printing'. (ii) fluently — the fluent hand is Webster's running hand: 'Running' adjective sense 3, 'Flowing; easy; cursive; as, a running hand', the hand being sense 8's 'handwriting; style of penmanship'. (iii) begin to — Stage 3 is the first stage at which the framework asks for the pair together; the joined hand of ATOM-ELAW-000031 is its prerequisite. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Legible, sense 1: 'Capable of being read or deciphered; distinct to the eye; plain; -- used of writing or printing; as, a fair, legible manuscript.' Running, adjective sense 3: 'Flowing; easy; cursive; as, a running hand.' Hand, sense 8: 'Handwriting; style of penmanship; as, a good, bad, or running hand.'",
+  "webster_1913_headword": "Legible"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Legible', 'Running' and 'Hand'; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Wp.01",
+  "covering_objective_text_a3": "Begin to write legibly and fluently.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "legible and fluent hand"
+}

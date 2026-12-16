@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000048",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts the use of different connectives in multiclause sentences",
+  "objective_code": "4Rg.04",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual Ch. IX: '(a) Cumulative. — By these one thought is simply added to another: — and, both... and, not only, but also, as well as... (c) Adversative. — By these conjun",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kəˈnektɪvz ɪn ˈmʌltɪˌklɔːz ˈsentənsɪz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. IX §§167–169), carrying objective 4Rg.04, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Different connectives join the clauses of a multiclause sentence in different relations: co-ordinative conjunctions join sentences of equal rank — cumulative (and: one thought simply added to another), adversative (but, still, yet: one thought contrasted with another), alternative (or: a choice offered), illative (for, therefore: one thought inferred from another) — and subordinative conjunctions join a dependent sentence to its principal sentence in modes of dependence including causation (because, as, since), condition (if), concession (although) and time (after, when)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000049",
+    "reinforcement_atom_id": "ATOM-ELALA-000034",
+    "remedial_atom_id": "ATOM-ELALA-000048"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000034",
+    "ATOM-ELALA-000043"
+   ],
+   "trigger_patterns": [
+    "\\b(and|but|or|because|if|although|after|when)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual Ch. IX: '(a) Cumulative. — By these one thought is simply added to another: — and, both... and, not only, but also, as well as... (c) Adversative. — By these conjunctions one thought is contrasted with or set against another: — but, still, yet, nevertheless, however... (d) Illative. — By these conjunctions one thought is inferred or proved from another: — for, therefore, then, so then.' §168: 'One sentence is said to be subordinate to another, when it depends upon the other, that is, forms part of its construction, doing the work of a noun, adjective, or adverb. That sentence on which the subordinate sentence depends is called the Principal sentence.' §169: 'Causation. — I will do this, because or as or since you desire it... Condition. — I will do this, if I am allowed... Concession. — He was a contented man, although he was poor... Time. — He returned home after he had finished work.'",
+  "note": "Clause by clause: the co-ordinative classes and their lists are Ch. IX §167 verbatim in substance; subordination and the principal sentence are §168; the subordinative modes with their connectives are §169 verbatim with his examples.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. IX §§167–169.",
+  "covering_objective_code": "4Rg.04",
+  "covering_objective_text_a3": "Explore in texts the use of different connectives in multiclause sentences.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "connectives in multiclause sentences"
+}

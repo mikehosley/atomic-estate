@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELAP-000046",
+ "cambridge_k6_mapping": {
+  "description": "Identify the letters of the consonant digraphs sh, ch and th — two letters, one sound — alongside the adjacent-consonant blends",
+  "objective_code": "1Ww.02",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its Tables of Subvocals and Aspirates were read this pass and checked as carrying the record's three digraph pairs as single sounds.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Table of Aspirates: 'sh — she', 'ch — chat', 'th — thick'; Table of Subvocals: 'th — this'; the tables' note counts these among 'the foregoing forty-four sounds'. The carrying bank container (WA1ELAP3) is held stock in this repository at the path named in pragmatic_notes.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ʃɪp/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Pattern atom: the grapheme pair is the unit — sh, ch, th are written as two letters and read as one sound; contrast the blends at ATOM-ELAP-000045, where both letters keep their sounds. Distilled 2026-12-15 in the coverage-completion tranche from containers/year-01/elap/container--year-01--elap--bank--wa1elap3.md, carrying objective 1Ww.02; carrying line: error pattern (d) — 'digraph split or replaced (sip for ship, fis for fish) — two letters, one sound is not yet mapped'.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Tables of Subvocals and Aspirates).",
+  "verified_definition": "A consonant digraph: two letters that stand for one sound. sh in ship and she says /ʃ/; ch in chat says /tʃ/; th in thick says /θ/ and in this says /ð/ — in each pair neither letter keeps its own separate sound."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000001",
+    "reinforcement_atom_id": "ATOM-ELAP-000035",
+    "remedial_atom_id": "ATOM-ELAP-000045"
+   },
+   "semantic_transformation_rules": [
+    "map_digraph_to_single_phoneme",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000035",
+    "ATOM-ELAP-000025",
+    "ATOM-ELAP-000031"
+   ],
+   "trigger_patterns": [
+    "\\b(ship|fish|chat|thick|this)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Table of Aspirates lists the single sounds 'sh — she', 'ch — chat', 'th — thick' among the book's forty-four sounds ('NOTE.--The foregoing forty-four sounds are those most employed in the English language'); Table of Subvocals lists 'th — this' for the voiced sound.",
+  "note": "Clause by clause: (i) 'two letters stand for one sound' — carried by the book's own sound tables: sh, ch and th are each entered once, as single sounds with a single example word, in the same tables that enter b, d, f and the other one-letter sounds; a two-letter entry in a table of sounds is the book's way of stating that the pair names one sound. (ii) the three pairs and their example words — carried literally: sh/she, ch/chat, th/thick (aspirate table) and th/this (subvocal table), giving both th sounds the record states. (iii) the writing-side skill (identify the letters) is carried by the bank stock named in pragmatic_notes — container WA1ELAP3, whose grapheme sets on the page include the digraphs and whose error pattern (d) names the unmapped pair. The record's IPA values are the modern statement of the book's table sounds. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 1 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: containers/year-01/elap/container--year-01--elap--bank--wa1elap3.md (WA1ELAP3); McGuffey 1879 Tables of Subvocals and Aspirates. Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "1Ww.02",
+  "covering_objective_text_a3": "Identify letters (graphemes) for adjacent consonants (e.g. br, nd) and consonant digraphs, including th, ch and sh.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "The Spelling Book's Tables of Subvocals and Aspirates enter sh, ch and th as single sounds with example words (she, chat, thick, this) — the grapheme-to-sound pairing this record states, carried as a taught standard of the era.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "ship — digraph sh"
+}

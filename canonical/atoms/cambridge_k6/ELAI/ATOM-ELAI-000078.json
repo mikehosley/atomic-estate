@@ -1,0 +1,95 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6SLp.03",
+   "objective_text": "Plan and deliver independent and group presentations confidently to a range of audiences, adapting presentations appropriately to the audience.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 5SLp.03: the framework repeats this objective text at Stage 6 as 6SLp.03.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELAI-000078",
+ "cambridge_k6_mapping": {
+  "description": "Plan and deliver independent and group presentations — the Littleman lecture: a subject of the speaker's own choosing, prepared or extempore, delivered to the class with chairman and officials",
+  "objective_code": "5SLp.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'lecture' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLp.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Lecture').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈlektʃər/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the Overnight distillation tranche, 2026-12-15 from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 5SLp.03 as primary at the set's lowest stage; twin objective 6SLp.03 carried supplementally in this record's supplemental_bibliography. Carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "A discourse on any subject; especially, a formal or methodical discourse, intended for instruction; sometimes, a familiar discourse, in contrast with a sermon."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000079",
+    "reinforcement_atom_id": "ATOM-ELAI-000040",
+    "remedial_atom_id": "ATOM-ELAI-000078"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000077"
+   ],
+   "trigger_patterns": [
+    "\\blecture\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. IV, Littleman Lectures, p. 80): “The boys come out one at a time and speak to the class for a few minutes on subjects of their own choosing. The lectures may be either prepared or extempore. One member of the class acts as chairman and announces the speaker, another goes about to discover who is ready to speak next and upon what subject, and a third official at the close of each lecture ascertains the marks” — presentations planned (subjects chosen, lectures prepared) and delivered to the class as audience, the group presentation carried by its chairman and officials. Webster 1913 sense check: a 'Lecture' is a discourse on any subject, intended for instruction.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A discourse on any subject; especially, a formal or methodical discourse, intended for instruction; sometimes, a familiar discourse, in contrast with a sermon.",
+  "webster_1913_headword": "Lecture"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLp.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 80); carrying line quoted in definition_verification.",
+  "covering_objective_code": "5SLp.03",
+  "covering_objective_text_a3": "Plan and deliver independent and group presentations confidently to a range of audiences, adapting presentations appropriately to the audience.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 6SLp.03 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 5SLp.03 alone.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "lecture"
+}

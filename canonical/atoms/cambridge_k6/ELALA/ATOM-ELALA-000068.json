@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000068",
+ "cambridge_k6_mapping": {
+  "description": "Create multi-clause sentences by combining simple sentences and reordering clauses — a compound sentence joins independent clauses, a complex sentence joins an independent clause with one or more dependent clauses",
+  "objective_code": "5Wg.04",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Reed & Kellogg, Graded Lessons (definitions): 'A Clause is a part of a sentence containing a subject and its predicate. A Dependent Clause is one used as an adjective, an adverb, o...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkɒmpleks ˈsentəns/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896), carrying objective 5Wg.04; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+  "verified_definition": "A clause is a part of a sentence containing a subject and its predicate; an independent clause is one not dependent on another clause, and a dependent clause is one used as an adjective, an adverb, or a noun. A simple sentence contains but one subject and one predicate; a compound sentence is composed of two or more independent clauses; a complex sentence is composed of an independent clause and one or more dependent clauses — multi-clause sentences are made by combining simple sentences into these forms."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000069",
+    "reinforcement_atom_id": "ATOM-ELALA-000001",
+    "remedial_atom_id": "ATOM-ELALA-000068"
+   },
+   "semantic_transformation_rules": [
+    "clause_combination_builds_sentence_kinds",
+    "function_defines_class"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001",
+    "ATOM-ELALA-000034"
+   ],
+   "trigger_patterns": [
+    "\\b(compound|complex) sentence\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+  "date": "2026-12-15",
+  "note": "The three sentence kinds the objective names are Reed & Kellogg's definitions verbatim (the definitions set and Lesson 62), and the combining act itself is the book's own exercise direction — changing simple sentences into complex ones — quoted verbatim.",
+  "reed_kellogg_evidence": "Reed & Kellogg, Graded Lessons (definitions): 'A Clause is a part of a sentence containing a subject and its predicate. A Dependent Clause is one used as an adjective, an adverb, or a noun. An Independent Clause is one not dependent on another clause. A Simple Sentence is one that contains but one subject and one predicate, either or both of which may be compound. A Complex Sentence is one composed of an independent clause and one or more dependent clauses.' Lesson 62: 'A Compound Sentence is one composed of two or more independent clauses.' Exercise direction: 'Change the following simple sentences into complex sentences by expanding the participial phrases into clauses.'",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Wg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896).",
+  "covering_objective_code": "5Wg.04",
+  "covering_objective_text_a3": "Understand how to create multi-clause sentences by combining simple sentences and reordering clauses; use simple, compound and complex sentences.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "simple, compound and complex sentences — combining clauses"
+}

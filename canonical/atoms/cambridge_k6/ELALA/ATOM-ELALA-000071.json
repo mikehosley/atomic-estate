@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000071",
+ "cambridge_k6_mapping": {
+  "description": "Use punctuation effectively to clarify meaning in complex sentences — commas mark off the clauses of a complex sentence by rule, and the semicolon, a longer pause than the comma, separates longer co-ordinate clauses so each is dwelt on separately",
+  "objective_code": "6Wg.03",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Nesfield Manual Ch. XIV §216: 'In complex sentences the following are the main rules regarding the use of commas: — (a) A Noun-clause is not separated by a comma from the word to w...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌsemɪˈkəʊlən/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 6Wg.03; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "In complex sentences commas follow fixed rules — a noun-clause is not separated from the word it relates to, an adverb-clause is separated from the principal clause — and where clauses are longer, a semicolon, indicating a longer pause than a comma, separates them: the longer pause gives greater emphasis to each clause in the series, as it gives the mind more time to dwell on each of them separately, and so clarifies the meaning."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000072",
+    "reinforcement_atom_id": "ATOM-ELALA-000033",
+    "remedial_atom_id": "ATOM-ELALA-000071"
+   },
+   "semantic_transformation_rules": [
+    "mark_clarifies_meaning",
+    "pause_grades_division"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000033",
+    "ATOM-ELALA-000032"
+   ],
+   "trigger_patterns": [
+    ";|,\\s+(because|although|if)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual Ch. XIV §216: 'In complex sentences the following are the main rules regarding the use of commas: — (a) A Noun-clause is not separated by a comma from the word to which it stands in grammatical relation... (c) An Adverb-clause is separated from the Principal clause: — He will succeed, because he works hard.' §217 (The Semicolon): 'A Semicolon indicates a longer pause than what is indicated by a comma... (a) To separate longer Co-ordinate clauses... A longer pause gives greater emphasis to each clause in the series, as it gives the mind more time to dwell on each of them separately.'",
+  "note": "Effectiveness here is Nesfield's stated mechanism: the §216 comma rules fix which clauses are and are not separated in complex sentences, and §217 grades the pause upward to the semicolon for longer clauses, the emphasis-and-dwell rationale quoted verbatim.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "covering_objective_code": "6Wg.03",
+  "covering_objective_text_a3": "Use punctuation effectively to clarify meaning in complex sentences.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "punctuation clarifying meaning in complex sentences"
+}

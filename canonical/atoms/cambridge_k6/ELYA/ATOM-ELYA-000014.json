@@ -1,0 +1,215 @@
+{
+ "atom_id": "ATOM-ELYA-000014",
+ "cambridge_k6_mapping": {
+  "description": "Distinguish peace / piece in writing from context",
+  "objective_code": "3Ww.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/piːs/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Vertical silo atom: the sense set is held in one container; syntactic cues in the couplers select the member sense before pronunciation or production.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Homophone pair /piːs/: 'peace' is calm and the absence of war; 'piece' is a part cut or broken from a whole."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYA-000015",
+    "reinforcement_atom_id": "ATOM-ELYA-000015",
+    "remedial_atom_id": "ATOM-ELYA-000013"
+   },
+   "semantic_transformation_rules": [
+    "select_sense_from_syntactic_context",
+    "block_literal_single_sense_reading"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "NOUN_HEAD",
+    "DIRECT_OBJECT_NOUN_PHRASE",
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYA-000013",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\b(peace)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "DETERMINER",
+    "SUBJECT_NOUN_PHRASE",
+    "AUXILIARY_VERB",
+    "PREPOSITION"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster (Peace; Piece) states both members' meanings as the record gives them: peace = calm, absence of war; piece = a part cut or broken from a whole.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Peace n.: A state of quiet or tranquillity; freedom from disturbance or agitation; calm; repose; specifically: (a) Exemption from, or cessation of, war with public enemies. Piece n. 1: A fragment or part of anything separated from the whole, in any manner, as by cutting, splitting, breaking, or tearing; a part; a portion.",
+  "webster_1913_headword": "Peace / Piece"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Peace / Piece — Peace n.: A state of quiet or tranquillity; freedom from disturbance or agitation; calm; repose;",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "VERIFIED_STRAND_ASSIGNED",
+  "evidence": "Every one of this family's 19 canonical records carries a verified 0058 objective in the single strand Ww (Writing — Word structure (spelling)): ATOM-ELYA-000001=5Ww.06, ATOM-ELYA-000002=4Ww.05, ATOM-ELYA-000003=3Ww.04, ATOM-ELYA-000004=3Ww.04, ATOM-ELYA-000005=2Ww.07, ATOM-ELYA-000006=3Ww.04, ATOM-ELYA-000007=3Ww.04, ATOM-ELYA-000008=2Ww.07, ATOM-ELYA-000009=3Ww.04, ATOM-ELYA-000010=3Ww.04, ATOM-ELYA-000011=3Ww.04, ATOM-ELYA-000012=2Ww.07, ATOM-ELYA-000013=2Ww.07, ATOM-ELYA-000014=3Ww.04, ATOM-ELYA-000015=4Ww.05, ATOM-ELYA-000016=5Ww.06, ATOM-ELYA-000017=5Ww.06, ATOM-ELYA-000018=5Ww.06, ATOM-ELYA-000019=5Ww.06. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+  "family": "ELYA",
+  "family_name": "English Lexical & Vertical Silos - Homonyms/Homophones/Homographs",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELYA-000001",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000002",
+    "objective_code": "4Ww.05",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000003",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000004",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000005",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000006",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000007",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000008",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000009",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000010",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000011",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000012",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000013",
+    "objective_code": "2Ww.07",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000014",
+    "objective_code": "3Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000015",
+    "objective_code": "4Ww.05",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000016",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000017",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000018",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYA-000019",
+    "objective_code": "5Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Use of English / Vocabulary",
+  "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+  "verified_0058_strand": "Writing — Word structure (spelling)",
+  "verified_0058_strand_code": "Ww"
+ },
+ "linguistic_container_type": "VERTICAL_HOMOPHONE_HOMONYM",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Spell common homophones correctly to match their meaning Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "3Ww.04",
+  "covering_objective_text_a3": "Spell common homophones correctly to match their meaning",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "peace / piece"
+}

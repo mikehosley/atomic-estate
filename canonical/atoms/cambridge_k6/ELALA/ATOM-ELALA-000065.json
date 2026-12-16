@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000065",
+ "cambridge_k6_mapping": {
+  "description": "Use adverbs and adverbial phrases appropriately — an adverb modifies a verb, adjective, participle or another adverb, and an adverbial phrase does the same work",
+  "objective_code": "4Wg.10",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Harvey §127 (Definition): 'An Adverb is a word used to modify the meaning of a verb, adjective, participle, or an adverb; as, \"She sings sweetly;\" \"The roads are very rough;\" \"The ...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈædvɜːb/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878), carrying objective 4Wg.10; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "verified_definition": "An adverb is a word used to modify the meaning of a verb, adjective, participle, or an adverb (She sings sweetly; He reads tolerably well). An adverb is equivalent to a phrase consisting of a preposition and its object, limited by an adjective — 'He walks rapidly,' that is, he walks in a rapid manner — so adverbial phrases do an adverb's work."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000066",
+    "reinforcement_atom_id": "ATOM-ELALA-000027",
+    "remedial_atom_id": "ATOM-ELALA-000065"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "phrase_does_adverb_work"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000005",
+    "ATOM-ELALA-000031"
+   ],
+   "trigger_patterns": [
+    "\\badverbs?\\b|\\badverbial phrase\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "harvey_evidence": "Harvey §127 (Definition): 'An Adverb is a word used to modify the meaning of a verb, adjective, participle, or an adverb; as, \"She sings sweetly;\" \"The roads are very rough;\" \"The ranks were quickly broken;\" \"He reads tolerably well.\"' Rem. 1: 'An adverb is equivalent to a phrase consisting of a preposition and its object, limited by an adjective. Ex.—\"He walks rapidly,\" i.e., He walks in a rapid manner. \"He lives there,\" i.e., He lives at that place.'",
+  "note": "The adverb half of the objective is Harvey §127 verbatim; the adverbial-phrase half is his Rem. 1 to the same section, which equates the adverb with the preposition-and-object phrase ('in a rapid manner'), quoted verbatim.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Wg.10 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878).",
+  "covering_objective_code": "4Wg.10",
+  "covering_objective_text_a3": "Use adverbs and adverbial phrases appropriately.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adverbs and adverbial phrases"
+}

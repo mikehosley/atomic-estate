@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000016",
+ "cambridge_k6_mapping": {
+  "description": "Identify the main characters in a story — the chief persons it is about — and talk about what happens to them",
+  "objective_code": "1Ri.07",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'character' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Character — One of the persons of a drama or novel. (n. 10); The peculiar quality, or the sum of qualities, by which a person or a thing is distinguished from others; that which a person or thing really is. (n. 3)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkærəktə/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.07; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "One of the persons of a drama or novel. In a Stage 1 story the main characters are the chief persons the story is about; to identify them is to name who they are, and to talk about what happens to them as the story goes on."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000017",
+    "reinforcement_atom_id": "ATOM-ELICO-000014",
+    "remedial_atom_id": "ATOM-ELICO-000016"
+   },
+   "semantic_transformation_rules": [
+    "name_the_persons_of_the_story",
+    "say_what_happens_to_them"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000015"
+   ],
+   "trigger_patterns": [
+    "\\bcharacter\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 10 states the record definition's core exactly: a character is one of the persons of a story. Sense 3 supplies what talk about a character draws on — the qualities by which the person is distinguished. The record's 'main' and 'what happens to them' clauses are the Stage 1 elaboration.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "One of the persons of a drama or novel. (n. 10); The peculiar quality, or the sum of qualities, by which a person or a thing is distinguished from others; that which a person or thing really is. (n. 3)",
+  "webster_1913_headword": "Character"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.07 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Character'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Ri.07",
+  "covering_objective_text_a3": "Identify the main characters in a story and talk about what happens to them.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "character"
+}

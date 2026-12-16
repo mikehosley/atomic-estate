@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAW-000017",
+ "cambridge_k6_mapping": {
+  "description": "Plan and record main points before writing — set the general topic and its sub-topics down as a framework at the beginning",
+  "objective_code": "3Wc.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 3Wc.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Framework').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈfreɪmwɜːk/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), carrying objective 3Wc.02; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "verified_definition": "The plan of a composition recorded before writing: the general topic of the whole piece with a sub-topic — the main point each paragraph develops — set under it, so the writing moves in order from a beginning to an end."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000018",
+    "reinforcement_atom_id": "ATOM-ELAW-000001",
+    "remedial_atom_id": "ATOM-ELAW-000017"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000001"
+   ],
+   "trigger_patterns": [
+    "\\bframework\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Reed & Kellogg, Graded Lessons in English, Revised Edition 1896, exercises on the 'Helen's Babies' selection, 'The General Topic and the Sub-topics'): “We shall find that every composition has its general subject and that each paragraph in the composition has its own particular subject. Let us call the subject of the whole composition the general topic”; “call the point which each paragraph develops a sub-topic”; “Do you think that such a framework helps a writer to tell his story?”; and its Original Composition direction: “Prepare a framework at the beginning” — main points planned and recorded before the writing. Webster 1913 sense check: 'Framework' is the frame or constructional part of anything.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The work of framing, or the completed work; the frame or constructional part of anything; as, the framework of society.",
+  "webster_1913_headword": "Framework"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896); carrying line quoted in definition_verification.",
+  "covering_objective_code": "3Wc.02",
+  "covering_objective_text_a3": "Plan and record main points and ideas before writing.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "framework"
+}

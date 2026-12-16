@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELIEX-000023",
+ "cambridge_k6_mapping": {
+  "description": "Explore and comment on words in texts, including adjectives: an adjective is a word that enlarges the meaning and narrows the application of a noun",
+  "objective_code": "2Rv.04",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §12: 'Definition. — An adjective is a word that enlarges the meaning and narrows the application of a noun.' 'Shorter definition. — An adjective is a word used to qualify a noun.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈædʒɪktɪv/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 2Rv.04. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. II §12, quoted verbatim in definition_verification. The objective's named inclusion is the adjective; the sounds-and-words exploration around it is carried for rhyme and rhythm by companion record ATOM-ELIEX-000022.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "An adjective is a word that enlarges the meaning and narrows the application of a noun; in the shorter form, a word used to qualify a noun (Nesfield, Manual §12). Nesfield's own worked point: 'house' alone can be applied to an almost countless number of things, but add the adjective 'fourth' and the noun so enlarged can be applied to only one house. Commenting on a text's adjectives is commenting on this enlarging-and-narrowing work, word by word."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000024",
+    "reinforcement_atom_id": "ATOM-ELIEX-000011",
+    "remedial_atom_id": "ATOM-ELIEX-000023"
+   },
+   "semantic_transformation_rules": [
+    "qualify_the_noun",
+    "enlarge_meaning_narrow_application"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "NOUN_PHRASE",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000022",
+    "ATOM-ELIEX-000011"
+   ],
+   "trigger_patterns": [
+    "\\badjective\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §12: 'Definition. — An adjective is a word that enlarges the meaning and narrows the application of a noun.' 'Shorter definition. — An adjective is a word used to qualify a noun.'",
+  "nesfield_manual_evidence": "Nesfield Manual §12: 'Definition. — An adjective is a word that enlarges the meaning and narrows the application of a noun.' 'Shorter definition. — An adjective is a word used to qualify a noun.'",
+  "note": "Clause by clause: (i) adjectives named — §12 is the source's adjective chapter-opening definition, in long and short forms. (ii) comment on words — the definition gives the comment its content: what the adjective does to its noun (enlarges meaning, narrows application), with the source's 'fourth house' demonstration. (iii) in texts — the definition is stated of adjectives wherever they qualify nouns, in reading matter as in parsing. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. II §12 (Adjective); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Rv.04",
+  "covering_objective_text_a3": "Explore and comment on sounds and words in texts, including adjectives.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adjective"
+}

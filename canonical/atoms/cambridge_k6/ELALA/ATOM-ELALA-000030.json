@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000030",
+ "cambridge_k6_mapping": {
+  "description": "Form and use comparative and superlative adjectives and adverbs correctly — more/most with longer forms, -er/-est with short forms, and irregular better/best",
+  "objective_code": "5Wg.07",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §59: 'The Comparative denotes a higher degree of the quality; as, \"a more beautiful horse.\" The Superlative denotes the highest degree of the quality; as, \"the most",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kəmˈpærətɪv ənd suːˈpɜːlətɪv/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 9
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the harvest-route execution tranche from Nesfield Manual Ch. IV §§59–62 (Comparison of Adjectives) and Ch. VII §157 (Comparison of Adverbs), carrying objective 5Wg.07, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The comparative denotes a higher degree of a quality and the superlative the highest: short adjectives and one-syllable adverbs form them with -er and -est (small, smaller, smallest; fast, faster, fastest), longer adjectives and adverbs ending in -ly form them with more and most (more beautiful, most beautiful; more wisely, most wisely), and some forms come from another root (good and well, better, best)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000031",
+    "reinforcement_atom_id": "ATOM-ELALA-000016",
+    "remedial_atom_id": "ATOM-ELALA-000030"
+   },
+   "semantic_transformation_rules": [
+    "degree_grades_quality",
+    "form_marks_degree"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000004",
+    "ATOM-ELALA-000027",
+    "ATOM-ELALA-000016"
+   ],
+   "trigger_patterns": [
+    "\\b(smaller|smallest|better|best|more|most)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §59: 'The Comparative denotes a higher degree of the quality; as, \"a more beautiful horse.\" The Superlative denotes the highest degree of the quality; as, \"the most beautiful horse.\"' §61: 'Small smaller smallest; Great greater greatest.' §62: 'Good — better best.' §157: 'Adverbs of Quality have degrees of comparison, which are formed in the same way as those of adjectives: Fast faster fastest; Well better best; (c) Adverbs ending in ly form the Comparative by adding more and the Superlative by adding most: Wisely more wisely most wisely.'",
+  "note": "Clause by clause: the degree meanings and the more/most formation are Nesfield §59 verbatim in substance; the -er/-est formation is §61; the irregular better/best is §62 for adjectives and §157 for adverbs; the -ly adverb formation is §157(c) verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. IV §§59–62 (Comparison of Adjectives) and Ch. VII §157 (Comparison of Adverbs).",
+  "covering_objective_code": "5Wg.07",
+  "covering_objective_text_a3": "Form and use comparative and superlative adjectives and adverbs correctly, e.g. better, best; smaller, smallest; more quickly, most quickly.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "comparative and superlative forms"
+}

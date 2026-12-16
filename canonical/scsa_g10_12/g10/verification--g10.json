@@ -1,0 +1,346 @@
+{
+ "chunk": "g10",
+ "grade": "G10",
+ "source_occurrences": 375,
+ "source_by_kind": {
+  "CAPA": 14,
+  "CAPC": 9,
+  "STD": 352
+ },
+ "source_by_disposition": {
+  "carried": 363,
+  "carried-in-rewrite": 12
+ },
+ "records_on_disk": 375,
+ "records_by_kind": {
+  "CAPA": 14,
+  "CAPC": 9,
+  "STD": 352
+ },
+ "records_by_disposition": {
+  "carried": 363,
+  "carried-in-rewrite": 12
+ },
+ "leftover_filed_as_fat_count": 0,
+ "leftover_matches_source": true,
+ "index_complete_stands_alone": true,
+ "cross_chunk_couplers_on_disk": 344,
+ "cross_chunk_by_destination_chunk": {
+  "canonical-spine": 340,
+  "wa-catalogue-year-10": 4
+ },
+ "sample_size": 22,
+ "sample_exact": 22,
+ "sample": [
+  {
+   "occ_id": "1.10:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "1.19:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "1.3:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "2.13:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "2.21:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "2.7:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "3.16:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "3.24:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "3.8:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "4.19:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "4.3:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "5.12:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "5.5:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "6.15:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "6.24:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "7.12:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "7.20:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "7.5:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "8.14:CAPA:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "8.1:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "3.25:STD:03",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "6.18:STD:03",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  }
+ ],
+ "failures": [],
+ "verdict": "PASS"
+}

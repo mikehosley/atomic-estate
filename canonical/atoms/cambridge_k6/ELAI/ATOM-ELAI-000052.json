@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000052",
+ "cambridge_k6_mapping": {
+  "description": "Extend a discussion by building on own and other's ideas — a member's suggestion, built on the class's existing practice, taken up and adopted by the group",
+  "objective_code": "6SLg.03",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'suggestion' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 6SLg.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Suggestion').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/səˈdʒestʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 6SLg.03; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "The act of suggesting; presentation of an idea; that which is suggested; a different proposal or mention."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000053",
+    "reinforcement_atom_id": "ATOM-ELAI-000018",
+    "remedial_atom_id": "ATOM-ELAI-000052"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000051"
+   ],
+   "trigger_patterns": [
+    "\\bsuggestion\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. IV, p. 88): “Before long some sage fellow complained that the class was giving the best marks for the most enjoyable speeches, without giving due attention to the style. He suggested that the marks be taken twice, once for ‘Interest’ and once for ‘Style.’ This excellent suggestion was at once adopted” — one member building on the group's own settled practice and carrying the discussion of it forward into a new, adopted idea. Webster 1913 sense check: a 'suggestion' is the presentation of an idea — the building unit of the extended discussion.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Suggestion, n. 1. The act of suggesting; presentation of an idea. 2. That which is suggested; an intimation; an insinuation; a hint; a different proposal or mention.",
+  "webster_1913_headword": "Suggestion"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6SLg.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 88); carrying line quoted in definition_verification.",
+  "covering_objective_code": "6SLg.03",
+  "covering_objective_text_a3": "Extend a discussion by building on own and other’s ideas.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "suggestion"
+}

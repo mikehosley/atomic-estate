@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICR-000009",
+ "cambridge_k6_mapping": {
+  "description": "Identify the persuasive moves in a text and name them",
+  "objective_code": "5Ri.05",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pəˈsweɪd/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Skill atom: reading-side first; writing-side use is governed by the honesty rule in the notes.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To try to make someone believe or do something, using reasons, emotion, or authority. Critical readers name the persuasive moves a text makes; writers in this family learn to make them honestly."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYT-000001",
+    "reinforcement_atom_id": "ATOM-ELICR-000009",
+    "remedial_atom_id": "ATOM-ELICR-000008"
+   },
+   "semantic_transformation_rules": [
+    "require_pointable_evidence",
+    "grade_conclusion_strength"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000008",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bpersuade\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. senses 1 and 3 state the record definition's substance: persuasion works by argument and reasons to incline or convince; the record's naming of emotion and authority among the means is classroom elaboration consistent with the entry's 'advice, entreaty, expostulation, etc.'.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To influence or gain over by argument, advice, entreaty, expostulation, etc.; to draw or incline to a determination by presenting sufficient motives. To convince by argument, or by reasons offered or suggested from reflection, etc.; to cause to believe.",
+  "webster_1913_headword": "Persuade"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Persuade — To influence or gain over by argument, advice, entreaty, expostulation, etc.; to draw or incline to a determination by presenting sufficient motives.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify, discuss and compare the purposes and features of different non-fiction text types, including evaluating texts for purpose and clarity, and recognising use of personal and impersonal style Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "5Ri.05",
+  "covering_objective_text_a3": "Identify, discuss and compare the purposes and features of different non-fiction text types, including evaluating texts for purpose and clarity, and recognising use of personal and impersonal style",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "persuade"
+}

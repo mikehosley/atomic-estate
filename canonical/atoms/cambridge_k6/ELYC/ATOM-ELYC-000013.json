@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELYC-000013",
+ "cambridge_k6_mapping": {
+  "description": "Open a sentence with the time phrase 'Later that same morning' so the scene is set before the action",
+  "objective_code": "2Wv.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'Later that same morning \u2014 sentence-opening time phrase' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Morning \u2014 Morning, n. sense 1: The first or early part of the day, variously understood as the earliest hours of light, the time near sunrise.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8le\u026at\u0259 \u00f0\u00e6t se\u026am \u02c8m\u0254\u02d0n\u026a\u014b/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-05/elala/container--year-05--elala--bank--wa5elala5.md, carrying objective 2Wv.03. Carrying line: the container's Fill supplement: 'the code's own example sentence (\"Later that same morning, Joe crept into the garden\u2026\") shows the smallest division doing structural work: the opening phrase is fenced so the reader knows exactly when scene-setting ends and the sentence's spine (Joe crept) begins.' Collocation atom: the phrase is produced as one fixed opening unit.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Sentence-opening phrase in the language of time: later (afterwards, far on in the period \u2014 Webster, Late adv. senses 2-3) set against that same morning (morning: the first or early part of the day \u2014 Webster, Morning n. sense 1). Placed before the subject and fenced by a comma, it tells the reader when before telling what happened: 'Later that same morning, Joe crept into the garden\u2026'"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000014",
+    "reinforcement_atom_id": "ATOM-ELYC-000013",
+    "remedial_atom_id": "ATOM-ELYC-000002"
+   },
+   "semantic_transformation_rules": [
+    "select_conventional_partner",
+    "block_free_substitution"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000002",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\blater\\s+that\\s+same\\s+morning\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "AUXILIARY_VERB"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Morning, n. sense 1: The first or early part of the day, variously understood as the earliest hours of light, the time near sunrise; the time from midnight to noon, from rising to noon, etc. Late, adv. sense 2: Not long ago; lately. Late, adv. sense 3: Far in the night, day, week, or other particular period; as, to lie abed late.",
+  "note": "The phrase has no Webster headword of its own; it is compositional, and each content member stands in Webster as quoted: morning (the first part of the day) and late/later (afterwards in the period). The phrase's sentence-opening function is carried by the held stock quoted in pragmatic_notes, not by the dictionary; the dictionary carries the phrase's time meaning, which is the part this verification covers. No clause of the time meaning left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Morning, n. sense 1: The first or early part of the day, variously understood as the earliest hours of light, the time near sunrise; the time from midnight to noon, from rising to noon, etc. Late, adv. sense 2: Not long ago; lately. Late, adv. sense 3: Far in the night, day, week, or other particular period; as, to lie abed late.",
+  "webster_1913_headword": "Morning (with Late)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-05/elala/container--year-05--elala--bank--wa5elala5.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Wv.03",
+  "covering_objective_text_a3": "Begin to vary sentence openings, including using language of time, e.g. Suddenly \u2026, That morning \u2026",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "Later that same morning \u2014 sentence-opening time phrase"
+}

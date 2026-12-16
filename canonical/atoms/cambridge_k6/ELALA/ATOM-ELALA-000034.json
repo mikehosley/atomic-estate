@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000034",
+ "cambridge_k6_mapping": {
+  "description": "Identify connectives in texts: the words that join the clauses and members of a sentence",
+  "objective_code": "4Rg.05",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive PDF text of Harvey's English Grammar, Revised Edition 1878 (archive.org/download/practicalgrammar0000thos/practicalgrammar0000thos.pdf); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Harvey, English Grammar, Revised Edition 1878); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar — A Practical Grammar of the English Language, Revised Edition (1878)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Harvey §157 Rem. 2: 'The clauses of complex sentences are connected by relative pronouns, conjunctions, and conjunctive adverbs. The members of compound sentences are connected by ",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kəˈnektɪv/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the harvest-route execution tranche from Harvey, Syntax §§157–158 (Classification of Sentences; Models for Classification), carrying objective 4Rg.05, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Harvey, Thomas W. Harvey's English Grammar — A Practical Grammar of the English Language, Revised Edition (1878)",
+  "verified_definition": "A connective is the word that joins the parts of a sentence: the clauses of a complex sentence are connected by relative pronouns, conjunctions and conjunctive adverbs, and the members of a compound sentence are connected by conjunctions — so in analysis the joining word is named as the connective, as 'which' in 'the book which you lent me', 'that' and 'when' in a complex sentence, and 'but' joining the two members of a compound sentence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000007",
+    "reinforcement_atom_id": "ATOM-ELALA-000008",
+    "remedial_atom_id": "ATOM-ELALA-000034"
+   },
+   "semantic_transformation_rules": [
+    "word_joins_clauses",
+    "joining_word_is_named"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000008",
+    "ATOM-ELALA-000009",
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\b(which|that|when|but)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive PDF text of Harvey's English Grammar, Revised Edition 1878 (archive.org/download/practicalgrammar0000thos/practicalgrammar0000thos.pdf); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar — A Practical Grammar of the English Language, Revised Edition (1878)",
+  "date": "2026-12-15",
+  "harvey_evidence": "Harvey §157 Rem. 2: 'The clauses of complex sentences are connected by relative pronouns, conjunctions, and conjunctive adverbs. The members of compound sentences are connected by conjunctions.' Rem. 3: 'The connectives are sometimes omitted; as, \"I thought [that] he was absent;\" \"Talent is power, [but] tact is skill.\"' §158 Model II: '\"Which\" is the connective.' Model III: '\"That\" and \"when\" are connectives.' Model IV: 'it is composed of two propositions, joined by a co-ordinate connective ... \"But\" is the connective.'",
+  "note": "Clause by clause: the connective's joining office over clauses and members is Harvey §157 Remarks 2–3 verbatim in substance; the identification of a named word as the connective in a given sentence is §158 Models II–IV verbatim in substance. The coverage log names this pass 'Harvey Lesson LXV (connectives)'; in the held Revised Edition 1878 text the carrying treatment stands at Syntax §§157–158, which are the sections read and cited here.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.05 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Harvey, Syntax §§157–158 (Classification of Sentences; Models for Classification).",
+  "covering_objective_code": "4Rg.05",
+  "covering_objective_text_a3": "Identify connectives in texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "connective"
+}

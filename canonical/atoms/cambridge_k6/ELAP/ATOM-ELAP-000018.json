@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAP-000018",
+ "cambridge_k6_mapping": {
+  "description": "Identify, discriminate and produce the phoneme /eə/ in high-frequency words (e.g., chair, care, bear)",
+  "objective_code": "2Ww.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/eə/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Hardcoded ELAP spine primitive #18 (diphthong); graphemes air, are, ear; zero runtime LLM token lookup.",
+  "public_domain_source_citation": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "verified_definition": "Centring diphthong gliding from /e/ toward /ə/ within one syllable; the vowel of 'chair', 'care' and 'bear'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000019",
+    "reinforcement_atom_id": "ATOM-ELAP-000013",
+    "remedial_atom_id": "ATOM-ELAP-000017"
+   },
+   "semantic_transformation_rules": [
+    "discriminate_/eə/_from_contrast_pair",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000017"
+   ],
+   "trigger_patterns": [
+    "\\b(chair|care|bear)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Jones read 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914) — the 1914 second edition cited. Part I sections read in full as noted per record.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I.",
+  "date": "2026-12-15",
+  "jones_1914_evidence": "Half-open front unrounded. This sound only occurs in StP in the diphthong ea. Examples there, their. (§118; second element ə, §171.)",
+  "jones_1914_symbol": "eə",
+  "note": "Clause by clause: (i) diphthong within one syllable — §201 with §118 (the diphthong eə) carries the frame. (ii) glide — the first element is Jones's §118 vowel (half-open front unrounded, which occurs in his Standard Pronunciation only in this diphthong) gliding toward ə (§171, mixed): front to mixed (central) is the record's 'centring', from /e/ toward /ə/. Notation mapping named: the record's /e/ here is the modern symbol for Jones's §118 half-open front vowel, not his §115 e (which is the first element of ei, ATOM-ELAP-000014). (iii) examples — 'chair', 'care' and 'bear' contain eə in his Standard Pronunciation, as his own §118 examples 'there' and 'their' do. No clause left unsupported.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "status": "VERIFIED"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library; checked 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914).",
+  "basis": "Cited source held in the company source library (Jones, Daniel. The Pronunciation of English. Second edition, 1914, Part I); the record's target unit '/eə/' was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Half-open front unrounded. This sound only occurs in StP in the diphthong ea. Examples there, their. (§118; second element ə, §171.)",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 2 objective for different spellings of common phonemes, including long vowel phonemes Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "2Ww.01",
+  "covering_objective_text_a3": "Explore and use different spellings of common phonemes, including long vowel phonemes",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "/eə/"
+}

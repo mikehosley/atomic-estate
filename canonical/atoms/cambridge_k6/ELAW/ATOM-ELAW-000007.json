@@ -1,0 +1,77 @@
+{
+ "atom_id": "ATOM-ELAW-000007",
+ "cambridge_k6_mapping": {
+  "description": "End questions with a question mark",
+  "objective_code": "2Wg.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkwestʃən mɑːk/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Mechanics atom: mark choice is a meaning choice (asking vs telling).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The punctuation mark (?) placed at the end of a question. It tells the reader's voice to rise. A sentence that asks must carry it; a statement must not."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000008",
+    "reinforcement_atom_id": "ATOM-ELAW-000008",
+    "remedial_atom_id": "ATOM-ELAW-000006"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000006",
+    "ATOM-ELIEN-000001"
+   ],
+   "trigger_patterns": [
+    "\\bquestion mark\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster has no separate 'Question mark' headword; the mark is defined under Interrogation n. sense 3, quoted here, and states the record definition's substance.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A point, mark, or sign, thus [?], indicating that the sentence with which it is connected is a question. It is used to express doubt, or to mark a query. Usually called a question mark.",
+  "webster_1913_headword": "Question mark (see Interrogation)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use capital letters, full stops and question marks correctly; 0058 first names question marks at Stage 2, the record sits at Stage 1 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 1 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 2.",
+  "covering_objective_code": "2Wg.01",
+  "covering_objective_text_a3": "Use capital letters, full stops and question marks correctly in simple sentences",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "CORRECTED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "question mark"
+}

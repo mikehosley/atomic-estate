@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELAI-000017",
+ "cambridge_k6_mapping": {
+  "description": "Read aloud with accuracy and fluency, letting punctuation shape the phrasing",
+  "objective_code": "4SLp.02",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'fluency' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Fluency \u2014 The quality of being fluent; smoothness; readiness of utterance; volubility.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8flu\u02d0\u0259nsi/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from containers/year-05/elap/container--year-05--elap--bank--wa5elap2.md, carrying objective 4SLp.02; carrying line quoted: \u201cRead texts, using phrasing, fluency, contextual, grammatical and phonic knowledge, and monitor meaning.\u201d",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The quality of being fluent; smoothness; readiness of utterance. In reading aloud, fluency groups words into meaningful phrases with accuracy, lets punctuation shape the phrasing, uses phrasing, contextual, grammatical and phonic knowledge, and monitors meaning while reading."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000001",
+    "reinforcement_atom_id": "ATOM-ELAI-000017",
+    "remedial_atom_id": "ATOM-ELAP-000001"
+   },
+   "semantic_transformation_rules": [
+    "phrase_by_punctuation",
+    "monitor_meaning"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "BECAUSE_CLAUSE",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000001",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bfluency\\b",
+    "\\bfluent\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "PARTNER_TURN",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. states the record definition's core exactly (the quality of being fluent; readiness of utterance); the record's phrasing, punctuation and meaning-monitoring clauses are the carrying stock's elaboration, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The quality of being fluent; smoothness; readiness of utterance; volubility.",
+  "webster_1913_headword": "Fluency"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche (Phase 2 build, 2026-12-15): covering objective 4SLp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying stock: containers/year-05/elap/container--year-05--elap--bank--wa5elap2.md, whose statement states the objective's skill (carrying line quoted in core_lexical_properties.pragmatic_notes).",
+  "covering_objective_code": "4SLp.02",
+  "covering_objective_text_a3": "Read aloud with accuracy and fluency, showing awareness of punctuation.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "fluency"
+}

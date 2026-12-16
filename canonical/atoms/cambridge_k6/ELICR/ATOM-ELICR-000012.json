@@ -1,0 +1,129 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "1Ri.09",
+   "objective_text": "Explore implicit meanings in simple texts.",
+   "stage": 1,
+   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 1 as 1Ri.09 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "2Ri.10",
+   "objective_text": "Explore implicit meanings in simple texts.",
+   "stage": 2,
+   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 2 as 2Ri.10 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "4Ri.09",
+   "objective_text": "Explore implicit meanings in a range of texts.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 4 as 4Ri.09.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Ri.09",
+   "objective_text": "Explore implicit meanings in a range of texts.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 5 as 5Ri.09.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Ri.08",
+   "objective_text": "Explore implicit meanings in a range of texts.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 6 as 6Ri.08.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELICR-000012",
+ "cambridge_k6_mapping": {
+  "description": "Explore what a text implies but does not say outright \u2014 the meaning carried beneath the surface words",
+  "objective_code": "3Ri.10",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'implication' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md is held in the atomic estate and was read in this pass.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Implication \u2014 An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02cc\u026ampl\u026a\u02c8ke\u026a\u0283\u0259n/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md, carrying objective 3Ri.10. Carrying line quoted: \"Connect a poetic sound or form choice, or a dramatic stage direction, to the hidden subtext beneath it \u2014 never to the surface literal action alone\"",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "An implying, or that which is implied, but not expressed; something which may fairly be understood, though not expressed in words. An implication is the hidden meaning beneath a text's surface: the reader connects a clue in the text to the subtext it carries, never to the surface literal action alone."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000001",
+    "reinforcement_atom_id": "ATOM-ELICR-000003",
+    "remedial_atom_id": "ATOM-ELICR-000012"
+   },
+   "semantic_transformation_rules": [
+    "require_pointable_evidence",
+    "never_surface_literal_alone"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001",
+    "ATOM-ELICO-000002"
+   ],
+   "trigger_patterns": [
+    "\\bimplication\\b",
+    "\\bsubtext\\b",
+    "\\bimplicit\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 2 states the record definition's core exactly: what is implied but not expressed \u2014 the implicit meaning the objective names. Note on the unit: 'subtext', the carrying stock's own term, has no entry in Webster's Revised Unabridged Dictionary (1913) (entry face checked 2026-12-15; no entry), so the unit is cut as 'implication', the 1913 headword carrying the same sense.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
+  "webster_1913_headword": "Implication"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.10 verbatim as quoted here. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "3Ri.10",
+  "covering_objective_text_a3": "Explore implicit meanings in a range of texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objectives 1Ri.09, 2Ri.10, 4Ri.09, 5Ri.09 and 6Ri.08 are entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.10 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "implication"
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICR-000016",
+ "cambridge_k6_mapping": {
+  "description": "Explain how a story's settings and characters are developed, identifying the key words and phrases that do the developing",
+  "objective_code": "4Ri.08",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'character' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7\u00a7390, 392(3), 398(1).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8k\u00e6r\u0259kt\u0259/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), with the target unit's sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 4Ri.08; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "One of the persons of a drama or novel, known by the peculiar quality, or the sum of qualities, by which that person is distinguished from others. In the novel, which 'turns chiefly on manners and character', personal character is shown less by startling adventures than by trivial incidents, and by the talk the novelist puts in the character's mouth, 'suited to their respective characters and ranks'; the setting is developed by description, the kind of composition which describes objects and places."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000023",
+    "reinforcement_atom_id": "ATOM-ELICR-000010",
+    "remedial_atom_id": "ATOM-ELICR-000016"
+   },
+   "semantic_transformation_rules": [
+    "point_to_the_words_that_show",
+    "trait_from_incident_and_talk"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000002"
+   ],
+   "trigger_patterns": [
+    "\\bcharacter\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual \u00a7392(3): 'A novel is a tale that turns chiefly on manners and character... In such writings personal character is shown less by startling adventures than by trivial incidents.' \u00a7398(1): 'Those novelists who make the imitation of nature the secret of their art, cause their actors to talk in a manner suited to their respective characters and ranks.' \u00a7390: 'Under this heading we place that kind of composition which describes objects, as distinct from history or biography, which relates events, public or private'; its models 'describe countries and places of world-wide interest... and give graphic descriptions of natural scenery.'",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII \u00a7\u00a7390, 392, 398): character is developed by incident and by the character's own words (the key words and phrases the objective asks the reader to identify); setting is developed by description of objects and places. Webster 1913 sense check: 'Character' is both the sum of distinguishing qualities and one of the persons of a drama or novel.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Sense 3: 'The peculiar quality, or the sum of qualities, by which a person or a thing is distinguished from others; the stamp impressed by nature, education, or habit; that which a person or thing really is; nature; disposition.' Sense 10: 'One of the persons of a drama or novel.'",
+  "webster_1913_headword": "Character"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII \u00a7\u00a7390, 392, 398; carrying line quoted in definition_verification.",
+  "covering_objective_code": "4Ri.08",
+  "covering_objective_text_a3": "Explain how settings and characters are developed, identifying key words and phrases from the story.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "character"
+}

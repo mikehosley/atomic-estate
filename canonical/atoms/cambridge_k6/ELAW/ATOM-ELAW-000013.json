@@ -1,0 +1,96 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "5Wp.04",
+   "objective_text": "Evaluate own and others’ writing, suggesting improvements for sense, accuracy and content, including to enhance the effect.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 6Wp.04: the framework repeats this objective text at Stage 5 as 5Wp.04.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELAW-000013",
+ "cambridge_k6_mapping": {
+  "description": "Evaluate own and others' writing, suggesting improvements for sense, accuracy and content, including to enhance the effect",
+  "objective_code": "6Wp.04",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'revise' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Revise — To look at again for the detection of errors; to reexamine; to review; to look over with care for correction.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/rɪˈvaɪz/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Process atom: revision is the second writing, after drafting and before publishing. Distilled 2026-12-15 in the coverage-completion tranche from atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh40.md, carrying objective 6Wp.04; carrying line quoted: 'Revision is the second writing: the draft read again as a stranger would read it, tested principle by principle — one subject, masses clear, seams joined, words exact, sentences managed — and rewritten wherever a test fails'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To evaluate a written piece — your own or another writer's — by looking at it again with care: test it for sense, accuracy and content and for its effect on the reader, and alter and amend wherever a test fails. Revision is the second writing, not a tidy-up of the first."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000004",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000013"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002",
+    "ATOM-ELAW-000003"
+   ],
+   "trigger_patterns": [
+    "\\brevis",
+    "\\brevision\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 1 states the record definition's core (looking again, with care, for correction); sense 3 ('To review, alter, and amend') states its improvement step. The record's sense/accuracy/content/effect tests are the carrying stock's principle-by-principle test list, stated in pragmatic_notes.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To look at again for the detection of errors; to reexamine; to review; to look over with care for correction; as, to revise a writing.",
+  "webster_1913_headword": "Revise"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15: covering objective 6Wp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); carrying stock atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh40.md, whose statement states the objective's skill. In 0058 an objective code's leading digit is its stage; the claimed stage agrees with the covering objective's stage.",
+  "covering_objective_code": "6Wp.04",
+  "covering_objective_text_a3": "Evaluate own and others’ writing, suggesting improvements for sense, accuracy and content, including to enhance the effect.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective 5Wp.04 is entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 6Wp.04 alone.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "revise"
+}

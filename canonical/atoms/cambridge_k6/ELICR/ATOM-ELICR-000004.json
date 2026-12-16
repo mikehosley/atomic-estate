@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICR-000004",
+ "cambridge_k6_mapping": {
+  "description": "Compare two items on a named point, testing both sides",
+  "objective_code": "4Ri.16",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kəmˈpeə/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Skill atom: taught as a pair with 'contrast'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To examine two texts, characters or ideas side by side to find what is the same. Comparison names the point of comparison first, then tests both sides against it."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000005",
+    "reinforcement_atom_id": "ATOM-ELICR-000005",
+    "remedial_atom_id": "ATOM-ELICR-000003"
+   },
+   "semantic_transformation_rules": [
+    "require_pointable_evidence",
+    "grade_conclusion_strength"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000003",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bcompare\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 1 states the record definition's substance: comparison examines two or more things side by side to discover resemblances (and differences); the record's named-point-of-comparison discipline is pedagogical method, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To examine the character or qualities of, as of two or more persons or things, for the purpose of discovering their resemblances or differences; to bring into comparison.",
+  "webster_1913_headword": "Compare"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Compare — To examine the character or qualities of, as of two or more persons or things, for the purpose of discovering their resemblances or differences;",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Recognise, compare and contrast the themes and features of texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "4Ri.16",
+  "covering_objective_text_a3": "Recognise, compare and contrast the themes and features of texts",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "compare"
+}

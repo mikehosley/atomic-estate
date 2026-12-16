@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELIEX-000021",
+ "cambridge_k6_mapping": {
+  "description": "Begin to show understanding of words and sentences in reading: a sentence is a combination of words in which something is said about something else",
+  "objective_code": "1Rv.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §1: 'A sentence is a combination of words, in which something is said about something else.' §2: 'The Subject of a sentence is a word or words denoting what we speak about. The Predicate is a word or words by which we say something about the thing denoted by the Subject.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsentəns/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 1Rv.01. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. I §§1–2, quoted verbatim in definition_verification. Reading-side record: the payload is the unit the beginning reader meets — words combined into a sentence that says something.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A sentence is a combination of words in which something is said about something else (Nesfield, Manual §1). It stands in two parts: the subject, the word or words denoting what we speak about, and the predicate, the word or words by which we say something about it. Beginning understanding in reading is grasping the words and, through them, what the sentence says — who or what is spoken about, and what is said."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000022",
+    "reinforcement_atom_id": "ATOM-ELIEX-000018",
+    "remedial_atom_id": "ATOM-ELIEX-000021"
+   },
+   "semantic_transformation_rules": [
+    "grasp_subject_and_predicate",
+    "words_combine_to_say"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000019",
+    "ATOM-ELIEX-000020"
+   ],
+   "trigger_patterns": [
+    "\\bsentence\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §1: 'A sentence is a combination of words, in which something is said about something else.' §2: 'The Subject of a sentence is a word or words denoting what we speak about. The Predicate is a word or words by which we say something about the thing denoted by the Subject.'",
+  "nesfield_manual_evidence": "Nesfield Manual §1: 'A sentence is a combination of words, in which something is said about something else.' §2: 'The Subject of a sentence is a word or words denoting what we speak about. The Predicate is a word or words by which we say something about the thing denoted by the Subject.'",
+  "note": "Clause by clause: (i) words — a sentence is 'a combination of words': the words are its material, met one by one in reading. (ii) sentences — the combination is a sentence when 'something is said about something else', and §2 gives the reader the two questions that show understanding: what is spoken about (subject) and what is said about it (predicate). (iii) begin to show — at Stage 1 the showing is this grasp of subject and predicate in the short sentences of early reading matter. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. I §§1–2 (Sentence; Subject and Predicate); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Rv.01",
+  "covering_objective_text_a3": "Begin to show understanding of words and sentences encountered in reading.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "sentence"
+}

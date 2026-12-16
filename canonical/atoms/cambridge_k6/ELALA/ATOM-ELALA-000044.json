@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000044",
+ "cambridge_k6_mapping": {
+  "description": "Identify nouns, pronouns, verbs and adjectives in texts",
+  "objective_code": "3Rg.08",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual, Summary of Chapter II: 'Noun: a word used for naming anything (§ 10). Pronoun: a word used instead of a noun (§ 11). Adjective: a word that enlarges the meaning an",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/naʊnz ˈprəʊnaʊnz vɜːbz ənd ˈædʒɪktɪvz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. II, Summary (§§10–13)), carrying objective 3Rg.08, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A noun is a word used for naming anything; a pronoun is a word used instead of a noun; an adjective is a word that enlarges the meaning and narrows the application of a noun; a verb is a word used for saying something about something else — the four word classes identified in a text by the work each word does in its sentence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000045",
+    "reinforcement_atom_id": "ATOM-ELALA-000017",
+    "remedial_atom_id": "ATOM-ELALA-000044"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000002",
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\b(noun|pronoun|verb|adjective)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual, Summary of Chapter II: 'Noun: a word used for naming anything (§ 10). Pronoun: a word used instead of a noun (§ 11). Adjective: a word that enlarges the meaning and narrows the application of a noun (§ 12). Verb: a word used for saying something about something else (§ 13).' §11 definition: 'A pronoun (Latin pro, for, instead of) is a word used instead of a noun. (It is, in fact, a substitute word or proxy. It denotes a thing without being a name for it.)'",
+  "note": "The four identifications are the Summary of Chapter II verbatim, each keyed to its defining section (§§10–13); the pronoun's fuller definition is §11 verbatim.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Rg.08 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. II, Summary (§§10–13).",
+  "covering_objective_code": "3Rg.08",
+  "covering_objective_text_a3": "Identify nouns, pronouns, verbs and adjectives in texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "nouns, pronouns, verbs and adjectives"
+}

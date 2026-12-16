@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAP-000053",
+ "cambridge_k6_mapping": {
+  "description": "Read familiar words quickly and accurately, whole and without hesitation, with no audible sounding out or blending",
+  "objective_code": "2Rw.04",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's whole-word fluency material was checked against that source's Suggestions to Teachers §§I and III, and those parts were checked as carrying the record's material.",
+  "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "evidence": "Suggestions to Teachers §§I and III read in the construction pass; evidence stands on this record's face in definition_verification: 'identify at sight... read these exercises without hesitation'; 'read as a good reader would pronounce single words'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/mæn/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's First Eclectic Reader, Revised Edition (1879), carrying objective 2Rw.04; carrying lines quoted in definition_verification. Pattern atom: man is the source's own example of a familiar word inside the groups the pupil learns to read as single words. Distinct from ATOM-ELAP-000050 (Stage 1, beginning sight recognition including exception words): this record carries the Stage 2 fluency standard — quick, accurate, unhesitating whole-word reading with no audible sounding and blending.",
+  "public_domain_source_citation": "McGuffey's First Eclectic Reader, Revised Edition (1879), Suggestions to Teachers, I and III",
+  "verified_definition": "A familiar word is read as a whole, at sight and without hesitation — not sounded out letter by letter and not blended aloud. The First Reader's Word Method teaches the pupil to identify at sight the words at the head of the exercises and to read the exercises without hesitation; its Phonic Method direction adds the fluency standard for known groups: the groups 'a man', 'the man', 'a pen' are to be read as a good reader would pronounce single words."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000055",
+    "reinforcement_atom_id": "ATOM-ELAP-000050",
+    "remedial_atom_id": "ATOM-ELAP-000053"
+   },
+   "semantic_transformation_rules": [
+    "read_familiar_word_as_whole",
+    "no_audible_sounding_or_blending"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000050",
+    "ATOM-ELAP-000049"
+   ],
+   "trigger_patterns": [
+    "\\b(man|pen)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Suggestions to Teachers read 2026-12-15 from the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt), held in the company source library. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held in the company source library.",
+  "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) 'quickly and accurately, without audible sounding and blending' — Suggestions to Teachers §III (Word Method): 'Teach the pupil to identify at sight the words placed at the head of the reading exercises, and to read these exercises without hesitation.' Reading at sight and without hesitation is whole-word reading: no interval in which sounding out or blending could be heard. (ii) the standard of delivery — §I closes: 'require the groups, \"a man,\" \"the man,\" \"a pen,\" to be read as a good reader would pronounce single words' — familiar words and groups taken in as units, at a good reader's pace. Form of support named honestly: the source states the behaviour positively (at sight, without hesitation, as single words); the objective's negative form (usually without audible sounding and blending) is the same behaviour described from the other side. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A human being; -- opposed to beast. (Sense 2: 'An adult male person; a grown-up male person, as distinguished from a woman or a child.')",
+  "webster_1913_headword": "Man (man)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's First Eclectic Reader, Revised Edition (1879), Suggestions to Teachers §§I and III; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Rw.04",
+  "covering_objective_text_a3": "Read familiar words quickly and accurately, usually without audible sounding and blending.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "man — familiar word read whole, without hesitation"
+}

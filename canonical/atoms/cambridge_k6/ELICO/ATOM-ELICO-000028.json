@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000028",
+ "cambridge_k6_mapping": {
+  "description": "Explain how settings and characters are developed in a story: trace what the text adds to the time and place, and to each person",
+  "objective_code": "3Ri.08",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'setting' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Setting — the time, place, and circumstances in which an event (real or fictional) occurs; as, the setting of a novel. (n. 5)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɛtɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 3Ri.08; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The time, place, and circumstances in which an event (real or fictional) occurs; as, the setting of a novel. A story's setting is developed as the text adds to that time and place; its characters, the persons of the story, are developed as what is said and done builds, piece by piece, what each of them is."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000029",
+    "reinforcement_atom_id": "ATOM-ELICO-000008",
+    "remedial_atom_id": "ATOM-ELICO-000028"
+   },
+   "semantic_transformation_rules": [
+    "trace_what_the_text_adds",
+    "answer_from_text_only"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000016"
+   ],
+   "trigger_patterns": [
+    "\\bsetting\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 5 states the record definition's core exactly, with a story as its own example: the setting of a novel. The objective's second term stands in the same source under Character n. sense 10, 'One of the persons of a drama or novel', with sense 3, the sum of qualities by which a person is distinguished, supplying what development accumulates. The record's developed clause is the Stage 3 explanation the objective requires: how the text builds each, addition by addition.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "the time, place, and circumstances in which an event (real or fictional) occurs; as, the setting of a novel. (n. 5)",
+  "webster_1913_headword": "Setting"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.08 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Setting'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "3Ri.08",
+  "covering_objective_text_a3": "Explain how settings and characters are developed in a story.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "setting"
+}

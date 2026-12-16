@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000069",
+ "cambridge_k6_mapping": {
+  "description": "Use commas, dashes and brackets parenthetically — each pair encloses an inserted parenthesis within a sentence: commas around a parenthetical phrase, two dashes to insert a parenthesis, brackets used like a couple of dashes for the same work",
+  "objective_code": "6Wg.01",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Nesfield Manual Ch. XIV §214(i): a comma is used 'Before and after Qualifying Infinitives, when these are used in an explanatory or parenthetical sense: — I am, to tell you the tru...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pəˈrenθəsɪs/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 6Wg.01; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Parenthetical matter inserted in a sentence is set off in pairs: by commas before and after words used in an explanatory or parenthetical sense (I am, to tell you the truth, thoroughly sick of work); by two dashes, used to insert a parenthesis (At the age of ten — such is the power of genius — he could read Greek with facility); or by brackets, used like a couple of dashes for inserting a parenthesis."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000070",
+    "reinforcement_atom_id": "ATOM-ELALA-000032",
+    "remedial_atom_id": "ATOM-ELALA-000069"
+   },
+   "semantic_transformation_rules": [
+    "mark_divides_or_inserts",
+    "pause_grades_division"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000032",
+    "ATOM-ELALA-000033"
+   ],
+   "trigger_patterns": [
+    "\\([^)]*\\)|\\u2014[^\\u2014]+\\u2014"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual Ch. XIV §214(i): a comma is used 'Before and after Qualifying Infinitives, when these are used in an explanatory or parenthetical sense: — I am, to tell you the truth, thoroughly sick of work.' §224(c) (The Dash): 'To insert a parenthesis. Here two dashes are required. At the age of ten — such is the power of genius — he could read Greek with facility.' §225 (Brackets): 'Brackets are used like a couple of dashes in (c), as just explained, for inserting a parenthesis. At the age of ten (such is the power of genius) he could read Greek.'",
+  "note": "All three marks of the objective stand in Nesfield's punctuation chapter doing the one parenthetical job: commas §214(i), dashes §224(c) and brackets §225, the last expressly equated with the dashes — each quoted verbatim with his paired example sentence.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.01 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "covering_objective_code": "6Wg.01",
+  "covering_objective_text_a3": "Use commas, dashes and brackets parenthetically.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "commas, dashes and brackets used parenthetically"
+}

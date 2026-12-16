@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000022",
+ "target_lexical_unit": "sail — ai for the long-a sound",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Choose a plausible grapheme that matches a phoneme to write a simple regular word: the long-a sound may be written ai in sail, ay in say, or a-e in date",
+  "objective_code": "1Ww.05",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "To write a simple regular word, the writer hears its sounds and chooses, for each sound, a letter or letter-group that commonly represents it. The long sound of a, as in ate, is written ai in sail and aid, ay in say, and a with final silent e in date and came; the short sound of a, as in am, is written a in cap and cat. Choosing among the spellings a sound is known to take is how regular words are first attempted and written.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/seɪl/",
+   "syllable_count": 1,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), carrying objective 1Ww.05; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000020"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\bsail\\b|\\bsay\\b|\\bdate\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000022",
+    "reinforcement_atom_id": "ATOM-ELIEN-000001",
+    "advancement_atom_id": "ATOM-ELIEN-000023"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, Table of Vocals and the diphthong list; Lessons 1 and 4 as read for ATOM-ELIEN-000001): the Table of Vocals sets the long sound of a 'as in ate' against the short sound 'as in am'; the book's diphthong list gives 'ai, ay, ea, ei' among the vowel groups 'in common use, viz.: oi, oy, ou, ow, ae, ai, au, aw, ay, ea, ei, eo, eu, ew, ey, ia, ie, oa, oe, ua, ue, ui; as in toil, boy, round, plow, seal, coal, head, sail, say, aught, yeoman'; Lesson 1 drills the short-a words (cap, cat) and Lesson 4 the long-a final-e words (date, came, cage, late). Clause by clause: (i) sounds have known spellings to choose from — the tables and list; (ii) the choice writes the word — the graded lessons are built word by word on exactly these choices. The book carries the choice-stock as tables and graded lists, not as a prose instruction to the pupil; every clause of the record's statement is present in that form. No clause left unsupported.",
+  "mcguffey_1879_evidence": "Diphthongs in common use: 'oi, oy, ou, ow, ae, ai, au, aw, ay, ea, ei, eo, eu, ew, ey, ia, ie, oa, oe, ua, ue, ui; as in toil, boy, round, plow, seal, coal, head, sail, say, aught, yeoman.' Table of Vocals: long a as in 'ate', short a as in 'am'."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 1Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, Table of Vocals and the diphthong list; Lessons 1 and 4 as read for ATOM-ELIEN-000001): the Table of Vocals sets the long sound of a 'as in ate' against the short sound 'as in am'; the book's diphthong list gives 'ai, ay, ea, ei' among the vowel groups 'in common use, viz.:"
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ww.05",
+  "covering_objective_text_a3": "Choose plausible graphemes that match phonemes to write simple regular words and to attempt other words.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ww.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

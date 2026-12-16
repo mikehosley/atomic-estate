@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICR-000022",
+ "cambridge_k6_mapping": {
+  "description": "Make a range of plausible inferences from texts \u2014 truths drawn from what a text admits or supposes, held at the strength the evidence gives them: probable, not certain",
+  "objective_code": "6Ri.10",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Inference \u2014 The act or process of inferring by deduction or induction; a truth or proposition drawn from another which is admitted or supposed to be true.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8\u026anf\u0259r\u0259ns/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.10; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The act or process of inferring by deduction or induction; and that which is inferred, 'a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction'. Webster's usage note grades the strength: 'An inference is literally that which is brought in; and hence, a deduction or induction from premises, \u2014 something which follows as certainly or probably true... We infer what is particular or probable; we conclude what is certain.' A plausible inference is one the text's admitted facts make probable, and the reader holds it at that strength."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000003",
+    "reinforcement_atom_id": "ATOM-ELICR-000001",
+    "remedial_atom_id": "ATOM-ELICR-000022"
+   },
+   "semantic_transformation_rules": [
+    "draw_only_from_admitted_premises",
+    "grade_probable_not_certain"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000001",
+    "ATOM-ELICR-000002"
+   ],
+   "trigger_patterns": [
+    "\\binferences?\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Webster 1913, Inference): sense 1 names the act, sense 2 the product drawn from admitted premises, and the usage note (Inference, Conclusion) supplies the plausibility grading the objective's 'plausible' requires \u2014 probable, short of the certain. Companion records: ATOM-ELICR-000001 (infer, the verb act) and ATOM-ELICR-000003 (conclude, the stronger close).",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "1. The act or process of inferring by deduction or induction. 2. That which inferred; a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction. Usage: 'We infer what is particular or probable; we conclude what is certain. In a chain of reasoning we have many inferences, which lead to the ultimate conclusion.'",
+  "webster_1913_headword": "Inference"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.10 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Inference; carrying line quoted in definition_verification.",
+  "covering_objective_code": "6Ri.10",
+  "covering_objective_text_a3": "Make a range of plausible inferences from texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "inference"
+}

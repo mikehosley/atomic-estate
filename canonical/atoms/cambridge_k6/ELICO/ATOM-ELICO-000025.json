@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000025",
+ "cambridge_k6_mapping": {
+  "description": "Locate relevant information in texts, including using a contents page to find the topic and the page where it may be found",
+  "objective_code": "2Ri.14",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'table of contents' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Content — Table of contents or Contents, a table or list of topics in a book, showing their order and the place where they may be found: a summary. (Content n., collocation)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈteɪbəl əv ˈkɒntɛnts/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Ri.14; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A table or list of topics in a book, showing their order and the place where they may be found: a summary. The contents page is the reader's map of the book: relevant information is located by finding the topic in the contents and going to the page it names."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000026",
+    "reinforcement_atom_id": "ATOM-ELICO-000010",
+    "remedial_atom_id": "ATOM-ELICO-000025"
+   },
+   "semantic_transformation_rules": [
+    "find_the_topic_in_the_contents",
+    "go_to_the_page_named"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000010"
+   ],
+   "trigger_patterns": [
+    "\\btable of contents\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster states the record definition's core exactly in the collocation under Content n.: a table of contents shows the topics' order and the place where they may be found. Table n. sense 4(a) (Bibliog.) states the same instrument from the other side: 'A view of the contents of a work; a statement of the principal topics discussed; an index; a syllabus; a synopsis; as, a table of contents'. The record's locating clause is the Stage 2 use of that map.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Table of contents or Contents, a table or list of topics in a book, showing their order and the place where they may be found: a summary. (Content n., collocation)",
+  "webster_1913_headword": "Content"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 2Ri.14 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Content'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Ri.14",
+  "covering_objective_text_a3": "Locate relevant information in texts, including using a contents page.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "table of contents"
+}

@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000046",
+ "cambridge_k6_mapping": {
+  "description": "Explore and identify past and present verb forms in texts, including irregular verbs",
+  "objective_code": "3Rg.10",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §110: 'Tense is the form assumed by a verb (by means of inflexion or with the help of Auxiliaries) for indicating either (a) the time in which an event occurs, or (",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pɑːst ənd ˈprezənt vɜːb fɔːmz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. VI §110 and §143), carrying objective 3Rg.10, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Tense is the form assumed by a verb for indicating the time in which an event occurs: present time, 'he comes'; past time, 'he came'; the only tenses formed by inflexion are the present indefinite and the past indefinite. Irregular (strong) verbs form the past by changing the inside vowel without adding a final -d or -t — fight, fought; hold, held; stand, stood — or form the past participle in -en or -n — draw, drew, drawn; shake, shook, shaken."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000047",
+    "reinforcement_atom_id": "ATOM-ELALA-000020",
+    "remedial_atom_id": "ATOM-ELALA-000046"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000003",
+    "ATOM-ELALA-000012"
+   ],
+   "trigger_patterns": [
+    "\\b(came|went|fought|stood|drew)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §110: 'Tense is the form assumed by a verb (by means of inflexion or with the help of Auxiliaries) for indicating either (a) the time in which an event occurs, or (b) the degree of completeness ascribed to an event... (1) That an action is done in Present time; as, \"he comes.\" (2) That it was done in Past time; as, \"he came.\"' §143, Tests of a Strong verb: '(a) All verbs, which form the Past tense by changing (not merely shortening) the inside vowel, and do not add on a final -d or -t, are Strong: — Fight, fought... Hold, held. Stand, stood. (b) All verbs, which form the Past participle in -en or -n, are either wholly or partly Strong: — Draw, drew, drawn. Shake, shook, shaken.'",
+  "note": "Clause by clause: tense and the present/past time distinction are §110 verbatim in substance; the irregular past formations are §143's strong-verb tests verbatim with his examples. Nesfield's own caution stands on the record's face: he calls the name 'Irregular' for strong verbs misleading (§143 Note) and reserves it for the §147 verbs.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Rg.10 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. VI §110 and §143.",
+  "covering_objective_code": "3Rg.10",
+  "covering_objective_text_a3": "Explore and identify past and present verb forms in texts, including irregular verbs.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "past and present verb forms, including irregular verbs"
+}

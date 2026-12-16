@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000034",
+ "cambridge_k6_mapping": {
+  "description": "Work with others in a group — each member taking his due part, neither more nor less",
+  "objective_code": "2SLg.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'part' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 2SLg.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Part').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pɑːrt/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 2SLg.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "That which belongs to one, or which is assumed by one, or which falls to one, in a division or apportionment; share; portion; duty; office."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000035",
+    "reinforcement_atom_id": "ATOM-ELAI-000011",
+    "remedial_atom_id": "ATOM-ELAI-000034"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000011"
+   ],
+   "trigger_patterns": [
+    "\\bpart\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. II, pp. 49–50): “Many voice inflexions and modulations are heard in the chorus recital, sticks are waved … and the boys make expressive gestures of all kinds”; “Each boy also must exercise individual self-control in order to take his due part — and neither more nor less than his due part — in the chorus-recital.” Webster 1913 sense check: a 'part' is what falls to one in a division — the share of the joint work each member takes in Cook's chorus. Objective note: 2SLg.01 repeats the text of 1SLg.01, already covered by ATOM-ELAI-000011 ('cooperate'); this record is built under 2SLg.01 on Cook's distinct carrying line rather than by supplemental carriage, the two records carrying different stock for the same objective text at different stages.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "That which belongs to one, or which is assumed by one, or which falls to one, in a division or apportionment; share; portion; lot; interest; concern; duty; office.",
+  "webster_1913_headword": "Part"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 2SLg.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter II, General Method — chorus recital (pp. 49–50); carrying line quoted in definition_verification.",
+  "covering_objective_code": "2SLg.01",
+  "covering_objective_text_a3": "Work with others in a group.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None claimed: this record covers 2SLg.01 alone.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "part"
+}

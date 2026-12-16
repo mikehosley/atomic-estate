@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000056",
+ "cambridge_k6_mapping": {
+  "description": "Explore how different relative pronouns are used in texts to introduce additional detail",
+  "objective_code": "6Rg.04",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §83: 'Restrictive, Continuative. — These words denote two distinct uses of \"who\" or \"which\": — (a) Restrict. — The man who lived there died yesterday. (b) Contin. —",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈrelətɪv ˈprəʊnaʊnz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. V §83), carrying objective 6Rg.04, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The relative pronouns who, which and that introduce a relative clause that adds detail to a noun: used restrictively, the clause does the work of an adjective to the noun, restricting its application to that particular thing — 'The man who lived there died yesterday' — with 'that' invariably restrictive; used continuatively, who or which simply continues what was said in the previous clause — 'I have seen my friend, who recognised me at once' (= and he recognised me at once)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000025",
+    "reinforcement_atom_id": "ATOM-ELALA-000006",
+    "remedial_atom_id": "ATOM-ELALA-000056"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000053",
+    "ATOM-ELALA-000006"
+   ],
+   "trigger_patterns": [
+    "\\b(who|which|that)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §83: 'Restrictive, Continuative. — These words denote two distinct uses of \"who\" or \"which\": — (a) Restrict. — The man who lived there died yesterday. (b) Contin. — I have seen my friend, who recognised me at once. In (a) the Relative clause does the work of an adjective to the noun \"man,\" because it restricts the application of this noun to that particular man who is said to have \"lived there\" (see § 4). In (b) the Relative clause \"who recognised me at once\" has no restrictive force on the noun \"friend.\" It simply continues what was said in the previous clause: — \"I found my friend, and he (= who) recognised me at once.\" Note. — \"Who\" or \"which\" in a restrictive sense are less commonly used than \"that,\" which is invariably restrictive.'",
+  "note": "The two uses, both worked examples, the adjective-work of the restrictive clause and the note on 'that' are §83 verbatim in substance throughout.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Rg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. V §83.",
+  "covering_objective_code": "6Rg.04",
+  "covering_objective_text_a3": "Explore how different relative pronouns are used in texts to introduce additional detail.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "relative pronouns — who, which, that"
+}

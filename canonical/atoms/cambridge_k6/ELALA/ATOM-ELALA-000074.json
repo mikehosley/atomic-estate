@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELALA-000074",
+ "cambridge_k6_mapping": {
+  "description": "Use simple quantifiers appropriately for the context: some for an unstated quantity or number, most for the greatest number or quantity, all for the whole quantity or number",
+  "objective_code": "2Wg.08",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §49: 'Quantitative Adjectives: — Quantity or Degree. 49. These restrict the application of a noun to such things as are of the quantity or degree denoted by the adjective. The only adjectives of this class are — Much, little; no; some,",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/sʌm məʊst ɔːl/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: standalone primary record for objective 2Wg.08, built under the twin register's section 6 judgement — the graded quantifier examples differ in substance between Stage 2 (some, most, all) and Stage 4 (either, neither, both; ATOM-ELALA-000029, objective 4Wg.09), so 2Wg.08 is not carried supplementally in that record and no existing record was edited. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. IV §§49, 52–53 and §62, with the quantifier senses checked against Webster's Revised Unabridged Dictionary (1913); carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Simple quantifiers show how much or how many is meant, and are chosen for the quantity in context: some for a certain quantity or number that is not stated ('He ate some bread'; 'Some men die young'); most for the greatest number or quantity, greater than all the rest, nearly all; all for the whole quantity or the whole number ('He ate all the bread'; 'All men are mortal')."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000029",
+    "reinforcement_atom_id": "ATOM-ELALA-000028",
+    "remedial_atom_id": "ATOM-ELALA-000074"
+   },
+   "semantic_transformation_rules": [
+    "context_selects_quantifier",
+    "quantity_or_number_denoted"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000004",
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\bsome\\b|\\bmost\\b|\\ball\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entries read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §49: 'Quantitative Adjectives: — Quantity or Degree. 49. These restrict the application of a noun to such things as are of the quantity or degree denoted by the adjective. The only adjectives of this class are — Much, little; no; some, any; enough or sufficient; all or whole, half. He ate some (a certain quantity of) bread. He ate all the (the whole quantity of) bread.' §52: 'Indefinite numerals denote number of some kind without saying precisely what the number is: — All, some, enough, no or none; many, few; several, sundry. All men are mortal. Some men die young.' §53: 'The words \"some,\" \"enough,\" \"all,\" \"no,\" are adjectives of Number or of Quantity, according to the noun following.' §62 (Irregular Comparisons): 'Much (quantity) more most; Many (number) more most.'",
+  "note": "Clause by clause: the quantifier class and its quantity-or-degree function are Nesfield §49 verbatim, with his worked sentences for some (a certain quantity of) and all (the whole quantity of); §52 carries some and all as indefinite numerals with 'All men are mortal. Some men die young.'; §53 states some and all are adjectives of number or of quantity according to the noun following; most is carried by §62, where most is the superlative of much (quantity) and many (number), and its sense — the greatest number or quantity, nearly all — is Webster 1913's, quoted in webster_1913_entry_evidence. The choice among some, most and all is therefore a choice of the quantity denoted, which is the record's 'appropriately for the context'.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Some, a. 1: 'Consisting of a greater or less portion or sum; composed of a quantity or number which is not stated; -- used to express an indefinite quantity or number; as, some wine; some water; some persons.' Most, a. 1: 'Consisting of the greatest number or quantity; greater in number or quantity than all the rest; nearly all.' All, a. 1: 'The whole quantity, extent, duration, amount, quality, or degree of; the whole; the whole number of; any whatever; every; as, all the wheat; all the land; all the year.'",
+  "webster_1913_headword": "Some; Most; All"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.08 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. IV §§49, 52–53 (Quantitative Adjectives; Indefinite Numerals) and §62 (Irregular Comparisons), with Webster 1913 sense checks for Some, Most and All.",
+  "covering_objective_code": "2Wg.08",
+  "covering_objective_text_a3": "Use simple quantifiers appropriately for the context, e.g. some, most, all.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only. Per the twin register's section 6 judgement, 2Wg.08 is not carried supplementally in the Stage 4 record ATOM-ELALA-000029 (4Wg.09), whose graded examples (either, neither, both) differ in substance from this stage's (some, most, all); no supplemental entry for 2Wg.08 appears in any record, and no existing record was edited.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "some, most, all"
+}

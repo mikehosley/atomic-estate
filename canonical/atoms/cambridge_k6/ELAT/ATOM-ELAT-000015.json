@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAT-000015",
+ "cambridge_k6_mapping": {
+  "description": "Write a balanced argument, developing points logically and convincingly",
+  "objective_code": "6Wc.08",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'balanced argument' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Argument — A reason or reasons offered in proof, to induce belief, or convince the mind; reasoning expressed in words.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈbælənst ˈɑːɡjʊmənt/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Text atom: the balanced argument is the capstone composition structure of this family. Distilled 2026-12-15 in the coverage-completion tranche from atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh11.md, carrying objective 6Wc.08; carrying line quoted: 'state the question exactly, lay the proof in order from what is granted to what is disputed, answer the strongest objection fairly'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Reasons offered in proof, set out as a chain the reader can test: state the question exactly, lay the proof in order from what is granted to what is disputed, and answer the strongest objection fairly. Balance is the fairness; logic is the order; together they are what makes an argument convincing."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000004",
+    "reinforcement_atom_id": "ATOM-ELAT-000014",
+    "remedial_atom_id": "ATOM-ELAT-000003"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000014",
+    "ATOM-ELAW-000001"
+   ],
+   "trigger_patterns": [
+    "\\bbalanced argument\\b",
+    "\\bargument\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 2 states the record definition's core (reasons offered in proof to convince the mind); sense 3 ('a process of reasoning... made up of rational proofs') states its chain form. The record's fairness-to-the-objection clause is the carrying stock's doctrine, stated in pragmatic_notes.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A reason or reasons offered in proof, to induce belief, or convince the mind; reasoning expressed in words.",
+  "webster_1913_headword": "Argument"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15: covering objective 6Wc.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); carrying stock atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh11.md, whose statement states the objective's skill. In 0058 an objective code's leading digit is its stage; the claimed stage agrees with the covering objective's stage.",
+  "covering_objective_code": "6Wc.08",
+  "covering_objective_text_a3": "Write balanced arguments, developing points logically and convincingly.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "balanced argument"
+}

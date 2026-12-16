@@ -1,0 +1,366 @@
+{
+ "chunk": "g11",
+ "grade": "G11",
+ "source_occurrences": 2820,
+ "source_by_kind": {
+  "CAPA": 200,
+  "CAPC": 200,
+  "CRIT": 744,
+  "OBJ": 385,
+  "STD": 301,
+  "TASK": 949,
+  "TEXT": 41
+ },
+ "source_by_disposition": {
+  "carried": 1687,
+  "carried-in-rewrite": 686,
+  "filed-as-fat": 447
+ },
+ "records_on_disk": 2373,
+ "records_by_kind": {
+  "CAPA": 200,
+  "CAPC": 200,
+  "CRIT": 744,
+  "OBJ": 385,
+  "STD": 301,
+  "TASK": 502,
+  "TEXT": 41
+ },
+ "records_by_disposition": {
+  "carried": 1687,
+  "carried-in-rewrite": 686
+ },
+ "leftover_filed_as_fat_count": 447,
+ "leftover_matches_source": true,
+ "index_complete_stands_alone": true,
+ "cross_chunk_couplers_on_disk": 0,
+ "cross_chunk_by_destination_chunk": {},
+ "sample_size": 23,
+ "sample_exact": 23,
+ "sample": [
+  {
+   "occ_id": "M1-L01:CAPA:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M1-L10:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M1-L19:OBJ:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M2-L03:CRIT:03",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M2-L15:CRIT:04",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M3-L02:OBJ:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M3-L15:CRIT:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M3-L25:TASK:71",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M4-L10:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M4-L20:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M5-L04:STD:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M5-L12:TASK:03",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M5-L23:TASK:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M6-L07:CRIT:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M6-L15:CAPC:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M6-L22:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M7-L04:TASK:02",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M7-L11:TASK:03",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M7-L18:OBJ:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M7-L25:TASK:03",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M8-L08:STD:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M8-L16:TASK:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  },
+  {
+   "occ_id": "M1-L01:OBJ:01",
+   "exact": true,
+   "checks": {
+    "identity_occ_id": true,
+    "kind": true,
+    "lesson_address": true,
+    "disposition": true,
+    "anchor": true,
+    "statement_verbatim": true,
+    "rewrite_flag": true,
+    "cross_chunk_spine": true
+   }
+  }
+ ],
+ "failures": [],
+ "verdict": "PASS"
+}

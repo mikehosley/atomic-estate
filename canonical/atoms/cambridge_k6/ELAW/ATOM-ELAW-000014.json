@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAW-000014",
+ "cambridge_k6_mapping": {
+  "description": "Develop a short written retelling of a familiar story — write out in full form a story first broken into its sentences",
+  "objective_code": "1Wc.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 1Wc.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Retell').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/riːˈtɛl/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), carrying objective 1Wc.03; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "verified_definition": "To tell a familiar story again in your own writing: the story is broken into its sentences, the sentences are worked with, and the story is then written out in full form."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000015",
+    "reinforcement_atom_id": "ATOM-ELAW-000001",
+    "remedial_atom_id": "ATOM-ELAW-000014"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "trigger_patterns": [
+    "\\bretell\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Reed & Kellogg, Graded Lessons in English, Revised Edition 1896, 'Suggestions for Composition Exercises'): “For composition work to precede Lesson 30 we suggest that the teacher break up a short story of one or two paragraphs into simple sentences”; “The pupils may then write out the story in full form. To vary the exercise, the teacher might read the story and let the pupils write out the short sentences” — a short written retelling of a familiar story, built sentence by sentence (the objective's caption-sentences form is this same sentence work set under pictures). Webster 1913 sense check: 'Retell' is to tell again.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To tell again.",
+  "webster_1913_headword": "Retell"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896); carrying line quoted in definition_verification.",
+  "covering_objective_code": "1Wc.03",
+  "covering_objective_text_a3": "Develop a short written retelling of a familiar story, e.g. by writing sentences to caption pictures.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "retell"
+}

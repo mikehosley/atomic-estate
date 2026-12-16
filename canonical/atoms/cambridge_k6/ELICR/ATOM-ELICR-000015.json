@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELICR-000015",
+ "cambridge_k6_mapping": {
+  "description": "Identify, discuss and compare the purposes of different non-fiction text types \u2014 the end or aim each is written to reach \u2014 and the features that serve the purpose, including how a text persuades the reader",
+  "objective_code": "4Ri.05",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'purpose' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7386 (classification of prose by aim) and \u00a7394 (Persuasion).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8p\u025c\u02d0p\u0259s/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), with the target unit's sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 4Ri.05; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The end or aim a text is written to reach. Nesfield's classification of prose according to matter assigns each kind its aim: technical composition's 'one aim is to instruct'; History, Biography and Description aim to instruct and also to please; the literature of Persuasion aims 'to incite men to do some particular act'. A reader identifies a text's purpose from the aim its kind declares and from the features that serve that aim."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000021",
+    "reinforcement_atom_id": "ATOM-ELICR-000009",
+    "remedial_atom_id": "ATOM-ELICR-000015"
+   },
+   "semantic_transformation_rules": [
+    "name_the_aim_before_the_features",
+    "match_feature_to_purpose"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000011",
+    "ATOM-ELICR-000002"
+   ],
+   "trigger_patterns": [
+    "\\bpurpose\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual \u00a7386: 'Literary prose may be further subdivided under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour'; of Technical composition: 'Its one aim is to instruct \u2014 to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need'; the scheme: 'I. History: aim \u2014 to instruct and also to please... VI. Persuasion: aim \u2014 to incite men to do some particular act.' \u00a7394: 'Persuasion is the art of influencing the will of another by means of words, and leading him to do some particular act.'",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII \u00a7\u00a7386, 394): prose is classified by the aim each kind serves \u2014 instruct, instruct-and-please, incite to act \u2014 so a non-fiction text's purpose is read off its kind and the features serving that aim; \u00a7394 states the persuasive case, the framework's named inclusion. Webster 1913 sense check: 'Purpose' is the end or aim to which the view is directed.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "That which a person sets before himself as an object to be reached or accomplished; the end or aim to which the view is directed in any plan, measure, or exertion; view; aim; design; intention; plan.",
+  "webster_1913_headword": "Purpose"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII \u00a7\u00a7386, 394; carrying line quoted in definition_verification.",
+  "covering_objective_code": "4Ri.05",
+  "covering_objective_text_a3": "Identify, discuss and compare the purposes and features of different non-fiction text types, including how texts persuade the reader.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "purpose"
+}

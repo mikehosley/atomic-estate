@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAP-000054",
+ "cambridge_k6_mapping": {
+  "description": "Use phonic knowledge to decode unfamiliar words: divide the word into its syllables and let the sound of the letters guide to the sound of the word",
+  "objective_code": "2Rw.05",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Text read 2026-12-15 from the Internet Archive djvu text of Webster's American Spelling Book, 1824 edition (https://archive.org/download/webstersspelling00libg/webstersspelling00libg_djvu.txt); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's American Spelling Book, 1824 edition); the Analysis of Sounds and the orthography rule were read this pass and checked as carrying the record's decoding material. Draw limited to Webster's 1824 text, per the Knowledge Bank entry's limit.",
+  "cited_source": "Webster, Noah. The American Spelling Book (1824 edition)",
+  "date": "2026-12-15",
+  "evidence": "Analysis of Sounds: 'Letters are the marks of sound'; orthography rule: 'to divide the syllables in such a manner as to guide the learner by the sound of the letters, to the sound of the words' — both quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɪləbəl/",
+   "stress_pattern": "primary (syllable 1)",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's American Spelling Book, 1824 edition, carrying objective 2Rw.05; carrying lines quoted in definition_verification. The draw is on Webster's 1824 text only; the modern transcriber's preface and apparatus in the held transcription are not drawn on. Pattern atom: the syllable is the working part in this source's decoding method — the unit the learner sounds on the way to a word not yet known.",
+  "public_domain_source_citation": "Webster, Noah. The American Spelling Book (1824 edition), Analysis of Sounds and orthography rule",
+  "verified_definition": "An unfamiliar word is decoded by sound: letters are the marks of sound, so the learner divides the word into syllables in such a manner as to be guided by the sound of the letters to the sound of the word — dividing the syllables as they are divided in just pronunciation, then sounding the parts together into the whole word. Webster's tables of words, graded from two-letter syllables upward, are the standing exercise stock for the method."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000055",
+    "reinforcement_atom_id": "ATOM-ELAP-000046",
+    "remedial_atom_id": "ATOM-ELAP-000054"
+   },
+   "semantic_transformation_rules": [
+    "divide_word_into_syllables",
+    "sound_of_letters_guides_to_sound_of_word"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000049",
+    "ATOM-ELAP-000051"
+   ],
+   "trigger_patterns": [
+    "\\bsyllable\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Text read 2026-12-15 from the Internet Archive djvu text of Webster's American Spelling Book, 1824 edition (https://archive.org/download/webstersspelling00libg/webstersspelling00libg_djvu.txt), held in the company source library; the draw is on Webster's 1824 text only, not the 2006-2007 transcriber's preface or apparatus. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held in the company source library.",
+  "cited_source": "Webster, Noah. The American Spelling Book (1824 edition)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) 'phonic knowledge' — Analysis of Sounds: 'Letters are the marks of sound, and the first elements of written language, which is presented to the eye'; the book's whole scheme, in Webster's 1818 note retained in this edition, 'exhibits the sounds of the letters'. (ii) 'to decode unfamiliar words' — Webster's rule for forming his tables, stated in the orthography paragraph: 'In forming tables for learners, the best rule to be observed, is, to divide the syllables in such a manner as to guide the learner by the sound of the letters, to the sound of the words; that is, to divide them as they are divided in just pronunciation.' A word the learner has not met is reached by sounding its divided syllables — the decoding act, stated as the book's governing rule and exercised through its graded syllable tables. (iii) the dictionary check below confirms the working unit's sense in both speech and print. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "An elementary sound, or a combination of elementary sounds, uttered together, or with a single effort or impulse of the voice, and constituting a word or a part of a word. (Sense 2: 'In writing and printing, a part of a word, separated from the rest, and capable of being pronounced by a single impulse of the voice.')",
+  "webster_1913_headword": "Syllable"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: Webster's American Spelling Book, 1824 edition, Analysis of Sounds and orthography rule; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Rw.05",
+  "covering_objective_text_a3": "Use phonic knowledge to decode unfamiliar words.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "syllable — decoding an unfamiliar word by the sounds of its letters"
+}

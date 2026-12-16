@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAW-000019",
+ "cambridge_k6_mapping": {
+  "description": "Write a simple playscript based on a given narrative — tell the story in the conversations of its persons, with only short stage directions besides",
+  "objective_code": "3Wc.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Nesfield, A Manual of English Grammar and Composition (1898)); the carrying line for objective 3Wc.04 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Nesfield, A Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Dialogue').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈdaɪəlɒɡ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Nesfield, A Manual of English Grammar and Composition (1898), carrying objective 3Wc.04; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, A Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A written composition in which the persons of a story are represented as conversing: in a playscript the whole of the story, excepting the short directions given to the stage manager, is told in the conversations of the dramatis personae."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000020",
+    "reinforcement_atom_id": "ATOM-ELAW-000018",
+    "remedial_atom_id": "ATOM-ELAW-000019"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000018"
+   ],
+   "trigger_patterns": [
+    "\\bdialogue\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "cited_source": "Nesfield, A Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "note": "Carrying line (Nesfield, Manual of English Grammar and Composition, Ch. XXVIII, §398 (3) Dramatic, p. 282): “In dramatic composition the whole of the story, excepting the short directions given to the stage manager, is told in the conversations of the dramatis personae” — a given narrative rewritten as a playscript is that story carried in dialogue. Webster 1913 sense check: 'Dialogue' sense 2 is a written composition in which two or more persons are represented as conversing.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A written composition in which two or more persons are represented as conversing or reasoning on some topic; as, the Dialogues of Plato.",
+  "webster_1913_headword": "Dialogue"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, A Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
+  "covering_objective_code": "3Wc.04",
+  "covering_objective_text_a3": "Write a simple playscript based on a given narrative.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "dialogue"
+}

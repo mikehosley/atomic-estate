@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAW-000036",
+ "cambridge_k6_mapping": {
+  "description": "Write legibly and fluently for different purposes, and choose the writing implement best suited to the task: an implement is an instrument or tool supplying a requisite to an end — the pen for ink writing, the pencil for drawing or writing that may be changed",
+  "objective_code": "5Wp.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Implement — an instrument, tool, or utensil, as supplying a requisite to an end;",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈraɪtɪŋ ˈɪmplɪmənt/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 5Wp.01; carrying lines quoted in definition_verification. Process atom: Stage 5 turns the established legible, fluent, speedy hand (ATOM-ELAW-000035) outward to purposes, the new element being the deliberate choice of implement.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To write legibly and fluently for different purposes, choosing the writing implement best suited to the task: an implement is 'an instrument, tool, or utensil, as supplying a requisite to an end' — for writing, the pen, 'an instrument used for writing with ink', or the pencil, the graphite rod in its wooden case 'used for drawing or writing'. The writer matches the implement to the purpose, and keeps the writing legible and fluent in whichever hand and tool the task requires."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000037",
+    "reinforcement_atom_id": "ATOM-ELAW-000004",
+    "remedial_atom_id": "ATOM-ELAW-000036"
+   },
+   "semantic_transformation_rules": [
+    "tool_matched_to_purpose",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "HANDWRITTEN_TEXT",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000035"
+   ],
+   "trigger_patterns": [
+    "\\bwriting implement\\b",
+    "\\bpen\\b",
+    "\\bpencil\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "HANDWRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) choosing the writing implement — 'Implement' states the choosing principle: the tool is picked as 'supplying a requisite to an end', the end here being the task in hand. (ii) the implements themselves — Webster names and defines the two the schoolroom holds: the 'Pen', 'an instrument used for writing with ink', and the 'Pencil', the graphite strip in its case or wooden rod, 'used for drawing or writing'. (iii) legibly and fluently for different purposes — legibility is carried by 'Legible' sense 1 and fluency by the running hand as on ATOM-ELAW-000034/000035; 'for different purposes' is the objective's statement of the ends to which the implement is matched, stated here on the face. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Implement, noun: 'That which fulfills or supplies a want or use; esp., an instrument, tool, or utensil, as supplying a requisite to an end; as, the implements of trade, of husbandry, or of war.' Pen, sense 3: 'An instrument used for writing with ink, formerly made of a reed, or of the quill of a goose or other bird, but now also of other materials, as of steel, gold, etc.' Pencil, sense 2: 'A slender cylinder or strip of black lead, graphite, colored chalk, slate etc., or such a cylinder or strip inserted in a small wooden rod intended to be pointed, or in a case, which forms a handle, -- used for drawing or writing.' Legible, sense 1: 'Capable of being read or deciphered; distinct to the eye; plain; -- used of writing or printing.'",
+  "webster_1913_headword": "Implement"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Implement', 'Pen', 'Pencil' and 'Legible'; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "5Wp.01",
+  "covering_objective_text_a3": "Write legibly and fluently for different purposes, including choosing the writing implement that is best suited for a task.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "writing implement"
+}

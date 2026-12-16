@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELIEN-000018",
+ "cambridge_k6_mapping": {
+  "description": "Spell the homophone pair aloud / allowed correctly by meaning and sentence context",
+  "objective_code": "6Ww.04",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; GCIDE text); the Aloud and Allow entries were read this pass and checked as carrying the record's meaning separation. The carrying bank container (WA4ELAP3) is held stock in this repository at the path named in pragmatic_notes.",
+  "cited_source": "Webster's Revised Unabridged Dictionary. 1913 (GCIDE text).",
+  "date": "2026-12-15",
+  "evidence": "Entry Aloud: 'With a loud voice, or great noise; loudly; audibly.' Entry Allow, sense 7: 'To grant license to; to permit; to consent to.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/əˈlaʊd/",
+   "stress_pattern": "primary (syllable 2)",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Pattern atom: the separating instrument is meaning, not sound — both words are /əˈlaʊd/. Distilled 2026-12-15 in the coverage-completion tranche from containers/year-04/elap/container--year-04--elap--bank--wa4elap3.md, carrying objective 6Ww.04; carrying line (Batch 1 supplement): 'aloud means audibly, so it can be heard; allowed is the done-form of allow, to permit — a word is allowed by someone, and read aloud by someone, and the sentence always says which'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913), entries Aloud and Allow; supplementary: McGuffey's Eclectic Spelling Book, rev. ed. 1879 (homophone lessons 111–128).",
+  "verified_definition": "Homophones: words that sound alike but differ in spelling and meaning, chosen by the sentence and not by the ear. aloud — with a loud voice, audibly ('read it aloud'); allowed — permitted, the -ed form of allow ('dogs are not allowed')."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000001",
+    "reinforcement_atom_id": "ATOM-ELIEN-000014",
+    "remedial_atom_id": "ATOM-ELIEN-000018"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000014",
+    "ATOM-ELAP-000020"
+   ],
+   "trigger_patterns": [
+    "\\b(aloud|allowed)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "cited_source": "Webster's Revised Unabridged Dictionary. 1913 (GCIDE text).",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) 'aloud — with a loud voice, audibly' — carried verbatim in substance by Webster's 1913 entry Aloud (adverb): 'With a loud voice, or great noise; loudly; audibly', with the etymology '[Prefix a- + loud]'. (ii) 'allowed — permitted, the -ed form of allow' — carried by the entry Allow (transitive verb), sense 7: 'To grant license to; to permit; to consent to; as, to allow a son to be absent'; allowed is that verb's regular -ed form (the no-change -ed family of ATOM-ELIEN-000014). (iii) 'chosen by the sentence, not the ear' — carried by the bank stock named in pragmatic_notes: container WA4ELAP3's probe sets the pair inside scored sentences ('Read it aloud.' / 'Dogs are not allowed.'), its error pattern (c) names choosing 'by sound alone when the sentence makes the answer plain', and its Batch 1 supplement separates the pair from these same two Webster entries. Supplementary held stock in the same form: McGuffey's Spelling Book Lessons 111–128 enter sound-alike pairs with one-line meaning separators (e.g. Lesson 118: 'maid, a maiden. made, finished.'). The record's IPA is the modern statement of the shared sound. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Aloud; Allow"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 6 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: containers/year-04/elap/container--year-04--elap--bank--wa4elap3.md (WA4ELAP3); Webster's 1913 entries Aloud and Allow. Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "6Ww.04",
+  "covering_objective_text_a3": "Spell familiar homophones and commonly confused words correctly, e.g. aloud, allowed; past, passed; advice, advise; desert, dessert.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "aloud / allowed — homophones"
+}

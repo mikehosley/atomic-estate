@@ -1,0 +1,95 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6SLm.04",
+   "objective_text": "Adapt non-verbal communication techniques for different purposes and contexts.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 5SLm.04: the framework repeats this objective text at Stage 6 as 6SLm.04.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELAI-000076",
+ "cambridge_k6_mapping": {
+  "description": "Adapt non-verbal communication techniques for different purposes and contexts — conventional signs agreed and invented where no commonly accepted way of expressing a thing exists",
+  "objective_code": "5SLm.04",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'sign' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLm.04 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Sign').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/saɪn/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the Overnight distillation tranche, 2026-12-15 from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 5SLm.04 as primary at the set's lowest stage; twin objective 6SLm.04 carried supplementally in this record's supplemental_bibliography. Carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "A motion, an action, or a gesture by which a thought is expressed, or a command or a wish made known."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000077",
+    "reinforcement_atom_id": "ATOM-ELAI-000028",
+    "remedial_atom_id": "ATOM-ELAI-000076"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000075"
+   ],
+   "trigger_patterns": [
+    "\\bsign\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. VIII, Miming and the Ballads, pp. 221–222): “We communicate our thought to others (i) by the use of those signs, gestures, looks, and actions which every one understands; or (ii) by the use of certain conventional signs and gestures previously agreed upon. These two means of expression we have always combined, using our own conventional signs only where there was no commonly accepted way of expressing a thing”; “Even in circumstances where movement is not the usual medium of expression, any one can invent it, if necessary” — the non-verbal technique adapted, extended and newly invented as purpose and circumstance require. Webster 1913 sense check: a 'Sign' in this use is a motion, action or gesture by which a thought is expressed.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A motion, an action, or a gesture by which a thought is expressed, or a command or a wish made known.",
+  "webster_1913_headword": "Sign"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLm.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter VIII, Miming and the Ballads (pp. 221–222); carrying line quoted in definition_verification.",
+  "covering_objective_code": "5SLm.04",
+  "covering_objective_text_a3": "Adapt non-verbal communication techniques for different purposes and contexts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 6SLm.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 5SLm.04 alone.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "sign"
+}

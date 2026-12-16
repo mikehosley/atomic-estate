@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICO-000005",
+ "cambridge_k6_mapping": {
+  "description": "Summarise a text in a few sentences, in your own words",
+  "objective_code": "4Ri.07",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsʌməraɪz/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Skill atom: builds directly on the main-idea atom.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To restate a text briefly, keeping the main idea and the key points and dropping examples and repetition. A summary is always shorter than its source and always in the summariser's own words."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000006",
+    "reinforcement_atom_id": "ATOM-ELICO-000006",
+    "remedial_atom_id": "ATOM-ELICO-000004"
+   },
+   "semantic_transformation_rules": [
+    "answer_from_text_only",
+    "mark_text_boundary"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000004",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bsummarise\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. states the record definition's substance: summarising reduces a text to a summary and presents it briefly; the record's method elaboration (keep the main idea and key points, drop examples and repetition, own words) is pedagogical extension, not contradicted by the entry. The entry is read under the American spelling Summarize; the record's headword is the British spelling summarise.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To comprise in, or reduce to, a summary; to present briefly.",
+  "webster_1913_headword": "Summarize (record headword: summarise)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'summarise' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Summarize (record headword: summarise) — To comprise in, or reduce to, a summary; to present briefly.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify key words and phrases that establish the main points in a text Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "4Ri.07",
+  "covering_objective_text_a3": "Identify key words and phrases that establish the main points in a text",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "summarise"
+}

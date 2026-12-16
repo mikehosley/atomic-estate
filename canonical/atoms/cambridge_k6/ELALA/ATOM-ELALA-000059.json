@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000059",
+ "cambridge_k6_mapping": {
+  "description": "Write simple sentences — a simple sentence has only one finite verb expressed or understood",
+  "objective_code": "1Wg.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Nesfield Manual Ch. XIII §192 (Simple Sentence): 'A Simple sentence (Lat. simplex, single-fold) is one that has only one Finite verb expressed or understood.'...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɪmpəl ˈsentəns/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 1Wg.04; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A simple sentence is one that has only one finite verb expressed or understood: a single subject and predicate expressing a single event or idea."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000060",
+    "reinforcement_atom_id": "ATOM-ELALA-000001",
+    "remedial_atom_id": "ATOM-ELALA-000059"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "single_finite_verb_defines_simplicity"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001",
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\bsimple sentence\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual Ch. XIII §192 (Simple Sentence): 'A Simple sentence (Lat. simplex, single-fold) is one that has only one Finite verb expressed or understood.'",
+  "note": "The one-finite-verb test of Nesfield §192 is the carrying line: a written sentence standing under 1Wg.04 is simple exactly when it has a single finite verb, expressed or understood.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 1Wg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "covering_objective_code": "1Wg.04",
+  "covering_objective_text_a3": "Write simple sentences.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "simple sentence"
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELIEX-000031",
+ "cambridge_k6_mapping": {
+  "description": "Explore word origins and derivations, including words from other languages: the Manual's borrowings chapter traces English words to Celtic, Danish, Dutch, Latin, French and Greek, and its appendix lists derivations word by word",
+  "objective_code": "6Rv.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual, Appendix on Derivations: 'In reading the following lists (which have been mainly compiled from Skeat's Etymological Dictionary), the student is advised to note down on a separate piece of paper any words, as they occur, whose derivation he thinks he may forget.' Example: 'Academy, from Academia, name of the grove where Plato taught.' Ch. XXXII (Borrowings) treats in turn Celtic, Danish, Dutch, Latin, French and Greek borrowings and modern miscellaneous borrowings; §457 opens: 'Danish words were used in current speech long before 1250.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/wɜːd ˈɒrɪdʒɪnz ənd ˍerɪˈveɪʃənz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 9
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 6Rv.02. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXXII and the Appendix on Derivations, quoted verbatim in definition_verification. The appendix's study routine (note down derivations you may forget; test yourself days afterwards) is the source's own exploration method, stated in its introduction.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A word's origin is the language and form it came from; its derivation is that coming, traced step by step. Nesfield's Manual (1898) works both at full scale: Chapter XXXII, Borrowings, treats the words English took from other languages — Celtic, Danish, Dutch, Latin, French, Greek and the modern miscellaneous borrowings — and the Appendix on Derivations lists words with their sources, as 'Academy, from Academia, name of the grove where Plato taught'. Exploring origins is tracing a word home, language by language."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000032",
+    "reinforcement_atom_id": "ATOM-ELYC-000015",
+    "remedial_atom_id": "ATOM-ELIEX-000031"
+   },
+   "semantic_transformation_rules": [
+    "trace_the_word_to_its_donor_language",
+    "note_the_derivation_down"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000030",
+    "ATOM-ELYC-000015"
+   ],
+   "trigger_patterns": [
+    "\\borigins?\\b",
+    "\\bderivation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual, Appendix on Derivations: 'In reading the following lists (which have been mainly compiled from Skeat's Etymological Dictionary), the student is advised to note down on a separate piece of paper any words, as they occur, whose derivation he thinks he may forget.' Example: 'Academy, from Academia, name of the grove where Plato taught.' Ch. XXXII (Borrowings) treats in turn Celtic, Danish, Dutch, Latin, French and Greek borrowings and modern miscellaneous borrowings; §457 opens: 'Danish words were used in current speech long before 1250.'",
+  "nesfield_manual_evidence": "Nesfield Manual, Appendix on Derivations: 'In reading the following lists (which have been mainly compiled from Skeat's Etymological Dictionary), the student is advised to note down on a separate piece of paper any words, as they occur, whose derivation he thinks he may forget.' Example: 'Academy, from Academia, name of the grove where Plato taught.' Ch. XXXII (Borrowings) treats in turn Celtic, Danish, Dutch, Latin, French and Greek borrowings and modern miscellaneous borrowings; §457 opens: 'Danish words were used in current speech long before 1250.'",
+  "note": "Clause by clause: (i) word origins and derivations — the Appendix is a word-by-word derivation list, compiled from Skeat's Etymological Dictionary, and its introduction names the student's act: noting derivations and mastering them. (ii) words from other languages — Ch. XXXII is organised by donor language (Celtic §456, Danish §457, Dutch §458, Latin §459, French §§464–468, Greek §§469–470, modern miscellaneous §471), each section listing the borrowed words. (iii) explore — the appendix introduction prescribes the exploration as a study routine, not a single look-up. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXXII (Borrowings) and Appendix on Derivations; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "6Rv.02",
+  "covering_objective_text_a3": "Explore word origins and derivations, including the use of words from other languages.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "word origins and derivations"
+}

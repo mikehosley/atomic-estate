@@ -1,0 +1,227 @@
+{
+ "count": 13,
+ "families": [
+  {
+   "cambridge_strand": "Speaking and Listening",
+   "code": "ELAI",
+   "name": "English Language Acquisition - Interaction",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Use of English",
+   "code": "ELALA",
+   "name": "English Language Acquisition - Language Structure & Grammar",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Rg (Reading — Grammar and punctuation) ×7 and Wg (Writing — Grammar and punctuation) ×5; verified_0058_strand_code on the records is null."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Phonics",
+   "code": "ELAP",
+   "hardcoded_atoms_count": 44,
+   "name": "English Language Acquisition - Phonics & Phonological Spine",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading / Writing",
+   "code": "ELAT",
+   "name": "English Language Acquisition - Text & Discourse",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Writing",
+   "code": "ELAW",
+   "name": "English Language Acquisition - Writing Mechanics & Composition",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading",
+   "code": "ELICO",
+   "name": "English Literacy - Comprehension & Literal Extraction",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading",
+   "code": "ELICR",
+   "name": "English Literacy - Critical & Inferential Reading",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Writing / Use of English",
+   "code": "ELIEN",
+   "name": "English Literacy - Encoding & Spelling Patterns",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Writing / Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 12 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Speaking / Writing",
+   "code": "ELIEX",
+   "name": "English Literacy - Expressive Output & Fluency",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Use of English / Vocabulary",
+   "code": "ELYA",
+   "name": "English Lexical & Vertical Silos - Homonyms/Homophones/Homographs",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English / Vocabulary",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 19 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Use of English / Vocabulary",
+   "code": "ELYC",
+   "name": "English Lexical & Vertical Silos - Collocations & Word Families",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English / Vocabulary",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Wv (Writing — Vocabulary and language) ×9 and Ww (Writing — Word structure (spelling)) ×3; verified_0058_strand_code on the records is null."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Use of English",
+   "code": "ELYI",
+   "name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+   "stages": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Reading / Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 13 records carry verified objectives in the single strand Rv (Reading — Vocabulary and language); the records carry verified_0058_strand_code Rv. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Speaking",
+   "code": "ELYT",
+   "name": "English Lexical & Vertical Silos - Tropes, Figurative, Irony & Pragmatics",
+   "stages": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "source_package": "Atomic_Skills_Bank_K6_Master_Build_2026-12-15.json v2.0.0",
+ "title": "The 13 Canonical Skills Bank Families with Cambridge Primary strand mapping"
+}

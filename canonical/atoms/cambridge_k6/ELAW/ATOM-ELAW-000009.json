@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAW-000009",
+ "cambridge_k6_mapping": {
+  "description": "Use commas in lists and after sequence words",
+  "objective_code": "2Wg.02",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkɒmə/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Mechanics atom: list commas first (Stage 3); clause commas build on them.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The punctuation mark (,) marking a short pause — in lists, after sequence words, and around extra information. A comma separates; it never ends a sentence by itself."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000010",
+    "reinforcement_atom_id": "ATOM-ELAW-000010",
+    "remedial_atom_id": "ATOM-ELAW-000008"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000008",
+    "ATOM-ELIEN-000001"
+   ],
+   "trigger_patterns": [
+    "\\bcomma\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster (Comma n. 1) states the record definition's substance: the comma is the mark [,] that separates/divides within a sentence and never ends it. The record's list use is the use carried by its verified objective 2Wg.02.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A character or point [,] marking the smallest divisions of a sentence, written or printed.",
+  "webster_1913_headword": "Comma"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'comma' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Comma — A character or point [,] marking the smallest divisions of a sentence, written or printed.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore and use commas to separate items in lists; 0058 names list commas at Stage 2, the record sits at Stage 3 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 3 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 2.",
+  "covering_objective_code": "2Wg.02",
+  "covering_objective_text_a3": "Explore and use commas to separate items in lists",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "CORRECTED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "comma"
+}

@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000053",
+ "cambridge_k6_mapping": {
+  "description": "Recognise different clauses within sentences and the connectives that link them",
+  "objective_code": "5Rg.02",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §193: 'A compound sentence is one made up of two or more Co-ordinate clauses. Co-ordinate clauses are joined together by the Co-ordinative conjunctions (§ 167).' §1",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈklɔːzɪz ənd kəˈnektɪvz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual §§193, 195–196), carrying objective 5Rg.02, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Within a sentence the clauses are recognised by their rank and their link: co-ordinate clauses, of equal rank, are joined by co-ordinative conjunctions (and, but, or, for) and make a compound sentence; a principal clause, containing the main finite verb, with one or more subordinate clauses makes a complex sentence, the subordinate clauses being of three kinds — the noun-clause, doing the work of a noun, the adjective-clause, doing the work of an adjective, and the adverb-clause, doing the work of an adverb."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000054",
+    "reinforcement_atom_id": "ATOM-ELALA-000034",
+    "remedial_atom_id": "ATOM-ELALA-000053"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000043",
+    "ATOM-ELALA-000034"
+   ],
+   "trigger_patterns": [
+    "\\b(and|but|which|that|when)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §193: 'A compound sentence is one made up of two or more Co-ordinate clauses. Co-ordinate clauses are joined together by the Co-ordinative conjunctions (§ 167).' §195: 'A Complex sentence consists of a Principal clause (i.e. the clause containing the main Finite verb of the sentence) with one or more Subordinate clauses.' §196: 'There are three kinds of Subordinate clauses — the Noun-clause, the Adjective-clause, and the Adverb-clause; and these are defined as follows: — I. A Noun-clause is one which does the work of a noun in relation to some word in some other clause. II. An Adjective-clause is one which does the work of an adjective in relation to some word in some other clause. III. An Adverb-clause is one which does the work of an adverb in relation to some word in some other clause.'",
+  "note": "Clause by clause: compound/co-ordinate is §193, complex/principal is §195, and the three subordinate kinds are §196, each verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual §§193, 195–196.",
+  "covering_objective_code": "5Rg.02",
+  "covering_objective_text_a3": "Recognise different clauses within sentences and the connectives that link them.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "clauses within sentences and the connectives that link them"
+}

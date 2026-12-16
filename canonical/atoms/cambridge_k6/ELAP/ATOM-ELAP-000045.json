@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAP-000045",
+ "cambridge_k6_mapping": {
+  "description": "Blend adjacent consonants without a vowel between them: fl in flag, st- and -mp in stump, -nt in tent",
+  "objective_code": "1Rw.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; GCIDE text); the Flag entry was read this pass and checked as carrying the record's unit word, its respelled sound shape and its definition.",
+  "cited_source": "Webster's Revised Unabridged Dictionary. 1913 (GCIDE text).",
+  "date": "2026-12-15",
+  "evidence": "Entry face at websters1913.timcieplowski.com/word/flag/: headword line 'Flag (flag)'; noun definition 'A cloth usually bearing a device or devices and used to indicate nationality, party, etc.'. The carrying bank container (WA1ELAP3) is held stock in this repository at the path named in pragmatic_notes.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/flæɡ/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Pattern atom: a blend keeps both consonant sounds, run together; a digraph (ATOM-ELAP-000046) makes one sound from two letters. Distilled 2026-12-15 in the coverage-completion tranche from containers/year-01/elap/container--year-01--elap--bank--wa1elap3.md, carrying objective 1Rw.03; carrying line: error pattern (c) — 'blend reduced to one letter (fag for flag, cap for clap) — clusters are heard as one sound'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913), entry Flag; supplementary: McGuffey's Eclectic Spelling Book, rev. ed. 1879.",
+  "verified_definition": "A word beginning with two consonant letters whose sounds are blended into one onset: in flag, f and l each keep their own sound but are run together — /fl/ — before the vowel; the same blending opens stump (st-) and closes stump (-mp) and tent (-nt)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000046",
+    "reinforcement_atom_id": "ATOM-ELAP-000009",
+    "remedial_atom_id": "ATOM-ELAP-000045"
+   },
+   "semantic_transformation_rules": [
+    "blend_adjacent_consonants",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000029",
+    "ATOM-ELAP-000041",
+    "ATOM-ELAP-000009"
+   ],
+   "trigger_patterns": [
+    "\\b(flag|clap|stump|tent)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary. 1913 (GCIDE text).",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) the unit word and its sound shape — carried on the entry face: Webster's headword line reads 'Flag (flag)', the respelling running the two initial consonants together with no vowel between them, exactly the blend the record states. (ii) the word's meaning — carried: the noun entry defines flag as 'A cloth usually bearing a device or devices and used to indicate nationality, party, etc., or to give or ask information; ... a standard; a banner; an ensign'. (iii) the blending skill itself (both sounds kept, run together; the breaking-point error is dropping one) is carried by the bank stock named in pragmatic_notes — container WA1ELAP3, whose reading probe sets flag and stump and whose error pattern (c) names the blend reduced to one letter. Form of support named honestly: the dictionary verifies the word and its pronunciation shape; the container carries the taught blending pattern. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Flag (flag)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 1 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: containers/year-01/elap/container--year-01--elap--bank--wa1elap3.md (WA1ELAP3). Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "1Rw.03",
+  "covering_objective_text_a3": "Blend to identify the sounds represented by adjacent consonants, e.g. br, nd.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "flag — adjacent consonants fl"
+}

@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000049",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts examples of adverbs and adverbial phrases, including their purposes",
+  "objective_code": "4Rg.07",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §16 (Summary of Ch. II): 'Adverb: a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun (§ 16).' §153: 'Simple ",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈædvɜːbz ənd ədˈvɜːbiəl ˈfreɪzɪz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. II §§16, 20 and Ch. VII §153), carrying objective 4Rg.07, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "An adverb extends the meaning and narrows the application of any part of speech except a noun or pronoun, and simple adverbs are distinguished by their meaning into purposes of time (now, then, before, since, soon), place (here, there, above, below), number (once, twice, again, often), description or manner (slowly, surely, well), quantity or degree (very, much, too, quite, almost) and affirming or denying (yes, no, not, certainly); an adverbial phrase does the work of an adverb, as 'all of a sudden' extending the verb 'drove'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000050",
+    "reinforcement_atom_id": "ATOM-ELALA-000005",
+    "remedial_atom_id": "ATOM-ELALA-000049"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000005",
+    "ATOM-ELALA-000044"
+   ],
+   "trigger_patterns": [
+    "\\b(now|then|here|slowly|very|once)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §16 (Summary of Ch. II): 'Adverb: a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun (§ 16).' §153: 'Simple Adverbs. — These can be distinguished from one another according to their meaning: — (1) Time. — He did this before, and you have done it since... (2) Place. — We must rest here, and not there... (3) Number. — He did this once, but he will not do it again... (4) Description. — He did his work slowly, but surely... (5) Quantity, Extent, or Degree. — He is almost, but not quite, the cleverest boy in the class... (6) Affirming or Denying. — He did not come after all.' §20 (Summary): 'Adverbial phrase: one which does the work of an adverb.' §7: 'That grief drove him mad all of a sudden. Here... the meaning of \"drove\" is extended... by the adverbial phrase all of a sudden.'",
+  "note": "Clause by clause: the adverb's office is §16 as summarised in Ch. II; the purposes are §153's six meaning classes verbatim in substance with his examples; the adverbial phrase is §20's summary definition worked in §7.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. II §§16, 20 and Ch. VII §153.",
+  "covering_objective_code": "4Rg.07",
+  "covering_objective_text_a3": "Explore in texts examples of adverbs and adverbial phrases, including their purposes.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adverbs and adverbial phrases — their purposes"
+}

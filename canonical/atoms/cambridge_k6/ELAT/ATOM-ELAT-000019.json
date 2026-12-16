@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAT-000019",
+ "cambridge_k6_mapping": {
+  "description": "Use organisational features, including subheadings and labelled diagrams, to find information in a text",
+  "objective_code": "2Rs.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'diagram' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Diagram — A figure or drawing made to illustrate a statement, or facilitate a demonstration; a plan.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈdaɪəɡræm/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Rs.03; carrying line quoted in definition_verification. The record carries the objective through its named diagram feature; the subheading feature is carried by the heading record named in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A figure or drawing made to illustrate a statement, or to assist a verbal explanation which refers to it. Labelled, a diagram names its parts in words, so a reader can find information in the drawing as well as in the running text; with subheadings (see 'heading', ATOM-ELAT-000002), it is one of the features that organise a text for finding."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000020",
+    "reinforcement_atom_id": "ATOM-ELAT-000002",
+    "remedial_atom_id": "ATOM-ELAT-000019"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000002",
+    "ATOM-ELAT-000017"
+   ],
+   "trigger_patterns": [
+    "\\bdiagram\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster senses 1–2 state the record definition's substance: a diagram is a drawing that illustrates a statement and assists the words that refer to it — the label is that verbal reference made visible on the drawing itself. The objective's other named feature, the subheading, is a subdivision of the heading carried at ATOM-ELAT-000002; the word 'subheading' itself occurs in none of the held grammar and composition texts searched this pass.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A figure or drawing made to illustrate a statement, or facilitate a demonstration; a plan. Any simple drawing made for mathematical or scientific purposes, or to assist a verbal explanation which refers to it.",
+  "webster_1913_headword": "Diagram"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "covering_objective_code": "2Rs.03",
+  "covering_objective_text_a3": "Explore and recognise organisational features that help the reader to find information in texts, including subheadings and labelled diagrams.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "diagram"
+}

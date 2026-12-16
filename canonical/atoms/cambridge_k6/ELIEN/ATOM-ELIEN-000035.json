@@ -1,0 +1,82 @@
+{
+ "atom_id": "ATOM-ELIEN-000035",
+ "target_lexical_unit": "unhappiness — built from known words",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Use effective strategies — spelling rules and exceptions, and known spellings — to work out the spelling of related words: un- + happy (y to i) + -ness builds unhappiness from words already known",
+  "objective_code": "5Ww.09",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "New and related words are spelled by building on words already known: 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly.' The known rules do the building — y changes to i before a suffix (cry, cried; happy, happiness), a final consonant doubles or a silent e drops by rule — and the known exceptions bound them: the final e is retained 'when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word'.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/ʌnˈhæpɪnəs/",
+   "syllable_count": 4,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), 'Of Affixes' introduction and Lessons 139–143, carrying objective 5Ww.09; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000032",
+    "ATOM-ELIEN-000033"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\bunhappiness\\b|\\bmanly\\b|\\bcried\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000035",
+    "reinforcement_atom_id": "ATOM-ELIEN-000008",
+    "advancement_atom_id": "ATOM-ELIEN-000036"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, 'Of Affixes' introduction to Lessons 136–153; Lessons 139, 140, 143): 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly. In this, and the following seventeen lessons, the more common affixes are indicated.' Lesson 143: 'Y is sometimes changed into i; as cry, cried.' (lists cried, dried, mar'ried, glo'ried, car'ried). Lesson 139: the doubling rule. Lesson 140: drop-e rule and its retention exception. Clause by clause: (i) using known spellings to work out related words — the affix method itself: the new word is the known word plus a stated affix; (ii) spelling rules — Lessons 139/140/143; (iii) exceptions — Lesson 140's retention statement. The exemplar unhappiness is the framework's own WA example (un- + happy + -ness); its y-to-i step is Lesson 143's rule and its -ness meaning is Lesson 147's ('state or quality'). No clause left unsupported.",
+  "mcguffey_1879_evidence": "'Of Affixes': 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly.' Lesson 143: 'Y is sometimes changed into i; as cry, cried.' Lesson 140: drop-e rule and retention exception."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.09 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, 'Of Affixes' introduction to Lessons 136–153; Lessons 139, 140, 143): 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly. In this, and the following seventeen lessons, the more common af"
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Ww.09",
+  "covering_objective_text_a3": "Use effective strategies, including spelling rules and exceptions, and using known spellings to work out the spelling of related words, to spell a range of words correctly.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ww.09 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000036",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts, and understand, the grammar of statements, including the importance of verbs and word order",
+  "objective_code": "1Rg.05",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §1: 'A sentence is a combination of words, in which something is said about something else.' §2: 'Every sentence, when it is expressed in full, consists of two part",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsteɪtmənt/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. I §§1–2, §13 and Ch. XV §229), carrying objective 1Rg.05, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A statement is made in a sentence, a combination of words in which something is said about something else: every sentence expressed in full consists of a Subject, denoting what we speak about, and a Predicate, by which we say something about it; the verb is the chief word of the predicate, and in English, which has lost nearly all its inflexions, the position of a word — things thought of together being mentioned together — shows how its sense connects."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000037",
+    "reinforcement_atom_id": "ATOM-ELALA-000001",
+    "remedial_atom_id": "ATOM-ELALA-000036"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001",
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\bstatement\\b|\\bsubject\\b|\\bpredicate\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §1: 'A sentence is a combination of words, in which something is said about something else.' §2: 'Every sentence, when it is expressed in full, consists of two parts, a Subject and a Predicate.' §13: 'A verb has been called pre-eminently \"the word,\" because it is the chief word in a sentence. In fact, it is the most important kind of word in human speech.' §229 (Ch. XV, The Normal Order of Words): 'things which are to be thought of together must be mentioned together... In a language like ours which has lost nearly all its inflexions, we usually have nothing but the position of a word to show with what other word or words its sense is to be connected.'",
+  "note": "Clause by clause: sentence, subject and predicate are §§1–2; the importance of the verb is §13 verbatim in substance; the importance of word order in English is §229 verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 1Rg.05 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. I §§1–2, §13 and Ch. XV §229.",
+  "covering_objective_code": "1Rg.05",
+  "covering_objective_text_a3": "Explore in texts, and understand, the grammar of statements, including the importance of verbs and word order.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "statement — subject, verb and word order"
+}

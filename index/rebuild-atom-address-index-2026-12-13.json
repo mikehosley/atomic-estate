@@ -1,0 +1,3365 @@
+{
+ "index": "Skills Bank — Atom Address Index (Phase 1 completion)",
+ "assembled": "2026-12-13",
+ "purpose": "Programmatic address index: every catalogued atom mechanically addressable by level (rung), family and mode, so module selection is a lookup, not a search.",
+ "builder_script": "desk build script",
+ "expected_total": 326,
+ "counts": {
+  "total": 326,
+  "by_source": {
+   "rebuild-atom-catalogue-2026-12-13.md": 273,
+   "rebuild-atom-catalogue-sentence-components-2026-12-13.json": 21,
+   "rebuild-atom-catalogue-elaw10-appendix-2026-12-13.md": 2,
+   "ielts-distillation-2026-12-13.md": 30
+  },
+  "by_family": {
+   "ELAI": 19,
+   "ELALA": 48,
+   "ELAP": 44,
+   "ELAT": 22,
+   "ELAW": 7,
+   "ELICO": 9,
+   "ELICR": 9,
+   "ELIEN": 14,
+   "ELIEX": 20,
+   "ELYA": 28,
+   "ELYC": 36,
+   "ELYI": 10,
+   "ELYT": 9,
+   "EXAM": 5,
+   "LIST": 6,
+   "READ": 7,
+   "SENTENCE-COMPONENTS": 21,
+   "SPEAK": 6,
+   "WRIT": 6
+  },
+  "by_level": {
+   "Year 1": 37,
+   "Year 2": 36,
+   "Year 3": 32,
+   "Year 4": 31,
+   "Year 5": 30,
+   "Year 6": 27,
+   "Year 7": 26,
+   "Year 8": 27,
+   "Year 9": 27,
+   "Grade 10": 15,
+   "Grade 10 and senior": 1,
+   "Year 10": 2,
+   "Grades 11–12": 3,
+   "Years 11–12": 1,
+   "Year 12": 1,
+   "senior-examination": 30
+  },
+  "by_mode_with_basis": {
+   "aural-receptive": {
+    "RECORDED": 6
+   },
+   "cross-mode": {
+    "RECORDED": 5
+   },
+   "oral-productive": {
+    "RECORDED": 6
+   },
+   "print-productive": {
+    "RECORDED": 6
+   },
+   "print-receptive": {
+    "RECORDED": 7
+   },
+   "response-voice": {
+    "DERIVED": 169
+   },
+   "text-based (reading judgement and written production)": {
+    "RECORDED": 1
+   },
+   "text-based (written spelling production)": {
+    "RECORDED": 1
+   },
+   "voice-capture": {
+    "DERIVED": 24,
+    "RECORDED": 1
+   },
+   "voice-carried": {
+    "DERIVED": 13,
+    "RECORDED": 1
+   },
+   "written-artefact": {
+    "DERIVED": 67,
+    "RECORDED": 19
+   }
+  },
+  "by_separation": {
+   "FUSED-EXEMPLAR": 13,
+   "FUSED-STATEMENT": 1,
+   "SEPARABLE": 312
+  },
+  "mode_basis_totals": {
+   "DERIVED": 273,
+   "RECORDED": 53
+  }
+ },
+ "parse_failures": [],
+ "records": [
+  {
+   "id": "WA1ELAP1",
+   "parent": "WA1ELAP1",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP2(a)",
+   "parent": "WA1ELAP2",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP2(b)",
+   "parent": "WA1ELAP2",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP2(c)",
+   "parent": "WA1ELAP2",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP3(a)",
+   "parent": "WA1ELAP3",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP3(b)",
+   "parent": "WA1ELAP3",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP4(a)",
+   "parent": "WA1ELAP4",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP4(b)",
+   "parent": "WA1ELAP4",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP5",
+   "parent": "WA1ELAP5",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP6(a)",
+   "parent": "WA1ELAP6",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP6(b)",
+   "parent": "WA1ELAP6",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAP7",
+   "parent": "WA1ELAP7",
+   "level": "Year 1",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP1(a)",
+   "parent": "WA2ELAP1",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP1(b)",
+   "parent": "WA2ELAP1",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP1(c)",
+   "parent": "WA2ELAP1",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP2(a)",
+   "parent": "WA2ELAP2",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP2(b)",
+   "parent": "WA2ELAP2",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP3(a)",
+   "parent": "WA2ELAP3",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP3(b)",
+   "parent": "WA2ELAP3",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP4(a)",
+   "parent": "WA2ELAP4",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP4(b)",
+   "parent": "WA2ELAP4",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP5(a)",
+   "parent": "WA2ELAP5",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP5(b)",
+   "parent": "WA2ELAP5",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAP6",
+   "parent": "WA2ELAP6",
+   "level": "Year 2",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAP1(a)",
+   "parent": "WA3ELAP1",
+   "level": "Year 3",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAP1(b)",
+   "parent": "WA3ELAP1",
+   "level": "Year 3",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAP2",
+   "parent": "WA3ELAP2",
+   "level": "Year 3",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-STATEMENT",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAP3",
+   "parent": "WA3ELAP3",
+   "level": "Year 3",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAP4(a)",
+   "parent": "WA3ELAP4",
+   "level": "Year 3",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAP4(b)",
+   "parent": "WA3ELAP4",
+   "level": "Year 3",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAP1(a)",
+   "parent": "WA4ELAP1",
+   "level": "Year 4",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAP1(b)",
+   "parent": "WA4ELAP1",
+   "level": "Year 4",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAP2",
+   "parent": "WA4ELAP2",
+   "level": "Year 4",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAP3(a)",
+   "parent": "WA4ELAP3",
+   "level": "Year 4",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAP3(b)",
+   "parent": "WA4ELAP3",
+   "level": "Year 4",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAP1(a)",
+   "parent": "WA5ELAP1",
+   "level": "Year 5",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAP1(b)",
+   "parent": "WA5ELAP1",
+   "level": "Year 5",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAP1(c)",
+   "parent": "WA5ELAP1",
+   "level": "Year 5",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAP2",
+   "parent": "WA5ELAP2",
+   "level": "Year 5",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAP3(a)",
+   "parent": "WA5ELAP3",
+   "level": "Year 5",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAP3(b)",
+   "parent": "WA5ELAP3",
+   "level": "Year 5",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAP1(a)",
+   "parent": "WA6ELAP1",
+   "level": "Year 6",
+   "family": "ELAP",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAP1(b)",
+   "parent": "WA6ELAP1",
+   "level": "Year 6",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAP2",
+   "parent": "WA6ELAP2",
+   "level": "Year 6",
+   "family": "ELAP",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELALA1",
+   "parent": "WA1ELALA1",
+   "level": "Year 1",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELALA2",
+   "parent": "WA1ELALA2",
+   "level": "Year 1",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELALA3",
+   "parent": "WA1ELALA3",
+   "level": "Year 1",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELALA4",
+   "parent": "WA1ELALA4",
+   "level": "Year 1",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELALA5",
+   "parent": "WA1ELALA5",
+   "level": "Year 1",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELALA1",
+   "parent": "WA2ELALA1",
+   "level": "Year 2",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELALA2",
+   "parent": "WA2ELALA2",
+   "level": "Year 2",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELALA3",
+   "parent": "WA2ELALA3",
+   "level": "Year 2",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELALA4",
+   "parent": "WA2ELALA4",
+   "level": "Year 2",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELALA5",
+   "parent": "WA2ELALA5",
+   "level": "Year 2",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELALA1",
+   "parent": "WA3ELALA1",
+   "level": "Year 3",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELALA2",
+   "parent": "WA3ELALA2",
+   "level": "Year 3",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELALA3",
+   "parent": "WA3ELALA3",
+   "level": "Year 3",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELALA4",
+   "parent": "WA3ELALA4",
+   "level": "Year 3",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELALA5",
+   "parent": "WA3ELALA5",
+   "level": "Year 3",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELALA6",
+   "parent": "WA3ELALA6",
+   "level": "Year 3",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA1",
+   "parent": "WA4ELALA1",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA2",
+   "parent": "WA4ELALA2",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA3",
+   "parent": "WA4ELALA3",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA4",
+   "parent": "WA4ELALA4",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA5",
+   "parent": "WA4ELALA5",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA6",
+   "parent": "WA4ELALA6",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELALA7",
+   "parent": "WA4ELALA7",
+   "level": "Year 4",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELALA1",
+   "parent": "WA5ELALA1",
+   "level": "Year 5",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELALA2",
+   "parent": "WA5ELALA2",
+   "level": "Year 5",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELALA3",
+   "parent": "WA5ELALA3",
+   "level": "Year 5",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELALA4",
+   "parent": "WA5ELALA4",
+   "level": "Year 5",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELALA5",
+   "parent": "WA5ELALA5",
+   "level": "Year 5",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELALA1",
+   "parent": "WA6ELALA1",
+   "level": "Year 6",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELALA2",
+   "parent": "WA6ELALA2",
+   "level": "Year 6",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELALA3",
+   "parent": "WA6ELALA3",
+   "level": "Year 6",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELALA4",
+   "parent": "WA6ELALA4",
+   "level": "Year 6",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELALA5",
+   "parent": "WA6ELALA5",
+   "level": "Year 6",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELALA1",
+   "parent": "WA7ELALA1",
+   "level": "Year 7",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELALA2",
+   "parent": "WA7ELALA2",
+   "level": "Year 7",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELALA3",
+   "parent": "WA7ELALA3",
+   "level": "Year 7",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELALA4",
+   "parent": "WA7ELALA4",
+   "level": "Year 7",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELALA5",
+   "parent": "WA7ELALA5",
+   "level": "Year 7",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELALA1",
+   "parent": "WA8ELALA1",
+   "level": "Year 8",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELALA2",
+   "parent": "WA8ELALA2",
+   "level": "Year 8",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELALA3",
+   "parent": "WA8ELALA3",
+   "level": "Year 8",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELALA4",
+   "parent": "WA8ELALA4",
+   "level": "Year 8",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELALA5",
+   "parent": "WA8ELALA5",
+   "level": "Year 8",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELALA1",
+   "parent": "WA9ELALA1",
+   "level": "Year 9",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELALA2",
+   "parent": "WA9ELALA2",
+   "level": "Year 9",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELALA3",
+   "parent": "WA9ELALA3",
+   "level": "Year 9",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELALA4",
+   "parent": "WA9ELALA4",
+   "level": "Year 9",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELALA5",
+   "parent": "WA9ELALA5",
+   "level": "Year 9",
+   "family": "ELALA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAT1",
+   "parent": "WA1ELAT1",
+   "level": "Year 1",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAT2",
+   "parent": "WA1ELAT2",
+   "level": "Year 1",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAT3",
+   "parent": "WA1ELAT3",
+   "level": "Year 1",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAT1",
+   "parent": "WA2ELAT1",
+   "level": "Year 2",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAT2",
+   "parent": "WA2ELAT2",
+   "level": "Year 2",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAT3",
+   "parent": "WA2ELAT3",
+   "level": "Year 2",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAT1",
+   "parent": "WA3ELAT1",
+   "level": "Year 3",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAT2",
+   "parent": "WA3ELAT2",
+   "level": "Year 3",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAT3",
+   "parent": "WA3ELAT3",
+   "level": "Year 3",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAT1",
+   "parent": "WA4ELAT1",
+   "level": "Year 4",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAT2",
+   "parent": "WA4ELAT2",
+   "level": "Year 4",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAT3",
+   "parent": "WA4ELAT3",
+   "level": "Year 4",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAT1",
+   "parent": "WA5ELAT1",
+   "level": "Year 5",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAT2",
+   "parent": "WA5ELAT2",
+   "level": "Year 5",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAT1",
+   "parent": "WA6ELAT1",
+   "level": "Year 6",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAT2",
+   "parent": "WA6ELAT2",
+   "level": "Year 6",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELAT1",
+   "parent": "WA7ELAT1",
+   "level": "Year 7",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELAT2",
+   "parent": "WA7ELAT2",
+   "level": "Year 7",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELAT1",
+   "parent": "WA8ELAT1",
+   "level": "Year 8",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELAT2",
+   "parent": "WA8ELAT2",
+   "level": "Year 8",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELAT1",
+   "parent": "WA9ELAT1",
+   "level": "Year 9",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELAT2",
+   "parent": "WA9ELAT2",
+   "level": "Year 9",
+   "family": "ELAT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYA1",
+   "parent": "WA1ELYA1",
+   "level": "Year 1",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYA2",
+   "parent": "WA1ELYA2",
+   "level": "Year 1",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYA3",
+   "parent": "WA1ELYA3",
+   "level": "Year 1",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYA1",
+   "parent": "WA2ELYA1",
+   "level": "Year 2",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYA2",
+   "parent": "WA2ELYA2",
+   "level": "Year 2",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYA3",
+   "parent": "WA2ELYA3",
+   "level": "Year 2",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYA1",
+   "parent": "WA3ELYA1",
+   "level": "Year 3",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYA2",
+   "parent": "WA3ELYA2",
+   "level": "Year 3",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYA3",
+   "parent": "WA3ELYA3",
+   "level": "Year 3",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYA1",
+   "parent": "WA4ELYA1",
+   "level": "Year 4",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYA2",
+   "parent": "WA4ELYA2",
+   "level": "Year 4",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYA3",
+   "parent": "WA4ELYA3",
+   "level": "Year 4",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYA1",
+   "parent": "WA5ELYA1",
+   "level": "Year 5",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYA2",
+   "parent": "WA5ELYA2",
+   "level": "Year 5",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYA3",
+   "parent": "WA5ELYA3",
+   "level": "Year 5",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYA1",
+   "parent": "WA6ELYA1",
+   "level": "Year 6",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYA2",
+   "parent": "WA6ELYA2",
+   "level": "Year 6",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYA3",
+   "parent": "WA6ELYA3",
+   "level": "Year 6",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYA1",
+   "parent": "WA7ELYA1",
+   "level": "Year 7",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYA2",
+   "parent": "WA7ELYA2",
+   "level": "Year 7",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYA3",
+   "parent": "WA7ELYA3",
+   "level": "Year 7",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYA1(a)",
+   "parent": "WA8ELYA1",
+   "level": "Year 8",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYA1(b)",
+   "parent": "WA8ELYA1",
+   "level": "Year 8",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYA2",
+   "parent": "WA8ELYA2",
+   "level": "Year 8",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYA3",
+   "parent": "WA8ELYA3",
+   "level": "Year 8",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYA1",
+   "parent": "WA9ELYA1",
+   "level": "Year 9",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYA2",
+   "parent": "WA9ELYA2",
+   "level": "Year 9",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYA3",
+   "parent": "WA9ELYA3",
+   "level": "Year 9",
+   "family": "ELYA",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYC1",
+   "parent": "WA1ELYC1",
+   "level": "Year 1",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYC2",
+   "parent": "WA1ELYC2",
+   "level": "Year 1",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYC3",
+   "parent": "WA1ELYC3",
+   "level": "Year 1",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYC4",
+   "parent": "WA1ELYC4",
+   "level": "Year 1",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYC1",
+   "parent": "WA2ELYC1",
+   "level": "Year 2",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYC2",
+   "parent": "WA2ELYC2",
+   "level": "Year 2",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYC3",
+   "parent": "WA2ELYC3",
+   "level": "Year 2",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYC4",
+   "parent": "WA2ELYC4",
+   "level": "Year 2",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYC1",
+   "parent": "WA3ELYC1",
+   "level": "Year 3",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYC2",
+   "parent": "WA3ELYC2",
+   "level": "Year 3",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYC3",
+   "parent": "WA3ELYC3",
+   "level": "Year 3",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYC4",
+   "parent": "WA3ELYC4",
+   "level": "Year 3",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYC1",
+   "parent": "WA4ELYC1",
+   "level": "Year 4",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYC2",
+   "parent": "WA4ELYC2",
+   "level": "Year 4",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYC3",
+   "parent": "WA4ELYC3",
+   "level": "Year 4",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYC4",
+   "parent": "WA4ELYC4",
+   "level": "Year 4",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYC1",
+   "parent": "WA5ELYC1",
+   "level": "Year 5",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYC2",
+   "parent": "WA5ELYC2",
+   "level": "Year 5",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYC3",
+   "parent": "WA5ELYC3",
+   "level": "Year 5",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYC4",
+   "parent": "WA5ELYC4",
+   "level": "Year 5",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYC1",
+   "parent": "WA6ELYC1",
+   "level": "Year 6",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYC2",
+   "parent": "WA6ELYC2",
+   "level": "Year 6",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYC3",
+   "parent": "WA6ELYC3",
+   "level": "Year 6",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYC4",
+   "parent": "WA6ELYC4",
+   "level": "Year 6",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYC1",
+   "parent": "WA7ELYC1",
+   "level": "Year 7",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYC2",
+   "parent": "WA7ELYC2",
+   "level": "Year 7",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYC3",
+   "parent": "WA7ELYC3",
+   "level": "Year 7",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYC4",
+   "parent": "WA7ELYC4",
+   "level": "Year 7",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYC1",
+   "parent": "WA8ELYC1",
+   "level": "Year 8",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYC2",
+   "parent": "WA8ELYC2",
+   "level": "Year 8",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYC3",
+   "parent": "WA8ELYC3",
+   "level": "Year 8",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYC4",
+   "parent": "WA8ELYC4",
+   "level": "Year 8",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYC1",
+   "parent": "WA9ELYC1",
+   "level": "Year 9",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYC2",
+   "parent": "WA9ELYC2",
+   "level": "Year 9",
+   "family": "ELYC",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYC3",
+   "parent": "WA9ELYC3",
+   "level": "Year 9",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYC4",
+   "parent": "WA9ELYC4",
+   "level": "Year 9",
+   "family": "ELYC",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAI1",
+   "parent": "WA1ELAI1",
+   "level": "Year 1",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELAI2",
+   "parent": "WA1ELAI2",
+   "level": "Year 1",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAI1",
+   "parent": "WA2ELAI1",
+   "level": "Year 2",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELAI2",
+   "parent": "WA2ELAI2",
+   "level": "Year 2",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAI1",
+   "parent": "WA3ELAI1",
+   "level": "Year 3",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELAI2",
+   "parent": "WA3ELAI2",
+   "level": "Year 3",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAI1",
+   "parent": "WA4ELAI1",
+   "level": "Year 4",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELAI2",
+   "parent": "WA4ELAI2",
+   "level": "Year 4",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAI1",
+   "parent": "WA5ELAI1",
+   "level": "Year 5",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELAI2",
+   "parent": "WA5ELAI2",
+   "level": "Year 5",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAI1",
+   "parent": "WA6ELAI1",
+   "level": "Year 6",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAI2(a)",
+   "parent": "WA6ELAI2",
+   "level": "Year 6",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELAI2(b)",
+   "parent": "WA6ELAI2",
+   "level": "Year 6",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELAI1",
+   "parent": "WA7ELAI1",
+   "level": "Year 7",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELAI2",
+   "parent": "WA7ELAI2",
+   "level": "Year 7",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELAI1",
+   "parent": "WA8ELAI1",
+   "level": "Year 8",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELAI2",
+   "parent": "WA8ELAI2",
+   "level": "Year 8",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELAI1",
+   "parent": "WA9ELAI1",
+   "level": "Year 9",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELAI2",
+   "parent": "WA9ELAI2",
+   "level": "Year 9",
+   "family": "ELAI",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELIEN1",
+   "parent": "WA1ELIEN1",
+   "level": "Year 1",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELIEN1",
+   "parent": "WA2ELIEN1",
+   "level": "Year 2",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELIEN1",
+   "parent": "WA3ELIEN1",
+   "level": "Year 3",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELIEN1",
+   "parent": "WA4ELIEN1",
+   "level": "Year 4",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELIEN1(a)",
+   "parent": "WA5ELIEN1",
+   "level": "Year 5",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELIEN1(b)",
+   "parent": "WA5ELIEN1",
+   "level": "Year 5",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELIEN1",
+   "parent": "WA6ELIEN1",
+   "level": "Year 6",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELIEN1",
+   "parent": "WA7ELIEN1",
+   "level": "Year 7",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELIEN2",
+   "parent": "WA7ELIEN2",
+   "level": "Year 7",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELIEN3",
+   "parent": "WA7ELIEN3",
+   "level": "Year 7",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELIEN1",
+   "parent": "WA8ELIEN1",
+   "level": "Year 8",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELIEN2",
+   "parent": "WA8ELIEN2",
+   "level": "Year 8",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELIEN1",
+   "parent": "WA9ELIEN1",
+   "level": "Year 9",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELIEN2",
+   "parent": "WA9ELIEN2",
+   "level": "Year 9",
+   "family": "ELIEN",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELICR1",
+   "parent": "WA1ELICR1",
+   "level": "Year 1",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELICR1",
+   "parent": "WA2ELICR1",
+   "level": "Year 2",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELICR1",
+   "parent": "WA3ELICR1",
+   "level": "Year 3",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELICR1",
+   "parent": "WA4ELICR1",
+   "level": "Year 4",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELICR1",
+   "parent": "WA5ELICR1",
+   "level": "Year 5",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELICR1",
+   "parent": "WA6ELICR1",
+   "level": "Year 6",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELICR1",
+   "parent": "WA7ELICR1",
+   "level": "Year 7",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELICR1",
+   "parent": "WA8ELICR1",
+   "level": "Year 8",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELICR1",
+   "parent": "WA9ELICR1",
+   "level": "Year 9",
+   "family": "ELICR",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELICO1",
+   "parent": "WA1ELICO1",
+   "level": "Year 1",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELICO1",
+   "parent": "WA2ELICO1",
+   "level": "Year 2",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELICO1",
+   "parent": "WA3ELICO1",
+   "level": "Year 3",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELICO1",
+   "parent": "WA4ELICO1",
+   "level": "Year 4",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELICO1",
+   "parent": "WA5ELICO1",
+   "level": "Year 5",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELICO1",
+   "parent": "WA6ELICO1",
+   "level": "Year 6",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELICO1",
+   "parent": "WA7ELICO1",
+   "level": "Year 7",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELICO1",
+   "parent": "WA8ELICO1",
+   "level": "Year 8",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELICO1",
+   "parent": "WA9ELICO1",
+   "level": "Year 9",
+   "family": "ELICO",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYI1",
+   "parent": "WA1ELYI1",
+   "level": "Year 1",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYI1",
+   "parent": "WA2ELYI1",
+   "level": "Year 2",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYI1",
+   "parent": "WA3ELYI1",
+   "level": "Year 3",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYI1",
+   "parent": "WA4ELYI1",
+   "level": "Year 4",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYI1",
+   "parent": "WA5ELYI1",
+   "level": "Year 5",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYI1",
+   "parent": "WA6ELYI1",
+   "level": "Year 6",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYI1",
+   "parent": "WA7ELYI1",
+   "level": "Year 7",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYI1",
+   "parent": "WA8ELYI1",
+   "level": "Year 8",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYI1(a)",
+   "parent": "WA9ELYI1",
+   "level": "Year 9",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYI1(b)",
+   "parent": "WA9ELYI1",
+   "level": "Year 9",
+   "family": "ELYI",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELYT1",
+   "parent": "WA1ELYT1",
+   "level": "Year 1",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELYT1",
+   "parent": "WA2ELYT1",
+   "level": "Year 2",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELYT1",
+   "parent": "WA3ELYT1",
+   "level": "Year 3",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELYT1",
+   "parent": "WA4ELYT1",
+   "level": "Year 4",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELYT1",
+   "parent": "WA5ELYT1",
+   "level": "Year 5",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELYT1",
+   "parent": "WA6ELYT1",
+   "level": "Year 6",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELYT1",
+   "parent": "WA7ELYT1",
+   "level": "Year 7",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELYT1",
+   "parent": "WA8ELYT1",
+   "level": "Year 8",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELYT1",
+   "parent": "WA9ELYT1",
+   "level": "Year 9",
+   "family": "ELYT",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELIEX1",
+   "parent": "WA1ELIEX1",
+   "level": "Year 1",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELIEX2(a)",
+   "parent": "WA1ELIEX2",
+   "level": "Year 1",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA1ELIEX2(b)",
+   "parent": "WA1ELIEX2",
+   "level": "Year 1",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELIEX1",
+   "parent": "WA2ELIEX1",
+   "level": "Year 2",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA2ELIEX2",
+   "parent": "WA2ELIEX2",
+   "level": "Year 2",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELIEX1(a)",
+   "parent": "WA3ELIEX1",
+   "level": "Year 3",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELIEX1(b)",
+   "parent": "WA3ELIEX1",
+   "level": "Year 3",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA3ELIEX2",
+   "parent": "WA3ELIEX2",
+   "level": "Year 3",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELIEX1",
+   "parent": "WA4ELIEX1",
+   "level": "Year 4",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA4ELIEX2",
+   "parent": "WA4ELIEX2",
+   "level": "Year 4",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELIEX1",
+   "parent": "WA5ELIEX1",
+   "level": "Year 5",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA5ELIEX2",
+   "parent": "WA5ELIEX2",
+   "level": "Year 5",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELIEX1",
+   "parent": "WA6ELIEX1",
+   "level": "Year 6",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA6ELIEX2",
+   "parent": "WA6ELIEX2",
+   "level": "Year 6",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELIEX1",
+   "parent": "WA7ELIEX1",
+   "level": "Year 7",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELIEX2",
+   "parent": "WA7ELIEX2",
+   "level": "Year 7",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELIEX1",
+   "parent": "WA8ELIEX1",
+   "level": "Year 8",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELIEX2",
+   "parent": "WA8ELIEX2",
+   "level": "Year 8",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELIEX1",
+   "parent": "WA9ELIEX1",
+   "level": "Year 9",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELIEX2",
+   "parent": "WA9ELIEX2",
+   "level": "Year 9",
+   "family": "ELIEX",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA7ELAW1",
+   "parent": "WA7ELAW1",
+   "level": "Year 7",
+   "family": "ELAW",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELAW1(a)",
+   "parent": "WA8ELAW1",
+   "level": "Year 8",
+   "family": "ELAW",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA8ELAW1(b)",
+   "parent": "WA8ELAW1",
+   "level": "Year 8",
+   "family": "ELAW",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELAW1(a)",
+   "parent": "WA9ELAW1",
+   "level": "Year 9",
+   "family": "ELAW",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "WA9ELAW1(b)",
+   "parent": "WA9ELAW1",
+   "level": "Year 9",
+   "family": "ELAW",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-2026-12-13.md"
+  },
+  {
+   "id": "S01",
+   "parent": "S.1",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S02",
+   "parent": "S.2",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S03",
+   "parent": "S.3",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S04",
+   "parent": "S.4",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S05",
+   "parent": "S.5",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S06",
+   "parent": "S.6",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S07",
+   "parent": "S.7",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S08",
+   "parent": "S.8",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S09",
+   "parent": "S.9",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S10",
+   "parent": "S.10",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "FUSED-EXEMPLAR",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S11",
+   "parent": "S.11",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S12",
+   "parent": "S.12",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "voice-carried",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S13",
+   "parent": "S.13",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S14",
+   "parent": "S.14",
+   "level": "Years 11–12",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "voice-capture",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S15",
+   "parent": "S.15",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S16",
+   "parent": "S.16",
+   "level": "Grade 10 and senior",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S17",
+   "parent": "S.17",
+   "level": "Grades 11–12",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S18",
+   "parent": "S.18",
+   "level": "Grades 11–12",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S19",
+   "parent": "S.19",
+   "level": "Grade 10",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S20",
+   "parent": "S.20",
+   "level": "Grades 11–12",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "S21",
+   "parent": "S.21",
+   "level": "Year 12",
+   "family": "SENTENCE-COMPONENTS",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-sentence-components-2026-12-13.json"
+  },
+  {
+   "id": "WA10ELAW1(a)",
+   "parent": "WA10ELAW1",
+   "level": "Year 10",
+   "family": "ELAW",
+   "mode": "text-based (written spelling production)",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-elaw10-appendix-2026-12-13.md"
+  },
+  {
+   "id": "WA10ELAW1(b)",
+   "parent": "WA10ELAW1",
+   "level": "Year 10",
+   "family": "ELAW",
+   "mode": "text-based (reading judgement and written production)",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "rebuild-atom-catalogue-elaw10-appendix-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-LIST1",
+   "parent": "INT-IELTS-LIST",
+   "level": "senior-examination",
+   "family": "LIST",
+   "mode": "aural-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-LIST2",
+   "parent": "INT-IELTS-LIST",
+   "level": "senior-examination",
+   "family": "LIST",
+   "mode": "aural-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-LIST3",
+   "parent": "INT-IELTS-LIST",
+   "level": "senior-examination",
+   "family": "LIST",
+   "mode": "aural-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-LIST4",
+   "parent": "INT-IELTS-LIST",
+   "level": "senior-examination",
+   "family": "LIST",
+   "mode": "aural-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-LIST5",
+   "parent": "INT-IELTS-LIST",
+   "level": "senior-examination",
+   "family": "LIST",
+   "mode": "aural-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-LIST6",
+   "parent": "INT-IELTS-LIST",
+   "level": "senior-examination",
+   "family": "LIST",
+   "mode": "aural-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ1",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ2",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ3",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ4",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ5",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ6",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-READ7",
+   "parent": "INT-IELTS-READ",
+   "level": "senior-examination",
+   "family": "READ",
+   "mode": "print-receptive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-WRIT1",
+   "parent": "INT-IELTS-WRIT",
+   "level": "senior-examination",
+   "family": "WRIT",
+   "mode": "print-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-WRIT2",
+   "parent": "INT-IELTS-WRIT",
+   "level": "senior-examination",
+   "family": "WRIT",
+   "mode": "print-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-WRIT3",
+   "parent": "INT-IELTS-WRIT",
+   "level": "senior-examination",
+   "family": "WRIT",
+   "mode": "print-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-WRIT4",
+   "parent": "INT-IELTS-WRIT",
+   "level": "senior-examination",
+   "family": "WRIT",
+   "mode": "print-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-WRIT5",
+   "parent": "INT-IELTS-WRIT",
+   "level": "senior-examination",
+   "family": "WRIT",
+   "mode": "print-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-WRIT6",
+   "parent": "INT-IELTS-WRIT",
+   "level": "senior-examination",
+   "family": "WRIT",
+   "mode": "print-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-SPEAK1",
+   "parent": "INT-IELTS-SPEAK",
+   "level": "senior-examination",
+   "family": "SPEAK",
+   "mode": "oral-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-SPEAK2",
+   "parent": "INT-IELTS-SPEAK",
+   "level": "senior-examination",
+   "family": "SPEAK",
+   "mode": "oral-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-SPEAK3",
+   "parent": "INT-IELTS-SPEAK",
+   "level": "senior-examination",
+   "family": "SPEAK",
+   "mode": "oral-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-SPEAK4",
+   "parent": "INT-IELTS-SPEAK",
+   "level": "senior-examination",
+   "family": "SPEAK",
+   "mode": "oral-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-SPEAK5",
+   "parent": "INT-IELTS-SPEAK",
+   "level": "senior-examination",
+   "family": "SPEAK",
+   "mode": "oral-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-SPEAK6",
+   "parent": "INT-IELTS-SPEAK",
+   "level": "senior-examination",
+   "family": "SPEAK",
+   "mode": "oral-productive",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-EXAM1",
+   "parent": "INT-IELTS-EXAM",
+   "level": "senior-examination",
+   "family": "EXAM",
+   "mode": "cross-mode",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-EXAM2",
+   "parent": "INT-IELTS-EXAM",
+   "level": "senior-examination",
+   "family": "EXAM",
+   "mode": "cross-mode",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-EXAM3",
+   "parent": "INT-IELTS-EXAM",
+   "level": "senior-examination",
+   "family": "EXAM",
+   "mode": "cross-mode",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-EXAM4",
+   "parent": "INT-IELTS-EXAM",
+   "level": "senior-examination",
+   "family": "EXAM",
+   "mode": "cross-mode",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  },
+  {
+   "id": "INT-IELTS-EXAM5",
+   "parent": "INT-IELTS-EXAM",
+   "level": "senior-examination",
+   "family": "EXAM",
+   "mode": "cross-mode",
+   "mode_basis": "RECORDED",
+   "separation": "SEPARABLE",
+   "catalogue_source": "ielts-distillation-2026-12-13.md"
+  }
+ ]
+}

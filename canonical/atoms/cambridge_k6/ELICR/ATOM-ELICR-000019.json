@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICR-000019",
+ "cambridge_k6_mapping": {
+  "description": "Locate and use relevant information \u2014 knowledge that bears upon the case in hand \u2014 from a single text or from different texts",
+  "objective_code": "5Ri.14",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Information n. 2, Relevant a. 2, Scan v.t. 4.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8rel\u0259v\u0259nt \u02cc\u026anf\u0259\u02c8me\u026a\u0283\u0259n/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 5Ri.14; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Knowledge derived from reading, observation, or instruction, that bears upon the case in hand. Webster defines information as knowledge 'derived from reading, observation, or instruction', and relevant as 'bearing upon, or properly applying to, the case in hand; pertinent; applicable'. The reader locates it by examining the text quickly, from point to point, in search of the specific thing required, and uses what bears on the question \u2014 drawn from a single text or from different texts."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000024",
+    "reinforcement_atom_id": "ATOM-ELICR-000018",
+    "remedial_atom_id": "ATOM-ELICR-000019"
+   },
+   "semantic_transformation_rules": [
+    "test_pertinence_to_the_question",
+    "locate_before_using"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000018"
+   ],
+   "trigger_patterns": [
+    "\\brelevant information\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Webster 1913): 'Information' sense 2 gives the matter (knowledge derived from reading); 'Relevant' sense 2 gives the filter (bearing upon the case in hand); 'Scan' v.t. sense 4 gives the locating act (examine quickly, from point to point, in search of something specific). Together they state the objective's whole performance: locate, test for relevance, use.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Information, n. 2: 'knowledge derived from reading, observation, or instruction'. Relevant, a. 2: 'Bearing upon, or properly applying to, the case in hand; pertinent; applicable.' Scan, v.t. 4: 'To examine quickly, from point to point, in search of something specific.'",
+  "webster_1913_headword": "Information; Relevant"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.14 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Relevant and Scan; carrying line quoted in definition_verification.",
+  "covering_objective_code": "5Ri.14",
+  "covering_objective_text_a3": "Locate and use relevant information from a single text or different texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "relevant information"
+}

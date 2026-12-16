@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000022",
+ "cambridge_k6_mapping": {
+  "description": "Pause at full stops when reading aloud — the arrest of voice that marks the end of a sentence",
+  "objective_code": "1SLp.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'pause' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 1SLp.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Pause').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pɔːz/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), carrying objective 1SLp.03; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "verified_definition": "In speaking or reading aloud, a brief arrest or suspension of voice, to indicate the limits and relations of sentences and their parts."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000027",
+    "reinforcement_atom_id": "ATOM-ELAI-000021",
+    "remedial_atom_id": "ATOM-ELAI-000022"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000021"
+   ],
+   "trigger_patterns": [
+    "\\bpause\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Fulton & Trueblood, Practical Elements of Elocution, Part II, Ch. IV §II, pp. 292–294): “A Pause is the Time spent between the impulses of the voice in the utterance of sounds, syllables or words”; “Words necessary to convey each idea of a sentence must be grouped together and separated from adjacent groups by Pauses”; and, of the full stop, “In fact the last sentence has no grammatical Pause except the period at the close.” Webster 1913 sense check: 'Pause' in reading aloud is the arrest of voice indicating the limits of sentences, which the period-at-the-close line exercises.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "In speaking or reading aloud, a brief arrest or suspension of voice, to indicate the limits and relations of sentences and their parts.",
+  "webster_1913_headword": "Pause"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 1SLp.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Part II, Chapter IV, §II, Pause (pp. 292–294); carrying line quoted in definition_verification.",
+  "covering_objective_code": "1SLp.03",
+  "covering_objective_text_a3": "Pause at full stops when reading aloud.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None claimed: this record covers 1SLp.03 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "pause"
+}

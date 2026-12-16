@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000027",
+ "cambridge_k6_mapping": {
+  "description": "Identify adverbs in texts by what they qualify and by their kind — time, place, number, description, degree, or affirming and denying",
+  "objective_code": "4Rg.08",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §149: 'an Adverb can qualify Prepositions and Conjunctions, as well as verbs, adjectives, and other adverbs.' §153: 'Simple Adverbs — (1) Time: now, then, before, s",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈædvɜːb/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the harvest-route execution tranche from Nesfield Manual Ch. VII §§149 and 153 (The Functions and Kinds of Adverbs), carrying objective 4Rg.08, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "An adverb is a word that qualifies a verb, an adjective, or another adverb — and can also qualify a preposition or a conjunction; adverbs are identified in a text by that qualifying job and by their kind, as adverbs of time (now, then, soon), place (here, there), number (once, twice, often), description (slowly, surely), degree (very, too, quite) and affirming or denying (yes, no, not)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000031",
+    "reinforcement_atom_id": "ATOM-ELALA-000005",
+    "remedial_atom_id": "ATOM-ELALA-000027"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "kind_identifies_member"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000005",
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\b(slowly|quickly|very|here|now)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §149: 'an Adverb can qualify Prepositions and Conjunctions, as well as verbs, adjectives, and other adverbs.' §153: 'Simple Adverbs — (1) Time: now, then, before, since, ago, already, soon ... (2) Place: here, there ... (4) Description: He did his work slowly, but surely ... (5) Quantity, Extent, or Degree: very, much, too, quite, almost ... (6) Affirming or Denying: yes, no, not, perhaps, probably, certainly.'",
+  "note": "Clause by clause: the qualifying range is Nesfield §149 verbatim in substance; the kinds and their example words are §153 verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.08 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. VII §§149 and 153 (The Functions and Kinds of Adverbs).",
+  "covering_objective_code": "4Rg.08",
+  "covering_objective_text_a3": "Identify adverbs in texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adverb"
+}

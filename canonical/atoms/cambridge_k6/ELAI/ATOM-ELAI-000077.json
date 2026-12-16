@@ -1,0 +1,95 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6SLm.05",
+   "objective_text": "Show awareness of different audiences, e.g. by using the appropriate register.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 5SLm.05: the framework repeats this objective text at Stage 6 as 6SLm.05.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELAI-000077",
+ "cambridge_k6_mapping": {
+  "description": "Show awareness of different audiences, e.g. by using the appropriate register — adapting the matter of one's discourse to the audience, whether children or adults",
+  "objective_code": "5SLm.05",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'adaptation' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 5SLm.05 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Adaptation').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌædæpˈteɪʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the Overnight distillation tranche, 2026-12-15 from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), carrying objective 5SLm.05 as primary at the set's lowest stage; twin objective 6SLm.05 carried supplementally in this record's supplemental_bibliography. Carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "verified_definition": "The act or process of adapting, or fitting; or the state of being adapted or fitted; fitness."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000078",
+    "reinforcement_atom_id": "ATOM-ELAI-000074",
+    "remedial_atom_id": "ATOM-ELAI-000077"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000076"
+   ],
+   "trigger_patterns": [
+    "\\badaptation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Fulton & Trueblood, Practical Elements of Elocution, Appendix — Bashford, Truth, Personality, and Art in Oratory, p. 422): “Is the audience composed of children or adults? What is its degree of cultivation? What is the occasion which brings the people together?”; “the third element of success consists in his art in finding a suitable message for the occasion and in adapting the matter of his discourse to the audience” — the speaker first establishing what audience he faces, then fitting his matter to it: awareness of different audiences in practice. Webster 1913 sense check: 'Adaptation' is the act or process of adapting, or fitting.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The act or process of adapting, or fitting; or the state of being adapted or fitted; fitness.",
+  "webster_1913_headword": "Adaptation"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLm.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Appendix, Bashford, Truth, Personality, and Art in Oratory (p. 422); carrying line quoted in definition_verification.",
+  "covering_objective_code": "5SLm.05",
+  "covering_objective_text_a3": "Show awareness of different audiences, e.g. by using the appropriate register.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 6SLm.05 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 5SLm.05 alone.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adaptation"
+}

@@ -1,0 +1,95 @@
+{
+ "atom_id": "ATOM-ELYC-000018",
+ "cambridge_k6_mapping": {
+  "description": "Use own lists of words in writing: Roget's classed catalogue of words, completed for his own deficiencies and found of much use in literary composition",
+  "objective_code": "1Wv.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Roget's Thesaurus of English Words and Phrases (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the cited source is held in the company source library. The passage drawn is P. M. Roget's own Preface to the First Edition, dated 18 Upper Bedford Place, London, April 29th, 1852, printed in the held 1883 edition; the son's editorial layer is not drawn.",
+  "basis": "Cited source held in the company source library (Roget, Thesaurus of English Words and Phrases, 1852; held text 1883 edition, 1852 Preface drawn); the record's target unit 'word list' was checked against that source's Preface to the First Edition, and the Preface was checked as carrying the record's material.",
+  "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+  "date": "2026-12-15",
+  "evidence": "Preface to the First Edition read in the construction pass; evidence stands on this record's face in definition_verification: 'I had, in the year 1805, completed a classed catalogue of words on a small scale... found this little collection... of much use to me in literary composition.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/wɜːrd lɪst/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Routine record built 2026-12-15 in the harvest-route execution tranche (Step 3 — Process objectives), carrying objective 1Wv.03. Carrying line: Roget's Preface to the First Edition (1852), quoted verbatim in definition_verification — the thesaurus itself began as its author's own word list. Process atom: the payload is the routine (keep a list of your gathered words; write from it), not any one listed word. The words gathered into such a list are recorded, at Stage 1, by companion record ATOM-ELIEX-000018.",
+  "public_domain_source_citation": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+  "verified_definition": "Routine — word list: keep your own list of gathered words and use it when you write, to widen the words your writing can draw on. Roget states the routine from his own practice in the Preface to the First Edition (1852): 'Conceiving that such a compilation might help to supply my own deficiencies, I had, in the year 1805, completed a classed catalogue of words on a small scale' — and of that personal list, 'I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition, and often contemplated its extension and improvement'. A writer's own list, kept and extended, used in his own composition: that is the routine whole."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000017",
+    "reinforcement_atom_id": "ATOM-ELYC-000018",
+    "remedial_atom_id": "ATOM-ELYC-000018"
+   },
+   "semantic_transformation_rules": [
+    "gather_words_into_list",
+    "write_from_own_list"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_WORK",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000018"
+   ],
+   "trigger_patterns": [
+    "\\bword list\\b",
+    "\\bown lists?\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITTEN_WORK",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Preface to the First Edition read 2026-12-15 from the public-domain Internet Archive full text of Roget's Thesaurus (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt), held in the company source library (work 1852; held text the 1883 Longmans edition; the passage quoted is Roget's own 1852 Preface, signed and dated 29 April 1852 in the held text).",
+  "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+  "date": "2026-12-15",
+  "evidence": "Preface to the First Edition: 'It is now nearly fifty years since I first projected a system of verbal classification similar to that on which the present Work is founded. Conceiving that such a compilation might help to supply my own deficiencies, I had, in the year 1805, completed a classed catalogue of words on a small scale, but on the same principle, and nearly in the same form, as the Thesaurus now published. I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition, and often contemplated its extension and improvement.'",
+  "note": "Clause by clause: (i) own lists — the catalogue is the author's own compilation, made to 'supply my own deficiencies': a personal word list, not a published reference. (ii) of interesting and significant words — the list is a gathered collection of words the writer found wanting and worth keeping; its selection principle is the writer's own need, which is the Stage 1 form of the framework's criterion. (iii) use to extend vocabulary in written work — 'of much use to me in literary composition' is the use stated outright, over 'that long interval' of his writing life; 'extension and improvement' of the list is its growth alongside the writing. No clause left unsupported.",
+  "status": "VERIFIED",
+  "roget_1852_entry_evidence": "Preface to the First Edition: 'I had, in the year 1805, completed a classed catalogue of words on a small scale... I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition.'",
+  "roget_1852_headword": "Preface to the First Edition (1852)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Preface to the First Edition; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Wv.03",
+  "covering_objective_text_a3": "Use own lists of interesting and significant words to extend the range of vocabulary used in written work.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective 2Wv.05 is entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wv.03 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "word list",
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Wv.05",
+   "objective_text": "Use own lists of interesting and significant words to extend the range of vocabulary used in written work.",
+   "stage": 2,
+   "relation": "Cross-stage twin of this record's covering objective 1Wv.03: the framework repeats this objective text word for word at Stage 2 as 2Wv.05 (exact twin set, twin register §8 row 32).",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

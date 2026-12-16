@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000022",
+ "cambridge_k6_mapping": {
+  "description": "Find information from simple visual sources, including tables and labelled diagrams, by reading what the source itself shows",
+  "objective_code": "2Ri.09",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'diagram' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Diagram — A figure or drawing made to illustrate a statement, or facilitate a demonstration; a plan. (n. 1); Any simple drawing made for mathematical or scientific purposes, or to assist a verbal explanation which refers to it. (n. 2)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈdaɪəɡræm/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Ri.09; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A figure or drawing made to illustrate a statement, or facilitate a demonstration; any simple drawing made for mathematical or scientific purposes, or to assist a verbal explanation which refers to it. At Stage 2 information is found from such visual sources directly: a labelled diagram is read by its labels, and a table by its headings and rows, as a sentence is read."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000023",
+    "reinforcement_atom_id": "ATOM-ELICO-000010",
+    "remedial_atom_id": "ATOM-ELICO-000022"
+   },
+   "semantic_transformation_rules": [
+    "read_the_labels_on_the_drawing",
+    "answer_from_the_source_shown"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000017"
+   ],
+   "trigger_patterns": [
+    "\\bdiagram\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. senses 1-2 state the record definition's core exactly: a diagram is a drawing made to illustrate a statement and assist the explanation that refers to it. The objective's other named source stands in the same dictionary under Table n. sense 4: 'A condensed statement which may be comprehended by the eye in a single view; a methodical or systematic synopsis; the presentation of many items or particulars in one group'. The record's labelled-diagram clause is the Stage 2 use: the labels are the words the drawing carries, and they are read.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A figure or drawing made to illustrate a statement, or facilitate a demonstration; a plan. (n. 1); Any simple drawing made for mathematical or scientific purposes, or to assist a verbal explanation which refers to it. (n. 2)",
+  "webster_1913_headword": "Diagram"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 2Ri.09 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Diagram'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Ri.09",
+  "covering_objective_text_a3": "Find information from simple visual sources, including tables and labelled diagrams.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "diagram"
+}

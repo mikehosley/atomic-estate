@@ -1,0 +1,82 @@
+{
+ "atom_id": "ATOM-ELALA-000031",
+ "cambridge_k6_mapping": {
+  "description": "Use a wide range of adverbs — of time, place, number, description and degree — and adverbial phrases in place of single adverbs",
+  "objective_code": "5Wg.08",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §153: 'Simple Adverbs — (1) Time: now, then, before, since, ago, already, soon, presently, immediately, early, late, etc. (2) Place: here, there; hence, thence; hit",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ædˈvɜːbiəl freɪz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the harvest-route execution tranche from Nesfield Manual Ch. VII §153 with Note 2 (The Kinds of Adverbs; Phrase-adverbs), carrying objective 5Wg.08, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A wide range of adverbs can be used — of time (now, then, soon), place (here, there), number (once, twice, often), description (slowly, surely) and degree (very, too, quite) — and an adverb's work can also be done by an adverbial phrase, a phrase used as an adverb, as 'now and then', 'to and fro', 'at present' and 'by all means'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000030",
+    "reinforcement_atom_id": "ATOM-ELALA-000027",
+    "remedial_atom_id": "ATOM-ELALA-000031"
+   },
+   "semantic_transformation_rules": [
+    "phrase_does_adverb_work",
+    "kind_widens_range"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000027"
+   ],
+   "trigger_patterns": [
+    "\\b(now and then|at present|by all means)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §153: 'Simple Adverbs — (1) Time: now, then, before, since, ago, already, soon, presently, immediately, early, late, etc. (2) Place: here, there; hence, thence; hither, thither ... (3) Number: once, twice, thrice, again, seldom, never, sometimes, always, often ... (4) Description: He did his work slowly, but surely. (5) Quantity, Extent, or Degree: very, much, too, quite, almost ...' §153 Note 2: 'Phrase-adverbs. — Adverbs can be expressed by phrases as well as single words: now and then, to and fro, at present, by all means, up and down, now-a-days, etc.'",
+  "note": "Clause by clause: the range of kinds and their example words are Nesfield §153 verbatim in substance; the adverbial-phrase use is §153 Note 2 verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Wg.08 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. VII §153 with Note 2 (The Kinds of Adverbs; Phrase-adverbs).",
+  "covering_objective_code": "5Wg.08",
+  "covering_objective_text_a3": "Use a wide range of adverbs and adverbial phrases.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adverbial phrase"
+}

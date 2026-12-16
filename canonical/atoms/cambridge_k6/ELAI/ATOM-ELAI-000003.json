@@ -1,0 +1,78 @@
+{
+ "atom_id": "ATOM-ELAI-000003",
+ "cambridge_k6_mapping": {
+  "description": "Listen actively and be able to say what was heard",
+  "objective_code": "1SLs.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈlɪsən/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Interaction atom: tested by recall and response, not by stillness.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To give attention to what is heard so that it can be understood, remembered, or answered. Listening is active: the listener can afterwards say what was heard."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000004",
+    "reinforcement_atom_id": "ATOM-ELAI-000004",
+    "remedial_atom_id": "ATOM-ELAI-000002"
+   },
+   "semantic_transformation_rules": [
+    "stance_requires_reason",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "BECAUSE_CLAUSE",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000002",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\blisten\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "PARTNER_TURN",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.i. sense 1 states the record definition's core (close attention for the purpose of hearing); the record's 'active listening' consequence is pedagogical extension.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To give close attention with the purpose of hearing; to give ear; to hearken; to attend.",
+  "webster_1913_headword": "Listen"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Listen and respond appropriately Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "1SLs.01",
+  "covering_objective_text_a3": "Listen and respond appropriately, including following a sequence of simple instructions",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "listen"
+}

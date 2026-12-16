@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAT-000027",
+ "cambridge_k6_mapping": {
+  "description": "Organise ideas in paragraphs and sections to achieve an appropriate effect, leading each paragraph with its topic sentence",
+  "objective_code": "5Ws.02",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (https://www.gutenberg.org/ebooks/37134); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Strunk, The Elements of Style, 1918; Project Gutenberg eBook #37134); the carrying line for objective 5Ws.02 was read in that source at the rule named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Strunk, The Elements of Style (1918)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Topic').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈtɒpɪk ˈsentəns/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Strunk, The Elements of Style (1918), carrying objective 5Ws.02; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Strunk, The Elements of Style (1918)",
+  "verified_definition": "The sentence that states a paragraph's topic — the subject of that distinct portion of the discourse. As a rule, a paragraph begins with its topic sentence and ends in conformity with the beginning: the succeeding sentences explain, establish or develop the statement it makes, so the reader discovers the purpose of each paragraph as he begins to read it and retains it as he ends it."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000028",
+    "reinforcement_atom_id": "ATOM-ELAT-000026",
+    "remedial_atom_id": "ATOM-ELAT-000027"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000026",
+    "ATOM-ELAT-000013"
+   ],
+   "trigger_patterns": [
+    "\\btopic sentence\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text, Project Gutenberg eBook #37134 (Strunk, The Elements of Style, 1918), held in the tranche's source files in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Strunk, The Elements of Style (1918)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Strunk, The Elements of Style (1918), III. Elementary Principles of Composition, Rule 9, p. 17): “As a rule, begin each paragraph with a topic sentence, end it in conformity with the beginning”; “The practice here recommended enables him to discover the purpose of each paragraph as he begins to read it, and to retain this purpose in mind as he ends it”; the developed paragraph is one in which '(a) the topic sentence comes at or near the beginning; (b) the succeeding sentences explain or establish or develop the statement made in the topic sentence; and (c) the final sentence either emphasizes the thought of the topic sentence or states some important consequence.' Webster 1913 sense check: a 'Topic' is the subject of any distinct portion of a discourse; Webster has no separate headword 'topic sentence', and none is claimed.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The subject of any distinct portion of a discourse, or argument, or literary composition; also, the general or main subject of the whole; a matter treated of; a subject.",
+  "webster_1913_headword": "Topic"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918), Elementary Principles of Composition; carrying line quoted in definition_verification.",
+  "covering_objective_code": "5Ws.02",
+  "covering_objective_text_a3": "Organise ideas in paragraphs and sections to achieve an appropriate effect.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "topic sentence"
+}

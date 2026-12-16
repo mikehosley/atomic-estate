@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELIEX-000005",
+ "cambridge_k6_mapping": {
+  "description": "Replace 'said' with the speech verb that matches the manner",
+  "objective_code": "4Wv.04",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/sed/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Nuance atom: dialogue writing (ELAT) draws on this set.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Speech-verb set replacing flat 'said': asked (question), replied (answer), whispered (quiet), shouted (loud), explained (teaching), promised (commitment). Each member carries how the words were spoken; the wrong member misreports the scene."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000006",
+    "reinforcement_atom_id": "ATOM-ELIEX-000006",
+    "remedial_atom_id": "ATOM-ELIEX-000004"
+   },
+   "semantic_transformation_rules": [
+    "grade_intensity_before_choosing",
+    "match_register_to_context"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "REVISION_PASS"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000004",
+    "ATOM-ELYC-000001"
+   ],
+   "trigger_patterns": [
+    "\\bsaid\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entries read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause, on the pattern of the verified sibling ATOM-ELIEX-000010: each member's manner gloss stands in Webster's own entry -- asked = question (Ask sense 3, 'to put a question to'); replied = answer (Reply n., 'said... in answer'); whispered = quiet (Whisper sense 1, 'to speak softly, or under the breath'); shouted = loud (Shout, 'a sudden and loud outcry'); explained = making plain to a hearer (Explain sense 2, 'to make plain... to expound'; the record's 'teaching' is its classroom instance); promised = commitment (Promise v. t. sense 1, 'to engage to do... to covenant'). The set's organising principle -- each verb carries how the words were spoken, so the wrong member misreports the scene -- is carried by these six discriminations jointly. The framing 'replacing flat said' is pedagogical presentation, not contradicted by any entry; Said itself is only the past form of Say, as the prior flag noted. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Ask, v. t. sense 3: To interrogate or inquire of or concerning; to put a question to or about; to question. Reply, n.: That which is said, written, or done in answer to what is said, written, or done by another; an answer; a response. Whisper, v. i. sense 1: To speak softly, or under the breath, so as to be heard only by one near at hand. Shout, v. i.: To utter a sudden and loud outcry. Explain, v. t. sense 2: To make plain, manifest, or intelligible; to clear of obscurity; to expound. Promise, v. t. sense 1: To engage to do, give, make, or to refrain from doing... to covenant; to engage.",
+  "webster_1913_headword": "Said (set members: Ask, Reply, Whisper, Shout, Explain, Promise)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entries checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'said — speech verb set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Said — Ask, v. t. sense 3: To interrogate or inquire of or concerning; to put a question to or about; to question. Reply, n.: That which is said, written, or done in answer to what is said, written, or done by... Spot-check in this pass: the Whisper entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/whisper/) and the quoted line ('To speak softly, or under the breath, so as to be heard only by one near at hand') confirmed.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Choose and use words (including verbs) to strengthen the impact of writing Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "4Wv.04",
+  "covering_objective_text_a3": "Choose and use words (including verbs) to strengthen the impact of writing",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "said — speech verb set"
+}

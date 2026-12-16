@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAT-000017",
+ "cambridge_k6_mapping": {
+  "description": "Explore and recognise parts of a book — cover, title and contents — through the contents list that maps the book",
+  "objective_code": "1Rs.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'contents' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Content — Table of contents or Contents, a table or list of topics in a book, showing their order and the place where they may be found: a summary.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkɒntents/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Rs.03; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A table or list of topics in a book, showing their order and the place where they may be found: a summary. With the cover and the title, the contents is one of the parts of a book a reader meets first, and it is the reader's map of everything the book holds."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000019",
+    "reinforcement_atom_id": "ATOM-ELAT-000001",
+    "remedial_atom_id": "ATOM-ELAT-000017"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000001"
+   ],
+   "trigger_patterns": [
+    "\\bcontents\\b",
+    "\\btable of contents\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster states the record definition's core in the collocation under Content n.: the contents is the book's own list of its topics, in order, with the place of each. The objective's other named parts stand in the same dictionary: Cover n. 1, 'Anything which is laid, set, or spread, upon, about, or over, another thing; an envelope; a lid; as, the cover of a book'; the title is carried by ATOM-ELAT-000001.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Table of contents or Contents, a table or list of topics in a book, showing their order and the place where they may be found: a summary.",
+  "webster_1913_headword": "Content"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "covering_objective_code": "1Rs.03",
+  "covering_objective_text_a3": "Explore and recognise parts of a book, including cover, title and contents.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "contents"
+}

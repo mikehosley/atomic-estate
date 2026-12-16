@@ -1,0 +1,182 @@
+{
+ "atom_id": "ATOM-ELYC-000007",
+ "cambridge_k6_mapping": {
+  "description": "Produce the collocation 'catch a cold' as one unit",
+  "no_direct_objective": true,
+  "objective_code": "3Wv.01",
+  "objective_coverage": {
+   "a3_basis": "Use specialised vocabulary accurately to match a familiar topic; 0058 names no collocation objective",
+   "a3_citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table)",
+   "a3_class": "code existed, objective did not cover the atom; no direct objective",
+   "direct_objective_in_0058": false,
+   "nearest_covering_objective_code": "3Wv.01",
+   "nearest_covering_objective_text": "Use specialised vocabulary accurately to match a familiar topic",
+   "note": "Cambridge Primary English 0058 v2.1 names no direct objective for this atom's skill. The objective cited on this record is the nearest covering objective, per A3. This flag stands on the record's own face; no other document need be opened to see it.",
+   "status": "NO_DIRECT_OBJECTIVE_IN_0058"
+  },
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kætʃ ə kəʊld/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Collocation atom: sense selection by the noun partner.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Fixed verb collocation: 'catch' pairs with illnesses — to become ill with a cold. The same verb serves for buses and balls, but the illness sense is selected by the noun."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000008",
+    "reinforcement_atom_id": "ATOM-ELYC-000008",
+    "remedial_atom_id": "ATOM-ELYC-000006"
+   },
+   "semantic_transformation_rules": [
+    "select_conventional_partner",
+    "block_free_substitution"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000006",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bcatch\\s+a\\s+cold\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "AUXILIARY_VERB"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entries read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) 'catch' pairs with illnesses, to become ill with a cold -- Catch v. t. sense 9 states the infection sense outright and exemplifies it with the record's own phrase, 'to catch cold', beside 'to catch the measles or smallpox': the pairing stands on the cited entry's face, as in the verified sibling ATOM-ELYC-000006. (ii) 'the same verb serves for buses and balls' -- sense 1 exemplifies 'to catch a ball' and sense 11 the vehicle use, 'to catch a train' ('to reach in time; to come up with'); the record's 'buses' is the modern instance of the entry's train clause. (iii) 'the illness sense is selected by the noun' -- the entry itself distributes the senses by object (ball, train, measles, cold), which is the record's claim in the dictionary's own form. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Catch, v. t. sense 9: To take or receive; esp. to take by sympathy, contagion, infection, or exposure; as, to catch the spirit of an occasion; to catch the measles or smallpox; to catch cold; the house caught fire. Catch, v. t. sense 1: To lay hold on; to seize, especially with the hand; to grasp (anything) in motion... as, to catch a ball. Catch, v. t. sense 11: To reach in time; to come up with; as, to catch a train.",
+  "webster_1913_headword": "Catch a cold (headword: Catch)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'catch a cold' was checked for an entry in that source, and the entry was checked as carrying the record's material. The pairing stands on the Catch entry's face, exemplified in its infection sense.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry evidence stands on this record's face in definition_verification: Catch, v. t. sense 9: To take or receive; esp. to take by sympathy, contagion, infection, or exposure; as, to catch the spirit of an occasion; to catch the measles or smallpox; to catch cold; the house caught fire. Catch, v. t. sense 1: to catch a ball; sense 11: To reach in time; to come up with; as, to catch a train.",
+  "status": "VERIFIED"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "HOUSE_LABEL_FLAGGED",
+  "evidence": "No single 0058 strand covers this family: its 12 records' verified objectives span Wv (Writing — Vocabulary and language) × 9, Ww (Writing — Word structure (spelling)) × 3. Per-atom strand mapping below is derived from each record's own verified objective code (A3), never by pattern.",
+  "family": "ELYC",
+  "family_name": "English Lexical & Vertical Silos - Collocations & Word Families",
+  "house_label": "Use of English / Vocabulary",
+  "house_label_status": "HOUSE LABEL — not a 0058 strand. 'Use of English' names no strand of Cambridge Primary English 0058 (verified strand set: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr, per A3). The family keeps its name as an explicitly flagged house label; it is not renamed or split.",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELYC-000001",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000002",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000003",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000004",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000005",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000006",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000007",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000008",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000009",
+    "objective_code": "2Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000010",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000011",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000012",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Use of English / Vocabulary",
+  "verified_0058_strand_code": null
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use specialised vocabulary accurately to match a familiar topic; 0058 names no collocation objective Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "3Wv.01",
+  "covering_objective_text_a3": "Use specialised vocabulary accurately to match a familiar topic",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "catch a cold"
+}

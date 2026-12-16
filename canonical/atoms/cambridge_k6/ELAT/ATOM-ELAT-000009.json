@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAT-000009",
+ "cambridge_k6_mapping": {
+  "description": "Order events and instructions with sequence words",
+  "objective_code": "2Ws.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/fɜːst nekst ðen ˈfaɪnəli/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Text atom: the written partner of ELICO 'sequence'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Sequence words (discourse markers of order): they signpost the order of events or steps so a reader or listener can follow. Finally closes the set; nothing may follow it in the same sequence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000010",
+    "reinforcement_atom_id": "ATOM-ELAT-000010",
+    "remedial_atom_id": "ATOM-ELAT-000008"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000008",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bfirst\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used). Gap-closure pass 2026-12-15 additionally searched: Webster's 1913 member entries in full (Gutenberg eBook #29765 GCIDE text) and the narration / whole-composition treatments in Genung, Practical Elements (1886) ch. V and Outlines (1893) Rules 111-112 and Handbook (1888), Hill, Principles (1878) (Kinds of Composition: Narration) and Foundations (1893), and the full texts of Nesfield (1898), Harvey (1878) and Reed & Kellogg (1896), for a statement of this structure.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "reason": "FLAGGED, residue narrowed 2026-12-15. Carried in part: each member's order sense stands in Webster's own entry -- First, a. sense 1 ('Preceding all others of a series or kind; the ordinal of one; earliest'); Then, adv. sense 2 ('Soon afterward, or immediately; next; afterward', exemplified 'First be reconciled to thy brother, and then come and offer thy gift'); Finally as quoted below ('At the end or conclusion; ultimately; lastly'); and the succession principle behind the set is stated in the rhetoric stratum -- Genung, Practical Elements (1886), ch. V: narration is 'the recounting, in succession, of the particulars that make up a transaction', whose basis is 'progress or contiguity in time'. Still unsupported, exactly: (i) the four words presented as a set of discourse markers whose function is signposting order for a reader or listener -- no searched source (Harvey 1878; Nesfield 1898; Reed & Kellogg 1896; Hill, Principles and Foundations; Genung, all three; Strunk 1918) states the set or the signposting function; the grammar books use 'finally' only inside example sentences; (ii) the closing rule -- 'finally closes the set; nothing may follow it in the same sequence' -- stated in no searched source; Webster's Finally gives the word's sense, not a rule about what may follow it. The definition text is left unchanged and flagged, not rewritten.",
+  "status": "FLAGGED",
+  "webster_1913_entry_evidence": "Finally: At the end or conclusion; ultimately; lastly; as, the contest was long, but the Romans finally conquered.",
+  "webster_1913_headword": "First — next — then — finally (no such headword)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'first — next — then — finally' was checked for an entry in that source; no entry for the unit as a unit was found.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Webster's Revised Unabridged Dictionary (1913) has no entry for the composite unit 'first — next — then — finally': this record's own webster_1913_headword reads 'First — next — then — finally (no such headword)', and the member evidence on its face (Finally: 'At the end or conclusion; ultimately; lastly...', with First and Then senses given in its reason) enters the members separately only — no entry states the four words as a signposting set or the closing rule that nothing may follow 'finally'. Spot-check in this pass: the Finally entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/finally/) and the quoted line confirmed — a member entry, not an entry for the unit as a unit.",
+  "route": "Route: a supplementary authority from the held stratum that states sequence words as discourse markers / a signposting set, or re-citation of the record to the Webster 1913 First, Next, Then and Finally entries jointly, as worked for composite units elsewhere in the estate.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Write a sequence of events or ideas Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "2Ws.01",
+  "covering_objective_text_a3": "Write a sequence of events or ideas, including stories with a beginning, middle and end",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "first — next — then — finally"
+}

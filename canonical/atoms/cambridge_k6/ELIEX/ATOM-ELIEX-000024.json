@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELIEX-000024",
+ "cambridge_k6_mapping": {
+  "description": "Explore and comment on words that make an impact on the reader, including noun phrases and adjectives: a noun-phrase is a combination of words that does the work of a noun",
+  "objective_code": "3Rv.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §19: 'A phrase is a combination of words in which no Finite verb is either expressed or understood.' §20: 'Noun-phrase: one which does the work of a noun.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/naʊn freɪz/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 3Rv.04. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. II §§12, 19–20, quoted verbatim in definition_verification. The record carries the objective's two named inclusions (noun phrases, adjectives); 'make an impact on the reader' is the commenting stance the learner takes toward them, not a further term the source defines.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A phrase is a combination of words in which no finite verb is either expressed or understood; a noun-phrase is one which does the work of a noun (Nesfield, Manual §§19–20). Built into such phrases, adjectives do their §12 work — enlarging the meaning and narrowing the application of the noun. The words in a text that make an impact on the reader are found, at this stage, by taking these phrases apart: which words are doing the noun's work, and which added words enlarge it."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000025",
+    "reinforcement_atom_id": "ATOM-ELIEX-000023",
+    "remedial_atom_id": "ATOM-ELIEX-000024"
+   },
+   "semantic_transformation_rules": [
+    "find_the_phrase_doing_noun_work",
+    "name_the_enlarging_word"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "NOUN_PHRASE",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000023"
+   ],
+   "trigger_patterns": [
+    "\\bnoun[- ]phrase\\b",
+    "\\bphrase\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §19: 'A phrase is a combination of words in which no Finite verb is either expressed or understood.' §20: 'Noun-phrase: one which does the work of a noun.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.'",
+  "nesfield_manual_evidence": "Nesfield Manual §19: 'A phrase is a combination of words in which no Finite verb is either expressed or understood.' §20: 'Noun-phrase: one which does the work of a noun.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.'",
+  "note": "Clause by clause: (i) noun phrases — §§19–20 define the phrase and name the noun-phrase by its work. (ii) adjectives — §12's definition, quoted, is the second named inclusion. (iii) words that make an impact — the source's adjective doctrine (enlarging a noun's meaning) states the mechanism by which the words in a phrase strike the reader; the exploration is the taking-apart of the phrase to find them. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. II §§19–20 (Phrase; Noun-phrase) and §12 (Adjective); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "3Rv.04",
+  "covering_objective_text_a3": "Explore and comment on words in texts that make an impact on the reader, including noun phrases and adjectives.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "noun phrase"
+}

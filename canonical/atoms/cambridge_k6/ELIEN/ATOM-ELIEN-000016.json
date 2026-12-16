@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELIEN-000016",
+ "cambridge_k6_mapping": {
+  "description": "Use the single/double consonant rule for full: full keeps ll, the ending -ful drops one l (skillful), and -fully keeps the -ly l (fully, skillfully)",
+  "objective_code": "5Ww.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 147 and the front-matter word-formation definitions were read this pass and checked as carrying the record's full/-ful/-fully material, with Webster's 1913 Full entry read this pass as the supplementary check.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lesson 147: 'The termination full adds its own meaning to the word; as, joyful, full of joy. The final l is omitted in the derivatives.' Front matter: 'as, manful, greatness, fully'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈskɪlfʊl/",
+   "stress_pattern": "primary (syllable 1)",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Pattern atom: extends the Stage 3 -ful atom (ATOM-ELIEN-000011, careful) to the full/-ful/-fully contrast the Stage 5 objective names. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), Lesson 147, carrying objective 5Ww.03; carrying line: 'The termination full adds its own meaning to the word; as, joyful, full of joy. The final l is omitted in the derivatives.'",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lesson 147 and front matter); supplementary: Webster's Revised Unabridged Dictionary (1913), entry Full.",
+  "verified_definition": "full as a free word keeps both l's; as the ending -ful it is written with one l and means 'full of': skillful = full of skill, joyful = full of joy. Adding -ly to the ending gives -fully: fully, skillfully — the -ly brings its own single l, so the finished word ends in two l's across the join."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000017",
+    "reinforcement_atom_id": "ATOM-ELIEN-000011",
+    "remedial_atom_id": "ATOM-ELIEN-000011"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000011",
+    "ATOM-ELIEN-000004"
+   ],
+   "trigger_patterns": [
+    "\\b(skillful|joyful|fully|skillfully)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass. Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Lesson 147: 'The termination full adds its own meaning to the word; as, joyful, full of joy. The final l is omitted in the derivatives.' The lesson's list gives change'ful, fright'ful, spite'ful, mourn'ful, woe'ful, wrath'ful, skill'ful, will'ful, aw'ful, fan'ci ful, pit'i ful, du'ti ful. Front matter, 'Of Syllables and Words': 'A Derivative Word is one which is formed from some other word by adding something to it; as, manful, greatness, fully.'",
+  "note": "Clause by clause: (i) '-ful written with one l, meaning full of' — carried in prose by Lesson 147 quoted above: the termination is full, its meaning is 'full of joy' in the example, and 'the final l is omitted in the derivatives', with skill'ful standing in the lesson's own list. (ii) 'full as a free word keeps both l's' — carried by the same lesson's naming of the termination as 'full' and by the supplementary authority: Webster's 1913 headword 'Full (ful)', defined 'Filled up, having within its limits all that it can contain; supplied; not empty or vacant'. (iii) '-fully' — carried for the base case by the front matter's derivative example 'fully' (full + ly, listed among manful and greatness); 'skillfully' is that same join applied to this record's headword, stated compositionally and named as such. The record's IPA is the modern statement of the word's sound. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Full (ful)"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 5 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: McGuffey's Eclectic Spelling Book rev. 1879, Lesson 147 and front matter. Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "5Ww.03",
+  "covering_objective_text_a3": "Explore and use rules for single and double consonants, e.g. full, -ful, -fully.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "Lesson 147 of the Spelling Book states the -ful rule in prose ('The termination full adds its own meaning to the word... The final l is omitted in the derivatives') and the front matter enters 'fully' as a derivative of full — the single/double-l pattern this record states, carried as a taught standard of the era.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "skillful — full, -ful, -fully"
+}

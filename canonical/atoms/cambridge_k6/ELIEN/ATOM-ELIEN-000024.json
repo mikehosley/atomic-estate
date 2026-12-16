@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000024",
+ "target_lexical_unit": "boat — oa for the long-o sound",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Use knowledge of phonemes and spelling patterns to spell common regular words correctly: each lesson's words hang on a principle of sound, not on arbitrary memory",
+  "objective_code": "2Ww.08",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Common regular words are spelled correctly by using knowledge of their sounds and of spelling patterns: oa in boat is an improper diphthong in which only o is sounded ('oa in boat, ui in suit, where a and i are silent'). McGuffey's method states the principle: the lessons do not appeal 'merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent, which would tend to aid the pupil in acquiring a knowledge of our language'.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/bəʊt/",
+   "syllable_count": 1,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Preface and diphthong section, carrying objective 2Ww.08; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000022"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\bboat\\b|\\bsuit\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000024",
+    "reinforcement_atom_id": "ATOM-ELIEN-000005",
+    "advancement_atom_id": "ATOM-ELIEN-000025"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, Preface, December 1879; and 'Of the Consonants' preliminaries on diphthongs): Preface: 'In arranging the text of the several lessons, the object has been not to appeal merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent, which would tend to aid the pupil in acquiring a knowledge of our language.' Diphthong section: 'When only one of the vowels is sounded, the diphthong is called IMPROPER, because then, as one of the vowels is silent, it is not properly a DIPHTHONG, though it takes that name; as, oa in boat, ui in suit, where a and i are silent.' Clause by clause: (i) spelling by sound-and-pattern knowledge rather than memory — the Preface's stated method; (ii) a worked pattern — oa/ui as improper diphthongs. No clause left unsupported.",
+  "mcguffey_1879_evidence": "Preface: 'the object has been not to appeal merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent'. Diphthongs: 'oa in boat, ui in suit, where a and i are silent.'"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 2Ww.08 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, Preface, December 1879; and 'Of the Consonants' preliminaries on diphthongs): Preface: 'In arranging the text of the several lessons, the object has been not to appeal merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent,"
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "covering_objective_code": "2Ww.08",
+  "covering_objective_text_a3": "Use knowledge of phonemes and spelling patterns to spell a range of common regular words correctly.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Ww.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

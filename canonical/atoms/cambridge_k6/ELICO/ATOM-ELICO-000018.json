@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000018",
+ "cambridge_k6_mapping": {
+  "description": "Anticipate what happens next in a story: foresee it from the events already read, before reading on",
+  "objective_code": "1Ri.10",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'anticipate' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Anticipate — To foretaste or foresee; to have a previous view or impression of; as, to anticipate the pleasures of a visit; to anticipate the evils of life. (v.t. 4); To foresee (a wish, command, etc.) and do beforehand that which will be desired. (v.t. 3)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ænˈtɪsɪpeɪt/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.10; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To foretaste or foresee; to have a previous view or impression of. In reading a story, to anticipate what happens next is to say, before the page is turned, what the events so far lead you to expect will happen."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000019",
+    "reinforcement_atom_id": "ATOM-ELICO-000013",
+    "remedial_atom_id": "ATOM-ELICO-000018"
+   },
+   "semantic_transformation_rules": [
+    "foresee_from_events_read",
+    "check_against_text"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000015"
+   ],
+   "trigger_patterns": [
+    "\\banticipate\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 4 states the record definition's core exactly: to anticipate is to foresee, to have a previous view of what is coming. The record's story clause — saying what happens next from the events so far — is the Stage 1 reading application of that previous view.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To foretaste or foresee; to have a previous view or impression of; as, to anticipate the pleasures of a visit; to anticipate the evils of life. (v.t. 4); To foresee (a wish, command, etc.) and do beforehand that which will be desired. (v.t. 3)",
+  "webster_1913_headword": "Anticipate"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.10 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Anticipate'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Ri.10",
+  "covering_objective_text_a3": "Anticipate what happens next in a story.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "anticipate"
+}

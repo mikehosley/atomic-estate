@@ -1,0 +1,3252 @@
+{
+ "atomic_skills_bank_records": [
+  {
+   "atom_id": "ATOM-ELYI-000001",
+   "cambridge_k6_mapping": {
+    "description": "Interpret idiomatic and non-literal expressions in narrative and dialogue",
+    "objective_code": "6Rv.05",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Fat' and 'Chance' read in full 2026-12-15, including every phrase/collocation block), and the gathered dictionary stratum: Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103.",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'fat chance' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Fat) carrying no 'fat chance' line (its only phrase entry is 'Fat lute') and Webster (Chance) carrying 'Chance comer', 'The last chance', 'The main chance' and no 'fat chance'.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source later than 1913, or a slang dictionary of the 1900s–1910s, that enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/fæt tʃæns/",
+     "stress_pattern": "secondary-primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Vertical silo override: blocks literal adjective+noun composition ('large probability').",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "Non-compositional idiomatic expression denoting zero or negligible statistical probability; emphatic impossibility."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYT-000001",
+      "reinforcement_atom_id": "ATOM-ELYI-000002",
+      "remedial_atom_id": "ATOM-ELICR-000004"
+     },
+     "semantic_transformation_rules": [
+      "invert_literal_polarity_to_impossible",
+      "set_register_informal_ironic"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_EXCLAMATION",
+      "PUNCTUATION_PERIOD",
+      "PREPOSITION_OF"
+     ]
+    },
+    "coupler_gap": {
+     "citation": "docs/atomic-state-sobering-view-2026-12-15.md §2.1 (844 coupler references counted, 1 dangling: ATOM-ELYI-000001 -> ATOM-ELICO-000015)",
+     "location": "couplers.front_coupler.prerequisite_atom_ids",
+     "reason": "ATOM-ELICO-000015 does not exist: the ELICO family holds 10 canonical records (ATOM-ELICO-000001 to ATOM-ELICO-000010). No document in the estate supports any specific ELICO record as the intended prerequisite for this atom ('fat chance', ATOM-ELYI-000001) — the only mentions of ATOM-ELICO-000015 are this record's own former reference and the audit that flagged it (docs/atomic-state-sobering-view-2026-12-15.md §2.1). The reference was therefore removed rather than retargeted: a replacement target chosen by plausibility would be an invented coupler. The remaining verified prerequisite ATOM-ELICR-000004 stands.",
+     "removed_reference": "ATOM-ELICO-000015",
+     "status": "GAP"
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000004"
+     ],
+     "trigger_patterns": [
+      "\\bfat chance\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "EXCLAMATION_MARKER",
+      "VERB_SAY"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Fat' and 'Chance' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — searched by name for a carrying entry 2026-12-15; none was returned.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Fat) carries no 'fat chance' line — its only phrase entry is 'Fat lute', and its adjective senses run to 'rich; producing a large income; desirable'; Webster (Chance) carries 'Chance comer', 'The last chance', 'The main chance', 'Theory of chances' and 'To mind one's chances', and no 'fat chance'. The stratum dictionaries (1860, 1882, 1890) all predate the phrase in its ironic sense, which the etymological sources found by web search 2026-12-15 attest only from 1905/1906 ('fat chance \"no chance at all\"'), and Webster 1913, though later than that attestation, still does not carry it. No held source carries the idiom, so the definition (zero or negligible probability; emphatic impossibility) is not verified. Residue: a held source later than 1913, or a slang dictionary of the 1900s–1910s, is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore commonly used figurative expressions Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "6Rv.05",
+    "covering_objective_text_a3": "Explore commonly used figurative expressions",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "fat chance"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000002",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'break the ice' as social warming, not literal ice",
+    "objective_code": "4Rv.07",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form (searches on record). The held source actually read in the definition pass was Webster's Revised Unabridged Dictionary (1913), entry read 2026-12-15 from the public-domain GCIDE text (per-word edition at websters1913.timcieplowski.com/word/break/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), the 'Break' entry read in full, including its phrase/collocation block.",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'break the ice' could not be checked for an entry in the cited source at all. The definition's verification against Webster 1913 as a supplementary authority does not verify this citation — the two questions are distinct.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "The definition stands verified against Webster's Revised Unabridged Dictionary (1913) as a supplementary authority (definition_verification, Workstream 1): Webster (Break) — 'To break the ice, to get through first difficulties; to overcome obstacles and make a beginning; to introduce a subject.' That verifies the definition, not this citation: definition_verification itself records that the record's named citation 'remains unverified, and that is a citation matter recorded separately', and the record's public_domain_source_citation is unchanged.",
+    "route": "Route: re-citation of the record to Webster's Revised Unabridged Dictionary (1913), the held supplementary authority whose entry carries the idiom and against which the definition already stands verified — the pattern Workstream 1 applied to the four verified ELYI records.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/breɪk ðiː aɪs/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "To relieve the awkwardness at the start of a social occasion and get people talking. The image is of an icebreaker ship opening a frozen channel so other ships can pass."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000003",
+      "reinforcement_atom_id": "ATOM-ELYI-000003",
+      "remedial_atom_id": "ATOM-ELYI-000002"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bbreak\\s+the\\s+ice\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com/word/break/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). The 'Break' entry was read in full, including its phrase/collocation block, where the idiom line sits.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster (Break) states the record's core: 'to get through first difficulties; to overcome obstacles and make a beginning; to introduce a subject' — the first difficulties at a beginning, overcome, and a subject introduced, i.e. talk started. The record's social-occasion framing ('relieve the awkwardness at the start of a social occasion and get people talking') is the classroom narrowing of that core, and its icebreaker-ship image is the record's own picture, not Webster's; neither is contradicted by the entry. The definition is verified against the named held source, Webster's Revised Unabridged Dictionary (1913); the record's named citation, 'American Dialect & Idiom Corpus (Public Domain Baseline)', remains unverified, and that is a citation matter recorded separately. The record's public_domain_source_citation is unchanged.",
+    "prior_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To break the ice, to get through first difficulties; to overcome obstacles and make a beginning; to introduce a subject.",
+    "webster_1913_headword": "Break"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Rv.07",
+    "covering_objective_text_a3": "Identify and recognise meaning of figurative language in texts, including alliteration and similes",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplementary_definition_authority": {
+    "authority": "Webster's Revised Unabridged Dictionary (1913), G. & C. Merriam Co., Springfield, Mass.; the Merriam revision edited under Noah Porter.",
+    "drawn": "2026-12-15",
+    "pd_basis": "VERIFIED for the United States: published 1913 (pre-1930 US publication, US copyright expired); the GCIDE text of the 1913 edition is distributed by Project Gutenberg as public-domain eBook #29765.",
+    "repository": "Project Gutenberg eBook #29765 (GCIDE text of Webster's Revised Unabridged Dictionary, 1913); read in the per-word edition at websters1913.timcieplowski.com",
+    "scope_note": "Supplementary definition authority added 2026-12-15 (Skills Bank gap-closure tranche, workstream A4 — idioms). Webster's 1913 entry for 'break' carries the idiom with the meaning this record states, which the record's own cited source (the unheld 'American Dialect & Idiom Corpus (Public Domain Baseline)') could not be checked against. Definition text NOT rewritten; the record's public_domain_source_citation is unchanged.",
+    "url": "https://websters1913.timcieplowski.com/word/break/"
+   },
+   "target_lexical_unit": "break the ice"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000003",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'a piece of cake' as very easy",
+    "objective_code": "3Rv.07",
+    "stage": "Stage 3 (Grade 3)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Cake' and 'Piece' read in full 2026-12-15, including every phrase/collocation block); the gathered dictionary stratum (Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103) was not separately entered, all three pre-dating the phrase's first attestation found (1936).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'a piece of cake' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Cake) carrying 'Cake urchin', 'Oil cake' and 'To have one's cake dough' and Webster (Piece) carrying 'Of a piece', 'Piece of eight' and the like — no 'piece of cake' line in either entry; the phrase's first use in the 'very easy' sense is given as Ogden Nash, 1936.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source of the 1930s or later that enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/ə piːs əv keɪk/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "Something very easy to do. The image treats the task as no harder than eating a slice of cake. Register: informal, encouraging."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000004",
+      "reinforcement_atom_id": "ATOM-ELYI-000004",
+      "remedial_atom_id": "ATOM-ELYI-000002"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000002",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\ba\\s+piece\\s+of\\s+cake\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Cake' and 'Piece' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — not separately entered: all three predate the phrase's first attestation found (1936), so none can carry it in the stated sense.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Cake) carries 'Cake urchin', 'Oil cake' and 'To have one's cake dough' (to fail or be disappointed — a different phrase and a different meaning); Webster (Piece) carries 'Of a piece', 'Piece of eight', 'To give a piece of one's mind to', 'Piece broker' and 'Piece goods' — no 'piece of cake' line in either entry. Phrase-history sources found by web search 2026-12-15 give the first use in the 'very easy' sense as Ogden Nash, 1936 — after Webster 1913 and after every stratum dictionary in the set. No held source carries the idiom, so the definition is not verified. Residue: a held source of the 1930s or later is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify simple figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "3Rv.07",
+    "covering_objective_text_a3": "Identify simple figurative language in texts, including sound effects and simple onomatopoeia",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 3 (Grade 3)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 3,
+    "verified_stage_string": "Stage 3 (Grade 3)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "a piece of cake"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000004",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'under the weather' as feeling slightly ill",
+    "objective_code": "4Rv.07",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form (searches on record). The held source actually read in the definition pass was Webster's Revised Unabridged Dictionary (1913): the 'Weather' entry read 2026-12-15 in the per-word edition at websters1913.timcieplowski.com/word/weather/, with the phrase-block line confirmed in the identical GCIDE text (dict.org GCIDE query and the Encyclo Webster 1913 reproduction, both searched 2026-12-15); the same MICRA/GCIDE text as Project Gutenberg eBook #29765.",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'under the weather' could not be checked for an entry in the cited source at all. The definition's verification against Webster 1913 as a supplementary authority does not verify this citation — the two questions are distinct.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "The definition stands verified against Webster's Revised Unabridged Dictionary (1913) as a supplementary authority (definition_verification, Workstream 1): Webster (Weather) — 'Under the weather, ill; also, financially embarrassed. [Colloq. U. S.]' That verifies the definition, not this citation: definition_verification itself records that the record's named citation 'remains unverified, and that is a citation matter recorded separately', and the record's public_domain_source_citation is unchanged. Spot-check in this pass: the line was re-found in the Gutenberg #29765 full text at the Weather entry ('— Under the weather, ill; also, financially embarrassed. [Colloq. U. S.]').",
+    "route": "Route: re-citation of the record to Webster's Revised Unabridged Dictionary (1913), the held supplementary authority whose entry carries the idiom and against which the definition already stands verified — the pattern Workstream 1 applied to the four verified ELYI records.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/ˈʌndə ðə ˈweðə/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "Feeling slightly ill. The image is of a sailor suffering in bad weather below deck. Register: informal, gentle; used to excuse absence or low energy."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000005",
+      "reinforcement_atom_id": "ATOM-ELYI-000005",
+      "remedial_atom_id": "ATOM-ELYI-000003"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000003",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bunder\\s+the\\s+weather\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913): the 'Weather' entry was read in the per-word edition at websters1913.timcieplowski.com/word/weather/, whose rendering drops the noun entry's phrase block; the 'Under the weather' line, which sits in that phrase block in the 1913 text, was confirmed in the identical GCIDE text of the 1913 edition as reproduced for the Weather entry (dict.org GCIDE query and the Encyclo Webster 1913 reproduction, both searched 2026-12-15). The same MICRA/GCIDE text as Project Gutenberg eBook #29765.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster (Weather) states the record's core exactly: 'Under the weather, ill'. Webster marks the phrase '[Colloq. U. S.]', which carries the record's informal register. Two limits stated on the face: (i) Webster also carries a second sense, 'also, financially embarrassed', which this record does not state — this verification covers the 'ill' sense the record states, not the whole of Webster's line; the record's 'slightly' softens 'ill' and its sailor-below-deck image is its own picture, not Webster's, and neither is contradicted by the entry. The definition is verified against the named held source, Webster's Revised Unabridged Dictionary (1913); the record's named citation, 'American Dialect & Idiom Corpus (Public Domain Baseline)', remains unverified, and that is a citation matter recorded separately. The record's public_domain_source_citation is unchanged.",
+    "prior_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Under the weather, ill; also, financially embarrassed. [Colloq. U. S.] --Bartlett.",
+    "webster_1913_headword": "Weather"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Rv.07",
+    "covering_objective_text_a3": "Identify and recognise meaning of figurative language in texts, including alliteration and similes",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplementary_definition_authority": {
+    "authority": "Webster's Revised Unabridged Dictionary (1913), G. & C. Merriam Co., Springfield, Mass.; the Merriam revision edited under Noah Porter.",
+    "drawn": "2026-12-15",
+    "pd_basis": "VERIFIED for the United States: published 1913 (pre-1930 US publication, US copyright expired); the GCIDE text of the 1913 edition is distributed by Project Gutenberg as public-domain eBook #29765.",
+    "repository": "Project Gutenberg eBook #29765 (GCIDE text of Webster's Revised Unabridged Dictionary, 1913); read in the per-word edition at websters1913.timcieplowski.com",
+    "scope_note": "Supplementary definition authority added 2026-12-15 (Skills Bank gap-closure tranche, workstream A4 — idioms). Webster's 1913 entry for 'weather' carries the idiom with the meaning this record states, which the record's own cited source (the unheld 'American Dialect & Idiom Corpus (Public Domain Baseline)') could not be checked against. Definition text NOT rewritten; the record's public_domain_source_citation is unchanged.",
+    "url": "https://websters1913.timcieplowski.com/word/weather/"
+   },
+   "target_lexical_unit": "under the weather"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000005",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'spill the beans' as revealing a secret",
+    "objective_code": "4Rv.07",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Bean' and 'Spill' read in full 2026-12-15, including every phrase/collocation block); the gathered dictionary stratum (Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103) was not separately entered, all three pre-dating the phrase's first attestation in the stated sense found (1919).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'spill the beans' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Bean) carrying thirteen bean phrases and no 'spill the beans', and Webster (Spill) carrying only 'Spilling line' as a phrase entry — no divulge-a-secret phrase; the first recorded use in the reveal-a-secret sense is given as 1919.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source of 1919 or later that enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/spɪl ðə biːnz/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "To reveal a secret, usually by accident or too early. The image is of a hidden store knocked over and scattered where everyone can see it."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000006",
+      "reinforcement_atom_id": "ATOM-ELYI-000006",
+      "remedial_atom_id": "ATOM-ELYI-000004"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000004",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bspill\\s+the\\s+beans\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Bean' and 'Spill' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — not separately entered: all three predate the phrase's first attestation in the stated sense found (1919), so none can carry it.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Bean) carries thirteen bean phrases (bean aphis, bean fly, bean goose, navy bean, tonquin bean and the like) and no 'spill the beans'; Webster (Spill) carries the senses destroy, mar, 'to suffer to fall or run out of a vessel', to shed blood, and the nautical sense, with only 'Spilling line' as a phrase entry — no divulge-a-secret phrase and no beans. Phrase-history sources found by web search 2026-12-15 give the first recorded use in the reveal-a-secret sense as 1919 (Thomas K. Holmes, The Man from Tall Timber, as reported from the Oxford English Dictionary) — after Webster 1913 and after every stratum dictionary in the set. No held source carries the idiom, so the definition is not verified. Residue: a held source of 1919 or later is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Rv.07",
+    "covering_objective_text_a3": "Identify and recognise meaning of figurative language in texts, including alliteration and similes",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "spill the beans"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000006",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'hit the books' as starting to study",
+    "objective_code": "4Rv.07",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Book' and 'Hit' read in full 2026-12-15, including every phrase/collocation block); the gathered dictionary stratum (Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103) was not separately entered, all three pre-dating the phrase's first known use found (1920).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'hit the books' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Book) carrying twenty-four book phrases and no 'hit the books', and Webster (Hit) carrying 'To hit off', 'To hit out' and 'To hit on / upon' — no books phrase; the phrase's first known use in the study sense is given as 1920.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source of 1920 or later that enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/hɪt ðə bʊks/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "To begin studying seriously. The image is of opening books and settling to work; nothing is struck. Register: informal, school contexts."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000007",
+      "reinforcement_atom_id": "ATOM-ELYI-000007",
+      "remedial_atom_id": "ATOM-ELYI-000005"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000005",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bhit\\s+the\\s+books\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Book' and 'Hit' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — not separately entered: all three predate the phrase's first known use found (1920), so none can carry it.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Book) carries twenty-four book phrases ('To bring to book', 'by the book', 'To make a book', 'Without book' and the like) and no 'hit the books'; Webster (Hit) carries 'To hit off', 'To hit out' and 'To hit on / upon' — no books phrase. Merriam-Webster's word history, found by web search 2026-12-15, gives the first known use of 'hit the books' in the study sense as 1920 — after Webster 1913 and after every stratum dictionary in the set. No held source carries the idiom, so the definition is not verified. Residue: a held source of 1920 or later is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Rv.07",
+    "covering_objective_text_a3": "Identify and recognise meaning of figurative language in texts, including alliteration and similes",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "hit the books"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000007",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'once in a blue moon' as very rarely",
+    "objective_code": "5Rv.02",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Moon' and 'Blue' read in full 2026-12-15, including every phrase/collocation block), and the gathered dictionary stratum: Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103 — Webster's International (1890) opened at the Internet Archive and phrase-searched, its OCR too garbled for a readable entry (recorded as inconclusive, not as a negative).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'once in a blue moon' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Moon) carrying no definition of the phrase (only the cross-reference 'blue moon, see blue moon in the vocabulary' and, separately, 'many moons, a long time') and Webster (Blue) carrying thirty-five blue phrases and no 'blue moon'; the circulating GCIDE line 'once in a blue moon very rarely' is tagged '[PJC]', a later GCIDE addition, not Webster 1913.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source that actually defines the phrase — a slang or idiom dictionary of the period, or a later public-domain dictionary.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/wʌns ɪn ə bluː muːn/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 5
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "Very rarely. A blue moon is an uncommon second full moon in one month, so the phrase marks a long interval between events."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000008",
+      "reinforcement_atom_id": "ATOM-ELYI-000008",
+      "remedial_atom_id": "ATOM-ELYI-000006"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000006",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bonce\\s+in\\s+a\\s+blue\\s+moon\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Moon' and 'Blue' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — Webster's International (1890) full text was opened at the Internet Archive 2026-12-15 and phrase-searched; its OCR is too garbled for the search to return a readable entry, so that search is recorded as inconclusive, not as a negative. Worcester (1860) and Ogilvie–Annandale (1882) were searched by name for a carrying entry; none was returned.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Moon) carries no definition of this phrase: its phrase block gives only the cross-reference 'blue moon, see blue moon in the vocabulary' and, separately, 'many moons, a long time'; Webster (Blue) carries thirty-five blue phrases and no 'blue moon'. The line 'once in a blue moon very rarely' that circulates in the GCIDE text is tagged '[PJC]' — a later GCIDE addition, not Webster 1913 — and cannot be cited as the 1913 authority. Divergence recorded exactly, as evidence and not as a licence to correct: the record's explanatory clause, 'A blue moon is an uncommon second full moon in one month', is carried by no held source searched; in the sources found, 'blue moon' in this phrase is the long/indefinite-time term (recorded from 1821), and the second-full-moon application is a 20th-century one. The record's core meaning, 'Very rarely', is not contradicted by any held source, but no held line states it, so the definition is not verified. Residue: a held source that actually defines the phrase — a slang or idiom dictionary of the period, or a later public-domain dictionary — is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore common idiomatic phrases and their meanings Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Rv.02",
+    "covering_objective_text_a3": "Explore common idiomatic phrases and their meanings",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "once in a blue moon"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000008",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'let the cat out of the bag' as revealing a secret",
+    "objective_code": "4Rv.07",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form (searches on record). The held source actually read in the definition pass was Webster's Revised Unabridged Dictionary (1913), entry read 2026-12-15 from the public-domain GCIDE text (per-word edition at websters1913.timcieplowski.com/word/cat/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), the 'Cat' entry read in full, including its phrase/collocation block.",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'let the cat out of the bag' could not be checked for an entry in the cited source at all. The definition's verification against Webster 1913 as a supplementary authority does not verify this citation — the two questions are distinct.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "The definition stands verified against Webster's Revised Unabridged Dictionary (1913) as a supplementary authority (definition_verification, Workstream 1): Webster (Cat) — 'To let the cat out of the bag, to tell a secret, carelessly or willfully. [Colloquial]' That verifies the definition, not this citation: definition_verification itself records that the record's named citation 'remains unverified, and that is a citation matter recorded separately', and the record's public_domain_source_citation is unchanged.",
+    "route": "Route: re-citation of the record to Webster's Revised Unabridged Dictionary (1913), the held supplementary authority whose entry carries the idiom and against which the definition already stands verified — the pattern Workstream 1 applied to the four verified ELYI records.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/let ðə kæt aʊt əv ðə bæɡ/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 7
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "To reveal a secret, often spoiling a surprise. Closely related to 'spill the beans'; the image is of a hidden animal escaping where it can be seen."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000009",
+      "reinforcement_atom_id": "ATOM-ELYI-000009",
+      "remedial_atom_id": "ATOM-ELYI-000007"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000007",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\blet\\s+the\\s+cat\\s+out\\s+of\\s+the\\s+bag\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com/word/cat/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). The 'Cat' entry was read in full, including its phrase/collocation block, where the idiom line sits.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster (Cat) states the record's core exactly: 'To let the cat out of the bag, to tell a secret, carelessly or willfully' — to reveal a secret, whether carelessly (by accident) or willfully. The record's 'often spoiling a surprise' and its hidden-animal image are its own elaboration, not contradicted by the entry. The definition is verified against the named held source, Webster's Revised Unabridged Dictionary (1913); the record's named citation, 'American Dialect & Idiom Corpus (Public Domain Baseline)', remains unverified, and that is a citation matter recorded separately. The record's public_domain_source_citation is unchanged.",
+    "prior_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To let the cat out of the bag, to tell a secret, carelessly or willfully. [Colloquial]",
+    "webster_1913_headword": "Cat"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Rv.07",
+    "covering_objective_text_a3": "Identify and recognise meaning of figurative language in texts, including alliteration and similes",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplementary_definition_authority": {
+    "authority": "Webster's Revised Unabridged Dictionary (1913), G. & C. Merriam Co., Springfield, Mass.; the Merriam revision edited under Noah Porter.",
+    "drawn": "2026-12-15",
+    "pd_basis": "VERIFIED for the United States: published 1913 (pre-1930 US publication, US copyright expired); the GCIDE text of the 1913 edition is distributed by Project Gutenberg as public-domain eBook #29765.",
+    "repository": "Project Gutenberg eBook #29765 (GCIDE text of Webster's Revised Unabridged Dictionary, 1913); read in the per-word edition at websters1913.timcieplowski.com",
+    "scope_note": "Supplementary definition authority added 2026-12-15 (Skills Bank gap-closure tranche, workstream A4 — idioms). Webster's 1913 entry for 'cat' carries the idiom with the meaning this record states, which the record's own cited source (the unheld 'American Dialect & Idiom Corpus (Public Domain Baseline)') could not be checked against. Definition text NOT rewritten; the record's public_domain_source_citation is unchanged.",
+    "url": "https://websters1913.timcieplowski.com/word/cat/"
+   },
+   "target_lexical_unit": "let the cat out of the bag"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000009",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'costs an arm and a leg' as very expensive",
+    "objective_code": "5Rv.02",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Arm' and 'Leg' read in full 2026-12-15, including every phrase/collocation block); the gathered dictionary stratum (Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103) was not separately entered, all three pre-dating the phrase's first attestation found (1949).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'costs an arm and a leg' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Arm) carrying 'Arm's end', 'Arm's length', 'arm in arm' and the like and Webster (Leg) carrying 'On one's last legs', 'To have legs' and the like — no 'arm and a leg' price phrase in either entry; the phrase's first printing in the expensive sense is given as December 1949. Spot-check in this pass: the Gutenberg #29765 full text was searched for 'arm and a leg' and returned no occurrence.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source of the late 1940s or later that enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/kɒsts ən ɑːm ənd ə leɡ/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 6
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "Is very expensive. The image prices the thing at two limbs — an absurd exchange — so the phrase is also a mild hyperbole."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000010",
+      "reinforcement_atom_id": "ATOM-ELYI-000010",
+      "remedial_atom_id": "ATOM-ELYI-000008"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000008",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bcosts\\s+an\\s+arm\\s+and\\s+a\\s+leg\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Arm' and 'Leg' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — not separately entered: all three predate the phrase's first attestation found (1949), so none can carry it.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Arm) carries 'Arm's end', 'Arm's length', 'Arm's reach', 'arm in arm', 'To keep at arm's length' and 'To work at arm's length'; Webster (Leg) carries 'On one's last legs', 'To have legs', 'To stand on one's own legs' and the like — no 'arm and a leg' price phrase in either entry. Phrase-history sources found by web search 2026-12-15 give the first printing of the phrase in the expensive sense as December 1949 (Long Beach Independent) — after Webster 1913 and after every stratum dictionary in the set. No held source carries the idiom, so the definition is not verified. Residue: a held source of the late 1940s or later is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore common idiomatic phrases and their meanings Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Rv.02",
+    "covering_objective_text_a3": "Explore common idiomatic phrases and their meanings",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "costs an arm and a leg"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000010",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'the ball is in your court' as the other side's turn to act",
+    "objective_code": "5Rv.02",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Court' and 'Ball' read in full 2026-12-15, including every phrase/collocation block); the gathered dictionary stratum (Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103) was not separately entered, all three pre-dating the phrase's first recorded figurative use found (1960s).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'the ball is in your court' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Court) giving the tennis sense only as a place (sense 9) with no ball phrase among its twenty-five court phrases, and Webster (Ball) carrying 'on the ball', 'to carry the ball' and 'to drop the ball' and no 'ball is in your court'; the figurative use is recorded only from the 1960s.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source of the 1960s or later that enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/ðə bɔːl ɪz ɪn jɔː kɔːt/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 6
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "It is now your turn to act or decide. The image is from tennis: the ball has crossed the net, so the next move belongs to the other player."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000011",
+      "reinforcement_atom_id": "ATOM-ELYI-000011",
+      "remedial_atom_id": "ATOM-ELYI-000009"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000009",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bthe\\s+ball\\s+is\\s+in\\s+your\\s+court\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Court' and 'Ball' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — not separately entered: all three predate the phrase's first recorded figurative use found (1960s), so none can carry it.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Court) gives the tennis sense only as a place — sense 9, 'A place arranged for playing the game of tennis' — and its twenty-five court phrases ('To pay one's court', 'To put out of court' and the like) include no ball phrase; Webster (Ball) carries 'on the ball', 'to carry the ball' and 'to drop the ball' (themselves later GCIDE additions) and no 'ball is in your court'. Phrase-history sources found by web search 2026-12-15 record the figurative use only from the 1960s — after Webster 1913 and after every stratum dictionary in the set. No held source carries the idiom, so the definition is not verified. Residue: a held source of the 1960s or later is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore common idiomatic phrases and their meanings Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Rv.02",
+    "covering_objective_text_a3": "Explore common idiomatic phrases and their meanings",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "the ball is in your court"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000011",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'beat around the bush' as avoiding the main point",
+    "objective_code": "5Rv.02",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form (searches on record). The held source actually read in the definition pass was Webster's Revised Unabridged Dictionary (1913), entry read 2026-12-15 from the public-domain GCIDE text (per-word edition at websters1913.timcieplowski.com/word/bush/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), the 'Bush' entry read in full, including its phrase/collocation block.",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'beat around the bush' could not be checked for an entry in the cited source at all. The definition's verification against Webster 1913 as a supplementary authority does not verify this citation — the two questions are distinct.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "The definition stands verified against Webster's Revised Unabridged Dictionary (1913) as a supplementary authority (definition_verification, Workstream 1): Webster (Bush) — 'To beat about the bush, to approach anything in a round-about manner, instead of coming directly to it; — a metaphor taken from hunting' (Webster's form is 'about the bush'; the record's 'around' is the same idiom in its other standard form). That verifies the definition, not this citation: definition_verification itself records that the record's named citation 'remains unverified, and that is a citation matter recorded separately', and the record's public_domain_source_citation is unchanged.",
+    "route": "Route: re-citation of the record to Webster's Revised Unabridged Dictionary (1913), the held supplementary authority whose entry carries the idiom and against which the definition already stands verified — the pattern Workstream 1 applied to the four verified ELYI records.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/biːt əˈraʊnd ðə bʊʃ/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 5
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "To talk about a subject without saying the main point directly, usually to avoid something uncomfortable. The image is of hunters striking bushes near, but not at, the hidden bird."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000012",
+      "reinforcement_atom_id": "ATOM-ELYI-000012",
+      "remedial_atom_id": "ATOM-ELYI-000010"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000010",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bbeat\\s+around\\s+the\\s+bush\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com/word/bush/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). The 'Bush' entry was read in full, including its phrase/collocation block, where the idiom line sits.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster (Bush) carries the idiom in its older form 'To beat about the bush' and states the record's meaning in substance word for word: 'to approach anything in a round-about manner, instead of coming directly to it' — talking round a subject without coming directly to the main point — 'a metaphor taken from hunting', which is the record's own hunting image. Form difference recorded plainly: Webster's wording is 'about the bush'; the record's 'around the bush' is the same idiom in its other standard form. The record's 'usually to avoid something uncomfortable' is its own framing of motive, not in Webster and not contradicted by him. The definition is verified against the named held source, Webster's Revised Unabridged Dictionary (1913); the record's named citation, 'American Dialect & Idiom Corpus (Public Domain Baseline)', remains unverified, and that is a citation matter recorded separately. The record's public_domain_source_citation is unchanged.",
+    "prior_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To beat about the bush, to approach anything in a round-about manner, instead of coming directly to it; -- a metaphor taken from hunting.",
+    "webster_1913_headword": "Bush"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore common idiomatic phrases and their meanings Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Rv.02",
+    "covering_objective_text_a3": "Explore common idiomatic phrases and their meanings",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplementary_definition_authority": {
+    "authority": "Webster's Revised Unabridged Dictionary (1913), G. & C. Merriam Co., Springfield, Mass.; the Merriam revision edited under Noah Porter.",
+    "drawn": "2026-12-15",
+    "pd_basis": "VERIFIED for the United States: published 1913 (pre-1930 US publication, US copyright expired); the GCIDE text of the 1913 edition is distributed by Project Gutenberg as public-domain eBook #29765.",
+    "repository": "Project Gutenberg eBook #29765 (GCIDE text of Webster's Revised Unabridged Dictionary, 1913); read in the per-word edition at websters1913.timcieplowski.com",
+    "scope_note": "Supplementary definition authority added 2026-12-15 (Skills Bank gap-closure tranche, workstream A4 — idioms). Webster's 1913 entry for 'bush' carries the idiom with the meaning this record states, which the record's own cited source (the unheld 'American Dialect & Idiom Corpus (Public Domain Baseline)') could not be checked against. Definition text NOT rewritten; the record's public_domain_source_citation is unchanged.",
+    "url": "https://websters1913.timcieplowski.com/word/bush/"
+   },
+   "target_lexical_unit": "beat around the bush"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000012",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'bite the bullet' as facing difficulty bravely",
+    "objective_code": "5Rv.02",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Bite' and 'Bullet' read in full 2026-12-15, including every phrase/collocation block), and the gathered dictionary stratum: Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103 — searched by name for a carrying entry 2026-12-15; none was returned.",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'bite the bullet' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Bite) carrying 'To bite the dust', 'To bite the ground', 'To bite the thumb at' and the like and no 'bite the bullet', and Webster (Bullet) carrying only 'Bullet wood' besides its senses; the first recorded figurative use is Kipling, The Light That Failed (1890/91), a literary use, not one of the held dictionary authorities.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held dictionary of 1891 or later that actually enters the phrase.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/baɪt ðə ˈbʊlɪt/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "To face something painful or difficult with courage and get it done. The image is of a wounded soldier biting a bullet during surgery without anaesthetic."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYI-000013",
+      "reinforcement_atom_id": "ATOM-ELYI-000013",
+      "remedial_atom_id": "ATOM-ELYI-000011"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000011",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bbite\\s+the\\s+bullet\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Bite' and 'Bullet' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — searched by name for a carrying entry 2026-12-15 (Webster's International, Worcester, and the Imperial Dictionary named in the search); none was returned. Worcester (1860) and Ogilvie–Annandale (1882) in any case predate the phrase's first recorded figurative use (1890/91).",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Bite) carries the analogous phrases 'To bite the dust' and 'To bite the ground' (to fall in the agonies of death), 'To bite in', 'To bite the thumb at' and 'To bite the tongue' — and no 'bite the bullet'; Webster (Bullet) carries only 'Bullet wood' besides its senses. Phrase-history sources found by web search 2026-12-15 give the first recorded figurative use as Kipling, The Light That Failed (serialised 1890; book 1891): 'Bite on the bullet, old man, and don't let them think you're afraid' — in the record's stated sense of facing pain with courage — but Kipling is a literary use, not one of the held dictionary authorities in the set, and Webster 1913, published over twenty years later, still does not carry the phrase. No held source carries the idiom, so the definition is not verified. Residue: a held dictionary of 1891 or later that actually enters the phrase is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore common idiomatic phrases and their meanings Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Rv.02",
+    "covering_objective_text_a3": "Explore common idiomatic phrases and their meanings",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "bite the bullet"
+  },
+  {
+   "atom_id": "ATOM-ELYI-000013",
+   "cambridge_k6_mapping": {
+    "description": "Interpret 'butterflies in my stomach' as nervous excitement",
+    "objective_code": "4Rv.07",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form and no text of it was found in this pass or the earlier pass (searches on record in definition_verification). The held sources actually read in the definition pass were Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com (entries 'Butterfly' and 'Stomach' read in full 2026-12-15, including every phrase/collocation block); the gathered dictionary stratum (Webster's International Dictionary (1890), Worcester (1860), and Ogilvie–Annandale, The Imperial Dictionary (1882) — Knowledge Bank entries 099, 100 and 103) was not separately entered, all three pre-dating the phrase's first attestation in the stated sense found (1937).",
+    "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'butterflies in my stomach' could not be checked for an entry in the cited source at all.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "evidence": "Evidence stands on this record's face in definition_verification: 'FLAGGED — citation unverified: the cited source ... is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed)'; and its definition-level check found Webster (Butterfly) carrying only 'Asclepias butterfly', 'Butterfly fish', 'Butterfly shell' and 'Butterfly valve' and Webster (Stomach) carrying only 'Stomach pump', 'Stomach tube' and 'Stomach worm' — no butterflies phrase in either entry; the nervous sense the record states is attested only from 1937.",
+    "route": "Route: verification against held dictionaries as a supplementary authority (the pattern Workstream 1 applied to the four verified ELYI records); on the evidence on this record's face no held dictionary carries this idiom, so the route runs to a held source of 1937 or later that enters the phrase in the stated (nervous) sense.",
+    "status": "FLAGGED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": false,
+    "phonetics": {
+     "ipa": "/ˈbʌtəflaɪz ɪn maɪ ˈstʌmək/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 7
+    },
+    "pragmatic_notes": "Vertical silo override: the whole phrase carries the meaning; literal word-by-word composition is blocked by the back coupler rule.",
+    "public_domain_source_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "verified_definition": "A nervous, fluttering feeling before an event such as a performance or a test. The image maps the flutter of wings onto the movement of nerves."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYT-000001",
+      "reinforcement_atom_id": "ATOM-ELYI-000013",
+      "remedial_atom_id": "ATOM-ELYI-000012"
+     },
+     "semantic_transformation_rules": [
+      "block_literal_composition",
+      "select_idiomatic_sense"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "PUNCTUATION_PERIOD",
+      "PUNCTUATION_EXCLAMATION",
+      "CLAUSE_BOUNDARY"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELYI-000012",
+      "ATOM-ELYI-000001"
+     ],
+     "trigger_patterns": [
+      "\\bbutterflies\\s+in\\s+my\\s+stomach\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "CLAUSE_BOUNDARY",
+      "VERB_SAY",
+      "SUBJECT_NOUN_PHRASE"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Webster's Revised Unabridged Dictionary (1913), per-word GCIDE edition at websters1913.timcieplowski.com: entries 'Butterfly' and 'Stomach' read in full 2026-12-15, including every phrase/collocation block. Gathered dictionary stratum: Webster's International Dictionary (1890), Worcester, A Dictionary of the English Language (1860), and Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882) — Knowledge Bank entries 099, 100 and 103 — not separately entered: all three predate the phrase's first attestation in the stated (nervous) sense found (1937), so none can carry it.",
+    "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+    "date": "2026-12-15",
+    "note": "FLAGGED — citation unverified: the cited source, 'American Dialect & Idiom Corpus (Public Domain Baseline)', is not held in checkable form (finding of the earlier pass stands; no corpus text was found in this pass either, and none is claimed). Definition-level check run 2026-12-15 against the held public-domain sources named on this record: Webster (Butterfly) carries only 'Asclepias butterfly', 'Butterfly fish', 'Butterfly shell' and 'Butterfly valve'; Webster (Stomach) carries only 'Stomach pump', 'Stomach tube' and 'Stomach worm' — no butterflies phrase in either entry. Phrase-history sources found by web search 2026-12-15 give the earliest located use as the singular 'a butterfly in his stomach' in Florence Converse, The House of Prayer (1908), where it described a sad feeling, and the nervous sense — the sense this record states — only from 1937: both after every stratum dictionary in the set, and the nervous sense after Webster 1913 as well. That earliest-use divergence in sense is recorded as evidence; it does not prove the record's (modern, nervous) definition wrong, and the definition is not rewritten. No held source carries the idiom in the stated sense, so the definition is not verified. Residue: a held source of 1937 or later is what this record needs. The definition stands unchanged; nothing was verified or rewritten from general knowledge.",
+    "status": "FLAGGED"
+   },
+   "family_strand_disposition": {
+    "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+    "disposition": "VERIFIED_STRAND_ASSIGNED",
+    "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+    "family": "ELYI",
+    "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "per_atom_strand_mapping": [
+     {
+      "atom_id": "ATOM-ELYI-000001",
+      "objective_code": "6Rv.05",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000002",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000003",
+      "objective_code": "3Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000004",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000005",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000006",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000007",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000008",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000009",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000010",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000011",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000012",
+      "objective_code": "5Rv.02",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     },
+     {
+      "atom_id": "ATOM-ELYI-000013",
+      "objective_code": "4Rv.07",
+      "strand": "Reading — Vocabulary and language",
+      "strand_code": "Rv"
+     }
+    ],
+    "previous_label": "Reading / Use of English",
+    "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+    "verified_0058_strand": "Reading — Vocabulary and language",
+    "verified_0058_strand_code": "Rv"
+   },
+   "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Rv.07",
+    "covering_objective_text_a3": "Identify and recognise meaning of figurative language in texts, including alliteration and similes",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "butterflies in my stomach"
+  }
+ ],
+ "canonical_13_families": [
+  {
+   "cambridge_strand": "Speaking and Listening",
+   "code": "ELAI",
+   "name": "English Language Acquisition - Interaction",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Use of English",
+   "code": "ELALA",
+   "name": "English Language Acquisition - Language Structure & Grammar",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Rg (Reading — Grammar and punctuation) ×7 and Wg (Writing — Grammar and punctuation) ×5; verified_0058_strand_code on the records is null."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Phonics",
+   "code": "ELAP",
+   "hardcoded_atoms_count": 44,
+   "name": "English Language Acquisition - Phonics & Phonological Spine",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading / Writing",
+   "code": "ELAT",
+   "name": "English Language Acquisition - Text & Discourse",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Writing",
+   "code": "ELAW",
+   "name": "English Language Acquisition - Writing Mechanics & Composition",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading",
+   "code": "ELICO",
+   "name": "English Literacy - Comprehension & Literal Extraction",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading",
+   "code": "ELICR",
+   "name": "English Literacy - Critical & Inferential Reading",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Writing / Use of English",
+   "code": "ELIEN",
+   "name": "English Literacy - Encoding & Spelling Patterns",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Writing / Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 12 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Speaking / Writing",
+   "code": "ELIEX",
+   "name": "English Literacy - Expressive Output & Fluency",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Use of English / Vocabulary",
+   "code": "ELYA",
+   "name": "English Lexical & Vertical Silos - Homonyms/Homophones/Homographs",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English / Vocabulary",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 19 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Use of English / Vocabulary",
+   "code": "ELYC",
+   "name": "English Lexical & Vertical Silos - Collocations & Word Families",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English / Vocabulary",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Wv (Writing — Vocabulary and language) ×9 and Ww (Writing — Word structure (spelling)) ×3; verified_0058_strand_code on the records is null."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Use of English",
+   "code": "ELYI",
+   "name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+   "stages": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Reading / Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 13 records carry verified objectives in the single strand Rv (Reading — Vocabulary and language); the records carry verified_0058_strand_code Rv. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Speaking",
+   "code": "ELYT",
+   "name": "English Lexical & Vertical Silos - Tropes, Figurative, Irony & Pragmatics",
+   "stages": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "elap_44_hardcoded_spine": [
+  {
+   "examples": [
+    "see",
+    "eat",
+    "me",
+    "field",
+    "key"
+   ],
+   "graphemes": [
+    "ee",
+    "ea",
+    "e",
+    "ie",
+    "ey"
+   ],
+   "id": "ATOM-ELAP-000001",
+   "symbol": "/iː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "sit",
+    "gym",
+    "build"
+   ],
+   "graphemes": [
+    "i",
+    "y",
+    "ui"
+   ],
+   "id": "ATOM-ELAP-000002",
+   "symbol": "/ɪ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "book",
+    "put",
+    "could"
+   ],
+   "graphemes": [
+    "oo",
+    "u",
+    "oul"
+   ],
+   "id": "ATOM-ELAP-000003",
+   "symbol": "/ʊ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "moon",
+    "flute",
+    "blue",
+    "new",
+    "do"
+   ],
+   "graphemes": [
+    "oo",
+    "u",
+    "ue",
+    "ew",
+    "o"
+   ],
+   "id": "ATOM-ELAP-000004",
+   "symbol": "/uː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "bed",
+    "head",
+    "said"
+   ],
+   "graphemes": [
+    "e",
+    "ea",
+    "ai"
+   ],
+   "id": "ATOM-ELAP-000005",
+   "symbol": "/e/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "about",
+    "taken",
+    "pencil",
+    "memory",
+    "supply"
+   ],
+   "graphemes": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "id": "ATOM-ELAP-000006",
+   "symbol": "/ə/",
+   "type": "vowel_schwa"
+  },
+  {
+   "examples": [
+    "her",
+    "bird",
+    "turn",
+    "learn",
+    "word"
+   ],
+   "graphemes": [
+    "er",
+    "ir",
+    "ur",
+    "ear",
+    "or"
+   ],
+   "id": "ATOM-ELAP-000007",
+   "symbol": "/ɜː/",
+   "type": "vowel_r_controlled"
+  },
+  {
+   "examples": [
+    "fork",
+    "saw",
+    "pause",
+    "walk",
+    "more"
+   ],
+   "graphemes": [
+    "or",
+    "aw",
+    "au",
+    "al",
+    "ore"
+   ],
+   "id": "ATOM-ELAP-000008",
+   "symbol": "/ɔː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "cat",
+    "apple",
+    "man"
+   ],
+   "graphemes": [
+    "a"
+   ],
+   "id": "ATOM-ELAP-000009",
+   "symbol": "/æ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "cup",
+    "love",
+    "touch"
+   ],
+   "graphemes": [
+    "u",
+    "o",
+    "ou"
+   ],
+   "id": "ATOM-ELAP-000010",
+   "symbol": "/ʌ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "car",
+    "father",
+    "start"
+   ],
+   "graphemes": [
+    "ar",
+    "a"
+   ],
+   "id": "ATOM-ELAP-000011",
+   "symbol": "/ɑː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "hot",
+    "dog",
+    "wash"
+   ],
+   "graphemes": [
+    "o",
+    "a"
+   ],
+   "id": "ATOM-ELAP-000012",
+   "symbol": "/ɒ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "near",
+    "deer",
+    "here"
+   ],
+   "graphemes": [
+    "ear",
+    "eer",
+    "ere"
+   ],
+   "id": "ATOM-ELAP-000013",
+   "symbol": "/ɪə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "cake",
+    "rain",
+    "day",
+    "they",
+    "great"
+   ],
+   "graphemes": [
+    "a_e",
+    "ai",
+    "ay",
+    "ey",
+    "ea"
+   ],
+   "id": "ATOM-ELAP-000014",
+   "symbol": "/eɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "pure",
+    "tour",
+    "cure"
+   ],
+   "graphemes": [
+    "ure",
+    "our"
+   ],
+   "id": "ATOM-ELAP-000015",
+   "symbol": "/ʊə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "coin",
+    "boy",
+    "join"
+   ],
+   "graphemes": [
+    "oi",
+    "oy"
+   ],
+   "id": "ATOM-ELAP-000016",
+   "symbol": "/ɔɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "home",
+    "boat",
+    "snow",
+    "go"
+   ],
+   "graphemes": [
+    "o_e",
+    "oa",
+    "ow",
+    "o"
+   ],
+   "id": "ATOM-ELAP-000017",
+   "symbol": "/əʊ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "chair",
+    "care",
+    "bear"
+   ],
+   "graphemes": [
+    "air",
+    "are",
+    "ear"
+   ],
+   "id": "ATOM-ELAP-000018",
+   "symbol": "/eə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "bike",
+    "night",
+    "fly",
+    "pie"
+   ],
+   "graphemes": [
+    "i_e",
+    "igh",
+    "y",
+    "ie"
+   ],
+   "id": "ATOM-ELAP-000019",
+   "symbol": "/aɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "house",
+    "cow",
+    "out"
+   ],
+   "graphemes": [
+    "ou",
+    "ow"
+   ],
+   "id": "ATOM-ELAP-000020",
+   "symbol": "/aʊ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "pen",
+    "happy"
+   ],
+   "graphemes": [
+    "p",
+    "pp"
+   ],
+   "id": "ATOM-ELAP-000021",
+   "symbol": "/p/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "bat",
+    "rabbit"
+   ],
+   "graphemes": [
+    "b",
+    "bb"
+   ],
+   "id": "ATOM-ELAP-000022",
+   "symbol": "/b/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "top",
+    "letter",
+    "walked"
+   ],
+   "graphemes": [
+    "t",
+    "tt",
+    "ed"
+   ],
+   "id": "ATOM-ELAP-000023",
+   "symbol": "/t/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "dog",
+    "ladder",
+    "played"
+   ],
+   "graphemes": [
+    "d",
+    "dd",
+    "ed"
+   ],
+   "id": "ATOM-ELAP-000024",
+   "symbol": "/d/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "chip",
+    "watch",
+    "nature"
+   ],
+   "graphemes": [
+    "ch",
+    "tch",
+    "tu"
+   ],
+   "id": "ATOM-ELAP-000025",
+   "symbol": "/tʃ/",
+   "type": "consonant_affricate"
+  },
+  {
+   "examples": [
+    "jam",
+    "giant",
+    "bridge"
+   ],
+   "graphemes": [
+    "j",
+    "g",
+    "dge"
+   ],
+   "id": "ATOM-ELAP-000026",
+   "symbol": "/dʒ/",
+   "type": "consonant_affricate"
+  },
+  {
+   "examples": [
+    "cat",
+    "kite",
+    "duck",
+    "school",
+    "queen"
+   ],
+   "graphemes": [
+    "c",
+    "k",
+    "ck",
+    "ch",
+    "q"
+   ],
+   "id": "ATOM-ELAP-000027",
+   "symbol": "/k/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "go",
+    "egg",
+    "ghost"
+   ],
+   "graphemes": [
+    "g",
+    "gg",
+    "gh"
+   ],
+   "id": "ATOM-ELAP-000028",
+   "symbol": "/g/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "fish",
+    "off",
+    "phone",
+    "laugh"
+   ],
+   "graphemes": [
+    "f",
+    "ff",
+    "ph",
+    "gh"
+   ],
+   "id": "ATOM-ELAP-000029",
+   "symbol": "/f/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "van",
+    "have"
+   ],
+   "graphemes": [
+    "v",
+    "ve"
+   ],
+   "id": "ATOM-ELAP-000030",
+   "symbol": "/v/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "thin",
+    "think",
+    "bath"
+   ],
+   "graphemes": [
+    "th"
+   ],
+   "id": "ATOM-ELAP-000031",
+   "symbol": "/θ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "this",
+    "mother",
+    "breathe"
+   ],
+   "graphemes": [
+    "th"
+   ],
+   "id": "ATOM-ELAP-000032",
+   "symbol": "/ð/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "sun",
+    "miss",
+    "city",
+    "ice",
+    "house"
+   ],
+   "graphemes": [
+    "s",
+    "ss",
+    "c",
+    "ce",
+    "se"
+   ],
+   "id": "ATOM-ELAP-000033",
+   "symbol": "/s/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "zoo",
+    "buzz",
+    "is",
+    "cheese"
+   ],
+   "graphemes": [
+    "z",
+    "zz",
+    "s",
+    "se"
+   ],
+   "id": "ATOM-ELAP-000034",
+   "symbol": "/z/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "ship",
+    "station",
+    "special",
+    "mission",
+    "chef"
+   ],
+   "graphemes": [
+    "sh",
+    "ti",
+    "ci",
+    "ss",
+    "ch"
+   ],
+   "id": "ATOM-ELAP-000035",
+   "symbol": "/ʃ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "measure",
+    "vision",
+    "beige"
+   ],
+   "graphemes": [
+    "s",
+    "si",
+    "ge"
+   ],
+   "id": "ATOM-ELAP-000036",
+   "symbol": "/ʒ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "man",
+    "summer",
+    "lamb"
+   ],
+   "graphemes": [
+    "m",
+    "mm",
+    "mb"
+   ],
+   "id": "ATOM-ELAP-000037",
+   "symbol": "/m/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "net",
+    "funny",
+    "knee",
+    "gnat"
+   ],
+   "graphemes": [
+    "n",
+    "nn",
+    "kn",
+    "gn"
+   ],
+   "id": "ATOM-ELAP-000038",
+   "symbol": "/n/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "sing",
+    "sink"
+   ],
+   "graphemes": [
+    "ng",
+    "n"
+   ],
+   "id": "ATOM-ELAP-000039",
+   "symbol": "/ŋ/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "hat",
+    "who"
+   ],
+   "graphemes": [
+    "h",
+    "wh"
+   ],
+   "id": "ATOM-ELAP-000040",
+   "symbol": "/h/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "leg",
+    "bell"
+   ],
+   "graphemes": [
+    "l",
+    "ll"
+   ],
+   "id": "ATOM-ELAP-000041",
+   "symbol": "/l/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "red",
+    "carrot",
+    "write"
+   ],
+   "graphemes": [
+    "r",
+    "rr",
+    "wr"
+   ],
+   "id": "ATOM-ELAP-000042",
+   "symbol": "/r/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "win",
+    "wheel"
+   ],
+   "graphemes": [
+    "w",
+    "wh"
+   ],
+   "id": "ATOM-ELAP-000043",
+   "symbol": "/w/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "yes",
+    "use"
+   ],
+   "graphemes": [
+    "y",
+    "u"
+   ],
+   "id": "ATOM-ELAP-000044",
+   "symbol": "/j/",
+   "type": "consonant_approximant"
+  }
+ ],
+ "package_metadata": {
+  "family": "ELYI",
+  "generated_timestamp": "2026-12-15T16:17:12Z",
+  "scope": "Kindergarten through Grade 6 (Cambridge Primary Stages 1-6)",
+  "target_repository": "github.com/mikehosley/atomic-estate",
+  "title": "Cambridge K-6 Build Tranche — ELYI (idioms and non-compositional phrases)",
+  "version": "2.0.0-build.2026-12-15"
+ }
+}

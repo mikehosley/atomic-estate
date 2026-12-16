@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000056",
+ "cambridge_k6_mapping": {
+  "description": "Structure relevant information in a way that supports the purpose and aids the listener's understanding — a subject dealt with as directions of what to do and warnings against things to be avoided",
+  "objective_code": "5SLm.02",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'structure' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLm.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Structure').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈstrʌktʃə/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 5SLm.02; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "Arrangement of parts, of organs, or of constituent particles, in a substance or body; manner of organization; as, the structure of a sentence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000057",
+    "reinforcement_atom_id": "ATOM-ELAI-000008",
+    "remedial_atom_id": "ATOM-ELAI-000056"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000055"
+   ],
+   "trigger_patterns": [
+    "\\bstructure\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. IV, p. 85): of the lecture On the Use of a Handkerchief, “the speaker dealt with his subject in the manner of a Book of Courtesy, giving directions of what to do, and warnings against things to be avoided… counselled his hearers not to indulge in any preliminary wavings” — the matter arranged into directions and warnings, the structure serving the talk's instructing purpose and the hearers' understanding. Webster 1913 sense check: 'structure' is the arrangement of parts — here, of a talk's parts.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Structure, n. 3. Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence. 4. (Biology) Manner of organization; the arrangement of the different tissues or parts.",
+  "webster_1913_headword": "Structure"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLm.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 85); carrying line quoted in definition_verification.",
+  "covering_objective_code": "5SLm.02",
+  "covering_objective_text_a3": "Structure relevant information in a way that supports the purpose and aids the listener’s understanding.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "structure"
+}

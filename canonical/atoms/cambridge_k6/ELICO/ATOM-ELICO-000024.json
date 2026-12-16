@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000024",
+ "cambridge_k6_mapping": {
+  "description": "Make simple inferences based on what is said or done in a text: conclude what the text shows but does not state",
+  "objective_code": "2Ri.12",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'infer' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Infer — To derive by deduction or by induction; to conclude or surmise from facts or premises; to accept or derive, as a consequence, conclusion, or probability; as, I inferred his determination from his silence. (v.t. 4)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ɪnˈfɜː/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Ri.12; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To derive by deduction or by induction; to conclude or surmise from facts or premises. A simple inference at Stage 2 is such a conclusion drawn from what is said or done in a text: from a character's words or actions to what they show but do not state."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000025",
+    "reinforcement_atom_id": "ATOM-ELICO-000019",
+    "remedial_atom_id": "ATOM-ELICO-000024"
+   },
+   "semantic_transformation_rules": [
+    "conclude_from_what_is_said_or_done",
+    "answer_from_text_only"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000019"
+   ],
+   "trigger_patterns": [
+    "\\binfer\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 4 states the record definition's core exactly: to infer is to conclude from facts or premises — Webster's own example concludes a man's determination from his silence, a conclusion from what is done, not said. The record's text clause is the Stage 2 reading application: what is said or done in the text supplies the facts, the inference is the conclusion derived from them.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To derive by deduction or by induction; to conclude or surmise from facts or premises; to accept or derive, as a consequence, conclusion, or probability; as, I inferred his determination from his silence. (v.t. 4)",
+  "webster_1913_headword": "Infer"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 2Ri.12 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Infer'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Ri.12",
+  "covering_objective_text_a3": "Make simple inferences based on what is said or done in a text.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "infer"
+}

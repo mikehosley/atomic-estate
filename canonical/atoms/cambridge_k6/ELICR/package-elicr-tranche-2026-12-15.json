@@ -1,0 +1,3529 @@
+{
+ "atomic_skills_bank_records": [
+  {
+   "atom_id": "ATOM-ELICR-000001",
+   "cambridge_k6_mapping": {
+    "description": "Infer an unstated meaning and point to the clues that support it",
+    "objective_code": "4Ri.11",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'infer' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Infer — To derive by deduction or by induction;",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ɪnˈfɜː/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Skill atom: every inference carries its evidence; no evidence, no inference.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To work out what a text means but does not say, by combining clues in the text with what the reader knows. An inference is a reasoned conclusion, not a guess: the clues must be pointable."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000002",
+      "reinforcement_atom_id": "ATOM-ELICR-000002",
+      "remedial_atom_id": "ATOM-ELICR-000001"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\binfer\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. sense 4 states the record definition's substance: an inference is a conclusion derived from facts or premises — a reasoned conclusion, not a guess; the record's text-clue formulation is the reading application of that sense.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To derive by deduction or by induction; to conclude or surmise from facts or premises; to accept or derive, as a consequence, conclusion, or probability.",
+    "webster_1913_headword": "Infer"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Make inferences from texts, including about story settings and characters Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Ri.11",
+    "covering_objective_text_a3": "Make inferences from texts, including about story settings and characters",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "infer"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000002",
+   "cambridge_k6_mapping": {
+    "description": "Select the exact evidence in a text that supports a claim",
+    "objective_code": "4Ri.15",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Evidence — That which makes evident or manifest; that which furnishes, or tends to furnish, proof; any mode of proof; the ground of belief or judgement. Spot-checked in this pass: the evidence entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/) and the entry confirmed as carrying the record's material.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈevɪdəns/",
+     "stress_pattern": "primary",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Skill atom: pairs with 'infer' — evidence is inference's other half.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "The words, facts or events in a text that support a claim or an inference. In critical reading, evidence is quoted or pointed to exactly, never paraphrased into something stronger."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000003",
+      "reinforcement_atom_id": "ATOM-ELICR-000003",
+      "remedial_atom_id": "ATOM-ELICR-000001"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000001",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bevidence\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster n. sense 1 states the record definition's substance: evidence is that which furnishes proof and grounds a claim or judgement; the record's critical-reading discipline (evidence quoted or pointed to exactly) is pedagogical extension, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "That which makes evident or manifest; that which furnishes, or tends to furnish, proof; any mode of proof; the ground of belief or judgement.",
+    "webster_1913_headword": "Evidence"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Answer questions with some reference to single points in a text Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Ri.15",
+    "covering_objective_text_a3": "Answer questions with some reference to single points in a text",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Supplemental carriage only: twin objective 3Ri.16 is entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 4Ri.15 alone.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplemental_bibliography": [
+    {
+     "date": "2026-12-15",
+     "objective_code": "3Ri.16",
+     "objective_text": "Answer questions with some reference to single points in a text.",
+     "relation": "Cross-stage twin of this record's covering objective 4Ri.15: the framework repeats this objective text at Stage 3 as 3Ri.16.",
+     "stage": 3,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    }
+   ],
+   "target_lexical_unit": "evidence"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000003",
+   "cambridge_k6_mapping": {
+    "description": "Draw a conclusion from a text and grade its strength honestly",
+    "objective_code": "5Ri.11",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Conclude — To reach as an end of reasoning; to infer, as from premises; to close, as an argument, by inferring.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/kənˈkluːd/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Skill atom: strength-grading of conclusions is part of the atom.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To reach a judgement after weighing the evidence in a text. A conclusion states what follows, and how strongly: must, probably, or possibly."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000004",
+      "reinforcement_atom_id": "ATOM-ELICR-000004",
+      "remedial_atom_id": "ATOM-ELICR-000002"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000002",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bconclude\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. senses 3–4 state the record definition's substance: concluding is reaching a judgement as the end of reasoning; the record's grading of strength (must / probably / possibly) is classroom elaboration, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To reach as an end of reasoning; to infer, as from premises; to close, as an argument, by inferring. To make a final determination or judgment concerning; to judge; to decide.",
+    "webster_1913_headword": "Conclude"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Make inferences from texts, including about the relationships between story characters Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Ri.11",
+    "covering_objective_text_a3": "Make inferences from texts, including about the relationships between story characters",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "conclude"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000004",
+   "cambridge_k6_mapping": {
+    "description": "Compare two items on a named point, testing both sides",
+    "objective_code": "4Ri.16",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Compare — To examine the character or qualities of, as of two or more persons or things, for the purpose of discovering their resemblances or differences;",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/kəmˈpeə/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Skill atom: taught as a pair with 'contrast'.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To examine two texts, characters or ideas side by side to find what is the same. Comparison names the point of comparison first, then tests both sides against it."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000005",
+      "reinforcement_atom_id": "ATOM-ELICR-000005",
+      "remedial_atom_id": "ATOM-ELICR-000003"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000003",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bcompare\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. sense 1 states the record definition's substance: comparison examines two or more things side by side to discover resemblances (and differences); the record's named-point-of-comparison discipline is pedagogical method, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To examine the character or qualities of, as of two or more persons or things, for the purpose of discovering their resemblances or differences; to bring into comparison.",
+    "webster_1913_headword": "Compare"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Recognise, compare and contrast the themes and features of texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Ri.16",
+    "covering_objective_text_a3": "Recognise, compare and contrast the themes and features of texts",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "compare"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000005",
+   "cambridge_k6_mapping": {
+    "description": "Contrast two items on the same named point used for comparison",
+    "objective_code": "4Ri.16",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Contrast — To set in opposition, or over against, in order to show the differences between, or the comparative excellences and defects of;",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/kənˈtrɑːst/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Skill atom: pair of 'compare'; same point, opposite question.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To examine two texts, characters or ideas side by side to find what is different. Contrast uses the same named point as comparison, so the difference is real and not a change of subject."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000006",
+      "reinforcement_atom_id": "ATOM-ELICR-000006",
+      "remedial_atom_id": "ATOM-ELICR-000004"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000004",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bcontrast\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. sense 1 states the record definition's substance exactly: contrast sets things over against each other to show their differences; the record's same-named-point discipline is pedagogical method, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To set in opposition, or over against, in order to show the differences between, or the comparative excellences and defects of; to compare by difference or contrariety of qualities.",
+    "webster_1913_headword": "Contrast"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Recognise, compare and contrast the themes and features of texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "4Ri.16",
+    "covering_objective_text_a3": "Recognise, compare and contrast the themes and features of texts",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "contrast"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000006",
+   "cambridge_k6_mapping": {
+    "description": "Evaluate a text against stated criteria",
+    "no_direct_objective": true,
+    "objective_code": "6Ri.11",
+    "objective_coverage": {
+     "a3_basis": "Comment on how a writer influences the reaction of readers; evaluation against criteria is not a named 0058 objective",
+     "a3_citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table)",
+     "a3_class": "code existed, objective did not cover the atom; no direct objective",
+     "direct_objective_in_0058": false,
+     "nearest_covering_objective_code": "6Ri.11",
+     "nearest_covering_objective_text": "Comment on how a writer influences the reaction of readers",
+     "note": "Cambridge Primary English 0058 v2.1 names no direct objective for this atom's skill. The objective cited on this record is the nearest covering objective, per A3. This flag stands on the record's own face; no other document need be opened to see it.",
+     "status": "NO_DIRECT_OBJECTIVE_IN_0058"
+    },
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Evaluate — To fix the value of; to rate; to appraise.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ɪˈvæljueɪt/",
+     "stress_pattern": "primary",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Skill atom: criteria first, judgement second — the order is the discipline.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To judge the quality, success or worth of a text or argument against stated criteria — how well it works, for whom, and by what measure. Evaluation without criteria is only opinion."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000007",
+      "reinforcement_atom_id": "ATOM-ELICR-000007",
+      "remedial_atom_id": "ATOM-ELICR-000005"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000005",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bevaluate\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster states the record definition's core: to evaluate is to fix the value of a thing — to judge its worth; the record's 'against stated criteria' is the classroom discipline of that judgement, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To fix the value of; to rate; to appraise.",
+    "webster_1913_headword": "Evaluate"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Comment on how a writer influences the reaction of readers Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective. No-direct-objective status stands on the record's own objective_coverage block: A3 class: no direct objective; evaluation against criteria is not a named 0058 objective; 6Ri.11 is the nearest covering objective.",
+    "covering_objective_code": "6Ri.11",
+    "covering_objective_text_a3": "Comment on how a writer influences the reaction of readers",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "evaluate"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000007",
+   "cambridge_k6_mapping": {
+    "description": "Justify an answer with reasons taken from the text",
+    "objective_code": "5Ri.15",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Justify — To prove or show to be just; to vindicate; to maintain or defend as conformable to law, right, justice, propriety, or duty. Spot-checked in this pass: the justify entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/) and the entry confirmed as carrying the record's material.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈdʒʌstɪfaɪ/",
+     "stress_pattern": "primary",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Skill atom: the classroom form of the evidence rule.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To give reasons that support a view or answer, drawn from the text. A justified answer can be disagreed with but cannot be dismissed as unfounded."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000008",
+      "reinforcement_atom_id": "ATOM-ELICR-000008",
+      "remedial_atom_id": "ATOM-ELICR-000006"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000006",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bjustify\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. sense 1 states the record definition's substance: to justify is to prove or show to be just — to give the reasons that support a view; the record's narrowing of the support to reasons drawn from the text is the classroom application, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To prove or show to be just; to vindicate; to maintain or defend as conformable to law, right, justice, propriety, or duty.",
+    "webster_1913_headword": "Justify"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Support answers to questions with reference to, or quotations from, one or more points in a text Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Ri.15",
+    "covering_objective_text_a3": "Support answers to questions with reference to, or quotations from, one or more points in a text",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "justify"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000008",
+   "cambridge_k6_mapping": {
+    "description": "Identify the viewpoint a text is written from",
+    "objective_code": "5Ri.17",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source — Webster carries the unit under its period form 'Point of view' (Point entry, reached by the View entry's cross-reference), and that entry carries the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Viewpoint (see Point of view, under Point) — Point of view: the relative position from which anything is seen or any subject is considered.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈvjuːpɔɪnt/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Skill atom: pairs with ELYT pragmatics at the top of the school.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "The position from which a text is written — who is speaking, what they value, and what they might leave out. Identifying the viewpoint is the first step in reading critically rather than absorbing."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000009",
+      "reinforcement_atom_id": "ATOM-ELICR-000009",
+      "remedial_atom_id": "ATOM-ELICR-000007"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000007",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bviewpoint\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster's 1913 has no separate 'Viewpoint' headword; the View entry directs 'Point of view, See under Point', and the Point entry defines it as quoted. The entry states the record definition's core — the position from which a subject is considered; the record's extensions (what the speaker values, what they might leave out) are critical-reading elaboration, not contradicted by the entry.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Point of view: the relative position from which anything is seen or any subject is considered.",
+    "webster_1913_headword": "Viewpoint (see Point of view, under Point)"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Comment on how a viewpoint is expressed in fiction and non-fiction texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Ri.17",
+    "covering_objective_text_a3": "Comment on how a viewpoint is expressed in fiction and non-fiction texts",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "viewpoint"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000009",
+   "cambridge_k6_mapping": {
+    "description": "Identify the persuasive moves in a text and name them",
+    "objective_code": "5Ri.05",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Persuade — To influence or gain over by argument, advice, entreaty, expostulation, etc.; to draw or incline to a determination by presenting sufficient motives.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/pəˈsweɪd/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Skill atom: reading-side first; writing-side use is governed by the honesty rule in the notes.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To try to make someone believe or do something, using reasons, emotion, or authority. Critical readers name the persuasive moves a text makes; writers in this family learn to make them honestly."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELYT-000001",
+      "reinforcement_atom_id": "ATOM-ELICR-000009",
+      "remedial_atom_id": "ATOM-ELICR-000008"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "grade_conclusion_strength"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000008",
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bpersuade\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. senses 1 and 3 state the record definition's substance: persuasion works by argument and reasons to incline or convince; the record's naming of emotion and authority among the means is classroom elaboration consistent with the entry's 'advice, entreaty, expostulation, etc.'.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To influence or gain over by argument, advice, entreaty, expostulation, etc.; to draw or incline to a determination by presenting sufficient motives. To convince by argument, or by reasons offered or suggested from reflection, etc.; to cause to believe.",
+    "webster_1913_headword": "Persuade"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify, discuss and compare the purposes and features of different non-fiction text types, including evaluating texts for purpose and clarity, and recognising use of personal and impersonal style Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+    "covering_objective_code": "5Ri.05",
+    "covering_objective_text_a3": "Identify, discuss and compare the purposes and features of different non-fiction text types, including evaluating texts for purpose and clarity, and recognising use of personal and impersonal style",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "persuade"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000010",
+   "cambridge_k6_mapping": {
+    "description": "Support an answer with exact words quoted from one or more points in a text",
+    "objective_code": "6Ri.14",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'quote' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md is held in the atomic estate and was read in this pass.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Quote — To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/kwəʊt/",
+     "stress_pattern": "primary",
+     "syllable_count": 1
+    },
+    "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md, carrying objective 6Ri.14. Carrying line quoted: \"Embed four to eight exact verbatim words from a text inside your own grammatical sentence, carried by a lead-in that keeps the sentence grammatical with the quote in place\"",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration. In answer work, quoting means embedding four to eight exact verbatim words from the text inside your own grammatical sentence, so the text itself supports the answer."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000006",
+      "reinforcement_atom_id": "ATOM-ELICR-000002",
+      "remedial_atom_id": "ATOM-ELICR-000010"
+     },
+     "semantic_transformation_rules": [
+      "quote_exact_words_only",
+      "embed_quote_in_own_sentence",
+      "require_pointable_evidence"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000002",
+      "ATOM-ELICO-000002"
+     ],
+     "trigger_patterns": [
+      "\\bquote\\b",
+      "\\bquotation\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster v.t. sense 1 states the record definition's core exactly: citing a passage by way of authority — the supporting move the objective names. The record's four-to-eight-word embedding rule is the carrying stock's discipline for doing it.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
+    "webster_1913_headword": "Quote"
+   },
+   "linguistic_container_type": "STANDARD_POS_VERB",
+   "stage_verification": {
+    "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 6Ri.14 verbatim as quoted here. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+    "covering_objective_code": "6Ri.14",
+    "covering_objective_text_a3": "Support answers to questions with reference to, or quotations from, one or more points in a text.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "quote"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000011",
+   "cambridge_k6_mapping": {
+    "description": "Distinguish a fact, which states what is real and can be checked, from an opinion, which is a judgement a person holds",
+    "objective_code": "3Ri.13",
+    "stage": "Stage 3 (Grade 3)"
+   },
+   "citation_verification": {
+    "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'fact and opinion' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_g10_12/g11/records/lesson-M3-L03/atom--grade-11--lesson-m3-l03--std--carried-in-rewrite--m3-l03-std-02.md is held in the atomic estate and was read in this pass.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Fact — Reality; actuality; truth; as, he, in fact, excelled all the rest; the fact is, he was beaten.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/fækt ənd əˈpɪnjən/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 5
+    },
+    "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_g10_12/g11/records/lesson-M3-L03/atom--grade-11--lesson-m3-l03--std--carried-in-rewrite--m3-l03-std-02.md, carrying objective 3Ri.13. Carrying line quoted: \"distinguishing between main ideas and supporting details and between fact and opinion\"",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "A fact is reality; actuality; truth — a statement of a thing done or existing, which can be checked. An opinion is a notion or conviction founded on probable evidence; belief stronger than impression, less strong than positive knowledge. Telling the two apart is the first critical-reading distinction."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000006",
+      "reinforcement_atom_id": "ATOM-ELICR-000002",
+      "remedial_atom_id": "ATOM-ELICR-000011"
+     },
+     "semantic_transformation_rules": [
+      "test_checkable_against_reality",
+      "label_judgement_as_opinion"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000002"
+     ],
+     "trigger_patterns": [
+      "\\bfact\\b",
+      "\\bopinion\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster n. sense 3 under Fact states the fact pole exactly ('Reality; actuality; truth'); the opinion pole is Webster n. sense 1 under Opinion, read on the same entry face pass: 'a notion or conviction founded on probable evidence; belief stronger than impression, less strong than positive knowledge'. Together the two entries carry the distinction the record teaches.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Reality; actuality; truth; as, he, in fact, excelled all the rest; the fact is, he was beaten.",
+    "webster_1913_headword": "Fact"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.13 verbatim as quoted here. Carrying stock: canonical/scsa_g10_12/g11/records/lesson-M3-L03/atom--grade-11--lesson-m3-l03--std--carried-in-rewrite--m3-l03-std-02.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+    "covering_objective_code": "3Ri.13",
+    "covering_objective_text_a3": "Begin to distinguish between fact and opinion in texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Supplemental carriage only: twin objectives 4Ri.12, 5Ri.12 and 6Ri.12 are entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.13 alone.",
+    "previous_stage_string": "Stage 3 (Grade 3)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 3,
+    "verified_stage_string": "Stage 3 (Grade 3)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplemental_bibliography": [
+    {
+     "date": "2026-12-15",
+     "objective_code": "4Ri.12",
+     "objective_text": "Begin to distinguish between fact and opinion in texts.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.13: the framework repeats this objective text at Stage 4 as 4Ri.12.",
+     "stage": 4,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "5Ri.12",
+     "objective_text": "Distinguish between fact and opinion in a range of texts.",
+     "relation": "Cross-stage near-twin of this record's covering objective 3Ri.13: the framework repeats this objective at Stage 5 as 5Ri.12 with stage-graded wording only — the 'Begin to' prefix of the primary text is dropped and the scope phrase reads 'in a range of texts' where the primary text reads 'in texts'; the skill substance is identical.",
+     "stage": 5,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "6Ri.12",
+     "objective_text": "Distinguish between fact and opinion in a range of texts.",
+     "relation": "Cross-stage near-twin of this record's covering objective 3Ri.13: the framework repeats this objective at Stage 6 as 6Ri.12 with stage-graded wording only — the 'Begin to' prefix of the primary text is dropped and the scope phrase reads 'in a range of texts' where the primary text reads 'in texts'; the skill substance is identical.",
+     "stage": 6,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    }
+   ],
+   "target_lexical_unit": "fact and opinion"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000012",
+   "cambridge_k6_mapping": {
+    "description": "Explore what a text implies but does not say outright — the meaning carried beneath the surface words",
+    "objective_code": "3Ri.10",
+    "stage": "Stage 3 (Grade 3)"
+   },
+   "citation_verification": {
+    "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'implication' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md is held in the atomic estate and was read in this pass.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Implication — An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˌɪmplɪˈkeɪʃən/",
+     "stress_pattern": "primary",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md, carrying objective 3Ri.10. Carrying line quoted: \"Connect a poetic sound or form choice, or a dramatic stage direction, to the hidden subtext beneath it — never to the surface literal action alone\"",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "An implying, or that which is implied, but not expressed; something which may fairly be understood, though not expressed in words. An implication is the hidden meaning beneath a text's surface: the reader connects a clue in the text to the subtext it carries, never to the surface literal action alone."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000001",
+      "reinforcement_atom_id": "ATOM-ELICR-000003",
+      "remedial_atom_id": "ATOM-ELICR-000012"
+     },
+     "semantic_transformation_rules": [
+      "require_pointable_evidence",
+      "never_surface_literal_alone"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000001",
+      "ATOM-ELICO-000002"
+     ],
+     "trigger_patterns": [
+      "\\bimplication\\b",
+      "\\bsubtext\\b",
+      "\\bimplicit\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster n. sense 2 states the record definition's core exactly: what is implied but not expressed — the implicit meaning the objective names. Note on the unit: 'subtext', the carrying stock's own term, has no entry in Webster's Revised Unabridged Dictionary (1913) (entry face checked 2026-12-15; no entry), so the unit is cut as 'implication', the 1913 headword carrying the same sense.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
+    "webster_1913_headword": "Implication"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.10 verbatim as quoted here. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+    "covering_objective_code": "3Ri.10",
+    "covering_objective_text_a3": "Explore implicit meanings in a range of texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Supplemental carriage only: twin objectives 1Ri.09, 2Ri.10, 4Ri.09, 5Ri.09 and 6Ri.08 are entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.10 alone.",
+    "previous_stage_string": "Stage 3 (Grade 3)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 3,
+    "verified_stage_string": "Stage 3 (Grade 3)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplemental_bibliography": [
+    {
+     "date": "2026-12-15",
+     "objective_code": "1Ri.09",
+     "objective_text": "Explore implicit meanings in simple texts.",
+     "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 1 as 1Ri.09 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
+     "stage": 1,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "2Ri.10",
+     "objective_text": "Explore implicit meanings in simple texts.",
+     "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 2 as 2Ri.10 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
+     "stage": 2,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "4Ri.09",
+     "objective_text": "Explore implicit meanings in a range of texts.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 4 as 4Ri.09.",
+     "stage": 4,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "5Ri.09",
+     "objective_text": "Explore implicit meanings in a range of texts.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 5 as 5Ri.09.",
+     "stage": 5,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "6Ri.08",
+     "objective_text": "Explore implicit meanings in a range of texts.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 6 as 6Ri.08.",
+     "stage": 6,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    }
+   ],
+   "target_lexical_unit": "implication"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000013",
+   "cambridge_k6_mapping": {
+    "description": "Recognise the theme of a text — the big subject it is about — and spot the same theme in different texts",
+    "objective_code": "3Ri.17",
+    "stage": "Stage 3 (Grade 3)"
+   },
+   "citation_verification": {
+    "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'theme' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_y1_9/y6/records/elien/atom--year-06--elien--separable--wa6elien1.md is held in the atomic estate and was read in this pass.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Theme — A subject or topic on which a person writes or speaks; a proposition for discussion or argument; a text.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/θiːm/",
+     "stress_pattern": "primary",
+     "syllable_count": 1
+    },
+    "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y6/records/elien/atom--year-06--elien--separable--wa6elien1.md, carrying objective 3Ri.17. Carrying line quoted: \"Identify similarities and differences in literary texts on similar topics, themes or plots.\"",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "A subject or topic on which a person writes or speaks. In reading, a text's theme is its governing subject — the big idea the whole text is about — and the same theme can be recognised across different texts on similar topics, themes or plots."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000004",
+      "reinforcement_atom_id": "ATOM-ELICO-000004",
+      "remedial_atom_id": "ATOM-ELICR-000013"
+     },
+     "semantic_transformation_rules": [
+      "name_governing_subject",
+      "test_theme_across_whole_text"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000004"
+     ],
+     "trigger_patterns": [
+      "\\btheme\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster n. sense 1 states the record definition's core: the subject or topic a text is on. The record's cross-text clause is the carrying stock's own move: identifying similarities in literary texts on similar themes.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "A subject or topic on which a person writes or speaks; a proposition for discussion or argument; a text.",
+    "webster_1913_headword": "Theme"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.17 verbatim as quoted here. Carrying stock: canonical/scsa_y1_9/y6/records/elien/atom--year-06--elien--separable--wa6elien1.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+    "covering_objective_code": "3Ri.17",
+    "covering_objective_text_a3": "Recognise the theme of a text, and common themes in different texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded",
+    "previous_stage_string": "Stage 3 (Grade 3)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 3,
+    "verified_stage_string": "Stage 3 (Grade 3)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "theme"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000014",
+   "cambridge_k6_mapping": {
+    "description": "Discuss a text read or heard, giving reasons for personal preferences — what you liked and did not like, and why",
+    "objective_code": "2Ra.03",
+    "stage": "Stage 2 (Grade 2)"
+   },
+   "citation_verification": {
+    "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'preference' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_y1_9/y2/records/elien/atom--year-02--elien--separable--wa2elien1.md is held in the atomic estate and was read in this pass.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Preference — The act of Preferring, or the state of being preferred; the setting of one thing before another; precedence; higher estimation; predilection; choice; also, the power or opportunity of choosing.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈprefrəns/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y2/records/elien/atom--year-02--elien--separable--wa2elien1.md, carrying objective 2Ra.03. Carrying line quoted: \"Identify features of literary texts, such as characters, events and settings, and give reasons for personal preferences.\"",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "The act of preferring; the setting of one thing before another; choice. In response work, a preference is a stated like or dislike about a text, and it only counts when its reasons are given — the features of the text the preference rests on."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000007",
+      "reinforcement_atom_id": "ATOM-ELICO-000009",
+      "remedial_atom_id": "ATOM-ELICR-000014"
+     },
+     "semantic_transformation_rules": [
+      "state_preference_with_reasons",
+      "point_to_text_feature"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000001"
+     ],
+     "trigger_patterns": [
+      "\\bpreference\\b",
+      "\\blikes and dislikes\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Webster n. sense 1 states the record definition's core: preferring as setting one thing before another by estimation and choice. The record's reasons clause is the carrying stock's own requirement: reasons for personal preferences.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "The act of Preferring, or the state of being preferred; the setting of one thing before another; precedence; higher estimation; predilection; choice; also, the power or opportunity of choosing.",
+    "webster_1913_headword": "Preference"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 2Ra.03 verbatim as quoted here. Carrying stock: canonical/scsa_y1_9/y2/records/elien/atom--year-02--elien--separable--wa2elien1.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+    "covering_objective_code": "2Ra.03",
+    "covering_objective_text_a3": "Discuss texts read or heard, including giving reasons for likes and dislikes.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "None recorded",
+    "previous_stage_string": "Stage 2 (Grade 2)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 2,
+    "verified_stage_string": "Stage 2 (Grade 2)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "preference"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000015",
+   "cambridge_k6_mapping": {
+    "description": "Identify, discuss and compare the purposes of different non-fiction text types — the end or aim each is written to reach — and the features that serve the purpose, including how a text persuades the reader",
+    "objective_code": "4Ri.05",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'purpose' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §386 (classification of prose by aim) and §394 (Persuasion).",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈpɜːpəs/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), with the target unit's sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 4Ri.05; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "verified_definition": "The end or aim a text is written to reach. Nesfield's classification of prose according to matter assigns each kind its aim: technical composition's 'one aim is to instruct'; History, Biography and Description aim to instruct and also to please; the literature of Persuasion aims 'to incite men to do some particular act'. A reader identifies a text's purpose from the aim its kind declares and from the features that serve that aim."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000021",
+      "reinforcement_atom_id": "ATOM-ELICR-000009",
+      "remedial_atom_id": "ATOM-ELICR-000015"
+     },
+     "semantic_transformation_rules": [
+      "name_the_aim_before_the_features",
+      "match_feature_to_purpose"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000011",
+      "ATOM-ELICR-000002"
+     ],
+     "trigger_patterns": [
+      "\\bpurpose\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "nesfield_manual_evidence": "Nesfield Manual §386: 'Literary prose may be further subdivided under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour'; of Technical composition: 'Its one aim is to instruct — to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need'; the scheme: 'I. History: aim — to instruct and also to please... VI. Persuasion: aim — to incite men to do some particular act.' §394: 'Persuasion is the art of influencing the will of another by means of words, and leading him to do some particular act.'",
+    "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §§386, 394): prose is classified by the aim each kind serves — instruct, instruct-and-please, incite to act — so a non-fiction text's purpose is read off its kind and the features serving that aim; §394 states the persuasive case, the framework's named inclusion. Webster 1913 sense check: 'Purpose' is the end or aim to which the view is directed.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "That which a person sets before himself as an object to be reached or accomplished; the end or aim to which the view is directed in any plan, measure, or exertion; view; aim; design; intention; plan.",
+    "webster_1913_headword": "Purpose"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII §§386, 394; carrying line quoted in definition_verification.",
+    "covering_objective_code": "4Ri.05",
+    "covering_objective_text_a3": "Identify, discuss and compare the purposes and features of different non-fiction text types, including how texts persuade the reader.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "purpose"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000016",
+   "cambridge_k6_mapping": {
+    "description": "Explain how a story's settings and characters are developed, identifying the key words and phrases that do the developing",
+    "objective_code": "4Ri.08",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'character' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §§390, 392(3), 398(1).",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈkærəktə/",
+     "stress_pattern": "primary",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), with the target unit's sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 4Ri.08; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "verified_definition": "One of the persons of a drama or novel, known by the peculiar quality, or the sum of qualities, by which that person is distinguished from others. In the novel, which 'turns chiefly on manners and character', personal character is shown less by startling adventures than by trivial incidents, and by the talk the novelist puts in the character's mouth, 'suited to their respective characters and ranks'; the setting is developed by description, the kind of composition which describes objects and places."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000023",
+      "reinforcement_atom_id": "ATOM-ELICR-000010",
+      "remedial_atom_id": "ATOM-ELICR-000016"
+     },
+     "semantic_transformation_rules": [
+      "point_to_the_words_that_show",
+      "trait_from_incident_and_talk"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000002"
+     ],
+     "trigger_patterns": [
+      "\\bcharacter\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "nesfield_manual_evidence": "Nesfield Manual §392(3): 'A novel is a tale that turns chiefly on manners and character... In such writings personal character is shown less by startling adventures than by trivial incidents.' §398(1): 'Those novelists who make the imitation of nature the secret of their art, cause their actors to talk in a manner suited to their respective characters and ranks.' §390: 'Under this heading we place that kind of composition which describes objects, as distinct from history or biography, which relates events, public or private'; its models 'describe countries and places of world-wide interest... and give graphic descriptions of natural scenery.'",
+    "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §§390, 392, 398): character is developed by incident and by the character's own words (the key words and phrases the objective asks the reader to identify); setting is developed by description of objects and places. Webster 1913 sense check: 'Character' is both the sum of distinguishing qualities and one of the persons of a drama or novel.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Sense 3: 'The peculiar quality, or the sum of qualities, by which a person or a thing is distinguished from others; the stamp impressed by nature, education, or habit; that which a person or thing really is; nature; disposition.' Sense 10: 'One of the persons of a drama or novel.'",
+    "webster_1913_headword": "Character"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII §§390, 392, 398; carrying line quoted in definition_verification.",
+    "covering_objective_code": "4Ri.08",
+    "covering_objective_text_a3": "Explain how settings and characters are developed, identifying key words and phrases from the story.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "character"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000017",
+   "cambridge_k6_mapping": {
+    "description": "Identify the viewpoint from which a story is told — the relative position from which its events are seen and related",
+    "objective_code": "4Ri.17",
+    "stage": "Stage 4 (Grade 4)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Point — Point of view: the relative position from which anything is seen or any subject is considered.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/pɔɪnt əv vjuː/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), with the telling positions instanced from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 4Ri.17; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "The relative position from which anything is seen or any subject is considered. A story is told from a point of view: the position of the one who relates it, and the position colours the telling — Nesfield's biography chapter instances a life 'written from the point of view of an admirer, nay, of a disciple'. His forms of composition mark the positions a telling can take: narration, where the subject is expressed 'in the form of continuous narrative', and dramatic composition, where 'the whole of the story... is told in the conversations of the dramatis personae'."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000026",
+      "reinforcement_atom_id": "ATOM-ELICR-000008",
+      "remedial_atom_id": "ATOM-ELICR-000017"
+     },
+     "semantic_transformation_rules": [
+      "name_who_relates",
+      "position_colours_telling"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000008"
+     ],
+     "trigger_patterns": [
+      "\\bpoint of view\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying line (Webster 1913, Point, collocations): 'Point of view, the relative position from which anything is seen or any subject is considered' — the record definition's core. Nesfield Manual §389 instances the position at work in a telling ('written from the point of view of an admirer, nay, of a disciple'), and §§398(3), 401 mark narration and dramatic telling as the positions from which a story can be told. This record is the Stage 4 story-specific companion to ATOM-ELICR-000008 (viewpoint, 5Ri.17).",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Point of view, the relative position from which anything is seen or any subject is considered.",
+    "webster_1913_headword": "Point of view (under Point)"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Point; Nesfield Manual §§389, 398, 401; carrying line quoted in definition_verification.",
+    "covering_objective_code": "4Ri.17",
+    "covering_objective_text_a3": "Identify the viewpoint from which a story is told.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 4 (Grade 4)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 4,
+    "verified_stage_string": "Stage 4 (Grade 4)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "point of view"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000018",
+   "cambridge_k6_mapping": {
+    "description": "Use skimming and scanning appropriately depending on the type of information required: skim to cull the principal facts or thoughts, scan to search point by point for something specific",
+    "objective_code": "5Ri.13",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Skim v.t. 4 and Scan v.t. 4.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈskɪmɪŋ ənd ˈskænɪŋ/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 5
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 5Ri.13; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "Two rapid ways of reading, chosen by the type of information required. To skim is, figuratively, 'to read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper'. To scan, in its reading sense, is 'to examine quickly, from point to point, in search of something specific; as, to scan an article for mention of a particular person'. Skimming takes the principal facts of the whole; scanning hunts the one specific thing."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000024",
+      "reinforcement_atom_id": "ATOM-ELICR-000019",
+      "remedial_atom_id": "ATOM-ELICR-000018"
+     },
+     "semantic_transformation_rules": [
+      "match_strategy_to_information_required",
+      "gist_by_skimming_specific_by_scanning"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000002"
+     ],
+     "trigger_patterns": [
+      "\\bskimming\\b|\\bscanning\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines (Webster 1913): 'Skim' v.t. sense 4 states skimming's reading act and its yield (the principal facts or thoughts); 'Scan' v.t. sense 4 states scanning's reading act and its object (something specific). The choice between them is the framework's 'depending on the type of information required': principal facts — skim; a specific item — scan.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Skim, v.t. 4: 'Fig.: To read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper.' Scan, v.t. 4: 'To examine quickly, from point to point, in search of something specific; as, to scan an article for mention of a particular person.'",
+    "webster_1913_headword": "Skim; Scan"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Skim and Scan; carrying line quoted in definition_verification.",
+    "covering_objective_code": "5Ri.13",
+    "covering_objective_text_a3": "Use scanning and skimming appropriately depending on the type of information required.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "skimming and scanning"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000019",
+   "cambridge_k6_mapping": {
+    "description": "Locate and use relevant information — knowledge that bears upon the case in hand — from a single text or from different texts",
+    "objective_code": "5Ri.14",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Information n. 2, Relevant a. 2, Scan v.t. 4.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈreləvənt ˌɪnfəˈmeɪʃən/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 6
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 5Ri.14; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "Knowledge derived from reading, observation, or instruction, that bears upon the case in hand. Webster defines information as knowledge 'derived from reading, observation, or instruction', and relevant as 'bearing upon, or properly applying to, the case in hand; pertinent; applicable'. The reader locates it by examining the text quickly, from point to point, in search of the specific thing required, and uses what bears on the question — drawn from a single text or from different texts."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000024",
+      "reinforcement_atom_id": "ATOM-ELICR-000018",
+      "remedial_atom_id": "ATOM-ELICR-000019"
+     },
+     "semantic_transformation_rules": [
+      "test_pertinence_to_the_question",
+      "locate_before_using"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000018"
+     ],
+     "trigger_patterns": [
+      "\\brelevant information\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines (Webster 1913): 'Information' sense 2 gives the matter (knowledge derived from reading); 'Relevant' sense 2 gives the filter (bearing upon the case in hand); 'Scan' v.t. sense 4 gives the locating act (examine quickly, from point to point, in search of something specific). Together they state the objective's whole performance: locate, test for relevance, use.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Information, n. 2: 'knowledge derived from reading, observation, or instruction'. Relevant, a. 2: 'Bearing upon, or properly applying to, the case in hand; pertinent; applicable.' Scan, v.t. 4: 'To examine quickly, from point to point, in search of something specific.'",
+    "webster_1913_headword": "Information; Relevant"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.14 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Relevant and Scan; carrying line quoted in definition_verification.",
+    "covering_objective_code": "5Ri.14",
+    "covering_objective_text_a3": "Locate and use relevant information from a single text or different texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "relevant information"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000020",
+   "cambridge_k6_mapping": {
+    "description": "Recognise, compare and contrast the themes, features and language of texts: comparison puts equals together on likeness of quality, contrast sets opposites against each other",
+    "objective_code": "5Ri.16",
+    "stage": "Stage 5 (Grade 5)"
+   },
+   "citation_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Crabb's English Synonymes (archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited entry was read at the carrying part. Source held in the company source library.",
+    "basis": "Cited source held in the company source library (Crabb, English Synonymes Explained, 1816); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material. The theme sense was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+    "cited_source": "Crabb, George. English Synonymes Explained (1816)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: COMPARISON, CONTRAST — 'Likeness in the quality and difference in the degree are requisite for a comparison; likeness in the degree and opposition in the quality are requisite for a contrast.'",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/kəmˈpærɪsən ənd ˈkɒntrɑːst/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 6
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Crabb, English Synonymes Explained (1816), with the theme sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 5Ri.16; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Crabb, George. English Synonymes Explained (1816)",
+    "verified_definition": "Comparison is 'the putting together of equals': 'likeness in the quality and difference in the degree are requisite for a comparison'. Contrast is 'the placing one thing opposite to another': 'likeness in the degree and opposition in the quality are requisite for a contrast'. Applied to texts, the reader compares their themes — each text's subject or topic — their features and their language where the quality is alike, and contrasts them where the quality is opposed; comparison 'serves to ascertain the true relation of objects'."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000006",
+      "reinforcement_atom_id": "ATOM-ELICR-000004",
+      "remedial_atom_id": "ATOM-ELICR-000020"
+     },
+     "semantic_transformation_rules": [
+      "likeness_of_quality_for_comparison",
+      "opposition_of_quality_for_contrast",
+      "same_point_both_sides"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000013",
+      "ATOM-ELICR-000004"
+     ],
+     "trigger_patterns": [
+      "\\bcomparison\\b|\\bcontrast\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Crabb's English Synonymes (archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited entry was read at the carrying part. Source held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Crabb, George. English Synonymes Explained (1816)",
+    "crabb_1816_entry_evidence": "Crabb, COMPARISON, CONTRAST: 'COMPARISON, from compare, and the Latin comparo, or com and par, equal, signifies the putting together of equals. CONTRAST, in French contraster, Latin contrasto, or contra and sto, to stand against, signifies the placing one thing opposite to another. Likeness in the quality and difference in the degree are requisite for a comparison; likeness in the degree and opposition in the quality are requisite for a contrast: things of the same color are compared; those of an opposite color are contrasted... Comparison is of a practical utility, it serves to ascertain the true relation of objects; contrast is of utility among poets, it serves to heighten the effect of opposite qualities.'",
+    "crabb_1816_headword": "Comparison, Contrast",
+    "date": "2026-12-15",
+    "note": "Carrying lines (Crabb, English Synonymes, entry COMPARISON, CONTRAST, pp. 224–225 of the held edition): the distinction itself is the skill the objective names — compare on likeness of quality, contrast on opposition of quality — applied here to the framework's objects (themes, features, language). Webster 1913 sense check for the first object: 'Theme' is 'a subject or topic on which a person writes or speaks'.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "A subject or topic on which a person writes or speaks; a proposition for discussion or argument; a text.",
+    "webster_1913_headword": "Theme"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.16 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Crabb, English Synonymes, COMPARISON, CONTRAST; carrying line quoted in definition_verification.",
+    "covering_objective_code": "5Ri.16",
+    "covering_objective_text_a3": "Recognise, compare and contrast the themes, features and language of texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 5 (Grade 5)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 5,
+    "verified_stage_string": "Stage 5 (Grade 5)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "comparison and contrast"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000021",
+   "cambridge_k6_mapping": {
+    "description": "Identify, discuss and compare the purposes and features of different non-fiction text types, including the balanced written argument, which states its own side moderately and does full justice to the side it differs from",
+    "objective_code": "6Ri.05",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'argument' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §§387, 391.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈbælənst ˈɑːɡjəmənt/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), with the target unit's sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.05; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "verified_definition": "An argument — 'a reason or reasons offered in proof, to induce belief, or convince the mind' — written with balance. Nesfield's rule for argumentation: 'a judicious writer is careful (1) to adopt a moderate tone in stating his own side of the question; (2) to do full justice to the side from which he differs'; and the reader 'will not give full confidence to his author, unless he finds the opposite case exhibited with scrupulous and anxious candour'. The balanced argument is one of the non-fiction kinds — Nesfield lists 'Controversy or argumentation' among the varieties of technical composition — whose purpose and features the Stage 6 reader identifies and compares."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000025",
+      "reinforcement_atom_id": "ATOM-ELICR-000015",
+      "remedial_atom_id": "ATOM-ELICR-000021"
+     },
+     "semantic_transformation_rules": [
+      "both_sides_stated",
+      "moderate_tone_own_side",
+      "full_justice_other_side"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000015"
+     ],
+     "trigger_patterns": [
+      "\\bbalanced argument\\b|\\bargument\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "nesfield_manual_evidence": "Nesfield Manual §391: 'Reflective composition, dealing as it does with general principles, about which opinions may differ, is sometimes forced to resort to argumentation. In such a case a judicious writer is careful (1) to adopt a moderate tone in stating his own side of the question; (2) to do full justice to the side from which he differs.' Quoted there from Abbott and Seeley: 'When the reader sees a case made out too clearly, he has time to suspect that the opposite case has been suppressed, and will not give full confidence to his author, unless he finds the opposite case exhibited with scrupulous and anxious candour.' §387: 'Technical composition is seen in three different varieties — (a) The formal exposition of theory and fact; (b) The history of inventions and discoveries; (c) Controversy or argumentation.'",
+    "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §§387, 391): §391 states the balance rule clause by clause — moderate tone for one's own side, full justice to the other, the opposite case exhibited with candour — and §387 places argumentation among the non-fiction kinds whose purposes and features Stage 6 compares (companion record: ATOM-ELICR-000015, purpose, 4Ri.05). Webster 1913 sense check: 'Argument' is reasons offered in proof to induce belief.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "A reason or reasons offered in proof, to induce belief, or convince the mind; reasoning expressed in words; as, an argument about, concerning, or regarding a proposition, for or in favor of it, or against it.",
+    "webster_1913_headword": "Argument"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII §§387, 391; carrying line quoted in definition_verification.",
+    "covering_objective_code": "6Ri.05",
+    "covering_objective_text_a3": "Identify, discuss and compare the purposes and features of different non-fiction text types, including balanced written arguments.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "balanced argument"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000022",
+   "cambridge_k6_mapping": {
+    "description": "Make a range of plausible inferences from texts — truths drawn from what a text admits or supposes, held at the strength the evidence gives them: probable, not certain",
+    "objective_code": "6Ri.10",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Inference — The act or process of inferring by deduction or induction; a truth or proposition drawn from another which is admitted or supposed to be true.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈɪnfərəns/",
+     "stress_pattern": "primary",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.10; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "The act or process of inferring by deduction or induction; and that which is inferred, 'a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction'. Webster's usage note grades the strength: 'An inference is literally that which is brought in; and hence, a deduction or induction from premises, — something which follows as certainly or probably true... We infer what is particular or probable; we conclude what is certain.' A plausible inference is one the text's admitted facts make probable, and the reader holds it at that strength."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000003",
+      "reinforcement_atom_id": "ATOM-ELICR-000001",
+      "remedial_atom_id": "ATOM-ELICR-000022"
+     },
+     "semantic_transformation_rules": [
+      "draw_only_from_admitted_premises",
+      "grade_probable_not_certain"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000001",
+      "ATOM-ELICR-000002"
+     ],
+     "trigger_patterns": [
+      "\\binferences?\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines (Webster 1913, Inference): sense 1 names the act, sense 2 the product drawn from admitted premises, and the usage note (Inference, Conclusion) supplies the plausibility grading the objective's 'plausible' requires — probable, short of the certain. Companion records: ATOM-ELICR-000001 (infer, the verb act) and ATOM-ELICR-000003 (conclude, the stronger close).",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "1. The act or process of inferring by deduction or induction. 2. That which inferred; a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction. Usage: 'We infer what is particular or probable; we conclude what is certain. In a chain of reasoning we have many inferences, which lead to the ultimate conclusion.'",
+    "webster_1913_headword": "Inference"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.10 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Inference; carrying line quoted in definition_verification.",
+    "covering_objective_code": "6Ri.10",
+    "covering_objective_text_a3": "Make a range of plausible inferences from texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "inference"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000023",
+   "cambridge_k6_mapping": {
+    "description": "Comment on how a writer influences the reaction of readers, including how they present characters and settings and evoke particular moods — a temporary state of mind in regard to passion or feeling, such as suspense, anger or excitement",
+    "objective_code": "6Ri.11",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Mood — Temper of mind; temporary state of the mind in regard to passion or feeling; Suspense n. 1.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/muːd/",
+     "stress_pattern": "primary",
+     "syllable_count": 1
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), with the writer's influence on readers instanced from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 6Ri.11; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "Temper of mind; temporary state of the mind in regard to passion or feeling; humor; as, a melancholy mood. A writer evokes such a mood in readers as persuasion influences the will 'by means of words': Nesfield's Mark Antony, having obtained a hearing, 'begins to correct their judgment of Caesar... and finally so exasperates them that they seize lighted torches and run off to Brutus's house' — anger worked up by presentation and arrangement. Suspense, the framework's first named mood, is 'a state of uncertainty and expectation, with anxiety or apprehension'."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000026",
+      "reinforcement_atom_id": "ATOM-ELICR-000006",
+      "remedial_atom_id": "ATOM-ELICR-000023"
+     },
+     "semantic_transformation_rules": [
+      "name_the_mood_and_its_words",
+      "reaction_traced_to_presentation"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000016"
+     ],
+     "trigger_patterns": [
+      "\\bmood\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines: Webster 1913 'Mood' (temper entry) states what a mood is; 'Suspense' n. 1 states the framework's named mood. Nesfield Manual §394 defines the writer's influence ('Persuasion is the art of influencing the will of another by means of words') and §394(c) instances a reaction evoked to the point of action in the Antony passage; presentation of characters and settings is carried by the companion record ATOM-ELICR-000016 (character, 4Ri.08).",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Mood, n.: 'Temper of mind; temporary state of the mind in regard to passion or feeling; humor; as, a melancholy mood; a suppliant mood.' Suspense, n. 1: 'The state of being suspended; specifically, a state of uncertainty and expectation, with anxiety or apprehension; indetermination; indecision; as, the suspense of a person waiting for the verdict of a jury.'",
+    "webster_1913_headword": "Mood"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.11 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Mood and Suspense; Nesfield Manual §394; carrying line quoted in definition_verification.",
+    "covering_objective_code": "6Ri.11",
+    "covering_objective_text_a3": "Comment on how a writer influences the reaction of readers, including how they present characters and settings, and evoke particular moods (e.g. suspense, anger, excitement).",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "mood"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000024",
+   "cambridge_k6_mapping": {
+    "description": "Locate and use relevant information confidently and efficiently, from one or more points in a text, or from different texts",
+    "objective_code": "6Ri.13",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Information n. 1–2, Scan v.t. 4, Relevant a. 2.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˌɪnfəˈmeɪʃən/",
+     "stress_pattern": "primary",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.13; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "Knowledge derived from reading, observation, or instruction. At Stage 6 the reader locates it confidently and efficiently: examining the text quickly, from point to point, in search of the specific thing required — Webster's reading sense of scan — testing what is found for relevance, 'bearing upon, or properly applying to, the case in hand', and drawing it together from one or more points in a text, or from different texts, for use."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000010",
+      "reinforcement_atom_id": "ATOM-ELICR-000019",
+      "remedial_atom_id": "ATOM-ELICR-000024"
+     },
+     "semantic_transformation_rules": [
+      "search_point_to_point",
+      "gather_across_points_and_texts"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000019",
+      "ATOM-ELICR-000018"
+     ],
+     "trigger_patterns": [
+      "\\binformation\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines (Webster 1913): 'Information' senses 1–2 give the matter (knowledge communicated, or derived from reading); 'Scan' v.t. 4 gives the efficient locating act across points ('from point to point, in search of something specific'); 'Relevant' a. 2 gives the use test. This is the Stage 6 extension of ATOM-ELICR-000019 (relevant information, 5Ri.14): same stock, wider gathering — one or more points, different texts — at speed.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Information, n. 1: 'The act of informing, or communicating knowledge or intelligence.' 2: 'knowledge derived from reading, observation, or instruction'. Scan, v.t. 4: 'To examine quickly, from point to point, in search of something specific; as, to scan an article for mention of a particular person.' Relevant, a. 2: 'Bearing upon, or properly applying to, the case in hand; pertinent; applicable.'",
+    "webster_1913_headword": "Information"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Scan and Relevant; carrying line quoted in definition_verification.",
+    "covering_objective_code": "6Ri.13",
+    "covering_objective_text_a3": "Locate and use relevant information from one or more points in a text, or from different texts, confidently and efficiently.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "information"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000025",
+   "cambridge_k6_mapping": {
+    "description": "Comment on how different viewpoints are expressed in fiction and non-fiction texts, identifying the bias — the leaning of the mind toward one side — that the expression carries",
+    "objective_code": "6Ri.16",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Bias — A leaning of the mind; propensity or prepossession toward an object or view, not leaving the mind indifferent.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈbaɪəs/",
+     "stress_pattern": "primary",
+     "syllable_count": 2
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), with the impartiality standard instanced from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 6Ri.16; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "A leaning of the mind; propensity or prepossession toward an object or view, not leaving the mind indifferent; bent; inclination. A text expresses its viewpoint through such a leaning, and the reader comments on it by naming the leaning and its direction. Nesfield supplies the contrary standard and the instance: 'Impartiality is as great a merit in a biographer as in an historian', yet a life may be 'written from the point of view of an admirer, nay, of a disciple' — the bias visible in the telling. As a verb, to bias is 'to incline to one side; to give a particular direction to; to influence; to prejudice; to prepossess'."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000006",
+      "reinforcement_atom_id": "ATOM-ELICR-000008",
+      "remedial_atom_id": "ATOM-ELICR-000025"
+     },
+     "semantic_transformation_rules": [
+      "name_the_leaning",
+      "test_against_impartiality"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000008",
+      "ATOM-ELICR-000017"
+     ],
+     "trigger_patterns": [
+      "\\bbias\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines: Webster 1913 'Bias' n. 2 states the leaning that expresses a viewpoint, and the verb states its action on a telling. Nesfield Manual §389 gives the impartiality standard and the admired-disciple instance, and §391 (see ATOM-ELICR-000021) gives the balanced counter-case. The WA scaffold for 6Ri.16 (WA6ELAI2: objective and subjective language, identify bias) names bias as the concept; the framework text itself does not use the word, and this record's claim is the viewpoint-expression performance the objective states.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Bias, n. 2: 'A leaning of the mind; propensity or prepossession toward an object or view, not leaving the mind indifferent; bent; inclination.' Bias, v.t.: 'To incline to one side; to give a particular direction to; to influence; to prejudice; to prepossess.'",
+    "webster_1913_headword": "Bias"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.16 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Bias; Nesfield Manual §389; carrying line quoted in definition_verification.",
+    "covering_objective_code": "6Ri.16",
+    "covering_objective_text_a3": "Comment on how different viewpoints are expressed in fiction and non-fiction texts.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "bias"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000026",
+   "cambridge_k6_mapping": {
+    "description": "Distinguish between texts with a writer's voice — the writer's own language, words and expression — and texts with a narrator's voice, where one who narrates relates the series of events",
+    "objective_code": "6Ri.17",
+    "stage": "Stage 6 (Grade 6)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Narrator — One who narrates; one who relates a series of events or transactions; Voice n. 5.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/nəˈreɪtə/",
+     "stress_pattern": "primary",
+     "syllable_count": 3
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), with the forms of telling instanced from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 6Ri.17; carrying line quoted in definition_verification.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "One who narrates; one who relates a series of events or transactions. Where the events are related by such a narrator, the voice the reader hears is the narrator's; where the writer speaks in his own person, the voice is the writer's — voice in Webster's sense of 'language; words; speech; expression; signification of feeling or opinion'. Nesfield's forms of prose mark the same boundary: narration expresses its subject 'in the form of continuous narrative', while in dramatic composition 'the whole of the story... is told in the conversations of the dramatis personae', with no relating voice between reader and speakers."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000008",
+      "reinforcement_atom_id": "ATOM-ELICR-000017",
+      "remedial_atom_id": "ATOM-ELICR-000026"
+     },
+     "semantic_transformation_rules": [
+      "ask_who_relates",
+      "writers_own_person_vs_narrator"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "EVIDENCE_SPAN",
+      "ANSWER_SPAN"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICR-000017"
+     ],
+     "trigger_patterns": [
+      "\\bnarrators?\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "INSTRUCTION_VERB",
+      "READING_TASK"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying lines: Webster 1913 'Narrator' states who a narrator is; 'Voice' n. 5 states what a voice is in the language sense ('language; words; speech; expression; signification of feeling or opinion'), which is what makes a voice attributable — to the writer speaking in his own person, or to the narrator who relates the events. Nesfield Manual §§398(3), 401 instance the forms of telling across which the distinction is drawn.",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "Narrator, n.: 'One who narrates; one who relates a series of events or transactions.' Voice, n. 5: 'Language; words; speech; expression; signification of feeling or opinion.'",
+    "webster_1913_headword": "Narrator"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Narrator and Voice; Nesfield Manual §§398, 401; carrying line quoted in definition_verification.",
+    "covering_objective_code": "6Ri.17",
+    "covering_objective_text_a3": "Distinguish between texts with a writer’s voice and texts with a narrator’s voice.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Primary coverage only.",
+    "previous_stage_string": "Stage 6 (Grade 6)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 6,
+    "verified_stage_string": "Stage 6 (Grade 6)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "target_lexical_unit": "narrator"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000027",
+   "cambridge_k6_mapping": {
+    "description": "Identify the contribution of visual elements in fiction, poems and playscripts: a picture designed to decorate a volume or elucidate the literary work",
+    "objective_code": "3Ri.02",
+    "stage": "Stage 3 (Grade 3)"
+   },
+   "citation_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+    "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'illustration' was checked for an entry in that source, and the entry was checked as carrying the record's material. Range evidence: Nesfield Manual (KB 033), Ch. XXVIII and Ch. XXX.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Illustration — A picture designed to decorate a volume or elucidate a literary work.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˌɪləˈstreɪʃən/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 3Ri.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3). Scope note on the face: the objective's 'or multimedia' is the framework's modern alternative; no held source states it, and this record carries the visual-elements branch only, which Webster 1913 and the McGuffey apparatus state in quotable lines.",
+    "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+    "verified_definition": "A picture designed to decorate a volume or elucidate a literary work (Webster 1913, 'Illustration', n. 3). Its contribution to a text is the elucidating half of that sense: it makes the work clear to the reader, as in McGuffey's Fourth Reader (1879), 'liberally illustrated by the first artists of the country' alongside the notes given 'for a full understanding of the text'."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000028",
+      "reinforcement_atom_id": "ATOM-ELICO-000036",
+      "remedial_atom_id": "ATOM-ELICR-000027"
+     },
+     "semantic_transformation_rules": [
+      "picture_elucidates_text",
+      "range_defines_exploration"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "INTERPRETATION"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000036",
+      "ATOM-ELICR-000013"
+     ],
+     "trigger_patterns": [
+      "\\billustration\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "READING_TASK",
+      "TEXT"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+    "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+    "date": "2026-12-15",
+    "note": "Carrying line (Webster 1913, 'Illustration', n., sense 3): 'A picture designed to decorate a volume or elucidate a literary work.' The visual element's contribution is stated in the sense itself: it elucidates — makes clear — the literary work. Held-stock instance: McGuffey's Fourth Eclectic Reader (1879), Preface — the book 'has been liberally illustrated by the first artists of the country', with brief notices, definitions and 'short explanatory notes… wherever required for a full understanding of the text'. The range read is Nesfield's (Manual, Ch. XXVIII §386 and §392; Ch. XXX §§421–431): fiction distinguished into allegory, romances, novels, idylls and fairy tales; poetry into epic, lyric and dramatic kinds — the playscript being dramatic composition, in which 'the whole of the story… is told in the conversations of the dramatis personae' (§398).",
+    "status": "VERIFIED",
+    "webster_1913_entry_evidence": "3. A picture designed to decorate a volume or elucidate a literary work.",
+    "webster_1913_headword": "Illustration"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Ri.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+    "covering_objective_code": "3Ri.02",
+    "covering_objective_text_a3": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Ri.02, 5Ri.02, 6Ri.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.02 alone.",
+    "previous_stage_string": "Stage 3 (Grade 3)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 3,
+    "verified_stage_string": "Stage 3 (Grade 3)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplemental_bibliography": [
+    {
+     "date": "2026-12-15",
+     "objective_code": "4Ri.02",
+     "objective_text": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.02: the framework repeats this objective text at Stage 4 as 4Ri.02.",
+     "stage": 4,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "5Ri.02",
+     "objective_text": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.02: the framework repeats this objective text at Stage 5 as 5Ri.02.",
+     "stage": 5,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "6Ri.02",
+     "objective_text": "Read and explore a range of fiction genres, poems and playscripts, including identifying the contribution of any visual elements or multimedia.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.02: the framework repeats this objective text at Stage 6 as 6Ri.02.",
+     "stage": 6,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    }
+   ],
+   "target_lexical_unit": "illustration"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000028",
+   "cambridge_k6_mapping": {
+    "description": "Identify, discuss and compare different fiction genres — allegory, romance, novel, idyll, fairy tale — and their typical characteristics",
+    "objective_code": "3Ri.03",
+    "stage": "Stage 3 (Grade 3)"
+   },
+   "citation_verification": {
+    "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+    "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "evidence": "Nesfield Manual Ch. XXVIII §392 read in the construction pass; evidence stands on this record's face in definition_verification.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈfɪkʃən ˈʒɒnrəz/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 4
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 3Ri.03; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3).",
+    "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "verified_definition": "The kinds into which imaginative composition is distinguished, each with its typical characteristic (Nesfield, Manual, §392): allegory (including parable and fable), whose story carries a double sense and a moral; the romance, a tale that turns chiefly on adventure, its interest in the striking nature of the incidents; the novel, a tale that turns chiefly on manners and character; the idyll, describing the simple scenes and pursuits of country life; and fairy tales."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000004",
+      "reinforcement_atom_id": "ATOM-ELICR-000013",
+      "remedial_atom_id": "ATOM-ELICR-000028"
+     },
+     "semantic_transformation_rules": [
+      "genre_defines_expectation",
+      "compare_by_characteristic"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "TEXT_REFERENCE",
+      "INTERPRETATION"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000014",
+      "ATOM-ELICR-000013"
+     ],
+     "trigger_patterns": [
+      "\\bromance\\b|\\bnovel\\b|\\ballegory\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "READING_TASK",
+      "TEXT"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+    "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+    "date": "2026-12-15",
+    "nesfield_manual_evidence": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §392, p. 275): 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' Their typical characteristics are distinguished in the same section: allegory, parable and fable carry a double sense and a moral — 'To every allegory, parable, or fable there is a moral'; '(2) Romances. — A romance is a tale that turns chiefly on adventure. The interest of the story lies, not in the delineation of character, but in the striking nature of the incidents'; '(3) Novels. — A novel is a tale that turns chiefly on manners and character'; '(4) Idylls. — An idyll is a tale… describing the simple scenes and pursuits of country life.' Comparison is the section's own work: romance is set against novel on adventure versus character.",
+    "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §392, p. 275): 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' Their typical characteristics are distinguished in the same section: allegory, parable and fable carry a double sense and a moral — 'To every allegory, parable, or fable there is a moral'; '(2) Romances. — A romance is a tale that turns chiefly on adventure. The interest of the story lies, not in the delineation of character, but in the striking nature of the incidents'; '(3) Novels. — A novel is a tale that turns chiefly on manners and character'; '(4) Idylls. — An idyll is a tale… describing the simple scenes and pursuits of country life.' Comparison is the section's own work: romance is set against novel on adventure versus character.",
+    "status": "VERIFIED"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Ri.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
+    "covering_objective_code": "3Ri.03",
+    "covering_objective_text_a3": "Identify, discuss and compare different fiction genres and their typical characteristics.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Ri.03, 5Ri.03, 6Ri.03 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.03 alone.",
+    "previous_stage_string": "Stage 3 (Grade 3)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 3,
+    "verified_stage_string": "Stage 3 (Grade 3)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplemental_bibliography": [
+    {
+     "date": "2026-12-15",
+     "objective_code": "4Ri.03",
+     "objective_text": "Identify, discuss and compare different fiction genres and their typical characteristics.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.03: the framework repeats this objective text at Stage 4 as 4Ri.03.",
+     "stage": 4,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "5Ri.03",
+     "objective_text": "Identify, discuss and compare different fiction genres and their typical characteristics.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.03: the framework repeats this objective text at Stage 5 as 5Ri.03.",
+     "stage": 5,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    },
+    {
+     "date": "2026-12-15",
+     "objective_code": "6Ri.03",
+     "objective_text": "Identify, discuss and compare different fiction genres and their typical characteristics.",
+     "relation": "Cross-stage twin of this record's covering objective 3Ri.03: the framework repeats this objective text at Stage 6 as 6Ri.03.",
+     "stage": 6,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    }
+   ],
+   "target_lexical_unit": "fiction genres"
+  },
+  {
+   "atom_id": "ATOM-ELICR-000029",
+   "cambridge_k6_mapping": {
+    "description": "Answer questions about texts with some explanation of thinking: the reader answers what the text asks, including why-questions that require thinking about the text",
+    "objective_code": "1Ri.13",
+    "stage": "Stage 1 (Grade 1)"
+   },
+   "citation_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held in the company source library.",
+    "basis": "Cited source held in the company source library (McGuffey's Fourth Eclectic Reader, 1879; Project Gutenberg #14880); the record's target routine was checked against that source's Exercises apparatus, and the apparatus was checked as carrying the record's material.",
+    "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
+    "date": "2026-12-15",
+    "evidence": "Lesson I Exercises read in the construction pass; evidence stands on this record's face in definition_verification.",
+    "status": "VERIFIED"
+   },
+   "core_lexical_properties": {
+    "literal_compositional": true,
+    "phonetics": {
+     "ipa": "/ˈɑːnsərɪŋ ˈkwestʃənz/",
+     "stress_pattern": "content-word stress",
+     "syllable_count": 5
+    },
+    "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Fourth Eclectic Reader (1879), carrying objective 1Ri.13; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1); the carrying apparatus is a Stage-matched reader's own exercise form.",
+    "public_domain_source_citation": "McGuffey's Fourth Eclectic Reader (1879)",
+    "verified_definition": "The routine of answering questions set on a text just read, as in McGuffey's Fourth Eclectic Reader (1879), whose Exercises follow each lesson: 'What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this?' Some questions are answered from the text; the why-questions are answered with the reader's thinking about it — the explanation of thinking the objective names."
+   },
+   "couplers": {
+    "back_coupler": {
+     "downstream_routing_pointers": {
+      "advancement_atom_id": "ATOM-ELICR-000002",
+      "reinforcement_atom_id": "ATOM-ELICO-000006",
+      "remedial_atom_id": "ATOM-ELICR-000029"
+     },
+     "semantic_transformation_rules": [
+      "answer_from_text",
+      "explain_thinking"
+     ],
+     "valid_succeeding_syntactic_types": [
+      "ANSWER_SPAN",
+      "TEXT_REFERENCE"
+     ]
+    },
+    "front_coupler": {
+     "prerequisite_atom_ids": [
+      "ATOM-ELICO-000006",
+      "ATOM-ELICO-000002"
+     ],
+     "trigger_patterns": [
+      "\\bquestion\\b"
+     ],
+     "valid_preceding_syntactic_types": [
+      "READING_TASK",
+      "TEXT"
+     ]
+    }
+   },
+   "definition_verification": {
+    "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held in the company source library.",
+    "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
+    "date": "2026-12-15",
+    "mcguffey_1879_entry_evidence": "Lesson I, Exercises: 'What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this?'",
+    "mcguffey_1879_headword": "Exercises (apparatus following each lesson)",
+    "note": "Carrying lines (McGuffey's Fourth Eclectic Reader, Lesson I, 'Perseverance', Exercises): 'EXERCISES--What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this? What should be our motto if we expect to be successful?' The exercises are questions about the text just read; the 'Why' and 'What may we learn' questions cannot be answered from the text's words alone — they require the reader's thinking about the text, which is the explanation the objective asks for. The same Exercises apparatus follows the lessons throughout the Reader (e.g. Lesson II).",
+    "status": "VERIFIED"
+   },
+   "linguistic_container_type": "STANDARD_POS_NOUN",
+   "stage_verification": {
+    "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Fourth Eclectic Reader (1879); carrying line quoted in definition_verification.",
+    "covering_objective_code": "1Ri.13",
+    "covering_objective_text_a3": "Answer questions about texts with some explanation of thinking.",
+    "date": "2026-12-15",
+    "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.15 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.13 alone.",
+    "previous_stage_string": "Stage 1 (Grade 1)",
+    "status": "VERIFIED_AS_CLAIMED",
+    "verified_stage": 1,
+    "verified_stage_string": "Stage 1 (Grade 1)"
+   },
+   "status_diagnostics": {
+    "build_validation_passed": true,
+    "is_populated": true,
+    "requires_ingestion_fill": false
+   },
+   "supplemental_bibliography": [
+    {
+     "date": "2026-12-15",
+     "objective_code": "2Ri.15",
+     "objective_text": "Answer questions about texts with some explanation of thinking.",
+     "relation": "Cross-stage twin of this record's covering objective 1Ri.13: the framework repeats this objective text at Stage 2 as 2Ri.15.",
+     "stage": 2,
+     "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+    }
+   ],
+   "target_lexical_unit": "answering questions"
+  }
+ ],
+ "canonical_13_families": [
+  {
+   "cambridge_strand": "Speaking and Listening",
+   "code": "ELAI",
+   "name": "English Language Acquisition - Interaction",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Use of English",
+   "code": "ELALA",
+   "name": "English Language Acquisition - Language Structure & Grammar",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Rg (Reading — Grammar and punctuation) ×7 and Wg (Writing — Grammar and punctuation) ×5; verified_0058_strand_code on the records is null."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Phonics",
+   "code": "ELAP",
+   "hardcoded_atoms_count": 44,
+   "name": "English Language Acquisition - Phonics & Phonological Spine",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading / Writing",
+   "code": "ELAT",
+   "name": "English Language Acquisition - Text & Discourse",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Writing",
+   "code": "ELAW",
+   "name": "English Language Acquisition - Writing Mechanics & Composition",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading",
+   "code": "ELICO",
+   "name": "English Literacy - Comprehension & Literal Extraction",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Reading",
+   "code": "ELICR",
+   "name": "English Literacy - Critical & Inferential Reading",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Writing / Use of English",
+   "code": "ELIEN",
+   "name": "English Literacy - Encoding & Spelling Patterns",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Writing / Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 12 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Speaking / Writing",
+   "code": "ELIEX",
+   "name": "English Literacy - Expressive Output & Fluency",
+   "stages": [
+    "K",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  },
+  {
+   "cambridge_strand": "Use of English / Vocabulary",
+   "code": "ELYA",
+   "name": "English Lexical & Vertical Silos - Homonyms/Homophones/Homographs",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English / Vocabulary",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 19 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Use of English / Vocabulary",
+   "code": "ELYC",
+   "name": "English Lexical & Vertical Silos - Collocations & Word Families",
+   "stages": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Use of English / Vocabulary",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Wv (Writing — Vocabulary and language) ×9 and Ww (Writing — Word structure (spelling)) ×3; verified_0058_strand_code on the records is null."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Use of English",
+   "code": "ELYI",
+   "name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+   "stages": [
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "strand_status": {
+    "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+    "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+    "house_label": "Reading / Use of English",
+    "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+    "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+    "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+    "verified_strand_span": "All 13 records carry verified objectives in the single strand Rv (Reading — Vocabulary and language); the records carry verified_0058_strand_code Rv. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+   }
+  },
+  {
+   "cambridge_strand": "Reading / Speaking",
+   "code": "ELYT",
+   "name": "English Lexical & Vertical Silos - Tropes, Figurative, Irony & Pragmatics",
+   "stages": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ]
+  }
+ ],
+ "elap_44_hardcoded_spine": [
+  {
+   "examples": [
+    "see",
+    "eat",
+    "me",
+    "field",
+    "key"
+   ],
+   "graphemes": [
+    "ee",
+    "ea",
+    "e",
+    "ie",
+    "ey"
+   ],
+   "id": "ATOM-ELAP-000001",
+   "symbol": "/iː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "sit",
+    "gym",
+    "build"
+   ],
+   "graphemes": [
+    "i",
+    "y",
+    "ui"
+   ],
+   "id": "ATOM-ELAP-000002",
+   "symbol": "/ɪ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "book",
+    "put",
+    "could"
+   ],
+   "graphemes": [
+    "oo",
+    "u",
+    "oul"
+   ],
+   "id": "ATOM-ELAP-000003",
+   "symbol": "/ʊ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "moon",
+    "flute",
+    "blue",
+    "new",
+    "do"
+   ],
+   "graphemes": [
+    "oo",
+    "u",
+    "ue",
+    "ew",
+    "o"
+   ],
+   "id": "ATOM-ELAP-000004",
+   "symbol": "/uː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "bed",
+    "head",
+    "said"
+   ],
+   "graphemes": [
+    "e",
+    "ea",
+    "ai"
+   ],
+   "id": "ATOM-ELAP-000005",
+   "symbol": "/e/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "about",
+    "taken",
+    "pencil",
+    "memory",
+    "supply"
+   ],
+   "graphemes": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "id": "ATOM-ELAP-000006",
+   "symbol": "/ə/",
+   "type": "vowel_schwa"
+  },
+  {
+   "examples": [
+    "her",
+    "bird",
+    "turn",
+    "learn",
+    "word"
+   ],
+   "graphemes": [
+    "er",
+    "ir",
+    "ur",
+    "ear",
+    "or"
+   ],
+   "id": "ATOM-ELAP-000007",
+   "symbol": "/ɜː/",
+   "type": "vowel_r_controlled"
+  },
+  {
+   "examples": [
+    "fork",
+    "saw",
+    "pause",
+    "walk",
+    "more"
+   ],
+   "graphemes": [
+    "or",
+    "aw",
+    "au",
+    "al",
+    "ore"
+   ],
+   "id": "ATOM-ELAP-000008",
+   "symbol": "/ɔː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "cat",
+    "apple",
+    "man"
+   ],
+   "graphemes": [
+    "a"
+   ],
+   "id": "ATOM-ELAP-000009",
+   "symbol": "/æ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "cup",
+    "love",
+    "touch"
+   ],
+   "graphemes": [
+    "u",
+    "o",
+    "ou"
+   ],
+   "id": "ATOM-ELAP-000010",
+   "symbol": "/ʌ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "car",
+    "father",
+    "start"
+   ],
+   "graphemes": [
+    "ar",
+    "a"
+   ],
+   "id": "ATOM-ELAP-000011",
+   "symbol": "/ɑː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "hot",
+    "dog",
+    "wash"
+   ],
+   "graphemes": [
+    "o",
+    "a"
+   ],
+   "id": "ATOM-ELAP-000012",
+   "symbol": "/ɒ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "near",
+    "deer",
+    "here"
+   ],
+   "graphemes": [
+    "ear",
+    "eer",
+    "ere"
+   ],
+   "id": "ATOM-ELAP-000013",
+   "symbol": "/ɪə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "cake",
+    "rain",
+    "day",
+    "they",
+    "great"
+   ],
+   "graphemes": [
+    "a_e",
+    "ai",
+    "ay",
+    "ey",
+    "ea"
+   ],
+   "id": "ATOM-ELAP-000014",
+   "symbol": "/eɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "pure",
+    "tour",
+    "cure"
+   ],
+   "graphemes": [
+    "ure",
+    "our"
+   ],
+   "id": "ATOM-ELAP-000015",
+   "symbol": "/ʊə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "coin",
+    "boy",
+    "join"
+   ],
+   "graphemes": [
+    "oi",
+    "oy"
+   ],
+   "id": "ATOM-ELAP-000016",
+   "symbol": "/ɔɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "home",
+    "boat",
+    "snow",
+    "go"
+   ],
+   "graphemes": [
+    "o_e",
+    "oa",
+    "ow",
+    "o"
+   ],
+   "id": "ATOM-ELAP-000017",
+   "symbol": "/əʊ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "chair",
+    "care",
+    "bear"
+   ],
+   "graphemes": [
+    "air",
+    "are",
+    "ear"
+   ],
+   "id": "ATOM-ELAP-000018",
+   "symbol": "/eə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "bike",
+    "night",
+    "fly",
+    "pie"
+   ],
+   "graphemes": [
+    "i_e",
+    "igh",
+    "y",
+    "ie"
+   ],
+   "id": "ATOM-ELAP-000019",
+   "symbol": "/aɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "house",
+    "cow",
+    "out"
+   ],
+   "graphemes": [
+    "ou",
+    "ow"
+   ],
+   "id": "ATOM-ELAP-000020",
+   "symbol": "/aʊ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "pen",
+    "happy"
+   ],
+   "graphemes": [
+    "p",
+    "pp"
+   ],
+   "id": "ATOM-ELAP-000021",
+   "symbol": "/p/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "bat",
+    "rabbit"
+   ],
+   "graphemes": [
+    "b",
+    "bb"
+   ],
+   "id": "ATOM-ELAP-000022",
+   "symbol": "/b/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "top",
+    "letter",
+    "walked"
+   ],
+   "graphemes": [
+    "t",
+    "tt",
+    "ed"
+   ],
+   "id": "ATOM-ELAP-000023",
+   "symbol": "/t/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "dog",
+    "ladder",
+    "played"
+   ],
+   "graphemes": [
+    "d",
+    "dd",
+    "ed"
+   ],
+   "id": "ATOM-ELAP-000024",
+   "symbol": "/d/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "chip",
+    "watch",
+    "nature"
+   ],
+   "graphemes": [
+    "ch",
+    "tch",
+    "tu"
+   ],
+   "id": "ATOM-ELAP-000025",
+   "symbol": "/tʃ/",
+   "type": "consonant_affricate"
+  },
+  {
+   "examples": [
+    "jam",
+    "giant",
+    "bridge"
+   ],
+   "graphemes": [
+    "j",
+    "g",
+    "dge"
+   ],
+   "id": "ATOM-ELAP-000026",
+   "symbol": "/dʒ/",
+   "type": "consonant_affricate"
+  },
+  {
+   "examples": [
+    "cat",
+    "kite",
+    "duck",
+    "school",
+    "queen"
+   ],
+   "graphemes": [
+    "c",
+    "k",
+    "ck",
+    "ch",
+    "q"
+   ],
+   "id": "ATOM-ELAP-000027",
+   "symbol": "/k/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "go",
+    "egg",
+    "ghost"
+   ],
+   "graphemes": [
+    "g",
+    "gg",
+    "gh"
+   ],
+   "id": "ATOM-ELAP-000028",
+   "symbol": "/g/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "fish",
+    "off",
+    "phone",
+    "laugh"
+   ],
+   "graphemes": [
+    "f",
+    "ff",
+    "ph",
+    "gh"
+   ],
+   "id": "ATOM-ELAP-000029",
+   "symbol": "/f/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "van",
+    "have"
+   ],
+   "graphemes": [
+    "v",
+    "ve"
+   ],
+   "id": "ATOM-ELAP-000030",
+   "symbol": "/v/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "thin",
+    "think",
+    "bath"
+   ],
+   "graphemes": [
+    "th"
+   ],
+   "id": "ATOM-ELAP-000031",
+   "symbol": "/θ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "this",
+    "mother",
+    "breathe"
+   ],
+   "graphemes": [
+    "th"
+   ],
+   "id": "ATOM-ELAP-000032",
+   "symbol": "/ð/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "sun",
+    "miss",
+    "city",
+    "ice",
+    "house"
+   ],
+   "graphemes": [
+    "s",
+    "ss",
+    "c",
+    "ce",
+    "se"
+   ],
+   "id": "ATOM-ELAP-000033",
+   "symbol": "/s/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "zoo",
+    "buzz",
+    "is",
+    "cheese"
+   ],
+   "graphemes": [
+    "z",
+    "zz",
+    "s",
+    "se"
+   ],
+   "id": "ATOM-ELAP-000034",
+   "symbol": "/z/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "ship",
+    "station",
+    "special",
+    "mission",
+    "chef"
+   ],
+   "graphemes": [
+    "sh",
+    "ti",
+    "ci",
+    "ss",
+    "ch"
+   ],
+   "id": "ATOM-ELAP-000035",
+   "symbol": "/ʃ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "measure",
+    "vision",
+    "beige"
+   ],
+   "graphemes": [
+    "s",
+    "si",
+    "ge"
+   ],
+   "id": "ATOM-ELAP-000036",
+   "symbol": "/ʒ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "man",
+    "summer",
+    "lamb"
+   ],
+   "graphemes": [
+    "m",
+    "mm",
+    "mb"
+   ],
+   "id": "ATOM-ELAP-000037",
+   "symbol": "/m/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "net",
+    "funny",
+    "knee",
+    "gnat"
+   ],
+   "graphemes": [
+    "n",
+    "nn",
+    "kn",
+    "gn"
+   ],
+   "id": "ATOM-ELAP-000038",
+   "symbol": "/n/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "sing",
+    "sink"
+   ],
+   "graphemes": [
+    "ng",
+    "n"
+   ],
+   "id": "ATOM-ELAP-000039",
+   "symbol": "/ŋ/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "hat",
+    "who"
+   ],
+   "graphemes": [
+    "h",
+    "wh"
+   ],
+   "id": "ATOM-ELAP-000040",
+   "symbol": "/h/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "leg",
+    "bell"
+   ],
+   "graphemes": [
+    "l",
+    "ll"
+   ],
+   "id": "ATOM-ELAP-000041",
+   "symbol": "/l/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "red",
+    "carrot",
+    "write"
+   ],
+   "graphemes": [
+    "r",
+    "rr",
+    "wr"
+   ],
+   "id": "ATOM-ELAP-000042",
+   "symbol": "/r/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "win",
+    "wheel"
+   ],
+   "graphemes": [
+    "w",
+    "wh"
+   ],
+   "id": "ATOM-ELAP-000043",
+   "symbol": "/w/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "yes",
+    "use"
+   ],
+   "graphemes": [
+    "y",
+    "u"
+   ],
+   "id": "ATOM-ELAP-000044",
+   "symbol": "/j/",
+   "type": "consonant_approximant"
+  }
+ ],
+ "package_metadata": {
+  "family": "ELICR",
+  "generated_timestamp": "2026-12-15T16:17:12Z",
+  "scope": "Kindergarten through Grade 6 (Cambridge Primary Stages 1-6)",
+  "target_repository": "github.com/mikehosley/atomic-estate",
+  "title": "Cambridge K-6 Build Tranche — ELICR (critical and inferential reading)",
+  "version": "2.0.0-build.2026-12-15"
+ }
+}

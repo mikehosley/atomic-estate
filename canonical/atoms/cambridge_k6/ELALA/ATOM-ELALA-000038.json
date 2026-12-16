@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000038",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts sentences that contain and, but, because, if, when",
+  "objective_code": "2Rg.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §15: examples '(a) He is a humble-minded and contented man. (b) We admire the character of a poor, but honest, man. (c) That man is disliked, because he is ill-temp",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ənd bʌt bɪˈkɔːz ɪf wen/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. II §15 and Ch. IX §§168–169), carrying objective 2Rg.03, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "In sentences, conjunctions show the relation between one thought and another: 'and' adds (addition), 'but' contrasts, and 'because' gives the cause or reason; a subordinate sentence joined by 'if' expresses condition, and one joined for time (as by 'when' or 'after') expresses time — as 'I will read that book, if you advise me' and 'He returned home after he had finished work.'"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000040",
+    "reinforcement_atom_id": "ATOM-ELALA-000007",
+    "remedial_atom_id": "ATOM-ELALA-000038"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000014",
+    "ATOM-ELALA-000008"
+   ],
+   "trigger_patterns": [
+    "\\b(and|but|because|if|when)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §15: examples '(a) He is a humble-minded and contented man. (b) We admire the character of a poor, but honest, man. (c) That man is disliked, because he is ill-tempered,' with the relations named 'addition in example (a), contrast in (b), and causality in (c)'; definition: 'A conjunction is a word used for showing in what relation one notion stands (in the mind of the speaker or writer) to another notion, or one thought to another thought.' §169: 'Condition. — I will do this, if I am allowed'; 'Time. — He returned home after he had finished work.' §168: 'One sentence is said to be subordinate to another, when it depends upon the other... That sentence on which the subordinate sentence depends is called the Principal sentence.'",
+  "note": "Clause by clause: and/but/because and their relations are §15 verbatim in substance with his examples; if as condition and the time relation are §169; the principal/subordinate frame is §168.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Rg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. II §15 and Ch. IX §§168–169.",
+  "covering_objective_code": "2Rg.03",
+  "covering_objective_text_a3": "Explore in texts sentences that contain and, but, because, if, when.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "and, but, because, if, when — sentences joined by conjunctions"
+}

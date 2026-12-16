@@ -1,0 +1,96 @@
+{
+ "atom_id": "ATOM-ELAT-000007",
+ "cambridge_k6_mapping": {
+  "description": "Name a story's problem and its solution",
+  "no_direct_objective": true,
+  "objective_code": "3Rs.01",
+  "objective_coverage": {
+   "a3_basis": "How events or ideas in a text relate to earlier or later events or ideas; no problem/solution objective exists in 0058",
+   "a3_citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table)",
+   "a3_class": "code not in framework; no direct objective",
+   "direct_objective_in_0058": false,
+   "nearest_covering_objective_code": "3Rs.01",
+   "nearest_covering_objective_text": "Explore and describe how events or ideas in a text relate to earlier or later events or ideas",
+   "note": "Cambridge Primary English 0058 v2.1 names no direct objective for this atom's skill. The objective cited on this record is the nearest covering objective, per A3. This flag stands on the record's own face; no other document need be opened to see it.",
+   "status": "NO_DIRECT_OBJECTIVE_IN_0058"
+  },
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈprɒbləm ənd səˈluːʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Text atom: pairs with ELICO 'sequence' — events hang between problem and solution.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The engine of most stories and many information texts: something goes wrong or is needed (the problem), and actions are taken that fix it or fail to (the solution). Naming both is the shortest honest summary of a plot."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000008",
+    "reinforcement_atom_id": "ATOM-ELAT-000008",
+    "remedial_atom_id": "ATOM-ELAT-000006"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000006",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bproblem and solution\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used). Gap-closure pass 2026-12-15 additionally searched: Webster's 1913 member entries in full (Gutenberg eBook #29765 GCIDE text) and the narration / whole-composition treatments in Genung, Practical Elements (1886) ch. V and Outlines (1893) Rules 111-112 and Handbook (1888), Hill, Principles (1878) (Kinds of Composition: Narration) and Foundations (1893), and the full texts of Nesfield (1898), Harvey (1878) and Reed & Kellogg (1896), for a statement of this structure.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "FLAGGED, searched and sharpened 2026-12-15. No searched source states problem/solution as a text structure. The nearest material in the rhetoric stratum does not carry it: Genung, Practical Elements (1886), ch. V, builds narrative on plot advancing to a foreseen end, 'or as it is technically called the denouement', with succession by time and by cause and effect -- a plot/denouement doctrine, not a problem/solution structure, and it says nothing of information texts; his many uses of 'problem' are the writer's problems of style and structure, not a story's problem. Hill, Principles (1878) and Foundations (1893), Nesfield (1898), Harvey (1878) and Reed & Kellogg (1896) were searched in full text for 'problem', 'solution', 'plot' and the narration treatments: no problem/solution structure statement in any of them. Webster's 1913 has no headword for the phrase and no entry states it (the prior flag stands). Residue, exactly: the whole definition -- the structure claim for stories, its extension to information texts, and the summary clause ('naming both is the shortest honest summary of a plot'). A3 likewise notes no problem/solution objective exists in 0058; the covering objective is 3Rs.01. The definition stands unchanged.",
+  "status": "FLAGGED",
+  "webster_1913_headword": "Problem and solution (no Webster headword for the phrase)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'problem and solution' was checked for an entry in that source; no entry for the unit as a unit was found.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Webster's Revised Unabridged Dictionary (1913) has no entry for the composite unit 'problem and solution': this record's own webster_1913_headword reads 'Problem and solution (no Webster headword for the phrase)', definition_verification carries no Webster entry evidence for it, and its note states in terms: 'Webster's 1913 has no headword for the phrase and no entry states it' — problem/solution as a text structure is stated in no Webster entry.",
+  "route": "Route: a supplementary authority from the held stratum that states problem/solution as a text structure, or re-citation of the record to the Webster 1913 Problem and Solution entries jointly, as worked for composite units elsewhere in the estate.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): How events or ideas in a text relate to earlier or later events or ideas; no problem/solution objective exists in 0058 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "3Rs.01",
+  "covering_objective_text_a3": "Explore and describe how events or ideas in a text relate to earlier or later events or ideas",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "problem and solution"
+}

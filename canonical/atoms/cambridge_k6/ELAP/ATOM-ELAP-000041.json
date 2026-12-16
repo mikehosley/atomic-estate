@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAP-000041",
+ "cambridge_k6_mapping": {
+  "description": "Identify, discriminate and produce the phoneme /l/ in high-frequency words (e.g., leg, bell)",
+  "objective_code": "1Rw.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/l/",
+   "stress_pattern": "none (consonant)",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Hardcoded ELAP spine primitive #41 (consonant_approximant); graphemes l, ll; zero runtime LLM token lookup.",
+  "public_domain_source_citation": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "verified_definition": "Voiced alveolar lateral approximant: the tongue tip touches the teeth ridge and air flows around its sides; the first sound of 'leg' and the last of 'bell'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000042",
+    "reinforcement_atom_id": "ATOM-ELAP-000042",
+    "remedial_atom_id": "ATOM-ELAP-000040"
+   },
+   "semantic_transformation_rules": [
+    "discriminate_/l/_from_contrast_pair",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "VOWEL_NUCLEUS",
+    "CONSONANT_CLUSTER",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000040"
+   ],
+   "trigger_patterns": [
+    "\\b(leg|bell)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "VOWEL_NUCLEUS"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Jones read 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914) — the 1914 second edition cited. Part I sections read in full as noted per record.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I.",
+  "date": "2026-12-15",
+  "jones_1914_evidence": "Voiced dental lateral. Articulated by the tip of the tongue against the upper gums. Example laugh, la:f. (§60; lateral defined §17(3): formed by an obstacle placed in the middle of the mouth, the air being free to escape at the sides.)",
+  "jones_1914_symbol": "l",
+  "note": "Clause by clause: Jones §60 heads the sound 'Voiced dental lateral', articulated 'by the tip of the tongue against the upper gums', and §17(3) defines the lateral manner (central obstacle, air free to escape at the sides): carries 'the tongue tip touches the teeth ridge and air flows around its sides' in full — Jones's 'upper gums' are the record's 'teeth ridge', and his 'dental' (§16(2)) is the modern 'alveolar' for this articulation (terminology mapping named). Examples — 'leg' begins with the sound (cf. Jones's laugh); 'bell' ends with it (§62 treats final l in detail). Notation: symbol l identical. No clause left unsupported.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 1 letter-sound objective: most common phoneme associated with each letter Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective. Stage string normalised from 'Stage 1 (K-1)' to the estate's consistent form 'Stage 1 (Grade 1)' (string form only; the stage claimed was correct).",
+  "covering_objective_code": "1Rw.01",
+  "covering_objective_text_a3": "Know the name of each letter of the alphabet and the most common sound (phoneme) associated with it",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 1 (K-1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_phonetics_authority": {
+  "authority": "Jones, Daniel. The Pronunciation of English. 2nd edition, Cambridge University Press, 1914 (first edition 1909). Part I: Phonetics.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: published 1914 (pre-1930 US publication, US copyright expired); Internet Archive full-text holding. Jurisdiction limit: NOT public domain in life-plus-70 jurisdictions (Jones died 1967; UK term runs to 2037) — drawn on under the US basis only.",
+  "repository": "Internet Archive full text (pronunciationofe00joneuoft)",
+  "scope_note": "Supplementary phonetics authority added 2026-12-15 (public-domain deep harvest, tranche 1). Jones's Part I describes the English speech sounds articulatorily using the International Phonetic Association system — the class of description Webster's 1913 diacritic respelling system cannot supply. This citation supports the record's phoneme identity and articulatory description as a citable authority; the record's definition text is NOT rewritten and its definition_verification status remains FLAGGED pending a definition-level verification pass against Jones.",
+  "url": "https://archive.org/stream/pronunciationofe00joneuoft/pronunciationofe00joneuoft_djvu.txt"
+ },
+ "target_lexical_unit": "/l/"
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELICR-000024",
+ "cambridge_k6_mapping": {
+  "description": "Locate and use relevant information confidently and efficiently, from one or more points in a text, or from different texts",
+  "objective_code": "6Ri.13",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Information n. 1\u20132, Scan v.t. 4, Relevant a. 2.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02cc\u026anf\u0259\u02c8me\u026a\u0283\u0259n/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.13; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Knowledge derived from reading, observation, or instruction. At Stage 6 the reader locates it confidently and efficiently: examining the text quickly, from point to point, in search of the specific thing required \u2014 Webster's reading sense of scan \u2014 testing what is found for relevance, 'bearing upon, or properly applying to, the case in hand', and drawing it together from one or more points in a text, or from different texts, for use."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000010",
+    "reinforcement_atom_id": "ATOM-ELICR-000019",
+    "remedial_atom_id": "ATOM-ELICR-000024"
+   },
+   "semantic_transformation_rules": [
+    "search_point_to_point",
+    "gather_across_points_and_texts"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000019",
+    "ATOM-ELICR-000018"
+   ],
+   "trigger_patterns": [
+    "\\binformation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Webster 1913): 'Information' senses 1\u20132 give the matter (knowledge communicated, or derived from reading); 'Scan' v.t. 4 gives the efficient locating act across points ('from point to point, in search of something specific'); 'Relevant' a. 2 gives the use test. This is the Stage 6 extension of ATOM-ELICR-000019 (relevant information, 5Ri.14): same stock, wider gathering \u2014 one or more points, different texts \u2014 at speed.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Information, n. 1: 'The act of informing, or communicating knowledge or intelligence.' 2: 'knowledge derived from reading, observation, or instruction'. Scan, v.t. 4: 'To examine quickly, from point to point, in search of something specific; as, to scan an article for mention of a particular person.' Relevant, a. 2: 'Bearing upon, or properly applying to, the case in hand; pertinent; applicable.'",
+  "webster_1913_headword": "Information"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Scan and Relevant; carrying line quoted in definition_verification.",
+  "covering_objective_code": "6Ri.13",
+  "covering_objective_text_a3": "Locate and use relevant information from one or more points in a text, or from different texts, confidently and efficiently.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "information"
+}

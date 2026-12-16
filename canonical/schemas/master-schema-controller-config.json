@@ -1,0 +1,417 @@
+{
+ "access_and_monetization": {
+  "launch_gate": "Nothing launches or charges before the owner's monetization decision. The build runs to the edge of monetization so the ready stock can be deployed at once when he decides.",
+  "open_standard_layer": "The assembled Skills Bank is published openly as a standard — atomised stock plus the compliance/tagging layer — so other developers can build on it. Timing is the owner's word; the repo stays private while it is assembled.",
+  "proprietary_layer": [
+   "personalized feedback loop",
+   "voice ingestion evaluation",
+   "diagnostic tracking",
+   "the injection process"
+  ],
+  "registration_turnstile": {
+   "minimum_spec": [
+    "customer identified",
+    "subscribe events visible",
+    "cancel events visible",
+    "a contact channel exists, used sparingly"
+   ],
+   "price_usd_per_month": 1,
+   "purpose": "registration and identity, not revenue"
+  },
+  "taught_programme": {
+   "door_price_usd_per_month": 120,
+   "effective_price_usd_per_month": 59,
+   "entry_discount": "50% at entry"
+  },
+  "youtube": "YouTube's own ads run on distributed videos and YouTube is the beneficiary for now; the company does not seek ad revenue. The draft schema's ad_revenue monetization line is superseded by the owner's ruling of 15 Dec 2026."
+ },
+ "canonical_families": {
+  "families": [
+   {
+    "cambridge_strand": "Speaking and Listening",
+    "canonical_name": "English Language Acquisition - Interaction",
+    "code": "ELAI"
+   },
+   {
+    "cambridge_strand": "Use of English",
+    "canonical_name": "English Language Acquisition - Language Structure & Grammar",
+    "code": "ELALA",
+    "strand_status": {
+     "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+     "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+     "house_label": "Use of English",
+     "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+     "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+     "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+     "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Rg (Reading — Grammar and punctuation) ×7 and Wg (Writing — Grammar and punctuation) ×5; verified_0058_strand_code on the records is null."
+    }
+   },
+   {
+    "cambridge_strand": "Reading / Phonics",
+    "canonical_name": "English Language Acquisition - Phonics & Phonological Spine",
+    "code": "ELAP"
+   },
+   {
+    "cambridge_strand": "Reading / Writing",
+    "canonical_name": "English Language Acquisition - Text & Discourse",
+    "code": "ELAT"
+   },
+   {
+    "cambridge_strand": "Writing",
+    "canonical_name": "English Language Acquisition - Writing Mechanics & Composition",
+    "code": "ELAW"
+   },
+   {
+    "cambridge_strand": "Reading",
+    "canonical_name": "English Literacy - Comprehension & Literal Extraction",
+    "code": "ELICO"
+   },
+   {
+    "cambridge_strand": "Reading",
+    "canonical_name": "English Literacy - Critical & Inferential Reading",
+    "code": "ELICR"
+   },
+   {
+    "cambridge_strand": "Writing / Use of English",
+    "canonical_name": "English Literacy - Encoding & Spelling Patterns",
+    "code": "ELIEN",
+    "strand_status": {
+     "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+     "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+     "house_label": "Writing / Use of English",
+     "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+     "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+     "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+     "verified_strand_span": "All 12 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+    }
+   },
+   {
+    "cambridge_strand": "Speaking / Writing",
+    "canonical_name": "English Literacy - Expressive Output & Fluency",
+    "code": "ELIEX"
+   },
+   {
+    "cambridge_strand": "Use of English / Vocabulary",
+    "canonical_name": "English Lexical & Vertical Silos - Homonyms/Homophones/Homographs",
+    "code": "ELYA",
+    "strand_status": {
+     "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+     "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+     "house_label": "Use of English / Vocabulary",
+     "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+     "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+     "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+     "verified_strand_span": "All 19 records carry verified objectives in the single strand Ww (Writing — Word structure (spelling)); the records carry verified_0058_strand_code Ww. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+    }
+   },
+   {
+    "cambridge_strand": "Use of English / Vocabulary",
+    "canonical_name": "English Lexical & Vertical Silos - Collocations & Word Families",
+    "code": "ELYC",
+    "strand_status": {
+     "disposition_on_records": "HOUSE_LABEL_FLAGGED",
+     "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+     "house_label": "Use of English / Vocabulary",
+     "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+     "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+     "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+     "verified_strand_span": "No single strand: the family's 12 records' verified objectives span Wv (Writing — Vocabulary and language) ×9 and Ww (Writing — Word structure (spelling)) ×3; verified_0058_strand_code on the records is null."
+    }
+   },
+   {
+    "cambridge_strand": "Reading / Use of English",
+    "canonical_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
+    "code": "ELYI",
+    "strand_status": {
+     "disposition_on_records": "VERIFIED_STRAND_ASSIGNED",
+     "governing_verified_strand_set": "canonical/schemas/master-schema-controller-config.json — frameworks.cambridge.strands (Cambridge Primary English 0058 v2.1: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr)",
+     "house_label": "Reading / Use of English",
+     "meaning": "The cambridge_strand value for this family is a house label: it names no single strand of Cambridge Primary English 0058 — 'Use of English' is not a 0058 strand.",
+     "per_atom_mapping": "Stands on each atom record's family_strand_disposition in canonical/atoms/cambridge_k6/<FAMILY>/, derived from that record's A3-verified objective code; the family is not renamed and no single strand is forced.",
+     "status": "FLAGGED — HOUSE LABEL (code-verification sweep 2026-12-15, § sweep set 4)",
+     "verified_strand_span": "All 13 records carry verified objectives in the single strand Rv (Reading — Vocabulary and language); the records carry verified_0058_strand_code Rv. The composite cambridge_strand label itself still names no single 0058 strand and stays flagged as a house label."
+    }
+   },
+   {
+    "cambridge_strand": "Reading / Speaking",
+    "canonical_name": "English Lexical & Vertical Silos - Tropes, Figurative, Irony & Pragmatics",
+    "code": "ELYT"
+   }
+  ],
+  "rule": "One canonical name and gloss per family code, taken from canonical/families/13_canonical_families.json (reconciliation C-8).",
+  "superseded_gloss_sets": [
+   {
+    "set": "Thinker Protocol tag vocabulary for the same codes",
+    "status": "superseded by the canonical set above"
+   },
+   {
+    "set": "CI specification tag vocabulary for the same codes",
+    "status": "superseded by the canonical set above"
+   }
+  ]
+ },
+ "compiled": "2026-12-15",
+ "compiled_by": "MUSE desk, register item A9",
+ "config_id": "master-schema-controller",
+ "exception_handling": {
+  "diagnostic_return_loop": {
+   "destination": "teacher_guide_manager",
+   "input": "student_returned_test",
+   "routing": {
+    "above_level": "route_extension_atom",
+    "at_level": "route_reinforcement_atom",
+    "below_level": "route_remediation_atom"
+   }
+  },
+  "lane_packets": {
+   "rule": "Every consignment carries the machine-readable manifest (register G6); returns arrive by email and are graded against held keys before acceptance.",
+   "states": [
+    "open",
+    "returned",
+    "accepted",
+    "superseded"
+   ]
+  },
+  "missing_data": {
+   "fallback": "use_atomic_baseline",
+   "log_event": true
+  },
+  "restricted_content": {
+   "action": "block from the Skills Bank; quarantine",
+   "destination": "Teacher's Guide for that class, appended with specific actionable guidance",
+   "trigger": "restricted-token screen at ingestion, including OCR imports"
+  },
+  "secret_guard": "Pre-commit and CI guards block Knowledge Bank content, voice clips and student records from the repository (validator + KB/PII guard, BUILD-01 gates commit).",
+  "unrecognized_content": {
+   "action": "route_to_exception_queue",
+   "destination": "actionable_teacher_guide"
+  }
+ },
+ "frameworks": {
+  "cambridge": {
+   "dialect": "International English",
+   "framework": "Cambridge Primary English 0058, Curriculum Framework v2.1",
+   "notes": [
+    "Grammar is embedded in Reading/Writing (Rg/Wg); 0058 has no UG, RT, Wr, EX or bare SL strand.",
+    "Stages 5 and 6 carry no Rw objectives; phonics is secure by end of Stage 4.",
+    "All 180 K-6 atom records verified against this framework under A3 (2026-12-15)."
+   ],
+   "objectives_by_stage": {
+    "1": 90,
+    "2": 99,
+    "3": 102,
+    "4": 106,
+    "5": 92,
+    "6": 92
+   },
+   "objectives_total": 581,
+   "strands": {
+    "Reading": {
+     "Ra": "Appreciation and reflection",
+     "Rg": "Grammar and punctuation",
+     "Ri": "Interpretation of texts",
+     "Rs": "Structure of texts",
+     "Rv": "Vocabulary and language",
+     "Rw": "Word structure (phonics)"
+    },
+    "Speaking and Listening": {
+     "SLg": "Group work and discussion",
+     "SLm": "Making yourself understood",
+     "SLp": "Performance",
+     "SLr": "Reflection and evaluation",
+     "SLs": "Showing understanding"
+    },
+    "Writing": {
+     "Wc": "Creation of texts",
+     "Wg": "Grammar and punctuation",
+     "Wp": "Presentation and reflection",
+     "Ws": "Structure of texts",
+     "Wv": "Vocabulary and language",
+     "Ww": "Word structure (spelling)"
+    }
+   }
+  },
+  "code_verification_rule": {
+   "no_fit": "Where a framework names no objective covering a record's material, the record is flagged no-direct-objective and carries the nearest covering objective with the flag on the record. A fit is never forced and a code is never invented.",
+   "origin": "A3 verification, 15 Dec 2026 (docs/a3-cambridge-objective-verification-2026-12-15.md): 180 of 180 K-6 objective codes failed — 86 did not exist in Cambridge Primary English 0058 and 94 existed but did not cover the atom — because they were sequence references extrapolated from four unverified sample records at build time, when the framework document was not in the estate. Estate-wide sweep and root cause: docs/code-verification-sweep-2026-12-15.md.",
+   "rule": "No curriculum code — objective code, outcome code or strand code, from any framework — enters any record in this estate unless it has been verified against the source framework document itself: the code must exist in that document, and the document's published text for that code must cover the record's material. Codes assigned by pattern, sequence, analogy or plausibility are prohibited as record content, however plausible they look."
+  },
+  "crosswalk": {
+   "dialect_routing": {
+    "Cambridge": "International English",
+    "SCSA": "Australian English"
+   },
+   "register": "docs/scsa-y1-12-atomic-enrichment-register.md",
+   "status": "PLANNED — register A11 (tranche T-S1), fires once gates G7 and G8 are cleared"
+  },
+  "scsa": {
+   "dialect": "Australian English",
+   "framework": "SCSA (Western Australian) curriculum",
+   "role": "Proof and quarry: the Australian estate is parked as the gift; its lessons are applied to Cambridge. Cambridge is the first market; SCSA is the first work (owner ruling, 15 Dec 2026).",
+   "years": "Pre-primary to Year 12 (the estate's load-bearing spine runs Year 1–12; Pre-primary WA0 is a named gap)"
+  }
+ },
+ "grade_stage_map": {
+  "cambridge_bands": {
+   "Lower Secondary": [
+    7,
+    8,
+    9
+   ],
+   "Primary": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "Upper Secondary": [
+    10,
+    11,
+    12
+   ]
+  },
+  "cambridge_primary_stages_as_used_in_records": {
+   "Stage 1": "K-1",
+   "Stage 2": "Grade 1-2",
+   "Stage 3": "Grade 2-3",
+   "Stage 4": "Grade 3-4",
+   "Stage 5": "Grade 4-5",
+   "Stage 6": "Grade 5-6"
+  },
+  "note": "The Cambridge K in the K-6 build is a stage label; there is no K-year atom content. The WA arc starts at Year 1.",
+  "subjects": {
+   "English": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "Mathematics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  }
+ },
+ "linguistic_rules": {
+  "homonym_disambiguation": {
+   "rule": "Every ambiguous form carries one record per sense: form_id, part of speech, semantic hook, ambiguity check, remediation path (the ELYA family pattern).",
+   "worked_example": [
+    {
+     "ambiguity_check": "requires direct object",
+     "form_id": "lead_verb_guide",
+     "part_of_speech": "verb",
+     "remediation_path": "path_verb_disambiguation",
+     "semantic_hook": "to guide or direct",
+     "word": "lead"
+    },
+    {
+     "ambiguity_check": "non-countable context",
+     "form_id": "lead_noun_metal",
+     "part_of_speech": "noun",
+     "remediation_path": "path_noun_physical",
+     "semantic_hook": "heavy metal",
+     "word": "lead"
+    }
+   ]
+  },
+  "pronoun_resolution": {
+   "constraints": [
+    {
+     "action": "block resolution if singular/plural mismatch",
+     "rule": "pronoun_number_agreement"
+    },
+    {
+     "action": "prioritize nearest syntactically valid noun phrase",
+     "rule": "deictic_proximity"
+    }
+   ],
+   "mode": "strict_antecedent_match"
+  }
+ },
+ "repository": {
+  "branch_note": "The tree specification says branch main; the repository is master and the desk follows master (reconciliation C-7).",
+  "default_branch": "master",
+  "frozen": [
+   "Grades 10–12 monolith manuscripts (baselines, never edited)",
+   "canonical/scsa_g10_12/ (SCSA freeze guard)"
+  ],
+  "never_in_repo": [
+   "Knowledge Bank material (company secret)",
+   "student records",
+   "voice clips and voice-engine material"
+  ],
+  "repo": "mikehosley/atomic-estate",
+  "single_hand_rule": "No vendor lane writes to GitHub. Lanes produce and return by email; the desk verifies, grades and commits via MCP. Everything ends up on GitHub at the end of the day, through the desk's hand only.",
+  "visibility": "private — sandbox ruling of 15 Dec 2026; the public opening as a standard happens when the bank is assembled, on the owner's word",
+  "write_route": "MCP direct write only"
+ },
+ "routing": {
+  "prerequisite_gate": "An atom activates only when every prerequisite atom's mastery score is at or above 0.85 (SaaS specification, coupler table).",
+  "promotion": "One-way only: Drive red-pen edit → desk extraction → Git commit → regenerated Doc. No direct reverse editing (pipeline-rules.md).",
+  "tri_level": [
+   {
+    "activation": "pass rate below 70% (failure rate above 30%), or total front/back coupler syntax failure",
+    "name": "Remedial",
+    "route": "remedial_atom_id",
+    "tier": 1
+   },
+   {
+    "activation": "pass rate 70–87%; functional accuracy with contextual latency or slight syntactic hesitation",
+    "name": "Reinforcement",
+    "route": "reinforcement_atom_id",
+    "tier": 2
+   },
+   {
+    "activation": "pass rate at or above 88% across the target atom and surrounding couplers, with low evaluation latency",
+    "name": "Advancement",
+    "route": "advancement_atom_id",
+    "tier": 3
+   }
+  ]
+ },
+ "sources": [
+  "Master Schema and other to do list (Drive batch, 14–15 Dec 2026) — draft controller sections",
+  "docs/Atomic-Skills-Bank-SaaS-Architecture-Specification.md",
+  "docs/Atomic-K-12-Disaster-Response-and-Continuity-Specification.md",
+  "docs/GitHub-Repository-Tree-and-CI-Specification.md",
+  "docs/pipeline-rules.md",
+  "canonical/families/13_canonical_families.json (C-8 canonical gloss source)",
+  "docs/a3-cambridge-objective-verification-2026-12-15.md (verified 0058 strand codes)",
+  "Owner rulings of 15 Dec 2026 (voice, sequence, monetization, single-hand rule) — these govern wherever a source draft conflicts"
+ ],
+ "status": "compiled — validation window (register A13) not yet run",
+ "validation": {
+  "a13_window": "PLANNED — the four-day system validation window starts once this configuration lands; it is not part of the A9 compilation run.",
+  "entry_schema": "canonical/schemas/atomic_skills_bank_entry.schema.json",
+  "validator": "scripts/hooks/validate_atomic_skills_bank.py"
+ },
+ "version": "1.0.0",
+ "voice": {
+  "accent": "The American R stays hard, unapologised for.",
+  "ingestion": "Student voice enters anonymously: clip and diction grading live in the student's own file only; only metadata crosses to the Knowledge Bank, hashed back to the student ID. Student voice never enters the engine or any repository.",
+  "pace_note": "150 wpm is the owner's ruling of 15 Dec 2026, superseding the 158 wpm measured Amodei reference profile (a delivery yardstick only, never cloned).",
+  "pace_target_words_per_minute": 150,
+  "process_secrecy": "The injection process (clone build, engine, settings, reference selection, production pipeline) is an internal company secret; its outputs are the public product.",
+  "teacher_voice": "The owner's own voice clone — a company asset under his grant, for narration and video only. The Master Schema draft's generic voice models (executive_neutral_midwest, muse-voice-standard) are STRUCK by the owner's ruling of 15 Dec 2026 and must not be used."
+ }
+}

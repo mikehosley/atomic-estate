@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICR-000017",
+ "cambridge_k6_mapping": {
+  "description": "Identify the viewpoint from which a story is told \u2014 the relative position from which its events are seen and related",
+  "objective_code": "4Ri.17",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Point \u2014 Point of view: the relative position from which anything is seen or any subject is considered.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/p\u0254\u026ant \u0259v vju\u02d0/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), with the telling positions instanced from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 4Ri.17; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The relative position from which anything is seen or any subject is considered. A story is told from a point of view: the position of the one who relates it, and the position colours the telling \u2014 Nesfield's biography chapter instances a life 'written from the point of view of an admirer, nay, of a disciple'. His forms of composition mark the positions a telling can take: narration, where the subject is expressed 'in the form of continuous narrative', and dramatic composition, where 'the whole of the story... is told in the conversations of the dramatis personae'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000026",
+    "reinforcement_atom_id": "ATOM-ELICR-000008",
+    "remedial_atom_id": "ATOM-ELICR-000017"
+   },
+   "semantic_transformation_rules": [
+    "name_who_relates",
+    "position_colours_telling"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000008"
+   ],
+   "trigger_patterns": [
+    "\\bpoint of view\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying line (Webster 1913, Point, collocations): 'Point of view, the relative position from which anything is seen or any subject is considered' \u2014 the record definition's core. Nesfield Manual \u00a7389 instances the position at work in a telling ('written from the point of view of an admirer, nay, of a disciple'), and \u00a7\u00a7398(3), 401 mark narration and dramatic telling as the positions from which a story can be told. This record is the Stage 4 story-specific companion to ATOM-ELICR-000008 (viewpoint, 5Ri.17).",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Point of view, the relative position from which anything is seen or any subject is considered.",
+  "webster_1913_headword": "Point of view (under Point)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Point; Nesfield Manual \u00a7\u00a7389, 398, 401; carrying line quoted in definition_verification.",
+  "covering_objective_code": "4Ri.17",
+  "covering_objective_text_a3": "Identify the viewpoint from which a story is told.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "point of view"
+}

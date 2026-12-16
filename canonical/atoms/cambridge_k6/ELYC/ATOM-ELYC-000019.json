@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELYC-000019",
+ "cambridge_k6_mapping": {
+  "description": "Choose and use interesting words and phrases to describe people and places: an adjective is a word used to qualify a noun, enlarging its meaning and narrowing its application",
+  "objective_code": "2Wv.04",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §12: 'Definition. — An adjective is a word that enlarges the meaning and narrows the application of a noun.' 'Shorter definition. — An adjective is a word used to qualify a noun.' The noun and adjective thus combined make a kind of compound noun: 'greatcoat', 'nobleman', 'halfpenny', 'quicksands', 'sweetheart'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/dɪˈskraɪbɪŋ ˈædʒɪktɪvz/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 2Wv.04. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. II §12, quoted verbatim in definition_verification. Writing-side record: the payload is the choosing-and-using act; the reading-side companion, commenting on adjectives in texts, is ATOM-ELIEX-000023. A worked describing set stands at ATOM-ELIEX-000011.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "To describe a person or a place is to qualify its noun, and the qualifying word is an adjective: a word that enlarges the meaning and narrows the application of a noun (Nesfield, Manual §12). 'House' alone fits countless houses; the chosen adjective narrows it to the one house meant — and the same choosing, word by word, is what makes a description interesting: each added word enlarges what the reader knows of the person or place. Nesfield notes the noun and adjective thus combined make a kind of compound noun, as greatcoat, nobleman, sweetheart."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000020",
+    "reinforcement_atom_id": "ATOM-ELIEX-000011",
+    "remedial_atom_id": "ATOM-ELYC-000019"
+   },
+   "semantic_transformation_rules": [
+    "qualify_the_noun_to_describe",
+    "choose_the_enlarging_word"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "WRITTEN_WORK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000011",
+    "ATOM-ELYC-000009"
+   ],
+   "trigger_patterns": [
+    "\\badjective\\b",
+    "\\bdescrib\\w*\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "DRAFT_TEXT",
+    "WRITTEN_WORK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual §12: 'Definition. — An adjective is a word that enlarges the meaning and narrows the application of a noun.' 'Shorter definition. — An adjective is a word used to qualify a noun.' The noun and adjective thus combined make a kind of compound noun: 'greatcoat', 'nobleman', 'halfpenny', 'quicksands', 'sweetheart'.",
+  "nesfield_manual_evidence": "Nesfield Manual §12: 'Definition. — An adjective is a word that enlarges the meaning and narrows the application of a noun.' 'Shorter definition. — An adjective is a word used to qualify a noun.' The noun and adjective thus combined make a kind of compound noun: 'greatcoat', 'nobleman', 'halfpenny', 'quicksands', 'sweetheart'.",
+  "note": "Clause by clause: (i) describe people and places — people and places are named by nouns, and describing is qualifying the noun, which is the adjective's stated work in both of §12's definitions. (ii) choose and use — the writer chooses which enlargement to make; §12's 'fourth house' point (in the companion record) shows the choice narrowing application to the one meant. (iii) interesting words and phrases — interest is the enlargement itself: each chosen word adds meaning the bare noun did not carry, and noun-plus-adjective combinations (greatcoat, sweetheart) show the phrase the choosing builds. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. II §12 (Adjective); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Wv.04",
+  "covering_objective_text_a3": "Choose and use interesting words and phrases, including to describe people and places.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "describing adjectives"
+}

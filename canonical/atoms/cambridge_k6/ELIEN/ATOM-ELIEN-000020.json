@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000020",
+ "target_lexical_unit": "graphemes for sounds",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Identify the most common letters (graphemes) associated with each sound: the forty-four sounds of English and the substitute letters that also represent them",
+  "objective_code": "1Ww.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "English has a fixed stock of sounds, and each sound is most commonly written with one letter or letter-group, though some sounds are also represented by other letters: the sound of j is written g in gem, the sound of k is written c in can, ch in chaos and qu in pique, and the sound of f is written ph in phlox. Identifying, for each sound, its most common letter(s) and its substitutes is the first spelling knowledge.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/ˈɡræfiːmz fɔː saʊndz/",
+   "syllable_count": 4,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), carrying objective 1Ww.01; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000001"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\bgem\\b|\\bchaos\\b|\\bpique\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000020",
+    "reinforcement_atom_id": "ATOM-ELIEN-000022",
+    "advancement_atom_id": "ATOM-ELIEN-000021"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, 'Of the Various Sounds', NOTE and Table of Substitutes): “The foregoing forty-four sounds are those most employed in the English language. Some of these sounds are represented by other letters, as shown in the following table.” The Table of Substitutes then pairs sound with letter and word: 'c for k, as in can'; 'ch for k, as in chaos'; 'g for j, as in gem'; 'ph for f, as in phlox'; 'qu for k, as in pique'; 'gh for f, as in laugh'; 's for sh, as in sure'. Clause by clause: (i) a fixed stock of sounds — the NOTE's 'forty-four sounds'; (ii) each sound has its common letter — the Tables of Vocals, Subvocals and Aspirates give each sound 'as in' a key word; (iii) other letters also represent sounds — the Substitutes table, quoted. No clause left unsupported.",
+  "mcguffey_1879_evidence": "NOTE to the sound tables: 'The foregoing forty-four sounds are those most employed in the English language. Some of these sounds are represented by other letters, as shown in the following table.' Table of Substitutes: c for k (can); ch for k (chaos); g for j (gem); ph for f (phlox); qu for k (pique); gh for f (laugh)."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 1Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, 'Of the Various Sounds', NOTE and Table of Substitutes): “The foregoing forty-four sounds are those most employed in the English language. Some of these sounds are represented by other letters, as shown in the following table.” The Table of Substitutes then pairs sound with"
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ww.01",
+  "covering_objective_text_a3": "Identify the most common letter(s) (grapheme(s)) associated with each sound in the English language.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ww.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

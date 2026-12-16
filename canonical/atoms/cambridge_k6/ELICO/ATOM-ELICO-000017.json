@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000017",
+ "cambridge_k6_mapping": {
+  "description": "Find information by reading labels, lists and captions — the short written pieces affixed to pictures and things",
+  "objective_code": "1Ri.08",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'label' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Label — A slip of silk, paper, parchment, etc., affixed to anything, and indicating, usually by an inscription, the contents, ownership, destination, etc.; as, the label of a bottle or a package. (n. 2)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈleɪbəl/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.08; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A slip of silk, paper, parchment, etc., affixed to anything, and indicating, usually by an inscription, the contents, ownership, destination, etc. In Stage 1 reading, labels, lists and captions are the short written pieces fixed to pictures and things; information is found by reading the label itself, the list, or the caption under the picture, not by reading the whole text."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000018",
+    "reinforcement_atom_id": "ATOM-ELICO-000002",
+    "remedial_atom_id": "ATOM-ELICO-000017"
+   },
+   "semantic_transformation_rules": [
+    "read_the_affixed_piece",
+    "answer_from_text_only"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000002"
+   ],
+   "trigger_patterns": [
+    "\\blabel\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 2 states the record definition's core exactly: a label is the affixed slip whose inscription indicates what a thing is or holds. The objective's companion pieces stand in the same source: List n. sense 5, 'A roll or catalogue, that is, row or line; a record of names; as, a list of names, books, articles', and Caption n. sense 4, 'The heading of a chapter, section, or page'. The record's finding-information use is the Stage 1 reading application of reading these short affixed pieces.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A slip of silk, paper, parchment, etc., affixed to anything, and indicating, usually by an inscription, the contents, ownership, destination, etc.; as, the label of a bottle or a package. (n. 2)",
+  "webster_1913_headword": "Label"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.08 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Label'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Ri.08",
+  "covering_objective_text_a3": "Find information by reading labels, lists and captions.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "label"
+}

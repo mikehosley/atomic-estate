@@ -1,0 +1,90 @@
+{
+ "atom_id": "ATOM-ELIEN-000019",
+ "cambridge_k6_mapping": {
+  "description": "Explore the exception to the silent-e dropping rule: the final e is kept before -ing or -able when dropping it would change the pronunciation or lose the word's identity \u2014 singeing (not singing), dyeing (not dying), changeable, traceable",
+  "objective_code": "5Ww.08",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 by the tranche coordinator from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt). Lesson 140 was read in full at the text's lines 5766-5797.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 140 was read this pass and checked as carrying both the silent-e dropping rule and its stated exception.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lesson 140: 'Words ending in e silent, generally drop the e in adding ing.' \u2014 'The final e is retained when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word.' Lists: hoe'ing, shoe'ing, toe'ing, singe'ing, tinge'ing, dye'ing; change'a ble, trace'able, peace'a ble, charge'a ble.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/s\u026and\u0292/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Pattern atom: the exception, not the rule \u2014 the rule itself (drop silent e before -ing) is the background the learner already holds; this record teaches where the rule stops and why. Built by the tranche coordinator 2026-12-15 in the coverage-completion tranche: the word-structure worker found the genuine carry (McGuffey Lesson 140) but had exhausted the ELIEN allocation; the coordinator verified the lesson text directly and built the record. Carrying objective 5Ww.08; carrying lines (Lesson 140): 'Words ending in e silent, generally drop the e in adding ing.' and 'The final e is retained when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word.'",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lesson 140).",
+  "verified_definition": "Words ending in a silent e generally drop the e when -ing is added (make \u2192 making). The exception: the final e is retained when dropping it would change the pronunciation or destroy the word's identity \u2014 singe keeps its e (singeing) so it is not read as sing (singing), dye keeps its e (dyeing) so it is not read as die (dying), and before -able the e keeps a soft c or g soft: changeable, traceable, peaceable, chargeable."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000017",
+    "reinforcement_atom_id": "ATOM-ELIEN-000016",
+    "remedial_atom_id": "ATOM-ELIEN-000019"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000014",
+    "ATOM-ELIEN-000001"
+   ],
+   "trigger_patterns": [
+    "\\b(singeing|dyeing|hoeing|shoeing|changeable|traceable|peaceable|chargeable)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 by the tranche coordinator from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt), Lesson 140 at lines 5766-5797 of the fetched text.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Lesson 140: 'Words ending in e silent, generally drop the e in adding ing.' (lists mak'ing, seiz'ing, rul'ing, nam'ing, forc'ing, writ'ing). 'The final e is retained when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word.' (lists hoe'ing, shoe'ing, toe'ing, singe'ing, tinge'ing, dye'ing, foe'man, blue'ness; and change'a ble, trace'able, peace'a ble, charge'a ble.)",
+  "note": "Clause by clause: (i) the general rule \u2014 verbatim in the lesson's first line. (ii) the exception and its two grounds (change of pronunciation; identity of a word) \u2014 verbatim in the lesson's second statement. (iii) the record's worked pairs (singeing/singing, dyeing/dying) are the lesson's own list words singe'ing and dye'ing read against the base words sing and die \u2014 the identity ground the lesson names; changeable/traceable/peaceable/chargeable are the lesson's own -able list. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 5 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: McGuffey's Eclectic Spelling Book rev. 1879, Lesson 140, read in full by the coordinator this pass. Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "5Ww.08",
+  "covering_objective_text_a3": "Explore exceptions to known spelling rules.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "Lesson 140 states the silent-e dropping rule and its exception in prose with worked lists \u2014 the exceptions-to-spelling-rules pattern this record states, carried as a taught standard of the era.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "singe \u2014 final e kept before -ing"
+}

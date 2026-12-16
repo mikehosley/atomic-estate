@@ -1,0 +1,95 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "4Wp.03",
+   "objective_text": "Explore and use different ways of laying out and presenting texts to suit the purpose and audience (handwritten, printed and onscreen).",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Wp.03: the framework repeats this objective text at Stage 4 as 4Wp.03.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELAW-000004",
+ "cambridge_k6_mapping": {
+  "description": "Publish a finished piece as a clean copy for readers",
+  "objective_code": "3Wp.03",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈpʌblɪʃ/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Process atom: the final stage of the family chain.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To make a finished piece of writing ready for readers — a clean copy, displayed or shared. Publishing is the stage where the reader, not the writer, becomes the judge."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000005",
+    "reinforcement_atom_id": "ATOM-ELAW-000005",
+    "remedial_atom_id": "ATOM-ELAW-000003"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000003",
+    "ATOM-ELIEN-000001"
+   ],
+   "trigger_patterns": [
+    "\\bpublish\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster (Publish v.t. 3; sense 1: 'To make public; to make known to mankind, or to people in general') states the record definition's substance: making finished writing public for readers.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To send forth, as a book, newspaper, musical piece, or other printed work, either for sale or for general distribution; to print, and issue from the press.",
+  "webster_1913_headword": "Publish"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'publish' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Publish — To send forth, as a book, newspaper, musical piece, or other printed work, either for... Spot-check in this pass: the entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/publish/) and the quoted line confirmed.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Different ways of laying out and presenting texts to suit purpose and audience Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "3Wp.03",
+  "covering_objective_text_a3": "Explore and use different ways of laying out and presenting texts to suit purpose and audience",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective 4Wp.03 is entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wp.03 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "publish"
+}

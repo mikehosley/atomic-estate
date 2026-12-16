@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELICR-000010",
+ "cambridge_k6_mapping": {
+  "description": "Support an answer with exact words quoted from one or more points in a text",
+  "objective_code": "6Ri.14",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'quote' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md is held in the atomic estate and was read in this pass.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Quote \u2014 To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kw\u0259\u028at/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md, carrying objective 6Ri.14. Carrying line quoted: \"Embed four to eight exact verbatim words from a text inside your own grammatical sentence, carried by a lead-in that keeps the sentence grammatical with the quote in place\"",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration. In answer work, quoting means embedding four to eight exact verbatim words from the text inside your own grammatical sentence, so the text itself supports the answer."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000006",
+    "reinforcement_atom_id": "ATOM-ELICR-000002",
+    "remedial_atom_id": "ATOM-ELICR-000010"
+   },
+   "semantic_transformation_rules": [
+    "quote_exact_words_only",
+    "embed_quote_in_own_sentence",
+    "require_pointable_evidence"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000002",
+    "ATOM-ELICO-000002"
+   ],
+   "trigger_patterns": [
+    "\\bquote\\b",
+    "\\bquotation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster v.t. sense 1 states the record definition's core exactly: citing a passage by way of authority \u2014 the supporting move the objective names. The record's four-to-eight-word embedding rule is the carrying stock's discipline for doing it.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
+  "webster_1913_headword": "Quote"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 6Ri.14 verbatim as quoted here. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "6Ri.14",
+  "covering_objective_text_a3": "Support answers to questions with reference to, or quotations from, one or more points in a text.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "quote"
+}

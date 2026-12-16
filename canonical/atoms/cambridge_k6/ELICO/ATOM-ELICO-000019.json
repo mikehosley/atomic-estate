@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000019",
+ "cambridge_k6_mapping": {
+  "description": "Make simple inferences based on events in a text: draw a conclusion the text does not state from the events it does state",
+  "objective_code": "1Ri.11",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'inference' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Inference — That which is inferred; a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction. (n. 2); The act or process of inferring by deduction or induction. (n. 1)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈɪnfərəns/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.11; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "That which is inferred; a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction. A simple inference at Stage 1 is one such conclusion drawn from the events in a text: something the text does not say outright, worked out from what it does say."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000020",
+    "reinforcement_atom_id": "ATOM-ELICO-000013",
+    "remedial_atom_id": "ATOM-ELICO-000019"
+   },
+   "semantic_transformation_rules": [
+    "draw_conclusion_from_events",
+    "answer_from_text_only"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000018"
+   ],
+   "trigger_patterns": [
+    "\\binference\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 2 states the record definition's core exactly: an inference is a conclusion drawn from what is admitted or supposed true. The record's text clause — drawn from the events in the text — is the Stage 1 reading application: the events are the admitted truths, the inference the conclusion drawn from them.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "That which is inferred; a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction. (n. 2); The act or process of inferring by deduction or induction. (n. 1)",
+  "webster_1913_headword": "Inference"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.11 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Inference'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Ri.11",
+  "covering_objective_text_a3": "Make simple inferences based on events in a text.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "inference"
+}

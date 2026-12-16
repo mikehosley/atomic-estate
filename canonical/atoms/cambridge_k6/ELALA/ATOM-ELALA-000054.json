@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000054",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts use of pronouns, including possessive pronouns (e.g. theirs, mine), to avoid repetition of nouns while still maintaining clarity",
+  "objective_code": "5Rg.04",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §11: 'Definition. — A pronoun (Latin pro, for, instead of) is a word used instead of a noun. (It is, in fact, a substitute word or proxy. It denotes a thing without",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈprəʊnaʊnz ɪnˈkluːdɪŋ pəˈzesɪv ˈprəʊnaʊnz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. II §11 and Ch. V §68), carrying objective 5Rg.04, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A pronoun is a word used instead of a noun — a substitute word or proxy, denoting a thing without being a name for it: in the third person pronouns save the repetition of a noun, as 'him' and 'he' stand for 'James' and 'which', 'it' and 'its' for 'snake', the noun itself remaining clear from the sentence. The possessive pronouns have two forms: the first placed before its noun (my, their), the second standing without the noun expressed — 'This book is mine. That house is theirs.'"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000055",
+    "reinforcement_atom_id": "ATOM-ELALA-000024",
+    "remedial_atom_id": "ATOM-ELALA-000054"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000006",
+    "ATOM-ELALA-000024"
+   ],
+   "trigger_patterns": [
+    "\\b(he|she|it|they|mine|theirs|his|hers)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §11: 'Definition. — A pronoun (Latin pro, for, instead of) is a word used instead of a noun. (It is, in fact, a substitute word or proxy. It denotes a thing without being a name for it.)' worked in the sentence 'I told James that the snake which you saw in the garden would do him no harm, if he let it go its own way', where 'him and he [stand] for \"James\"; which, it, and its own for \"snake\"'. §11 Note 1: 'Pronouns in the First and Second persons save the mentioning of a noun, and in the Third the repetition of one.' §68: 'Most of the Personal Pronouns have two forms for the Possessive... The second is used — (a) when it is separated from the qualified noun by a verb coming between; (b) when the noun is not expressed; (c) when the Possessive is preceded by \"of\": — (a) This book is mine. That house is theirs.'",
+  "note": "Clause by clause: the substitute definition and its worked sentence are §11 verbatim in substance; the repetition-saving purpose is §11 Note 1 verbatim; the possessive second forms, with the objective's own examples mine/theirs, are §68 verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. II §11 and Ch. V §68.",
+  "covering_objective_code": "5Rg.04",
+  "covering_objective_text_a3": "Explore in texts use of pronouns, including possessive pronouns (e.g. theirs, mine), to avoid repetition of nouns while still maintaining clarity.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "pronouns, including possessive pronouns, to avoid repetition"
+}

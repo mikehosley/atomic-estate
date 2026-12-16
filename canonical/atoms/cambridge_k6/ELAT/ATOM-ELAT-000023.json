@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAT-000023",
+ "cambridge_k6_mapping": {
+  "description": "Describe the progression of ideas in a text, and compare the progression in different texts",
+  "objective_code": "5Rs.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (https://www.gutenberg.org/ebooks/37134); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Strunk, The Elements of Style, 1918; Project Gutenberg eBook #37134); the carrying line for objective 5Rs.01 was read in that source at the rule named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Strunk, The Elements of Style (1918)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Progression').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/prəˈɡreʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Strunk, The Elements of Style (1918), carrying objective 5Rs.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Strunk, The Elements of Style (1918)",
+  "verified_definition": "The act of moving forward; a proceeding in a course. In a text, the progression of ideas is the development of the subject step by step, each paragraph's beginning signalling that a new step has been reached; different texts progress by different steps — a novel by setting, plot, characters and purpose, an historical event by what led up to it, the account of it, and what it led up to."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000025",
+    "reinforcement_atom_id": "ATOM-ELAT-000014",
+    "remedial_atom_id": "ATOM-ELAT-000023"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000014",
+    "ATOM-ELAT-000022"
+   ],
+   "trigger_patterns": [
+    "\\bprogression\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text, Project Gutenberg eBook #37134 (Strunk, The Elements of Style, 1918), held in the tranche's source files in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Strunk, The Elements of Style (1918)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Strunk, The Elements of Style (1918), III. Elementary Principles of Composition, Rule 8, p. 15): “The beginning of each paragraph is a signal to him that a new step in the development of the subject has been reached”; and, for the comparison across texts, the same rule's differing heads of development — a novel discussed under “Setting. Plot. Characters. Purpose”, an historical event under “What led up to the event. Account of the event. What the event led up to.” Webster 1913 sense check: 'Progression' is the act of moving forward, a proceeding in a course.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The act of moving forward; a proceeding in a course; motion onward.",
+  "webster_1913_headword": "Progression"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Rs.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918), Elementary Principles of Composition; carrying line quoted in definition_verification.",
+  "covering_objective_code": "5Rs.01",
+  "covering_objective_text_a3": "Explore and describe the progression of ideas in a text; compare the progression in different texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "progression"
+}

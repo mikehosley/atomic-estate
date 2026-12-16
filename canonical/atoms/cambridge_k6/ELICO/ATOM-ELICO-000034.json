@@ -1,0 +1,108 @@
+{
+ "atom_id": "ATOM-ELICO-000034",
+ "target_lexical_unit": "fiction and non-fiction",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Understand the difference between fiction, which deals with invention not fact, and non-fiction, whose writer is limited to facts, and locate books by that classification",
+  "objective_code": "3Ri.01",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Fiction is imaginative composition: it 'deals with fiction, not with fact', and its aim 'is not to instruct the mind of the reader, but to please his imagination' (Nesfield, Manual, §392). Non-fiction — history, biography, description, reflection — is composition whose 'writer is limited to facts' (§386). Books are located by the classification of §385–386, which divides prose according to matter into Technical and Literary kinds.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "phonetics": {
+   "ipa": "/ˈfɪkʃən ənd nɒnˈfɪkʃən/",
+   "syllable_count": 6,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 3Ri.01; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3). Sibling record ATOM-ELICO-000014 ('fiction', 2Ri.01) carries the word-level distinction; this record carries the classification-and-location work of 3Ri.01."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000014"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bfiction\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "TEXT"
+   ],
+   "semantic_transformation_rules": [
+    "distinguish_invented_from_informative",
+    "classify_by_matter"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELICO-000034",
+    "reinforcement_atom_id": "ATOM-ELICO-000014",
+    "advancement_atom_id": "ATOM-ELICO-000031"
+   }
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §392, p. 275): 'Fiction. — Imaginative composition differs from all that have been described hitherto, since it deals with fiction, not with fact. Its aim is not to instruct the mind of the reader, but to please his imagination.' And §386 (p. 268): 'In works of History, Biography, Description, or Reflection, the writer is limited to facts.' The classification by which books are located is the same chapter's scheme (§385): prose is classified 'according to Matter' — Technical and Literary, the literary under History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour (§386).",
+  "status": "VERIFIED",
+  "nesfield_manual_evidence": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §392, p. 275): 'Fiction. — Imaginative composition differs from all that have been described hitherto, since it deals with fiction, not with fact. Its aim is not to instruct the mind of the reader, but to please his imagination.' And §386 (p. 268): 'In works of History, Biography, Description, or Reflection, the writer is limited to facts.' The classification by which books are located is the same chapter's scheme (§385): prose is classified 'according to Matter' — Technical and Literary, the literary under History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour (§386)."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+  "evidence": "Nesfield Manual Ch. XXVIII §§385–386 and §392 read in the construction pass; evidence stands on this record's face in definition_verification."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Ri.01",
+  "covering_objective_text_a3": "Understand the difference between fiction and non-fiction texts and locate books by classification.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Ri.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Ri.01, 5Ri.01, 6Ri.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Ri.01 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "4Ri.01",
+   "objective_text": "Understand the difference between fiction and non-fiction texts and locate books by classification.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.01: the framework repeats this objective text at Stage 4 as 4Ri.01.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Ri.01",
+   "objective_text": "Understand the difference between fiction and non-fiction texts and locate books by classification.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.01: the framework repeats this objective text at Stage 5 as 5Ri.01.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Ri.01",
+   "objective_text": "Understand the difference between fiction and non-fiction texts and locate books by classification.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.01: the framework repeats this objective text at Stage 6 as 6Ri.01.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000070",
+ "cambridge_k6_mapping": {
+  "description": "Punctuate direct and reported speech accurately — direct narration repeats the speaker's very words inside inverted commas; indirect (reported) narration gives the words with a change of construction and no inverted commas",
+  "objective_code": "6Wg.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Nesfield Manual, Examples in Direct and Indirect Narration, IV: 'A speech is said to be in Direct Narration, when the very words used by the speaker are repeated without any change...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/daɪˈrekt spiːtʃ/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 6Wg.02; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A speech is in direct narration when the very words used by the speaker are repeated without any change, punctuated with inverted commas indicating the beginning and end of the actual words used by the speaker; it is in indirect (reported) narration when the words are given with some change of construction, the verbs of the reported speech bound by the rules for the sequence of tenses."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000071",
+    "reinforcement_atom_id": "ATOM-ELALA-000018",
+    "remedial_atom_id": "ATOM-ELALA-000070"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "marks_bound_spoken_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000018",
+    "ATOM-ELALA-000063"
+   ],
+   "trigger_patterns": [
+    "\\b(direct|reported|indirect) (speech|narration)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual, Examples in Direct and Indirect Narration, IV: 'A speech is said to be in Direct Narration, when the very words used by the speaker are repeated without any change; in Indirect, when the words are given with some change of construction. In Indirect Narration the verbs are bound by the same rules as those given in §191 for the Sequence of Tenses.' Ch. XIV §220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker.'",
+  "note": "The direct/indirect distinction and its tense consequence are Nesfield's narration section verbatim, and the punctuation of the direct form is §220's inverted-commas rule verbatim; reported speech takes no inverted commas precisely because the words are given 'with some change of construction'.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "covering_objective_code": "6Wg.02",
+  "covering_objective_text_a3": "Punctuate direct and reported speech accurately.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "direct and reported speech punctuation"
+}

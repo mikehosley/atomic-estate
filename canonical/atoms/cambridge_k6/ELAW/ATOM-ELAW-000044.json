@@ -1,0 +1,95 @@
+{
+ "atom_id": "ATOM-ELAW-000044",
+ "target_lexical_unit": "evaluating writing",
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "cambridge_k6_mapping": {
+  "description": "Evaluate own and others' writing, suggesting improvements for sense, accuracy and content — look at the writing again for the detection of errors, review it, and alter and amend it",
+  "objective_code": "3Wp.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "To evaluate a piece of writing — your own or another's — and say how it should improve: look at it again for the detection of errors, reexamine and review it, look over it with care for correction, and review, alter, and amend it. Webster's Revised Unabridged Dictionary (1913), 'Revise', v.t. senses 1 and 3, states the whole act: the looking again that finds the faults in sense, accuracy and content, and the amending that is the improvement suggested and made.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "phonetics": {
+   "ipa": "/ɪˈvæljueɪtɪŋ ˈraɪtɪŋ/",
+   "syllable_count": 7,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), entry 'Revise', carrying objective 3Wp.04; carrying lines quoted in definition_verification. The Stage 5–6 form of this objective, with the added clause 'including to enhance the effect', is carried primarily by companion record ATOM-ELAW-000013 (6Wp.04, 5Wp.04 supplemental); this record carries the Stage 3–4 text as written, without that clause."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002",
+    "ATOM-ELAW-000003"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\brevis|\\bevaluat"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ],
+   "semantic_transformation_rules": [
+    "look_again_for_errors",
+    "review_alter_amend"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000044",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "advancement_atom_id": "ATOM-ELAW-000013"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com/word/revise/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), held in the company source library.",
+  "note": "Carrying lines (Webster 1913, 'Revise', v.t.): sense 1: “To look at again for the detection of errors; to reexamine; to review; to look over with care for correction; as, to revise a writing”; sense 3: “To review, alter, and amend; as, to revise statutes; to revise an agreement; to revise a dictionary.” Clause by clause: (i) evaluate own and others' writing — the entry's own example is 'to revise a writing', and the looking-again is indifferent to whose writing it is: one's own draft or another's piece alike. (ii) suggesting improvements — sense 3's 'review, alter, and amend' is the improvement step: the evaluation issues in named amendments. (iii) for sense, accuracy and content — sense 1's looking 'for the detection of errors' and 'with care for correction' is the test applied to what the writing says and how exactly it says it; the framework's three heads are the kinds of error the detection looks for. No clause left unsupported.",
+  "webster_1913_entry_evidence": "To look at again for the detection of errors; to reexamine; to review; to look over with care for correction; as, to revise a writing. … To review, alter, and amend; as, to revise statutes; to revise an agreement; to revise a dictionary.",
+  "webster_1913_headword": "Revise"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "access": "Cited source held in the company source library and its entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com/word/revise/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913); the record's target unit was checked against that source's entry 'Revise', read this pass, and the entry was checked as carrying the record's material.",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Revise — To look at again for the detection of errors; to reexamine; to review; to look over with care for correction."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Wp.04",
+  "covering_objective_text_a3": "Evaluate own and others’ writing, suggesting improvements for sense, accuracy and content.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Revise'; carrying lines quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wp.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wp.04 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "4Wp.04",
+   "objective_text": "Evaluate own and others’ writing, suggesting improvements for sense, accuracy and content.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Wp.04: the framework repeats this objective text at Stage 4 as 4Wp.04.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

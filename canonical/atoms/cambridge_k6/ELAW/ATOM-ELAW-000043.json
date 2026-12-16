@@ -1,0 +1,94 @@
+{
+ "atom_id": "ATOM-ELAW-000043",
+ "target_lexical_unit": "presenting text in different ways",
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "cambridge_k6_mapping": {
+  "description": "Present text in a range of different ways — a tale bound in a chap-book with its illustrations, short poems on a broadside, a picture-map with its features named as the frontispiece",
+  "objective_code": "1Wp.05",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Presenting a finished text in more than one made form, the form fitted to the piece. Cook, The Play Way (1917): 'Any tale can be bound up in a chap-book with its own illustrations'; 'For short poems, generally light verses, we use the broadside. This is nothing but a single sheet of coloured paper of a fairly large size with the verses neatly inscribed upon it, and a gay picture on the top'; and the drawn Ilond, a picture-map whose features are named — 'There is a fascination, too, in naming features of the Ilond, such as bays and capes and passes' — goes in 'as the frontispiece to your chap-book'. Chap-book, broadside and named picture-map are the range this record carries.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "phonetics": {
+   "ipa": "/prɪˈzɛntɪŋ tɛkst ɪn ˈdɪfrənt weɪz/",
+   "syllable_count": 9,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Cook, The Play Way (1917; held text 2nd ed. 1919), the Ilond and chap-book passages, carrying objective 1Wp.05; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000041"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bchap-book\\b|\\bbroadside\\b|\\bpicture-map\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ],
+   "semantic_transformation_rules": [
+    "fit_form_to_piece",
+    "present_in_more_than_one_way"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000043",
+    "reinforcement_atom_id": "ATOM-ELAW-000041",
+    "advancement_atom_id": "ATOM-ELAW-000004"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Cook's The Play Way (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the cited passages were read at the carrying part. Source held in the company source library.",
+  "note": "Carrying lines (Cook, The Play Way, Ilond and chap-book passages): “to make a picture-map of an imaginary country… There is a fascination, too, in naming features of the Ilond, such as bays and capes and passes”; “When the story of an Ilond is written it is bound up into the form of a chap-book. If it is your intention afterwards to write the story you should be careful not to draw the Ilond on too large a sheet; for it must go in as the frontispiece to your chap-book”; “Any tale can be bound up in a chap-book with its own illustrations”; “For short poems, generally light verses, we use the broadside. This is nothing but a single sheet of coloured paper of a fairly large size with the verses neatly inscribed upon it, and a gay picture on the top. Sometimes there is another picture at the bottom.” Clause by clause: (i) a range of different ways — three distinct presentation forms are stated: the bound chap-book, the single-sheet broadside, and the picture-map frontispiece. (ii) diagrams with typed labels — the framework's example is carried in this source's form by the picture-map with its features named (bays, capes, passes): a diagram whose parts carry written names; 'typed' is the framework's modern instrument for the labelling, not a separate skill. (iii) handwritten captions — the broadside's verses are 'neatly inscribed' by hand on the sheet, with its pictures: the handwritten presentation form. No clause left unsupported.",
+  "cook_1917_entry_evidence": "'Any tale can be bound up in a chap-book with its own illustrations'; 'For short poems, generally light verses, we use the broadside… with the verses neatly inscribed upon it, and a gay picture on the top'; 'naming features of the Ilond, such as bays and capes and passes.'",
+  "cook_1917_headword": "'Ilonds and Chap-Books'; Ilond passages"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying lines for the objective were read in that source at the passages named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines quoted in definition_verification.note; passage evidence in definition_verification.cook_1917_entry_evidence."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Wp.05",
+  "covering_objective_text_a3": "Present text in a range of different ways, e.g. diagrams with typed labels, storyboards with handwritten captions.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wp.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), the Ilond and chap-book passages; carrying lines quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wp.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wp.05 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Wp.04",
+   "objective_text": "Present text in a range of different ways, e.g. diagrams with typed labels, storyboards with handwritten captions.",
+   "stage": 2,
+   "relation": "Cross-stage twin of this record's covering objective 1Wp.05: the framework repeats this objective text at Stage 2 as 2Wp.04.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

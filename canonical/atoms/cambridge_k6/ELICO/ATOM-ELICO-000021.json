@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000021",
+ "cambridge_k6_mapping": {
+  "description": "Show understanding of rhyme and repetition when joining in with reading familiar simple stories and poems",
+  "objective_code": "1Ri.14",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'rhyme' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Rhyme — (Prosody) Correspondence of sound in the terminating words or syllables of two or more verses, one succeeding another immediately or at no great distance. The words or syllables so used must not begin with the same consonant... The vowel sounds and accents must be the same, as also the sounds of the final consonants if there be any. (n. 2)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/raɪm/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.14; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Correspondence of sound in the terminating words or syllables of two or more verses, one succeeding another immediately or at no great distance. Understanding of rhyme and repetition at Stage 1 is shown in the act of joining in: the child hears the matching ending sounds and the lines that come again, and takes part in reading the familiar story or poem."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000022",
+    "reinforcement_atom_id": "ATOM-ELICO-000001",
+    "remedial_atom_id": "ATOM-ELICO-000021"
+   },
+   "semantic_transformation_rules": [
+    "hear_the_matching_sounds",
+    "join_in_at_the_repeated_lines"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000020"
+   ],
+   "trigger_patterns": [
+    "\\brhyme\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 2 (Prosody) states the record definition's core exactly: rhyme is correspondence of sound in terminating words or syllables. The objective's companion pattern stands in the same source under Repetition n. sense 1, 'The act of repeating; a doing or saying again; iteration'. The record's joining-in clause is the Stage 1 performance in which the understanding is shown.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "(Prosody) Correspondence of sound in the terminating words or syllables of two or more verses, one succeeding another immediately or at no great distance. The words or syllables so used must not begin with the same consonant... The vowel sounds and accents must be the same, as also the sounds of the final consonants if there be any. (n. 2)",
+  "webster_1913_headword": "Rhyme"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.14 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Rhyme'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "1Ri.14",
+  "covering_objective_text_a3": "Show understanding of rhyme and repetition when joining in with reading familiar simple stories and poems.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "rhyme"
+}

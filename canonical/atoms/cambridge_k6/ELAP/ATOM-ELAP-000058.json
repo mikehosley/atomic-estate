@@ -1,0 +1,102 @@
+{
+ "atom_id": "ATOM-ELAP-000058",
+ "target_lexical_unit": "sight words",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Extend the range of common words recognised on sight, including homophones and near-homophones — graded lessons of words to be carefully discriminated, the pupil taught to identify at sight the words placed at the head of the reading exercises",
+  "objective_code": "2Rw.07",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Routine — extending sight recognition: the range of common words a reader knows at sight grows lesson by lesson, and the growth includes the hard cases — homophones and near-homophones, words pronounced alike or nearly alike but spelled and meant differently, which must be carefully discriminated. McGuffey's Eclectic Spelling Book (1879) carries the stock in graded lessons: Lesson 202 sets the homophone sets with their meanings (to, too, two; vane, vain, vein; waste, waist; week, weak; wood, would), Lesson 200 is headed 'Words to be carefully discriminated', and Lesson 203 'Words sometimes incorrectly pronounced alike, but which should be carefully discriminated'. The sight act itself is stated in McGuffey's First Eclectic Reader (1879), Suggestions to Teachers III: 'Teach the pupil to identify at sight the words placed at the head of the reading exercises'.",
+  "public_domain_source_citation": "McGuffey's Eclectic Spelling Book, Revised Edition (1879)",
+  "phonetics": {
+   "ipa": "/saɪt wɜːdz/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Eclectic Spelling Book, Revised Edition (1879), Lessons 200, 202 and 203, with the sight-identification line from McGuffey's First Eclectic Reader, Revised Edition (1879), Suggestions to Teachers III, carrying objective 2Rw.07; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000045",
+    "ATOM-ELAP-000009"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\b(to|too|two|vain|vein|vane|waste|waist)\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "identify_at_sight",
+    "discriminate_words_pronounced_alike"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAP-000058",
+    "reinforcement_atom_id": "ATOM-ELAP-000045",
+    "advancement_atom_id": "ATOM-ELAP-000047"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey's Eclectic Spelling Book, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "access": "Lessons read 2026-12-15 from the public-domain Project Gutenberg eBook #15456 text of McGuffey's Eclectic Spelling Book, Revised Edition (1879) (https://www.gutenberg.org/ebooks/15456), held in the company source library. Sight-identification line read the same day from the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640-images.html), held in the company source library.",
+  "note": "Carrying lines (McGuffey's Eclectic Spelling Book (1879)): Lesson 200 heading: “Words to be carefully discriminated” (pairs such as corporal/corporeal, dualist/duelist, oracle/auricle, each with its meaning); Lesson 202 (homophone sets with meanings): “to, towards; unto. too, also. two, one and one. vane, a weathercock. vain, proud; empty. vein, a blood-vessel… waste, to consume; loss. waist, part of the body… week, seven days. weak, not strong… wood, timber; a forest. would, preterit of will”; Lesson 203 heading: “Words sometimes incorrectly pronounced alike, but which should be carefully discriminated” (line/loin, lose/loose, phase/face, rout/route, tents/tense). Sight line (McGuffey's First Eclectic Reader (1879), Suggestions to Teachers III): “Teach the pupil to identify at sight the words placed at the head of the reading exercises, and to read these exercises without hesitation.” Clause by clause: (i) extend the range of common words — the Spelling Book is a graded course of lessons; each lesson's words, learned, extend the stock, and Lessons 200–203 stand late in the book as its discrimination lessons. (ii) recognised on sight — the First Reader's Suggestions state the taught act outright: identify at sight. (iii) homophones — Lesson 202's sets are words of one sound and several spellings and meanings, each meaning given. (iv) near-homophones — Lessons 200 and 203 are the near cases, 'carefully discriminated' and 'sometimes incorrectly pronounced alike'. No clause left unsupported.",
+  "mcguffey_1879_entry_evidence": "Lesson 203: 'Words sometimes incorrectly pronounced alike, but which should be carefully discriminated.' Lesson 202: 'to, towards; unto. too, also. two, one and one.'",
+  "mcguffey_1879_headword": "Eclectic Spelling Book, Lessons 200, 202, 203; First Reader, Suggestions to Teachers III"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey's Eclectic Spelling Book, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain Project Gutenberg eBook #15456 text (https://www.gutenberg.org/ebooks/15456); the sight-identification companion line is from McGuffey's First Eclectic Reader (1879), Project Gutenberg #14640.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, Revised Edition, 1879; Project Gutenberg #15456); the record's target unit 'sight words' was checked against that source's Lessons 200, 202 and 203, and those lessons were checked as carrying the record's material, with the sight act stated in the companion First Reader.",
+  "evidence": "Lessons 200, 202 and 203 read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 203 heading and Lesson 202 homophone sets quoted there."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "covering_objective_code": "2Rw.07",
+  "covering_objective_text_a3": "Extend the range of common words recognised on sight, including homophones and near-homophones.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Rw.07 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources: McGuffey's Eclectic Spelling Book, Revised Edition (1879), Lessons 200, 202, 203, and McGuffey's First Eclectic Reader, Revised Edition (1879), Suggestions to Teachers III; carrying lines quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 3Rw.04, 4Rw.03 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 2Rw.07 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "3Rw.04",
+   "objective_text": "Extend the range of common words recognised on sight, including homophones and near-homophones.",
+   "stage": 3,
+   "relation": "Cross-stage twin of this record's covering objective 2Rw.07: the framework repeats this objective text at Stage 3 as 3Rw.04.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "4Rw.03",
+   "objective_text": "Extend the range of common words recognised on sight, including homophones and near-homophones.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 2Rw.07: the framework repeats this objective text at Stage 4 as 4Rw.03.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

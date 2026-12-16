@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000055",
+ "cambridge_k6_mapping": {
+  "description": "Identify the main clause and other clauses (subordinate clauses) in a complex sentence",
+  "objective_code": "6Rg.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §195: 'A Complex sentence consists of a Principal clause (i.e. the clause containing the main Finite verb of the sentence) with one or more Subordinate clauses... I",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/meɪn klɔːz ənd səˈbɔːdɪnət ˈklɔːzɪz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual §195 with §168), carrying objective 6Rg.02, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "In a complex sentence the main clause is the principal clause — the clause containing the main finite verb of the sentence — and the other clauses are subordinate clauses, each doing the work of a noun, an adjective or an adverb in relation to some word in another clause: 'A merchant, who had much property to sell, caused all his goods to be conveyed on camels, as there was no railway in that country' is complex, consisting of one principal clause and two subordinate ones."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000056",
+    "reinforcement_atom_id": "ATOM-ELALA-000043",
+    "remedial_atom_id": "ATOM-ELALA-000055"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000053",
+    "ATOM-ELALA-000043"
+   ],
+   "trigger_patterns": [
+    "\\b(who|which|that|as|when)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §195: 'A Complex sentence consists of a Principal clause (i.e. the clause containing the main Finite verb of the sentence) with one or more Subordinate clauses... It is therefore Complex, consisting of one Principal clause and two Subordinate ones.' §168: 'One sentence is said to be subordinate to another, when it depends upon the other, that is, forms part of its construction, doing the work of a noun, adjective, or adverb. That sentence on which the subordinate sentence depends is called the Principal sentence.'",
+  "note": "Clause by clause: the principal clause identified by the main finite verb and the complex sentence's composition are §195 verbatim in substance with his merchant sentence; subordination defined against the principal sentence is §168 verbatim.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Rg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual §195 with §168.",
+  "covering_objective_code": "6Rg.02",
+  "covering_objective_text_a3": "Identify the main clause and other clauses (subordinate clauses) in a complex sentence.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "main clause and subordinate clauses in a complex sentence"
+}

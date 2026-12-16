@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000050",
+ "cambridge_k6_mapping": {
+  "description": "Explore and understand how past, present and future verb forms are used in texts",
+  "objective_code": "4Rg.09",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §110: 'Tense is the form assumed by a verb (by means of inflexion or with the help of Auxiliaries) for indicating either (a) the time in which an event occurs, or (",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pɑːst ˈprezənt ənd ˈfjuːtʃə vɜːb fɔːmz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. VI §§110–111), carrying objective 4Rg.09, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Verb forms are used in texts to place an event in time and to show its degree of completeness: present time, 'he comes'; past time, 'he came'; future time, 'he will come' — each tense in four forms: indefinite ('I see', 'I saw', 'I shall see'), continuous, of an event still continuing ('I am seeing', 'I was seeing', 'I shall be seeing'), perfect, of an event in a completed state ('I have seen', 'I had seen', 'I shall have seen'), and perfect continuous, combining the two."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000051",
+    "reinforcement_atom_id": "ATOM-ELALA-000046",
+    "remedial_atom_id": "ATOM-ELALA-000050"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000046",
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\b(comes|came|will come|have seen)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §110: 'Tense is the form assumed by a verb (by means of inflexion or with the help of Auxiliaries) for indicating either (a) the time in which an event occurs, or (b) the degree of completeness ascribed to an event at the time of its occurrence. As regards the question of time, the verb may tell you: — (1) That an action is done in Present time; as, \"he comes.\" (2) That it was done in Past time; as, \"he came.\" (3) That it will be done in Future time; as, \"he will come.\"' §111: 'I. Indefinite; which denotes Present, Past, or Future time in its simplest form; as, \"I see,\" \"I saw,\" \"I shall see.\" II. Continuous; which denotes that the event (in Present, Past, or Future time) is still continuing, and is not yet completed; as, \"I am seeing,\" \"I was seeing,\" \"I shall be seeing.\" III. Perfect; which denotes that the event (in Present, Past, or Future time) is in a completed or perfect state; as, \"I have seen,\" \"I had seen,\" \"I shall have seen.\"'",
+  "note": "Clause by clause: the three times are §110 verbatim with his examples; the four forms across the three times are §111 verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.09 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. VI §§110–111.",
+  "covering_objective_code": "4Rg.09",
+  "covering_objective_text_a3": "Explore and understand how past, present and future verb forms are used in texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "past, present and future verb forms"
+}

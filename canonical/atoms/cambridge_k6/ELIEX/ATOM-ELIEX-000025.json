@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELIEX-000025",
+ "cambridge_k6_mapping": {
+  "description": "Use context to suggest synonyms for unfamiliar words: a synonym is one of two or more words which are equivalents of each other, of very nearly the same signification",
+  "objective_code": "4Rv.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Synonym, n.: One of two or more words (commonly words of the same language) which are equivalents of each other; one of two or more words which have very nearly the same signification, and therefore may often be used interchangeably.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɪnənɪm/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 4Rv.01. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Synonym', quoted verbatim in definition_verification. The context is the learner's evidence for the suggestion; the source carries what the suggested word must be — an equivalent of very nearly the same signification. Companion record ATOM-ELIEX-000017 carries recording synonyms (Crabb).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A synonym is one of two or more words (commonly words of the same language) which are equivalents of each other — one of two or more words which have very nearly the same signification, and therefore may often be used interchangeably (Webster, Synonym). To suggest a synonym for an unfamiliar word is to offer, from the sense the context gives the word, another word of very nearly the same signification; the dictionary entry is the check the suggestion must pass."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000026",
+    "reinforcement_atom_id": "ATOM-ELIEX-000017",
+    "remedial_atom_id": "ATOM-ELIEX-000025"
+   },
+   "semantic_transformation_rules": [
+    "suggest_equivalent_from_context",
+    "check_signification_matches"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000017",
+    "ATOM-ELIEX-000024"
+   ],
+   "trigger_patterns": [
+    "\\bsynonyms?\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Synonym, n.: One of two or more words (commonly words of the same language) which are equivalents of each other; one of two or more words which have very nearly the same signification, and therefore may often be used interchangeably.",
+  "note": "Clause by clause: (i) synonyms — the entry defines the class outright: equivalents, words of very nearly the same signification, often interchangeable. (ii) suggest for unfamiliar words — a suggestion is a candidate synonym; the entry states the test it must meet (equivalence of signification), which is what separates a suggestion from a guess. (iii) use context — the context supplies the unfamiliar word's signification in its place; the synonym is then the known word matching that signification, per the entry. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Synonym, n.: One of two or more words (commonly words of the same language) which are equivalents of each other; one of two or more words which have very nearly the same signification, and therefore may often be used interchangeably.",
+  "webster_1913_headword": "Synonym"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Webster's Revised Unabridged Dictionary (1913), entry 'Synonym'; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "4Rv.01",
+  "covering_objective_text_a3": "Use context to suggest synonyms for unfamiliar words.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "synonym"
+}

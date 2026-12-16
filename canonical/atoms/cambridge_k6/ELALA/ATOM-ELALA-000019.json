@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000019",
+ "cambridge_k6_mapping": {
+  "description": "Use the sentence kinds \u2014 statement, command, question and exclamation \u2014 each for its purpose",
+  "objective_code": "3Wg.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual Ch. I \u00a71 Note: 'That which is \"said\" may be an assertion, or a command, or a question, or a wish, or an exclamation... Thus there are five diffe",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8ste\u026atm\u0259nt k\u0259\u02c8m\u0251\u02d0nd \u02c8kwest\u0283\u0259n \u02ccekskl\u0259\u02c8me\u026a\u0283\u0259n/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 10
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. I \u00a71 and Note (kinds of sentences), carrying objective 3Wg.04, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Sentences are of different kinds by what is said in them: an assertive sentence makes a statement, affirming or denying; an imperative sentence gives a command or prohibition; an interrogative sentence asks a question; an exclamatory sentence expresses emotion. (Nesfield adds a fifth, the optative, expressing a wish.)"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000006",
+    "reinforcement_atom_id": "ATOM-ELALA-000019",
+    "remedial_atom_id": "ATOM-ELALA-000001"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "purpose_selects_sentence_kind"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\?$",
+    "\\!$"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual Ch. I \u00a71 Note: 'That which is \"said\" may be an assertion, or a command, or a question, or a wish, or an exclamation... Thus there are five different kinds of sentences: (a) Assertive, affirming or denying. (b) Imperative, commanding or prohibiting. (c) Interrogative, asking a question. (e) Exclamatory, expressing some emotion.'",
+  "note": "The four objective kinds map one-to-one onto Nesfield's (a), (b), (c) and (e); the fifth (optative, a wish) is named on the record's face so the source is not mis-stated as fourfold.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. I \u00a71 and Note (kinds of sentences).",
+  "covering_objective_code": "3Wg.04",
+  "covering_objective_text_a3": "Use different types of sentences and their grammar appropriately (statements, commands/instructions, questions and exclamations).",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "sentence kinds \u2014 statement, command, question, exclamation"
+}

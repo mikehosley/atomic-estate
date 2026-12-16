@@ -1,0 +1,1 @@
+# FROZEN BASELINE — SCSA G10-12 WACE EAL/D. Read-only. Mutation is rejected by the SCSA freeze guard (scripts/hooks/pre_commit_scsa_freeze.py). Existing G10-12 stock lives in atoms/, containers/ and catalogue/ under the 13 Dec 2026 layout; this directory is the tree-spec freeze boundary.

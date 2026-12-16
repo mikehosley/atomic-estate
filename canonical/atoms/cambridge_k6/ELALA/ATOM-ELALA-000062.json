@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000062",
+ "cambridge_k6_mapping": {
+  "description": "Use a range of prepositions accurately — a preposition shows the relation between its object and some other word, and the language holds a full range of them",
+  "objective_code": "3Wg.08",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Harvey, Etymology (preliminary oral lesson), §9: 'A Preposition is a word used to show the relation between its object and some other word; as, \"He came from Troy.\"' Harvey's list ...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌprepəˈzɪʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878), carrying objective 3Wg.08; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "verified_definition": "A preposition is a word used to show the relation between its object and some other word. English holds a range of prepositions — about, above, across, after, against, along, among, at, before, behind, below, between, by, for, from, in, into, of, on, over, through, to, towards, under, up, with, without, and others — each chosen to show the relation intended."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000063",
+    "reinforcement_atom_id": "ATOM-ELALA-000031",
+    "remedial_atom_id": "ATOM-ELALA-000062"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "relation_selects_preposition"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000002",
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\bprepositions?\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
+  "date": "2026-12-15",
+  "harvey_evidence": "Harvey, Etymology (preliminary oral lesson), §9: 'A Preposition is a word used to show the relation between its object and some other word; as, \"He came from Troy.\"' Harvey's list of prepositions (Etymology — Prepositions, pp. 122–123) runs in order with an example to each: 'About... Above... According to... Across... After... Against... Along... Amid, amidst... Among, amongst... Around... At; \"She is at church;\" \"The bell rings at noon.\" Athwart... Before; \"I left before sunrise.\"' and on through the alphabet.",
+  "note": "The definition is Harvey §9 verbatim, and the range the objective requires is Harvey's own alphabetised list of prepositions with an example to each (pp. 122–123), quoted at its head; accurate use is choosing from that range the preposition that shows the intended relation.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.08 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878).",
+  "covering_objective_code": "3Wg.08",
+  "covering_objective_text_a3": "Use a range of prepositions accurately.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "prepositions"
+}

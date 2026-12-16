@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000021",
+ "target_lexical_unit": "glasses — plural in -es",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Form plural nouns with -s and -es, and understand that the ending changes the noun's meaning from one to more than one",
+  "objective_code": "1Ww.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "A plural noun denotes more than one of the thing named. The general rule for forming the plural is to add -s to the singular (hand, hands; map, maps); but if the noun ends in s, x, sh, or ch, the plural is formed by adding -es (glass, glasses; tax, taxes; box, boxes). Adding the ending changes the meaning from one object to more than one.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "phonetics": {
+   "ipa": "/ˈɡlɑːsɪz/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 1Ww.04; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000020"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\bglasses\\b|\\bboxes\\b|\\btaxes\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000021",
+    "reinforcement_atom_id": "ATOM-ELIEN-000006",
+    "advancement_atom_id": "ATOM-ELIEN-000013"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt), held in the company source library.",
+  "note": "Carrying lines (Nesfield Manual, Part I, §32 and §34): “When a Noun denotes one object, it is Singular. When it denotes more than one, it is Plural.” “The general rule for forming the Plural number of a noun is by adding s to the Singular” (Hand, hand-s; Map, map-s); “But if the Noun ends in s, x, sh, or ch, the Plural is formed by adding es to the Singular” (Glass, glass-es; Tax, tax-es; Box, box-es). Clause by clause: (i) the endings -s and -es — §34's two rules; (ii) the effect on meaning — §32: the plural form is the form used when the noun denotes more than one. No clause left unsupported.",
+  "nesfield_manual_evidence": "Nesfield Manual §32: 'When a Noun denotes one object, it is Singular. When it denotes more than one, it is Plural.' §34: 'The general rule for forming the Plural number of a noun is by adding s to the Singular'; 'But if the Noun ends in s, x, sh, or ch, the Plural is formed by adding es to the Singular.'"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the carrying line(s) for objective 1Ww.04 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (Nesfield Manual, Part I, §32 and §34): “When a Noun denotes one object, it is Singular. When it denotes more than one, it is Plural.” “The general rule for forming the Plural number of a noun is by adding s to the Singular” (Hand, hand-s; Map, map-s); “But if the Noun ends in s, x, s"
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ww.04",
+  "covering_objective_text_a3": "Explore and use plural nouns with endings -s and -es, and understand the effect on the meaning of a noun of adding these endings.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ww.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAW-000008",
+ "cambridge_k6_mapping": {
+  "description": "Use an exclamation mark for strong feeling, sparingly",
+  "objective_code": "3Wg.01",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌekskləˈmeɪʃən mɑːk/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Mechanics atom: the rationing rule is part of the atom.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The punctuation mark (!) placed at the end of a sentence showing strong feeling or a command. It is rationed: a page full of them makes each one worth less."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000009",
+    "reinforcement_atom_id": "ATOM-ELAW-000009",
+    "remedial_atom_id": "ATOM-ELAW-000007"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000007",
+    "ATOM-ELIEN-000001"
+   ],
+   "trigger_patterns": [
+    "\\bexclamation mark\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster has no separate 'Exclamation mark' headword; the mark is defined under Exclamation n. sense 3 (Printing), quoted here, and states the record definition's core: the [!] mark set down for emphatic utterance — the record's strong feeling or command. The record's rationing advice is pedagogical, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A mark or sign by which outcry or emphatic utterance is marked; thus [!]; -- called also exclamation point.",
+  "webster_1913_headword": "Exclamation mark (see Exclamation)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'exclamation mark' was checked for an entry in that source, and the entry was checked as carrying the record's material. The unit is carried under the Exclamation entry (n. sense 3, Printing), which defines the mark itself; no separate headword is required for the citation to carry the record.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Exclamation mark (see Exclamation) — A mark or sign by which outcry or emphatic utterance is marked;",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use full stops, question marks and exclamation marks correctly; 0058 first names exclamation marks at Stage 3, the record sits at Stage 2 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 2 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 3.",
+  "covering_objective_code": "3Wg.01",
+  "covering_objective_text_a3": "Use full stops, question marks and exclamation marks correctly in different types of sentences",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "CORRECTED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "exclamation mark"
+}

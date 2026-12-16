@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000023",
+ "cambridge_k6_mapping": {
+  "description": "Explore how 'could' and its fellow modal verbs grade possibility and force",
+  "objective_code": "5Rg.05",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Carrying stock WA3ELAI2: 'the language of evaluation and emotion, such as modal verbs, can be varied to be more or less forceful. Ex: could, should, will, must ",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/k\u028ad/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-03/elai/container--year-03--elai--bank--wa3elai2.md (WA3ELAI2) and Nesfield Manual Ch. VI \u00a7\u00a7103, 146, carrying objective 5Rg.05, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "'Could' is a modal verb \u2014 the past form of 'can', one of the defective verbs (shall, will, may, can) whose past forms are should, would, might, could. Placed before another verb it grades how possible or how forceful a statement is: on the modal continuum could, should, will, must, 'could' marks the gentlest degree of possibility."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000010",
+    "reinforcement_atom_id": "ATOM-ELALA-000023",
+    "remedial_atom_id": "ATOM-ELALA-000003"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "modal_grades_possibility"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000003"
+   ],
+   "trigger_patterns": [
+    "\\bcould\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Carrying stock WA3ELAI2: 'the language of evaluation and emotion, such as modal verbs, can be varied to be more or less forceful. Ex: could, should, will, must on a continuum.' Nesfield Manual \u00a7146: 'The verbs shall, will, may, can are defective, because they have no other forms besides that of the Past tense, viz. should, would, might, could.' \u00a7103: 'May, might, as a Principal verb denotes permission or possibility.'",
+  "note": "'Could' as past form of can is \u00a7146 verbatim; the possibility-grading clause rests on \u00a7103's possibility sense for the may/might pair and on WA3ELAI2's continuum, which is the carrying stock for the degrees claim.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.05 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-03/elai/container--year-03--elai--bank--wa3elai2.md (WA3ELAI2) and Nesfield Manual Ch. VI \u00a7\u00a7103, 146.",
+  "covering_objective_code": "5Rg.05",
+  "covering_objective_text_a3": "Explore how different modal verbs express degrees of possibility, e.g. should, would, could.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "could"
+}

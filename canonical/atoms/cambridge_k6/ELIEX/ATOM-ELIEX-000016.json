@@ -1,0 +1,96 @@
+{
+ "atom_id": "ATOM-ELIEX-000016",
+ "cambridge_k6_mapping": {
+  "description": "Locate words in a dictionary by alphabetical order: the vocabulary is arranged in strictly alphabetical order, making quick reference easy",
+  "objective_code": "2Rv.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Webster's New Standard Dictionary of the English Language (1911) (https://dn720401.ca.archive.org/0/items/webstersnewstand00webs/webstersnewstand00webs_djvu.txt); the cited source is held in the company source library. US BASIS ONLY: the source is held on the United States public-domain basis alone (pre-1930 publication); the named editors' death years were not verified and no life-plus-70 claim is made for it — that flag stands on this record's face.",
+  "basis": "Cited source held in the company source library (Webster's New Standard Dictionary of the English Language, 1911; US basis only, flagged); the record's target unit 'alphabetical order' was checked against that source's Preface, and the Preface was checked as carrying the record's material.",
+  "cited_source": "Webster's New Standard Dictionary of the English Language (1911) — US BASIS ONLY",
+  "date": "2026-12-15",
+  "evidence": "Preface read in the construction pass; evidence stands on this record's face in definition_verification: 'The words in the vocabulary are arranged in strictly alphabetical order, making quick reference easy.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌælfəˈbetɪkəl ˈɔːdər/",
+   "stress_pattern": "primary",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Routine record built 2026-12-15 in the harvest-route execution tranche (Step 3 — Process objectives), carrying objective 2Rv.03. Carrying line: the Preface of Webster's New Standard Dictionary (1911), quoted verbatim in definition_verification. US BASIS ONLY — the company source library is held on the United States public-domain basis alone; no life-plus-70 claim is made for this source. Process atom: the payload is the locating routine itself (follow the alphabet to the word), not any single word found by it.",
+  "public_domain_source_citation": "Webster's New Standard Dictionary of the English Language (1911) — US BASIS ONLY",
+  "verified_definition": "Routine — alphabetical order: a dictionary's words stand in the order of the alphabet, so a word is located by following that order to its place. Webster's New Standard Dictionary (1911) states the routine in its Preface: 'The words in the vocabulary are arranged in strictly alphabetical order, making quick reference easy.' The Stage 2 form of the routine works from the initial letter: the first letter of the word sought gives its section of the vocabulary, and the strictly alphabetical arrangement carries the search from there."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000016",
+    "reinforcement_atom_id": "ATOM-ELIEX-000016",
+    "remedial_atom_id": "ATOM-ELIEX-000019"
+   },
+   "semantic_transformation_rules": [
+    "follow_alphabet_to_word",
+    "use_initial_letter_first"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "DICTIONARY_LOOKUP",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000019",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\balphabetical order\\b",
+    "\\bdictionary\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "REFERENCE_TASK",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Preface read 2026-12-15 from the public-domain Internet Archive full text of Webster's New Standard Dictionary of the English Language (1911) (https://dn720401.ca.archive.org/0/items/webstersnewstand00webs/webstersnewstand00webs_djvu.txt), held in the company source library. US BASIS ONLY, as flagged in citation_verification.",
+  "cited_source": "Webster's New Standard Dictionary of the English Language (1911) — US BASIS ONLY",
+  "date": "2026-12-15",
+  "evidence": "Preface: 'The words in the vocabulary are arranged in strictly alphabetical order, making quick reference easy, and the size of the type is sufficiently large to render close and tiresome scrutiny unnecessary.'",
+  "note": "Clause by clause: (i) the arrangement — the Preface states the vocabulary is arranged in strictly alphabetical order. (ii) the locating use — the same sentence states the purpose of that arrangement: 'making quick reference easy'; reference is the dictionary-locating act the objective names. (iii) the Stage 2 initial-letter form — a strictly alphabetical arrangement is entered by the word's first letter; the objective's 'initial letter' is the first step of the order the Preface states, not an addition to it. NOT CARRIED: 3Rv.03 ('Use the initial two letters to organise words in alphabetical order, and to locate words in dictionaries and glossaries') is not entered as supplemental — its wording difference changes the skill itself (first-letter entry at Stage 2 against first-two-letters entry at Stage 3, and 'simple dictionaries' dropped; the twin register, §3 limits, likewise declines to class 2Rv.03/3Rv.03 as twins). No line in this source states the two-letter routine, so 3Rv.03 stays uncovered. No clause left unsupported.",
+  "status": "VERIFIED",
+  "websters_new_standard_1911_entry_evidence": "Preface: 'The words in the vocabulary are arranged in strictly alphabetical order, making quick reference easy.'",
+  "websters_new_standard_1911_headword": "Alphabetical order (Preface)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Webster's New Standard Dictionary of the English Language (1911), Preface (the company source library; US basis only, flagged on this record's face); carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Rv.03",
+  "covering_objective_text_a3": "Use the initial letter to organise words in alphabetical order, and to locate words in simple dictionaries and glossaries.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin-routine objective 5Rv.04 is entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 2Rv.03 alone. 3Rv.03 is expressly NOT carried — see definition_verification.note.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "alphabetical order",
+ "supplemental_bibliography": [
+  {
+   "objective_code": "5Rv.04",
+   "objective_text": "Locate words efficiently in alphabetically organised lists.",
+   "stage": 5,
+   "relation": "Same locating routine as this record's covering objective 2Rv.03, restated at Stage 5 as 5Rv.04: the framework text differs (it is not a cross-stage twin under the twin register's threshold), but no graded content is added — 'efficiently' names what the carrying line itself states, the strictly alphabetical arrangement 'making quick reference easy'. The difference is quoted here on the merits, and the substance — locating a word by alphabetical order — is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

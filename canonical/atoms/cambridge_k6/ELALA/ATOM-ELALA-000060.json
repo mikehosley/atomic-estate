@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000060",
+ "cambridge_k6_mapping": {
+  "description": "Begin to use the suffixes -s, -ing and -ed appropriately for present and past verb forms — -ed added to the present forms the past, -ing forms the participle of ongoing action, and the verb ending in -s agrees with a third-person subject",
+  "objective_code": "2Wg.07",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Reed & Kellogg, Graded Lessons, Lesson 74 (Classes of Verbs): 'When I say, I crush the worm, I express an action that is going on now, or in present time. I crushed the worm, expre...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/vɜːb ˈsʌfɪksɪz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896), carrying objective 2Wg.07; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+  "verified_definition": "Verb forms are built with suffixes: -ed added to the present tense forms the past tense and the past participle of regular verbs; -ing forms the participle that assumes an action as belonging to something (Peter turning); and a verb ending in -s is the present form agreeing with a third-person singular subject (he sings), the -s dropping with a plural subject."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000061",
+    "reinforcement_atom_id": "ATOM-ELALA-000012",
+    "remedial_atom_id": "ATOM-ELALA-000060"
+   },
+   "semantic_transformation_rules": [
+    "suffix_forms_tense",
+    "agreement_enforced"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000003",
+    "ATOM-ELALA-000012"
+   ],
+   "trigger_patterns": [
+    "\\b\\w+ing\\b|\\b\\w+ed\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+  "date": "2026-12-15",
+  "note": "Suffix by suffix: the -ed rule and the present/past contrast are Reed & Kellogg Lesson 74 verbatim; the -ing participle is Lesson 48's 'Peter turning'; the present -s is the book's agreement statement, the verb ending in s agreeing with a third-person subject and dropping the s in the plural.",
+  "reed_kellogg_evidence": "Reed & Kellogg, Graded Lessons, Lesson 74 (Classes of Verbs): 'When I say, I crush the worm, I express an action that is going on now, or in present time. I crushed the worm, expresses an action that took place in past time.' 'Now notice that ed was added to crush, the verb in the present tense, to form the verb in the past tense, and to form the past participle. Most verbs form their past tense and their past participle by adding ed, and so we call such Regular verbs.' Lesson 48: 'An action, also, may be assumed as belonging to something; as, Peter turning, or it may be asserted; as, Peter turned.' On agreement: 'the verb ending in s agrees with he in the third person... the subject is in the third person; but it is plural, and so the verb drops the s to agree with they in the plural.'",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896).",
+  "covering_objective_code": "2Wg.07",
+  "covering_objective_text_a3": "Begin to use suffixes -s, -ing and -ed appropriately for present and past verb forms in sentences.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "suffixes -s, -ing and -ed in verb forms"
+}

@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAW-000015",
+ "cambridge_k6_mapping": {
+  "description": "Include some relevant information in simple non-fiction writing — write what you have observed, in short paragraphs",
+  "objective_code": "1Wc.05",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 1Wc.05 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Information').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌɪnfəˈmeɪʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), carrying objective 1Wc.05; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "verified_definition": "Knowledge got by seeing and observing for yourself, or from reading and instruction, put into a non-fiction text: what you have observed of a familiar creature or thing, in two or three short paragraphs, is the information the text carries."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000016",
+    "reinforcement_atom_id": "ATOM-ELAW-000011",
+    "remedial_atom_id": "ATOM-ELAW-000015"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000014"
+   ],
+   "trigger_patterns": [
+    "\\binformation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Reed & Kellogg, Graded Lessons in English, Revised Edition 1896, exercises on the Darwin selection, 'First-hand Knowledge'): “What we get by seeing, by observation, is first-hand knowledge; what we get from others is second-hand knowledge”; “This especially is the kind which you should make your compositions of”; and its Original Composition: “Tell in two or three short paragraphs what you have observed of some worm, insect, or other creature, and what you think about it” — simple non-fiction in a familiar context, carrying relevant observed information. Webster 1913 sense check: 'Information' sense 2 is knowledge obtained by personal study and investigation, derived from observation.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "News, advice, or knowledge, communicated by others or obtained by personal study and investigation; intelligence; knowledge derived from reading, observation, or instruction.",
+  "webster_1913_headword": "Information"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896); carrying line quoted in definition_verification.",
+  "covering_objective_code": "1Wc.05",
+  "covering_objective_text_a3": "Include some relevant information when writing simple nonfiction texts in familiar real-life contexts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "information"
+}

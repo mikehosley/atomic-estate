@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAP-000049",
+ "cambridge_k6_mapping": {
+  "description": "Use phonic knowledge to read decodable words: letters stand for elementary sounds, and words are formed by combining those sounds",
+  "objective_code": "1Rw.05",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's phonic-method material was checked against that source's Suggestions to Teachers §I, and that part was checked as carrying the record's material.",
+  "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "evidence": "Suggestions to Teachers §I read in the construction pass; evidence stands on this record's face in definition_verification: 'then, the formation of words by the combination of these sounds... then other words, as nag, on, and, etc.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/næɡ/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's First Eclectic Reader, Revised Edition (1879), carrying objective 1Rw.05; carrying line quoted in definition_verification. Pattern atom: nag is the source's own example of a further word formed from sounds already taught.",
+  "public_domain_source_citation": "McGuffey's First Eclectic Reader, Revised Edition (1879), Suggestions to Teachers, I (Phonic Method)",
+  "verified_definition": "A decodable word is read by the phonic method: first the elementary sounds and their representative letters are learned, then the word is formed — and so read — by the combination of those sounds. The First Reader's own course: teach the characters a, o, n, d, g, r and th as representatives of certain elementary sounds, then form the words at the head of the lesson, then other words, as nag, on, and."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000054",
+    "reinforcement_atom_id": "ATOM-ELAP-000046",
+    "remedial_atom_id": "ATOM-ELAP-000049"
+   },
+   "semantic_transformation_rules": [
+    "combine_elementary_sounds_to_form_word",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000009",
+    "ATOM-ELAP-000005",
+    "ATOM-ELAP-000028"
+   ],
+   "trigger_patterns": [
+    "\\b(nag|on|and)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Suggestions to Teachers read 2026-12-15 from the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt), held in the company source library. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held in the company source library.",
+  "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) 'phonic knowledge' — the method is named and defined by the source: Suggestions to Teachers, headnote: 'it is especially adapted to the Phonic Method, the Word Method, or a combination of the two'; §I: 'First teach the elementary sounds and their representative, the letters marked with diacriticals, as they occur in the lessons; then, the formation of words by the combination of these sounds.' (ii) 'to read decodable words' — §I continues: 'teach the pupil to identify the characters a, o, n, d, g, r, and th, in Lesson I, as the representatives of certain elementary sounds; then teach him to form the words at the head of the lesson, then other words, as nag, on, and, etc.' A word that can be formed from taught sounds is, in this source's terms, exactly a decodable word. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A small horse; a pony; hence, any horse, especially one that is of inferior breeding or useless.",
+  "webster_1913_headword": "Nag (nag)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's First Eclectic Reader, Revised Edition (1879), Suggestions to Teachers §I; carrying line quoted in definition_verification.",
+  "covering_objective_code": "1Rw.05",
+  "covering_objective_text_a3": "Use phonic knowledge to read decodable words.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "nag — decodable word read by the phonic method"
+}

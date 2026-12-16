@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000032",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts the uses of colons, semicolons, parenthetic commas, dashes and brackets, and of marks that show omission",
+  "objective_code": "6Rg.01",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §217: 'A Semicolon indicates a longer pause than what is indicated by a comma.' §218: 'Colon: (a) To introduce an additional remark in explanation or in confirmatio",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkəʊlən ənd ˌsemɪˈkəʊlən/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the harvest-route execution tranche from Nesfield Manual Ch. XIV §§213–228 (Punctuation, or the Right Use of Stops), carrying objective 6Rg.01, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "These marks divide and insert within sentences: a semicolon indicates a longer pause than a comma and separates longer co-ordinate clauses; a colon introduces an explanation, a quotation, a series or an enumeration; commas set off a parenthetical or explanatory phrase before and after it; a dash inserts a parenthesis or marks a break, and brackets are used like a pair of dashes for inserting a parenthesis; omitted words are shown by asterisks."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000033",
+    "reinforcement_atom_id": "ATOM-ELALA-000013",
+    "remedial_atom_id": "ATOM-ELALA-000032"
+   },
+   "semantic_transformation_rules": [
+    "mark_divides_or_inserts",
+    "pause_grades_division"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000013",
+    "ATOM-ELALA-000021"
+   ],
+   "trigger_patterns": [
+    "[:;—()]"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §217: 'A Semicolon indicates a longer pause than what is indicated by a comma.' §218: 'Colon: (a) To introduce an additional remark in explanation or in confirmation of a previous one; (b) To introduce a quotation; (d) To introduce an enumeration of particulars.' §214(i): 'Before and after Qualifying Infinitives, when these are used in an explanatory or parenthetical sense: I am, to tell you the truth, thoroughly sick of work.' §224: 'The Dash has five main uses: (c) To insert a parenthesis. Here two dashes are required.' §225: 'Brackets are used like a couple of dashes in (c), as just explained, for inserting a parenthesis.' §228: 'Asterisks denote that some words or clauses have been omitted.'",
+  "note": "Clause by clause: each mark's use is its own section in Nesfield Ch. XIV verbatim in substance (§§217, 218, 214(i), 224, 225). Scope note: Nesfield names the omission mark 'asterisks' (§228), not 'ellipses'; the record carries the omission function under Nesfield's own term and does not claim the word 'ellipsis' for him.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Rg.01 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. XIV §§213–228 (Punctuation, or the Right Use of Stops).",
+  "covering_objective_code": "6Rg.01",
+  "covering_objective_text_a3": "Explore in texts, and understand, the uses of colons, semicolons, ellipses, parenthetic commas, dashes and brackets.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "colon, semicolon, dash and brackets"
+}

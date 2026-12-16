@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000068",
+ "cambridge_k6_mapping": {
+  "description": "Listen, reflect on what is heard and give a reasoned response — listeners ready with their several decisions before the counting begins, taking pride in their individual judgment",
+  "objective_code": "5SLs.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'judgment' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLs.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Judgment').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈdʒʌdʒmənt/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 5SLs.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "The act of judging; the operation of the mind, involving comparison and discrimination, by which a knowledge of the values and relations of things is obtained; the conclusion or result of judging; an opinion; a decision."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000069",
+    "reinforcement_atom_id": "ATOM-ELAI-000039",
+    "remedial_atom_id": "ATOM-ELAI-000068"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000067"
+   ],
+   "trigger_patterns": [
+    "\\bjudgment\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying line (Cook, The Play Way, Ch. IV, p. 84): of the boys marking a lecture they have heard, “if they are asked to be ready with their several decisions before the counting begins, they will at once take a pride in their individual judgment” — the heard speech reflected on, and the reasoned response (the criticism of pp. 88–89 and the considered mark) given from that reflection. Webster 1913 sense check: 'judgment' is the mind's operation of comparison and discrimination issuing in a decision — the reflected response Cook's procedure requires of every listener.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Judgment, n. 1. The act of judging; the operation of the mind, involving comparison and discrimination, by which a knowledge of the values and relations of things, whether of moral qualities, intellectual concepts, logical propositions, or material facts, is obtained. 3. The conclusion or result of judging; an opinion; a decision.",
+  "webster_1913_headword": "Judgment"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLs.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 84); carrying line quoted in definition_verification.",
+  "covering_objective_code": "5SLs.01",
+  "covering_objective_text_a3": "Listen, reflect on what is heard and give a reasoned response.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "judgment"
+}

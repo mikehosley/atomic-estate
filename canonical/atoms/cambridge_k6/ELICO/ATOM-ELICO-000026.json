@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICO-000026",
+ "cambridge_k6_mapping": {
+  "description": "Talk about patterns in simple stories and poems, e.g. rhyme and repetition, by pointing to where the text does it again",
+  "objective_code": "2Ri.16",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'repetition' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Repetition — The act of repeating; a doing or saying again; iteration. (n. 1); Recital from memory; rehearsal. (n. 2)",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌrɛpɪˈtɪʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Ri.16; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The act of repeating; a doing or saying again; iteration. In simple stories and poems the patterns a reader talks about are such doings-again — a line, a word or a sound that comes back — together with rhyme, the correspondence of sound in terminating words. To talk about the pattern is to point to where the text does it again."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000027",
+    "reinforcement_atom_id": "ATOM-ELICO-000021",
+    "remedial_atom_id": "ATOM-ELICO-000026"
+   },
+   "semantic_transformation_rules": [
+    "point_to_where_it_comes_again",
+    "answer_from_text_only"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "PAGE_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000021"
+   ],
+   "trigger_patterns": [
+    "\\brepetition\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 1 states the record definition's core exactly: repetition is a doing or saying again. The objective's other named pattern stands in the same source under Rhyme n. sense 2 (Prosody): 'Correspondence of sound in the terminating words or syllables of two or more verses'. The record's talk-about clause is the Stage 2 performance: naming the pattern by pointing to its recurrences in the text.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The act of repeating; a doing or saying again; iteration. (n. 1); Recital from memory; rehearsal. (n. 2)",
+  "webster_1913_headword": "Repetition"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 2Ri.16 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Repetition'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "2Ri.16",
+  "covering_objective_text_a3": "Talk about patterns in simple stories and poems, e.g. rhyme, repetition.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "repetition"
+}

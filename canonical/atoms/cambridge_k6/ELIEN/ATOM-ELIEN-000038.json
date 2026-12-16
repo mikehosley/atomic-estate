@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000038",
+ "target_lexical_unit": "children — irregular plural",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore a range of spelling rules and exceptions: plurals by -s and by -es, f/fe to -ves, y to -ies, and the irregular plurals (children, mice, geese) that no rule forms",
+  "objective_code": "6Ww.05",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Spelling runs by rules with named exceptions, across the whole system. Plurals: formed by adding s to the singular, and by adding es; 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives'; y final changed into ies (skies, ladies) but after a vowel simply adding s (toys, valleys); and 'Words in which the Plurals are formed irregularly' (children, mice, geese). Suffixes: the doubling rule, the drop-e rule, and its retention exception. The range — rule, conditioned rule, and irregular exception — is the stock this record explores.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/ˈtʃɪldɹən/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 136–143, carrying objective 6Ww.05; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000033"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\bchildren\\b|\\bmice\\b|\\bleaves\\b|\\bskies\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000038",
+    "reinforcement_atom_id": "ATOM-ELIEN-000019",
+    "advancement_atom_id": "ATOM-ELIEN-000017"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, Lessons 136–140, 143): the 'Of Affixes' sequence heads its plural lessons 'Plurals formed by adding s to the Singular' and 'Plurals formed by adding es to the Singular'; Lesson 137: 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives' and 'Words in which Y final is changed into ies in the Plural'; Lesson 138: 'Words ending in Y which form the Plural by adding a' [s] (toys, val'leys, mon'keys) and 'Words in which the Plurals are formed irregularly. As the Plural only is given, the teacher might require the pupil to ascertain the Singular, and to spell it.' (lists mice, chil'dren, geese, stra'ta, syn op'ses). Lessons 139–140 give the doubling and drop-e rules with the retention exception; Lesson 143 the y-to-i change. Clause by clause: (i) a range of rules — the plural and suffix lessons quoted; (ii) exceptions standing inside the range — the irregular-plural lesson and Lesson 140's exception, both on the book's face. No clause left unsupported.",
+  "mcguffey_1879_evidence": "Lesson 137: 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives.' Lesson 138: 'Words in which the Plurals are formed irregularly' (mice, chil'dren, geese). Lessons 139–140: doubling rule; drop-e rule and retention exception."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, Lessons 136–140, 143): the 'Of Affixes' sequence heads its plural lessons 'Plurals formed by adding s to the Singular' and 'Plurals formed by adding es to the Singular'; Lesson 137: 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives' "
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "covering_objective_code": "6Ww.05",
+  "covering_objective_text_a3": "Explore a range of spelling rules and exceptions.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ww.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

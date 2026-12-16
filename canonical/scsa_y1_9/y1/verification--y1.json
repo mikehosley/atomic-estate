@@ -1,0 +1,117 @@
+{
+ "chunk": "y1",
+ "year": 1,
+ "source_atoms": 37,
+ "source_by_separation": {
+  "FUSED-EXEMPLAR": 1,
+  "SEPARABLE": 36
+ },
+ "source_by_family": {
+  "ELAI": 2,
+  "ELALA": 5,
+  "ELAP": 12,
+  "ELAT": 3,
+  "ELICO": 1,
+  "ELICR": 1,
+  "ELIEN": 1,
+  "ELIEX": 3,
+  "ELYA": 3,
+  "ELYC": 4,
+  "ELYI": 1,
+  "ELYT": 1
+ },
+ "records_on_disk": 37,
+ "records_by_separation": {
+  "FUSED-EXEMPLAR": 1,
+  "SEPARABLE": 36
+ },
+ "distinct_parents": 31,
+ "parents_with_container_in_repo": 31,
+ "parents_gap_no_container": [],
+ "leftover_unatomised_container_stock_count": 0,
+ "leftover_matches_manifest": true,
+ "index_complete_stands_alone": true,
+ "cross_chunk_couplers_on_disk": 74,
+ "cross_chunk_by_destination_chunk": {
+  "canonical-spine": 37,
+  "wa-containers": 37
+ },
+ "sample_size": 4,
+ "sample_exact": 4,
+ "sample": [
+  {
+   "id": "WA1ELAI1",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "source_body_verbatim": true,
+    "statement_verbatim_vs_atom": true,
+    "statement_verbatim_vs_catalogue": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA1ELAP3(b)",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "source_body_verbatim": true,
+    "statement_verbatim_vs_atom": true,
+    "statement_verbatim_vs_catalogue": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA1ELIEN1",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "source_body_verbatim": true,
+    "statement_verbatim_vs_atom": true,
+    "statement_verbatim_vs_catalogue": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA1ELAP5",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "source_body_verbatim": true,
+    "statement_verbatim_vs_atom": true,
+    "statement_verbatim_vs_catalogue": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  }
+ ],
+ "failures": [],
+ "verdict": "PASS"
+}

@@ -1,0 +1,3137 @@
+{
+ "chunk": "g11",
+ "grade": "G11",
+ "label": "filed-as-fat",
+ "count": 447,
+ "occurrences": [
+  {
+   "occ_id": "M1-L25:TASK:06",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:07",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:08",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:09",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:10",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:100",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:101",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:102",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:103",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:104",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:105",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:106",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:107",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:108",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:109",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:11",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:110",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:111",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:112",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:113",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:114",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:115",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:116",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:117",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:118",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:119",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:12",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:120",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:121",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:123",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:124",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:125",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:13",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:14",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:15",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:16",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:17",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:18",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:19",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:20",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:21",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:22",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:23",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:24",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:25",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:26",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:27",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:28",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:29",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:30",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:31",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:32",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:33",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:34",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:35",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:36",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:37",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:38",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:39",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:40",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:41",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:42",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:43",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:44",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:45",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:46",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:47",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:48",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:49",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:50",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:51",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:52",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:53",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:54",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:55",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:56",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:57",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:58",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:59",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:60",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:61",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:62",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:63",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:64",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:65",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:66",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:67",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:68",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:69",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:70",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:71",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:72",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:73",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:74",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:75",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:76",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:77",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:78",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:79",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:80",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:81",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:82",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:83",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:84",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:85",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:86",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:87",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:88",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:89",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:90",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:91",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:92",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:93",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:94",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:95",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:96",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:97",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:98",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M1-L25:TASK:99",
+   "kind": "TASK",
+   "lesson": "M1-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:06",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:07",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:08",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:09",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:10",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:100",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:101",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:102",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:103",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:104",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:105",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:106",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:107",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:108",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:109",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:11",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:110",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:111",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:112",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:113",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:114",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:115",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:116",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:118",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:119",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:12",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:120",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:121",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:123",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:124",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:125",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:13",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:14",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:15",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:16",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:17",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:18",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:19",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:20",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:21",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:22",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:23",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:24",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:25",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:26",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:27",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:28",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:29",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:30",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:31",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:32",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:33",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:34",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:35",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:36",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:37",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:38",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:39",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:40",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:41",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:42",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:43",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:44",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:45",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:46",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:47",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:48",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:49",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:50",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:51",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:52",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:53",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:54",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:55",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:56",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:57",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:58",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:59",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:60",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:61",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:62",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:63",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:64",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:65",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:66",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:67",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:68",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:69",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:70",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:71",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:72",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:73",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:74",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:75",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:76",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:77",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:78",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:79",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:80",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:81",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:82",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:83",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:84",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:85",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:86",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:87",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:88",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:89",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:90",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:91",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:92",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:93",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:94",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:95",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:96",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:97",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:98",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M2-L25:TASK:99",
+   "kind": "TASK",
+   "lesson": "M2-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:07",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:09",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:10",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:100",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:102",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:103",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:104",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:105",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:107",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:108",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:109",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:110",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:112",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: No retrieval round",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:114",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:115",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:117",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:118",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:119",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:12",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:120",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:122",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: No retrieval round",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:124",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:125",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:13",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:14",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:15",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:17",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:18",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:19",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:20",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:22",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:23",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:24",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:25",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:27",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:28",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:29",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:30",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:32",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:33",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:34",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:35",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:37",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:38",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:39",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:40",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:42",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:43",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:44",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:45",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:47",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:48",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:49",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:50",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:52",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:53",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:54",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:55",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:57",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:58",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:59",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:60",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:62",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:63",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:64",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:65",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:67",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:68",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:69",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:70",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:74",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:75",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:77",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:78",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:79",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:80",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:82",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:84",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:85",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:87",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:88",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:89",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:90",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:92",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:93",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:94",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:95",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step E: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:97",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step B: Retrieval",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:98",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step C: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M3-L25:TASK:99",
+   "kind": "TASK",
+   "lesson": "M3-L25",
+   "text": "Step D: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:06",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:07",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:08",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:09",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:10",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:100",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:101",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:102",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:103",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:104",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:105",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:106",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:107",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:108",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:109",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:11",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:110",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:111",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:112",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:113",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:114",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:115",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:116",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:117",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:118",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:119",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:12",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:120",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:121",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:122",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:123",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:124",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:125",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:13",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:14",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:15",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:16",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:17",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:18",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:19",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:20",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:21",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:22",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:23",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:24",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:25",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:26",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:27",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:28",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:29",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:30",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:31",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:32",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:33",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:34",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:35",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:36",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:37",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:38",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:39",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:40",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:41",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:42",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:43",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:44",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:45",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:46",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:47",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:48",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:49",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:50",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:51",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:52",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:53",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:54",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:55",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:56",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:57",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:58",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:59",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:60",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:61",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:62",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:63",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:64",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:65",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:66",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:67",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:68",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:69",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:70",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:71",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:72",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:73",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:74",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:75",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:76",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:77",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:78",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:79",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:80",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:81",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:82",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:83",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:84",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:85",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:86",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:87",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:88",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:89",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:90",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:91",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:92",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:93",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:94",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:95",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step E: Peer reflection and wrap-up",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:96",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step A: Spoken framing",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:97",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step B: Explicit modelling",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:98",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step C: Outline and gate check",
+   "anchor_id": null
+  },
+  {
+   "occ_id": "M4-L25:TASK:99",
+   "kind": "TASK",
+   "lesson": "M4-L25",
+   "text": "Step D: Drafting",
+   "anchor_id": null
+  }
+ ]
+}

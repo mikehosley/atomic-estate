@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELALA-000015",
+ "cambridge_k6_mapping": {
+  "description": "Choose 'a' or 'an' by the sound that follows, against 'the' for a specific noun",
+  "objective_code": "1Wg.06",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a755: ''The' (short for this, that) is a Definite Demonstrative. 'A' or 'an' (short for one) is an Indefinite. An is used before an open vowel, a",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u0259 \u0259n/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. IV \u00a755 (Articles), carrying objective 1Wg.06, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The indefinite article: 'an' is used before an open vowel, a silent h, or an unaccented h (an apple, an heir, an honest man); 'a' is used before a consonant sound (a kite, a cart, a bottle, a useful thing). The definite article 'the' points to a specific, known noun."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000002",
+    "reinforcement_atom_id": "ATOM-ELALA-000011",
+    "remedial_atom_id": "ATOM-ELALA-000015"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "sound_selects_article"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000011",
+    "ATOM-ELALA-000002"
+   ],
+   "trigger_patterns": [
+    "\\ban\\s+[aeiouh]",
+    "\\ba\\s+[bcdfgjklmnpqrstvwxz]"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual \u00a755: ''The' (short for this, that) is a Definite Demonstrative. 'A' or 'an' (short for one) is an Indefinite. An is used before an open vowel, a silent h, or unaccented h; as \u2014 An apple; an heir; an honest man... A is used before a consonant... A kite; a cart; a bottle; a useful thing.'",
+  "note": "The a/an choice rule and every example in the record definition are \u00a755's own; the 'the' clause is \u00a755's definite-article statement, cross-filed at ATOM-ELALA-000011.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 1Wg.06 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. IV \u00a755 (Articles).",
+  "covering_objective_code": "1Wg.06",
+  "covering_objective_text_a3": "Use articles the and a or an appropriately in sentences.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "a / an"
+}

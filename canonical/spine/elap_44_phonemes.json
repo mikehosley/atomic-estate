@@ -1,0 +1,687 @@
+{
+ "title": "ELAP 44-Atom Hardcoded Phonics Spine (20 vowels / diphthongs / r-controlled, 24 consonants)",
+ "source_package": "Atomic_Skills_Bank_K6_Master_Build_2026-12-15.json v2.0.0",
+ "invariant": "Hardcoded structural primitives; zero runtime LLM token lookup (SaaS Architecture Specification Sec 6.1). Do not mutate.",
+ "count": 44,
+ "atoms": [
+  {
+   "examples": [
+    "see",
+    "eat",
+    "me",
+    "field",
+    "key"
+   ],
+   "graphemes": [
+    "ee",
+    "ea",
+    "e",
+    "ie",
+    "ey"
+   ],
+   "id": "ATOM-ELAP-000001",
+   "symbol": "/iː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "sit",
+    "gym",
+    "build"
+   ],
+   "graphemes": [
+    "i",
+    "y",
+    "ui"
+   ],
+   "id": "ATOM-ELAP-000002",
+   "symbol": "/ɪ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "book",
+    "put",
+    "could"
+   ],
+   "graphemes": [
+    "oo",
+    "u",
+    "oul"
+   ],
+   "id": "ATOM-ELAP-000003",
+   "symbol": "/ʊ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "moon",
+    "flute",
+    "blue",
+    "new",
+    "do"
+   ],
+   "graphemes": [
+    "oo",
+    "u",
+    "ue",
+    "ew",
+    "o"
+   ],
+   "id": "ATOM-ELAP-000004",
+   "symbol": "/uː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "bed",
+    "head",
+    "said"
+   ],
+   "graphemes": [
+    "e",
+    "ea",
+    "ai"
+   ],
+   "id": "ATOM-ELAP-000005",
+   "symbol": "/e/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "about",
+    "taken",
+    "pencil",
+    "memory",
+    "supply"
+   ],
+   "graphemes": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+   ],
+   "id": "ATOM-ELAP-000006",
+   "symbol": "/ə/",
+   "type": "vowel_schwa"
+  },
+  {
+   "examples": [
+    "her",
+    "bird",
+    "turn",
+    "learn",
+    "word"
+   ],
+   "graphemes": [
+    "er",
+    "ir",
+    "ur",
+    "ear",
+    "or"
+   ],
+   "id": "ATOM-ELAP-000007",
+   "symbol": "/ɜː/",
+   "type": "vowel_r_controlled"
+  },
+  {
+   "examples": [
+    "fork",
+    "saw",
+    "pause",
+    "walk",
+    "more"
+   ],
+   "graphemes": [
+    "or",
+    "aw",
+    "au",
+    "al",
+    "ore"
+   ],
+   "id": "ATOM-ELAP-000008",
+   "symbol": "/ɔː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "cat",
+    "apple",
+    "man"
+   ],
+   "graphemes": [
+    "a"
+   ],
+   "id": "ATOM-ELAP-000009",
+   "symbol": "/æ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "cup",
+    "love",
+    "touch"
+   ],
+   "graphemes": [
+    "u",
+    "o",
+    "ou"
+   ],
+   "id": "ATOM-ELAP-000010",
+   "symbol": "/ʌ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "car",
+    "father",
+    "start"
+   ],
+   "graphemes": [
+    "ar",
+    "a"
+   ],
+   "id": "ATOM-ELAP-000011",
+   "symbol": "/ɑː/",
+   "type": "vowel_long"
+  },
+  {
+   "examples": [
+    "hot",
+    "dog",
+    "wash"
+   ],
+   "graphemes": [
+    "o",
+    "a"
+   ],
+   "id": "ATOM-ELAP-000012",
+   "symbol": "/ɒ/",
+   "type": "vowel_short"
+  },
+  {
+   "examples": [
+    "near",
+    "deer",
+    "here"
+   ],
+   "graphemes": [
+    "ear",
+    "eer",
+    "ere"
+   ],
+   "id": "ATOM-ELAP-000013",
+   "symbol": "/ɪə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "cake",
+    "rain",
+    "day",
+    "they",
+    "great"
+   ],
+   "graphemes": [
+    "a_e",
+    "ai",
+    "ay",
+    "ey",
+    "ea"
+   ],
+   "id": "ATOM-ELAP-000014",
+   "symbol": "/eɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "pure",
+    "tour",
+    "cure"
+   ],
+   "graphemes": [
+    "ure",
+    "our"
+   ],
+   "id": "ATOM-ELAP-000015",
+   "symbol": "/ʊə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "coin",
+    "boy",
+    "join"
+   ],
+   "graphemes": [
+    "oi",
+    "oy"
+   ],
+   "id": "ATOM-ELAP-000016",
+   "symbol": "/ɔɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "home",
+    "boat",
+    "snow",
+    "go"
+   ],
+   "graphemes": [
+    "o_e",
+    "oa",
+    "ow",
+    "o"
+   ],
+   "id": "ATOM-ELAP-000017",
+   "symbol": "/əʊ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "chair",
+    "care",
+    "bear"
+   ],
+   "graphemes": [
+    "air",
+    "are",
+    "ear"
+   ],
+   "id": "ATOM-ELAP-000018",
+   "symbol": "/eə/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "bike",
+    "night",
+    "fly",
+    "pie"
+   ],
+   "graphemes": [
+    "i_e",
+    "igh",
+    "y",
+    "ie"
+   ],
+   "id": "ATOM-ELAP-000019",
+   "symbol": "/aɪ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "house",
+    "cow",
+    "out"
+   ],
+   "graphemes": [
+    "ou",
+    "ow"
+   ],
+   "id": "ATOM-ELAP-000020",
+   "symbol": "/aʊ/",
+   "type": "diphthong"
+  },
+  {
+   "examples": [
+    "pen",
+    "happy"
+   ],
+   "graphemes": [
+    "p",
+    "pp"
+   ],
+   "id": "ATOM-ELAP-000021",
+   "symbol": "/p/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "bat",
+    "rabbit"
+   ],
+   "graphemes": [
+    "b",
+    "bb"
+   ],
+   "id": "ATOM-ELAP-000022",
+   "symbol": "/b/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "top",
+    "letter",
+    "walked"
+   ],
+   "graphemes": [
+    "t",
+    "tt",
+    "ed"
+   ],
+   "id": "ATOM-ELAP-000023",
+   "symbol": "/t/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "dog",
+    "ladder",
+    "played"
+   ],
+   "graphemes": [
+    "d",
+    "dd",
+    "ed"
+   ],
+   "id": "ATOM-ELAP-000024",
+   "symbol": "/d/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "chip",
+    "watch",
+    "nature"
+   ],
+   "graphemes": [
+    "ch",
+    "tch",
+    "tu"
+   ],
+   "id": "ATOM-ELAP-000025",
+   "symbol": "/tʃ/",
+   "type": "consonant_affricate"
+  },
+  {
+   "examples": [
+    "jam",
+    "giant",
+    "bridge"
+   ],
+   "graphemes": [
+    "j",
+    "g",
+    "dge"
+   ],
+   "id": "ATOM-ELAP-000026",
+   "symbol": "/dʒ/",
+   "type": "consonant_affricate"
+  },
+  {
+   "examples": [
+    "cat",
+    "kite",
+    "duck",
+    "school",
+    "queen"
+   ],
+   "graphemes": [
+    "c",
+    "k",
+    "ck",
+    "ch",
+    "q"
+   ],
+   "id": "ATOM-ELAP-000027",
+   "symbol": "/k/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "go",
+    "egg",
+    "ghost"
+   ],
+   "graphemes": [
+    "g",
+    "gg",
+    "gh"
+   ],
+   "id": "ATOM-ELAP-000028",
+   "symbol": "/g/",
+   "type": "consonant_plosive"
+  },
+  {
+   "examples": [
+    "fish",
+    "off",
+    "phone",
+    "laugh"
+   ],
+   "graphemes": [
+    "f",
+    "ff",
+    "ph",
+    "gh"
+   ],
+   "id": "ATOM-ELAP-000029",
+   "symbol": "/f/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "van",
+    "have"
+   ],
+   "graphemes": [
+    "v",
+    "ve"
+   ],
+   "id": "ATOM-ELAP-000030",
+   "symbol": "/v/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "thin",
+    "think",
+    "bath"
+   ],
+   "graphemes": [
+    "th"
+   ],
+   "id": "ATOM-ELAP-000031",
+   "symbol": "/θ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "this",
+    "mother",
+    "breathe"
+   ],
+   "graphemes": [
+    "th"
+   ],
+   "id": "ATOM-ELAP-000032",
+   "symbol": "/ð/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "sun",
+    "miss",
+    "city",
+    "ice",
+    "house"
+   ],
+   "graphemes": [
+    "s",
+    "ss",
+    "c",
+    "ce",
+    "se"
+   ],
+   "id": "ATOM-ELAP-000033",
+   "symbol": "/s/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "zoo",
+    "buzz",
+    "is",
+    "cheese"
+   ],
+   "graphemes": [
+    "z",
+    "zz",
+    "s",
+    "se"
+   ],
+   "id": "ATOM-ELAP-000034",
+   "symbol": "/z/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "ship",
+    "station",
+    "special",
+    "mission",
+    "chef"
+   ],
+   "graphemes": [
+    "sh",
+    "ti",
+    "ci",
+    "ss",
+    "ch"
+   ],
+   "id": "ATOM-ELAP-000035",
+   "symbol": "/ʃ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "measure",
+    "vision",
+    "beige"
+   ],
+   "graphemes": [
+    "s",
+    "si",
+    "ge"
+   ],
+   "id": "ATOM-ELAP-000036",
+   "symbol": "/ʒ/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "man",
+    "summer",
+    "lamb"
+   ],
+   "graphemes": [
+    "m",
+    "mm",
+    "mb"
+   ],
+   "id": "ATOM-ELAP-000037",
+   "symbol": "/m/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "net",
+    "funny",
+    "knee",
+    "gnat"
+   ],
+   "graphemes": [
+    "n",
+    "nn",
+    "kn",
+    "gn"
+   ],
+   "id": "ATOM-ELAP-000038",
+   "symbol": "/n/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "sing",
+    "sink"
+   ],
+   "graphemes": [
+    "ng",
+    "n"
+   ],
+   "id": "ATOM-ELAP-000039",
+   "symbol": "/ŋ/",
+   "type": "consonant_nasal"
+  },
+  {
+   "examples": [
+    "hat",
+    "who"
+   ],
+   "graphemes": [
+    "h",
+    "wh"
+   ],
+   "id": "ATOM-ELAP-000040",
+   "symbol": "/h/",
+   "type": "consonant_fricative"
+  },
+  {
+   "examples": [
+    "leg",
+    "bell"
+   ],
+   "graphemes": [
+    "l",
+    "ll"
+   ],
+   "id": "ATOM-ELAP-000041",
+   "symbol": "/l/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "red",
+    "carrot",
+    "write"
+   ],
+   "graphemes": [
+    "r",
+    "rr",
+    "wr"
+   ],
+   "id": "ATOM-ELAP-000042",
+   "symbol": "/r/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "win",
+    "wheel"
+   ],
+   "graphemes": [
+    "w",
+    "wh"
+   ],
+   "id": "ATOM-ELAP-000043",
+   "symbol": "/w/",
+   "type": "consonant_approximant"
+  },
+  {
+   "examples": [
+    "yes",
+    "use"
+   ],
+   "graphemes": [
+    "y",
+    "u"
+   ],
+   "id": "ATOM-ELAP-000044",
+   "symbol": "/j/",
+   "type": "consonant_approximant"
+  }
+ ]
+}

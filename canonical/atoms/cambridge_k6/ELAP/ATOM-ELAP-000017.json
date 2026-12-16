@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAP-000017",
+ "cambridge_k6_mapping": {
+  "description": "Identify, discriminate and produce the phoneme /əʊ/ in high-frequency words (e.g., home, boat, snow)",
+  "objective_code": "2Ww.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/əʊ/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Hardcoded ELAP spine primitive #17 (diphthong); graphemes o_e, oa, ow, o; zero runtime LLM token lookup.",
+  "public_domain_source_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "verified_definition": "Closing diphthong gliding from /ə/ toward /ʊ/ within one syllable; the vowel of 'home', 'boat' and 'snow'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000018",
+    "reinforcement_atom_id": "ATOM-ELAP-000015",
+    "remedial_atom_id": "ATOM-ELAP-000016"
+   },
+   "semantic_transformation_rules": [
+    "discriminate_/əʊ/_from_contrast_pair",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000016"
+   ],
+   "trigger_patterns": [
+    "\\b(home|boat|snow)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Jones read 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914) — the 1914 second edition cited. Part I sections read in full as noted per record.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I.",
+  "date": "2026-12-15",
+  "jones_1914_evidence": "o. Half-close back lax rounded. In StP this vowel generally occurs as the first element of the diphthong ou, as in no, nou. (§150; second element u, §162.)",
+  "jones_1914_symbol": "ou",
+  "note": "FLAGGED — residue named exactly: the definition's starting-point clause ('gliding from /ə/') is not carried by Jones. Clause by clause: (i) diphthong within one syllable IS carried — §201 with §150 (the diphthong ou, as in no, nou). (ii) second element and closing direction IS carried — u (§162, close back lax rounded, the record's /ʊ/): a glide toward the close back position is 'closing... toward /ʊ/'. (iii) examples — 'home', 'boat' and 'snow' all contain Jones's ou in Standard Pronunciation (cf. his no, nou). (iv) BUT Jones's first element is o, 'Half-close back lax rounded' (§150) — a back rounded vowel, not the record's /ə/, which in Jones's system is a different vowel (§171, half-open mixed lax unrounded); the forward-shifted mixed variants of ou at §153 are recorded by Jones as affected and London forms, not Standard Pronunciation. The record's /ə/ starting point therefore has no support in Jones and no other named ground on this record's face, so the record stays FLAGGED. Definition text not rewritten. Krapp pass (2026-12-15): Krapp, The Pronunciation of Standard English in America (1919), read in full text from the Internet Archive (two copies cross-checked) — Chapter II §§61, 70, 74 and 79 and Chapter III §§218-220 read in full: Krapp's first element is his [o] (§61, 'Mid back tense rounded', as in note, spoke, rode, road; §74 makes [ou] the diphthongal quality of that long vowel, as in note, boat), and §218 states 'Normally in American speech the first element of this diphthong when it occurs is a clear [o]-vowel', the sound 'very similar to' this record's /ə/ being recorded only as what 'some speakers pronounce', in the same passage that quotes Jones's London variants — not as Krapp's American standard. The 'gliding from /ə/' clause is not carried; residue unchanged.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "status": "FLAGGED"
+ },
+ "citation_verification": {
+  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held in the company source library (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Jones 1914 authority Workstream 1 checked for this record was read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR) and is held in the company source library.",
+  "basis": "Cited source as written is 'IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key'; the record's target unit '/əʊ/' is an IPA phoneme symbol, and the citation was checked on its own terms against Webster's 1913 phonetic key and against whether Workstream 1 re-cited the record to Jones.",
+  "cited_source": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "date": "2026-12-15",
+  "evidence": "Webster's 1913 phonetic key uses its own diacritics, not IPA, so it has no IPA symbol /əʊ/ to verify, and Workstream 1 did not re-cite this record to Jones — its public_domain_source_citation still stands as written. The Jones evidence on this record's face (Jones 1914 §150: 'o. Half-close back lax rounded... first element of the diphthong ou, as in no, nou') is not what the citation as written names; the definition in any case stands FLAGGED on the 'gliding from /ə/' starting-point residue, Jones's first element being o, not ə.",
+  "route": "Route: re-citation of the record to Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, the authority Workstream 1 actually checked for this sound, as worked for the Jones-cited records in this family.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 2 objective for different spellings of common phonemes, including long vowel phonemes Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "2Ww.01",
+  "covering_objective_text_a3": "Explore and use different spellings of common phonemes, including long vowel phonemes",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "/əʊ/"
+}

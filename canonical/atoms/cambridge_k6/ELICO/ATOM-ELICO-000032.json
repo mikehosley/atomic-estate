@@ -1,0 +1,126 @@
+{
+ "atom_id": "ATOM-ELICO-000032",
+ "target_lexical_unit": "explicit meaning",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore explicit meanings in simple texts: the meaning distinctly stated in the text, not merely implied",
+  "objective_code": "1Ri.05",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The meaning a text states distinctly and plainly, open to the understanding and not merely conveyed by implication. Webster 1913 ('Explicit', adj. 1): 'Not implied merely, or conveyed by implication; distinctly stated; plain in language; open to the understanding; clear; not obscure or ambiguous; express; unequivocal.' To explore an explicit meaning is to work out what the text itself says, in the reader's own words.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "phonetics": {
+   "ipa": "/ɪkˈsplɪsɪt ˈmiːnɪŋ/",
+   "syllable_count": 5,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.05; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1)."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000002",
+    "ATOM-ELICO-000004"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bexplicit\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "ANSWER_SPAN"
+   ],
+   "semantic_transformation_rules": [
+    "stated_before_implied",
+    "define_in_own_words"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELICO-000032",
+    "reinforcement_atom_id": "ATOM-ELICO-000004",
+    "advancement_atom_id": "ATOM-ELICO-000034"
+   }
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Carrying exercise read 2026-12-15 from the public-domain Project Gutenberg eBook #14766 text of McGuffey's Third Eclectic Reader, Revised Edition (1879), held in the company source library's series companion (First Reader KB 026).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying line (Webster 1913, 'Explicit', adj., sense 1): 'Not implied merely, or conveyed by implication; distinctly stated; plain in language; open to the understanding; clear; not obscure or ambiguous; express; unequivocal.' The explicit meaning of a text is the meaning distinctly stated in it, as opposed to what is merely implied. The exploring routine in held stock: McGuffey's Third Eclectic Reader (1879), Preface — 'In the latter half of the book, definitions are introduced… The child should define the word in his own language sufficiently to show that he has a mastery of the word in its use' — the learner works the stated meaning out in his own words.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Explicit",
+  "webster_1913_entry_evidence": "Not implied merely, or conveyed by implication; distinctly stated; plain in language; open to the understanding; clear; not obscure or ambiguous; express; unequivocal; as, an explicit declaration. Opposite of implicit."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'explicit' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Explicit — Not implied merely, or conveyed by implication; distinctly stated; plain in language; open to the understanding; clear."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ri.05",
+  "covering_objective_text_a3": "Explore explicit meanings in simple texts.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.06, 3Ri.06, 4Ri.06, 5Ri.06, 6Ri.06 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.05 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Ri.06",
+   "objective_text": "Explore explicit meanings in simple texts.",
+   "stage": 2,
+   "relation": "Cross-stage twin of this record's covering objective 1Ri.05: the framework repeats this objective text at Stage 2 as 2Ri.06.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "3Ri.06",
+   "objective_text": "Explore explicit meanings in a range of texts.",
+   "stage": 3,
+   "relation": "Cross-stage near-twin of this record's covering objective 1Ri.05: the framework repeats this objective at Stage 3 as 3Ri.06 with stage-graded wording only — the scope phrase reads 'in a range of texts' where the primary text reads 'in simple texts'; the skill substance is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "4Ri.06",
+   "objective_text": "Explore explicit meanings in a range of texts.",
+   "stage": 4,
+   "relation": "Cross-stage near-twin of this record's covering objective 1Ri.05: the framework repeats this objective at Stage 4 as 4Ri.06 with stage-graded wording only — the scope phrase reads 'in a range of texts' where the primary text reads 'in simple texts'; the skill substance is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Ri.06",
+   "objective_text": "Explore explicit meanings in a range of texts.",
+   "stage": 5,
+   "relation": "Cross-stage near-twin of this record's covering objective 1Ri.05: the framework repeats this objective at Stage 5 as 5Ri.06 with stage-graded wording only — the scope phrase reads 'in a range of texts' where the primary text reads 'in simple texts'; the skill substance is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Ri.06",
+   "objective_text": "Explore explicit meanings in a range of texts.",
+   "stage": 6,
+   "relation": "Cross-stage near-twin of this record's covering objective 1Ri.05: the framework repeats this objective at Stage 6 as 6Ri.06 with stage-graded wording only — the scope phrase reads 'in a range of texts' where the primary text reads 'in simple texts'; the skill substance is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

@@ -1,0 +1,263 @@
+# Load-bearing spine — part 3: Years 1–9 served / gap map (built 5 Dec 2026)
+
+Join of the spine skeleton against the remedial register and the phonics probes batch.
+Three-way cross-check passed: the spine's 246 junior codes = the register's designated set;
+the 25 probe codes = the register's phonics spine set. Built containers: 0 of 246. Placed: 0.
+
+- Year 1 — **WA1ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELAP1** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAP2** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAP3** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAP4** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAP5** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAP6** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAP7** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 1 — **WA1ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELAT3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 1 — **WA1ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELAP1** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 2 — **WA2ELAP2** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 2 — **WA2ELAP3** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 2 — **WA2ELAP4** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 2 — **WA2ELAP5** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 2 — **WA2ELAP6** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 2 — **WA2ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELAT3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 2 — **WA2ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELALA6** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELAP1** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 3 — **WA3ELAP2** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 3 — **WA3ELAP3** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 3 — **WA3ELAP4** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 3 — **WA3ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELAT3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 3 — **WA3ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA6** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELALA7** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELAP1** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 4 — **WA4ELAP2** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 4 — **WA4ELAP3** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 4 — **WA4ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELAT3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 4 — **WA4ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELAP1** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 5 — **WA5ELAP2** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 5 — **WA5ELAP3** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 5 — **WA5ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 5 — **WA5ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELAP1** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 6 — **WA6ELAP2** — group 1 — Phonics spine — PROBE DRAFTED (not placed, not built)
+- Year 6 — **WA6ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 6 — **WA6ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELAW1** — group 2 — Word knowledge — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELIEN2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELIEN3** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 7 — **WA7ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELAW1** — group 2 — Word knowledge — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELIEN2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 8 — **WA8ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELAI1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELAI2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELALA1** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELALA2** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELALA3** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELALA4** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELALA5** — group 3 — Sentence and language rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELAT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELAT2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELAW1** — group 2 — Word knowledge — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELICO1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELICR1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELIEN1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELIEN2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELIEX1** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELIEX2** — group 5 — Literature rungs — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYA1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYA2** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYA3** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYC1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYC2** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYC3** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYC4** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYI1** — group 4 — Literacy interacting and creating — REQUIRED — designated, nothing drafted
+- Year 9 — **WA9ELYT1** — group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT) — REQUIRED — designated, nothing drafted
+
+## Counts
+- Group 1 — Phonics spine: 25 codes
+- Group 2 — Word knowledge: 3 codes
+- Group 3 — Sentence and language rungs: 48 codes
+- Group 4 — Literacy interacting and creating: 45 codes
+- Group 5 — Literature rungs: 49 codes
+- Group Ungrouped in the map (ELAI / ELAT / ELYA / ELYT): 76 codes
+- REQUIRED — designated, nothing drafted: 221 codes
+- PROBE DRAFTED (not placed, not built): 25 codes
+- TOTAL: 246 codes · built 0 · placed 0

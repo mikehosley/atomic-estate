@@ -1,0 +1,94 @@
+{
+ "atom_id": "ATOM-ELAT-000030",
+ "target_lexical_unit": "text structure",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore and recognise the features of text structure — the arrangement of a text's parts — in fiction, non-fiction and simple poems",
+  "objective_code": "1Rs.02",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The arrangement of the parts of a text (Webster 1913, 'Structure', n. 3: 'Arrangement of parts… as, the structure of a sentence'). At this stage its features are the first ones a reader can point to: a prose text is told as narration or in conversation, letter or speech (Nesfield, Manual, §397: 'There are four different forms of prose-composition, — Conversation, Letter-writing, Speech-making, Narration'); a simple poem is told in verse, under the restraints of metre that distinguish poetry from prose (§384).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "phonetics": {
+   "ipa": "/tekst ˈstrʌktʃə/",
+   "syllable_count": 3,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Rs.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1). Twin record ATOM-ELAT-000029 carries the same unit at Stage 3 for the 3Rs.02 set, where the framework adds playscripts."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000001",
+    "ATOM-ELAT-000006"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT_FEATURE"
+   ],
+   "trigger_patterns": [
+    "\\bstructure\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE"
+   ],
+   "semantic_transformation_rules": [
+    "arrangement_of_parts",
+    "form_follows_kind"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000030",
+    "reinforcement_atom_id": "ATOM-ELAT-000006",
+    "advancement_atom_id": "ATOM-ELAT-000029"
+   }
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Carrying line (Webster 1913, 'Structure', n., sense 3): 'Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence.' A text's structure is its arrangement of parts. The features are named in held stock by kind: Nesfield, Manual, §385 — composition may be classified by matter or by form; §397 — 'There are four different forms of prose-composition, — Conversation, Letter-writing, Speech-making, Narration'; §398(3), of the playscript's form: 'In dramatic composition the whole of the story, excepting the short directions given to the stage manager, is told in the conversations of the dramatis personae'; and Ch. XXX (§§421–431) divides poetry by kind (epic, lyric, dramatic) on the same plan.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Structure",
+  "webster_1913_entry_evidence": "3. Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'structure' was checked for an entry in that source, and the entry was checked as carrying the record's material. Feature evidence: Nesfield Manual (KB 033), §§385, 397–398 and Ch. XXX.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Structure — Arrangement of parts… as, the structure of a sentence."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Rs.02",
+  "covering_objective_text_a3": "Explore and recognise the features of text structure in a range of different fiction and non-fiction texts, including simple poems.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Rs.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Rs.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Rs.02 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Rs.02",
+   "objective_text": "Explore and recognise the features of text structure in a range of different fiction and non-fiction texts, including simple poems.",
+   "stage": 2,
+   "relation": "Cross-stage twin of this record's covering objective 1Rs.02: the framework repeats this objective text at Stage 2 as 2Rs.02.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

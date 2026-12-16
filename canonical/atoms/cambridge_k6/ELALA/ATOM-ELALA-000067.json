@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000067",
+ "cambridge_k6_mapping": {
+  "description": "Use apostrophes accurately — the possessive is formed by adding 's to singular nouns, and after plural nouns ending in s the s is omitted but the apostrophe is kept",
+  "objective_code": "5Wg.02",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification: Nesfield Manual §43: 'The Possessive case is so called, because it usually denotes the possessor or owner. It is formed by adding 's (called apostrophe s) to Singular nouns, and so...",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/əˈpɒstrəfi/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 5Wg.02; the carrying line is quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The possessive case is formed by adding 's (called apostrophe s) to singular nouns, and sometimes to plural ones (man's; men's). The s, but not the apostrophe, is omitted after all plural nouns ending in s (horses' tails; the birds' nests) and in the further cases Nesfield §44 names — accurate apostrophe use is placing the apostrophe, with or without the s, by these rules."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000068",
+    "reinforcement_atom_id": "ATOM-ELALA-000021",
+    "remedial_atom_id": "ATOM-ELALA-000067"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "apostrophe_marks_omission_or_possession"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000021",
+    "ATOM-ELALA-000002"
+   ],
+   "trigger_patterns": [
+    "\\b\\w+['\\u2019]s\\b|\\b\\w+s['\\u2019]\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §43: 'The Possessive case is so called, because it usually denotes the possessor or owner. It is formed by adding 's (called apostrophe s) to Singular nouns, and sometimes to Plural ones: — Singular — man's. Plural — men's.' §44: 'There are three kinds of instances in which the s, but not the apostrophe, is omitted: — (a) After all plural nouns ending in s; as — Horses' tails; the birds' nests; the dogs' kennels.'",
+  "note": "Accurate use at Stage 5 is the pair of rules quoted: formation by apostrophe s (§43) and omission of the s but never the apostrophe after s-plurals (§44(a)) — singular and multiple possession both carried on the record's face.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Wg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "covering_objective_code": "5Wg.02",
+  "covering_objective_text_a3": "Use apostrophes accurately.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "apostrophes — possessive forms used accurately"
+}

@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELAW-000033",
+ "cambridge_k6_mapping": {
+  "description": "Begin to proofread by re-reading own writing aloud: go over the words again and utter them aloud, as a proof reader reads and marks correction, catching errors in sentence punctuation and verb forms",
+  "objective_code": "2Wp.06",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Proof reader, one who reads, and marks correction in, proofs.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈpruːfriːd əˈlaʊd/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Wp.06; carrying lines quoted in definition_verification. Process atom: the Stage 2 beginning of the proofreading pass whose full Stage 4 form is ATOM-ELAW-000012 (4Wp.05); the distinguishing Stage 2 element is the aloud method, carried by Webster 'Read' sense 4.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To begin to proofread by re-reading one's own writing aloud: to take the written piece as a proof — a trial piece taken for correction or examination — and read it again the proof reader's way, going over its characters and words and uttering them aloud, so that errors the eye skips, in sentence punctuation, in verb forms and the like, are heard, marked and corrected."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000012",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000033"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "ear_catches_what_eye_skips"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002",
+    "ATOM-ELAW-000006"
+   ],
+   "trigger_patterns": [
+    "\\bproofread\\b",
+    "\\bre-read aloud\\b",
+    "\\bread aloud\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) proofread for errors — Webster 'Proof' carries the unit through its collocation 'Proof reader — one who reads, and marks correction in, proofs', a proof being sense 5's 'trial impression... taken for correction or examination'; the 1913 edition carries no headword 'Proofread' (checked at the per-word GCIDE edition this pass, as recorded on ATOM-ELAW-000012). (ii) by re-reading own writing aloud — 'Read' sense 4 states the method exactly: to 'go over, as characters or words, and utter aloud'; done a second time over one's own writing, that is the re-reading aloud the objective names. (iii) sentence punctuation, verb forms — these are the objective's own examples of the errors the pass is for, stated here on the face as its elaboration of the proof reader's 'correction'. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Proof, collocation 'Proof reader': 'one who reads, and marks correction in, proofs.' Proof, sense 5: '(Printing) A trial impression, as from type, taken for correction or examination; -- called also proof sheet.' Read, transitive verb sense 4: 'To go over, as characters or words, and utter aloud, or recite to one's self inaudibly; to take in the sense of, as of language, by interpreting the characters with which it is expressed; to peruse.'",
+  "webster_1913_headword": "Proof"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Wp.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Proof' and 'Read'; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Wp.06",
+  "covering_objective_text_a3": "Begin to proofread for errors by re-reading own writing aloud (e.g. sentence punctuation, verb forms).",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "proofread aloud"
+}

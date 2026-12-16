@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELIEN-000014",
+ "cambridge_k6_mapping": {
+  "description": "Add -s, -ed and -ing to a verb with no change to the root — help, helps, helped, helping — and say what each ending does to the meaning",
+  "objective_code": "2Ww.05",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lessons 139, 141 and 143 were read this pass and checked as carrying the record's no-change endings and their meaning statements. The carrying bank container (WA2ELAP6) is held stock in this repository at the path named in pragmatic_notes.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lesson 139: 'Ing signifies continuing to; as talking, continuing to talk'; Lesson 141: 'Ed, as a suffix, generally signifies did'; Lesson 143's no-double list gives act'ed, land'ed, failed.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/hɛlp/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Pattern atom: at this rung any change to the root is an error — doubling (ATOM-ELIEN-000002) and e-dropping (ATOM-ELIEN-000003) belong to the next rungs. Distilled 2026-12-15 in the coverage-completion tranche from containers/year-02/elap/container--year-02--elap--bank--wa2elap6.md, carrying objective 2Ww.05; carrying line (Batch 3 supplement): 'help — helps — helped — helping — helper — helpful — helpless — unhelpful... inflection first (-s, -ed, -ing change the word's job in the sentence, not its meaning)'.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lessons 139, 141, 143).",
+  "verified_definition": "The endings -s, -ed and -ing added to a verb root with no change to the root's letters: help — helps, helped, helping. The endings change what the verb says, not the root: -ed says the action is done (it 'signifies did'), -ing says the action is continuing ('continuing to'), and -s marks the present form used with one doer."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000002",
+    "reinforcement_atom_id": "ATOM-ELIEN-000001",
+    "remedial_atom_id": "ATOM-ELIEN-000014"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000001",
+    "ATOM-ELAP-000005"
+   ],
+   "trigger_patterns": [
+    "\\b(helps|helped|helping)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Lesson 139: 'Ing signifies continuing to; as talking, continuing to talk', followed by the section 'Other words ending with consonants, which do not double the final letter', listing act'ing, land'ing, build'ing, sail'ing among others. Lesson 141: 'Ed, as a suffix, generally signifies did.' Lesson 143: 'Words not included in the above rule, do not double the final consonant', listing act'ed, land'ed, failed, rained among others.",
+  "note": "Clause by clause: (i) 'no change to the root's letters' for the plain family — carried by the book's own sorting: Lessons 139 and 143 separate the words that take -ing and -ed with the root untouched (act'ing/act'ed, land'ing/land'ed) from the doubling and e-dropping sets taught in Lessons 139–140 and 142, and the bank container named in pragmatic_notes builds its whole family on the same base-intact principle ('help — helps — helped — helping'). (ii) the meaning effects — carried in prose by the book: '-ing signifies continuing to' (Lesson 139) and '-ed generally signifies did' (Lesson 141); the container's Batch 3 supplement states the same contrast in the bank's words ('inflection first (-s, -ed, -ing change the word's job in the sentence, not its meaning)'). (iii) the -s member — carried by the container's family line itself (helps stands first in the built family) and by Lesson 136's -s formation lesson. The record's gloss of -s ('the present form used with one doer') is the record's own plain statement of that family member's job, named as such. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 2 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: containers/year-02/elap/container--year-02--elap--bank--wa2elap6.md (WA2ELAP6); McGuffey 1879 Lessons 139, 141, 143. Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "2Ww.05",
+  "covering_objective_text_a3": "Explore and use verbs with endings -s, -ed and -ing where no change is needed to the root, and understand the effect on the meaning of a verb of adding these endings.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "Lessons 139, 141 and 143 of the Spelling Book state what -ing and -ed mean ('continuing to'; 'did') and sort the verbs that take the endings with the root unchanged — the no-change verb-ending pattern this record states, carried as a taught standard of the era.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "help — -s, -ed, -ing endings"
+}

@@ -1,0 +1,876 @@
+{
+ "chunk": "y9",
+ "year": 9,
+ "tree": "canonical/scsa_y1_9",
+ "tranche": "T-S2 \u2014 Years 1-9 remedial conversion",
+ "self_contained": true,
+ "generated_by": "scripts/remedial_atomic_conversion.py",
+ "sources": [
+  "atoms/year-09/",
+  "catalogue/rebuild-atom-catalogue-2026-12-13.md",
+  "containers/manifest.json",
+  "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
+ ],
+ "atoms_in": 27,
+ "atoms_by_separation": {
+  "SEPARABLE": 27
+ },
+ "atoms_by_family": {
+  "ELAI": 2,
+  "ELALA": 5,
+  "ELAT": 2,
+  "ELAW": 2,
+  "ELICO": 1,
+  "ELICR": 1,
+  "ELIEN": 2,
+  "ELIEX": 2,
+  "ELYA": 3,
+  "ELYC": 4,
+  "ELYI": 2,
+  "ELYT": 1
+ },
+ "distinct_parents": 25,
+ "parents_with_container_in_repo": 25,
+ "parents_gap_no_container": [],
+ "records_produced": 27,
+ "records_by_separation": {
+  "SEPARABLE": 27
+ },
+ "records_by_family": {
+  "ELAI": 2,
+  "ELALA": 5,
+  "ELAT": 2,
+  "ELAW": 2,
+  "ELICO": 1,
+  "ELICR": 1,
+  "ELIEN": 2,
+  "ELIEX": 2,
+  "ELYA": 3,
+  "ELYC": 4,
+  "ELYI": 2,
+  "ELYT": 1
+ },
+ "leftover_unatomised_container_stock": {
+  "container": "leftovers/leftover--y9--unatomised-container-stock.md",
+  "count": 0,
+  "ids": []
+ },
+ "cross_chunk_couplers": {
+  "total_instances": 55,
+  "by_destination_chunk": {
+   "canonical-spine": 27,
+   "wa-containers": 27,
+   "y8": 1
+  },
+  "distinct_targets": 51
+ },
+ "not_yet_supported_fields": [
+  "bibliography (per-atom: no bibliography field or section in the catalogue atom record or its parent container file in this repo)",
+  "parent container text for WA5ELAP2 / WA6ELAP2 (GAP in containers/manifest.json; register tranche T-S4) \u2014 y5/y6 records only",
+  "dependency couplers beyond explicit WA-code references (the Load-bearing prose also names generic family/rung dependencies that are not code-addressable)",
+  "v2.0-schema JSON record form (records are markdown catalogue form, matching the senior chunks and the source catalogue records)"
+ ],
+ "excluded_by_scope": [
+  "21 sentence components (other tranche)",
+  "Year 10 index stock WA10ELAW1(a)/(b) (other tranche)"
+ ],
+ "records": [
+  {
+   "id": "WA9ELAI1",
+   "parent": "WA9ELAI1",
+   "family": "ELAI",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elai/atom--year-09--elai--separable--wa9elai1.md",
+   "record_path": "records/elai/atom--year-09--elai--separable--wa9elai1.md",
+   "container_path": "containers/year-09/elai/container--year-09--elai--bank--wa9elai1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELAI1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elai/container--year-09--elai--bank--wa9elai1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELAI1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELAI2",
+   "parent": "WA9ELAI2",
+   "family": "ELAI",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elai/atom--year-09--elai--separable--wa9elai2.md",
+   "record_path": "records/elai/atom--year-09--elai--separable--wa9elai2.md",
+   "container_path": "containers/year-09/elai/container--year-09--elai--bank--wa9elai2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELAI2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elai/container--year-09--elai--bank--wa9elai2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELAI2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELALA1",
+   "parent": "WA9ELALA1",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elala/atom--year-09--elala--separable--wa9elala1.md",
+   "record_path": "records/elala/atom--year-09--elala--separable--wa9elala1.md",
+   "container_path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELALA1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elala/container--year-09--elala--bank--wa9elala1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELALA1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELALA2",
+   "parent": "WA9ELALA2",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elala/atom--year-09--elala--separable--wa9elala2.md",
+   "record_path": "records/elala/atom--year-09--elala--separable--wa9elala2.md",
+   "container_path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELALA2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELALA2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELALA3",
+   "parent": "WA9ELALA3",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elala/atom--year-09--elala--separable--wa9elala3.md",
+   "record_path": "records/elala/atom--year-09--elala--separable--wa9elala3.md",
+   "container_path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala3.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELALA3",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elala/container--year-09--elala--bank--wa9elala3.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELALA3",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELALA4",
+   "parent": "WA9ELALA4",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elala/atom--year-09--elala--separable--wa9elala4.md",
+   "record_path": "records/elala/atom--year-09--elala--separable--wa9elala4.md",
+   "container_path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala4.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELALA4",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elala/container--year-09--elala--bank--wa9elala4.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELALA4",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELALA5",
+   "parent": "WA9ELALA5",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elala/atom--year-09--elala--separable--wa9elala5.md",
+   "record_path": "records/elala/atom--year-09--elala--separable--wa9elala5.md",
+   "container_path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala5.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELALA5",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elala/container--year-09--elala--bank--wa9elala5.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELALA5",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELAT1",
+   "parent": "WA9ELAT1",
+   "family": "ELAT",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elat/atom--year-09--elat--separable--wa9elat1.md",
+   "record_path": "records/elat/atom--year-09--elat--separable--wa9elat1.md",
+   "container_path": "containers/year-09/elat/container--year-09--elat--bank--wa9elat1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELAT1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elat/container--year-09--elat--bank--wa9elat1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELAT1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELAT2",
+   "parent": "WA9ELAT2",
+   "family": "ELAT",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elat/atom--year-09--elat--separable--wa9elat2.md",
+   "record_path": "records/elat/atom--year-09--elat--separable--wa9elat2.md",
+   "container_path": "containers/year-09/elat/container--year-09--elat--bank--wa9elat2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELAT2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elat/container--year-09--elat--bank--wa9elat2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELAT2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELAW1(a)",
+   "parent": "WA9ELAW1",
+   "family": "ELAW",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elaw/atom--year-09--elaw--separable--wa9elaw1-a.md",
+   "record_path": "records/elaw/atom--year-09--elaw--separable--wa9elaw1-a.md",
+   "container_path": "containers/year-09/elaw/container--year-09--elaw--bank--wa9elaw1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELAW1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elaw/container--year-09--elaw--bank--wa9elaw1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELAW1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA9ELAW1(b)"
+    ]
+   }
+  },
+  {
+   "id": "WA9ELAW1(b)",
+   "parent": "WA9ELAW1",
+   "family": "ELAW",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elaw/atom--year-09--elaw--separable--wa9elaw1-b.md",
+   "record_path": "records/elaw/atom--year-09--elaw--separable--wa9elaw1-b.md",
+   "container_path": "containers/year-09/elaw/container--year-09--elaw--bank--wa9elaw1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELAW1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elaw/container--year-09--elaw--bank--wa9elaw1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELAW1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA9ELAW1(a)"
+    ]
+   }
+  },
+  {
+   "id": "WA9ELICO1",
+   "parent": "WA9ELICO1",
+   "family": "ELICO",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elico/atom--year-09--elico--separable--wa9elico1.md",
+   "record_path": "records/elico/atom--year-09--elico--separable--wa9elico1.md",
+   "container_path": "containers/year-09/elico/container--year-09--elico--bank--wa9elico1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELICO1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elico/container--year-09--elico--bank--wa9elico1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELICO1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELICR1",
+   "parent": "WA9ELICR1",
+   "family": "ELICR",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elicr/atom--year-09--elicr--separable--wa9elicr1.md",
+   "record_path": "records/elicr/atom--year-09--elicr--separable--wa9elicr1.md",
+   "container_path": "containers/year-09/elicr/container--year-09--elicr--bank--wa9elicr1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELICR1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elicr/container--year-09--elicr--bank--wa9elicr1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELICR1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELIEN1",
+   "parent": "WA9ELIEN1",
+   "family": "ELIEN",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elien/atom--year-09--elien--separable--wa9elien1.md",
+   "record_path": "records/elien/atom--year-09--elien--separable--wa9elien1.md",
+   "container_path": "containers/year-09/elien/container--year-09--elien--bank--wa9elien1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELIEN1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elien/container--year-09--elien--bank--wa9elien1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELIEN1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELIEN2",
+   "parent": "WA9ELIEN2",
+   "family": "ELIEN",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elien/atom--year-09--elien--separable--wa9elien2.md",
+   "record_path": "records/elien/atom--year-09--elien--separable--wa9elien2.md",
+   "container_path": "containers/year-09/elien/container--year-09--elien--bank--wa9elien2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELIEN2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elien/container--year-09--elien--bank--wa9elien2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELIEN2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELIEX1",
+   "parent": "WA9ELIEX1",
+   "family": "ELIEX",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/eliex/atom--year-09--eliex--separable--wa9eliex1.md",
+   "record_path": "records/eliex/atom--year-09--eliex--separable--wa9eliex1.md",
+   "container_path": "containers/year-09/eliex/container--year-09--eliex--bank--wa9eliex1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELIEX1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/eliex/container--year-09--eliex--bank--wa9eliex1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELIEX1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELIEX2",
+   "parent": "WA9ELIEX2",
+   "family": "ELIEX",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/eliex/atom--year-09--eliex--separable--wa9eliex2.md",
+   "record_path": "records/eliex/atom--year-09--eliex--separable--wa9eliex2.md",
+   "container_path": "containers/year-09/eliex/container--year-09--eliex--bank--wa9eliex2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELIEX2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/eliex/container--year-09--eliex--bank--wa9eliex2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELIEX2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYA1",
+   "parent": "WA9ELYA1",
+   "family": "ELYA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elya/atom--year-09--elya--separable--wa9elya1.md",
+   "record_path": "records/elya/atom--year-09--elya--separable--wa9elya1.md",
+   "container_path": "containers/year-09/elya/container--year-09--elya--bank--wa9elya1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYA1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elya/container--year-09--elya--bank--wa9elya1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYA1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYA2",
+   "parent": "WA9ELYA2",
+   "family": "ELYA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elya/atom--year-09--elya--separable--wa9elya2.md",
+   "record_path": "records/elya/atom--year-09--elya--separable--wa9elya2.md",
+   "container_path": "containers/year-09/elya/container--year-09--elya--bank--wa9elya2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYA2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elya/container--year-09--elya--bank--wa9elya2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYA2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYA3",
+   "parent": "WA9ELYA3",
+   "family": "ELYA",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elya/atom--year-09--elya--separable--wa9elya3.md",
+   "record_path": "records/elya/atom--year-09--elya--separable--wa9elya3.md",
+   "container_path": "containers/year-09/elya/container--year-09--elya--bank--wa9elya3.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYA3",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elya/container--year-09--elya--bank--wa9elya3.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYA3",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYC1",
+   "parent": "WA9ELYC1",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyc/atom--year-09--elyc--separable--wa9elyc1.md",
+   "record_path": "records/elyc/atom--year-09--elyc--separable--wa9elyc1.md",
+   "container_path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYC1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYC1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYC2",
+   "parent": "WA9ELYC2",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyc/atom--year-09--elyc--separable--wa9elyc2.md",
+   "record_path": "records/elyc/atom--year-09--elyc--separable--wa9elyc2.md",
+   "container_path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc2.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYC2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYC2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYC3",
+   "parent": "WA9ELYC3",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyc/atom--year-09--elyc--separable--wa9elyc3.md",
+   "record_path": "records/elyc/atom--year-09--elyc--separable--wa9elyc3.md",
+   "container_path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc3.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYC3",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc3.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYC3",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYC4",
+   "parent": "WA9ELYC4",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyc/atom--year-09--elyc--separable--wa9elyc4.md",
+   "record_path": "records/elyc/atom--year-09--elyc--separable--wa9elyc4.md",
+   "container_path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc4.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYC4",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc4.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYC4",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA9ELYI1(a)",
+   "parent": "WA9ELYI1",
+   "family": "ELYI",
+   "separation": "SEPARABLE",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyi/atom--year-09--elyi--separable--wa9elyi1-a.md",
+   "record_path": "records/elyi/atom--year-09--elyi--separable--wa9elyi1-a.md",
+   "container_path": "containers/year-09/elyi/container--year-09--elyi--bank--wa9elyi1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYI1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyi/container--year-09--elyi--bank--wa9elyi1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYI1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    },
+    {
+     "target": "WA8ELIEN2",
+     "destination_chunk": "y8",
+     "destination": "canonical/scsa_y1_9/y8/",
+     "relation": "explicit WA-code reference in the source atom's body to a code of another year"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA9ELYI1(b)"
+    ]
+   }
+  },
+  {
+   "id": "WA9ELYI1(b)",
+   "parent": "WA9ELYI1",
+   "family": "ELYI",
+   "separation": "SEPARABLE",
+   "mode": "voice-capture",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyi/atom--year-09--elyi--separable--wa9elyi1-b.md",
+   "record_path": "records/elyi/atom--year-09--elyi--separable--wa9elyi1-b.md",
+   "container_path": "containers/year-09/elyi/container--year-09--elyi--bank--wa9elyi1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYI1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyi/container--year-09--elyi--bank--wa9elyi1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYI1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA9ELYI1(a)"
+    ]
+   }
+  },
+  {
+   "id": "WA9ELYT1",
+   "parent": "WA9ELYT1",
+   "family": "ELYT",
+   "separation": "SEPARABLE",
+   "mode": "response-voice",
+   "mode_basis": "DERIVED",
+   "level": "Year 9",
+   "source_atom": "atoms/year-09/elyt/atom--year-09--elyt--separable--wa9elyt1.md",
+   "record_path": "records/elyt/atom--year-09--elyt--separable--wa9elyt1.md",
+   "container_path": "containers/year-09/elyt/container--year-09--elyt--bank--wa9elyt1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA9ELYT1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-09/elyt/container--year-09--elyt--bank--wa9elyt1.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA9ELYT1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  }
+ ]
+}

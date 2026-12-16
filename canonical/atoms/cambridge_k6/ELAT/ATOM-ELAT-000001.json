@@ -1,0 +1,95 @@
+{
+ "atom_id": "ATOM-ELAT-000001",
+ "cambridge_k6_mapping": {
+  "description": "Use a title to predict a text's content, and judge the fit afterwards",
+  "no_direct_objective": true,
+  "objective_code": "2Ri.11",
+  "objective_coverage": {
+   "a3_basis": "Predict story endings (prediction from text features; the title case is the same move at the front of the text)",
+   "a3_citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table)",
+   "a3_class": "code not in framework; no direct objective",
+   "direct_objective_in_0058": false,
+   "nearest_covering_objective_code": "2Ri.11",
+   "nearest_covering_objective_text": "Predict story endings",
+   "note": "Cambridge Primary English 0058 v2.1 names no direct objective for this atom's skill. The objective cited on this record is the nearest covering objective, per A3. This flag stands on the record's own face; no other document need be opened to see it.",
+   "status": "NO_DIRECT_OBJECTIVE_IN_0058"
+  },
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈtaɪtəl/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Text atom: prediction from titles is the entry move of the reading line.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The name of a text, placed at its head. A title forecasts content: a reader can predict from it, and a writer is judged by whether the text keeps the title's promise."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000002",
+    "reinforcement_atom_id": "ATOM-ELAT-000002",
+    "remedial_atom_id": "ATOM-ELAT-000001"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\btitle\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. senses 1–2 state the record definition's core: the name at the head of a text (sense 2: 'The inscription in the beginning of a book, usually containing the subject of the work'). The record's prediction-and-judgement use of a title is pedagogical extension, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "An inscription put over or upon anything as a name by which it is known.",
+  "webster_1913_headword": "Title"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'title' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Title — An inscription put over or upon anything as a name by which it is known. Spot-check in this pass: the entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/title/) and the quoted line confirmed.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Predict story endings (prediction from text features; the title case is the same move at the front of the text) Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "2Ri.11",
+  "covering_objective_text_a3": "Predict story endings",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "title"
+}

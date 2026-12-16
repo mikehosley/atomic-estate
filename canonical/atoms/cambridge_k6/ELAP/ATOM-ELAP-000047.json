@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELAP-000047",
+ "cambridge_k6_mapping": {
+  "description": "Identify the stressed syllable and the unstressed syllables in a multi-syllabic word: a-BAN-don, MID-night",
+  "objective_code": "4Rw.02",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the front-matter Accent paragraph was read this pass and checked as carrying the record's stressed/unstressed syllable material, with Webster's 1913 Abandon entry read this pass as the supplementary check.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Accent paragraph: 'Accent is a stress of voice placed upon some one syllable more than the others... denoted by a mark (') at the end of the accented syllable; as, mid'night, a ban'don.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/əˈbændən/",
+   "stress_pattern": "primary (syllable 2)",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Pattern atom: the accent mark sits at the end of the accented syllable in the source's own notation (a ban'don); the unstressed syllables are the ones carrying no mark. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), front matter 'Of Syllables and Words', carrying objective 4Rw.02; carrying line: 'Accent is a stress of voice placed upon some one syllable more than the others... as, mid'night, a ban'don'.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879; supplementary: Webster's Revised Unabridged Dictionary (1913), entry Abandon.",
+  "verified_definition": "In a word of more than one syllable, one syllable is accented — spoken with a stress of voice more than the others — and the remaining syllables are unstressed: a-BAN-don, MID-night. The accent is written with a mark (') at the end of the accented syllable: a ban'don, mid'night."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000001",
+    "reinforcement_atom_id": "ATOM-ELAP-000006",
+    "remedial_atom_id": "ATOM-ELAP-000047"
+   },
+   "semantic_transformation_rules": [
+    "identify_stressed_syllable",
+    "identify_unstressed_syllables"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006",
+    "ATOM-ELAP-000009",
+    "ATOM-ELAP-000038"
+   ],
+   "trigger_patterns": [
+    "\\b(abandon|midnight)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass. Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Front matter, 'Of Syllables and Words': 'Accent is a stress of voice placed upon some one syllable more than the others. Every word composed of two or more syllables has one of them accented. This accent is denoted by a mark (') at the end of the accented syllable; as, mid'night, a ban'don.' The book's graded word lists apply the same mark throughout (e.g. Lesson 152's con di'tion, Lesson 120's a ban'don ment).",
+  "note": "Clause by clause: (i) 'one syllable is accented, spoken with a stress of voice more than the others, the rest unstressed' — carried in prose by the Accent paragraph quoted above, which is a definition of exactly this contrast. (ii) the two examples — carried literally: mid'night and a ban'don are the paragraph's own examples, and the book's lists repeat the marking on thousands of polysyllabic words, so identifying the marked syllable against the unmarked ones is the book's standing exercise form. (iii) the unit word's meaning — carried by the supplementary authority: Webster's 1913 entry Abandon (verb) opens 'To give up absolutely; to forsake entirely; to renounce utterly', and its headword respelling marks the accent on the second syllable. The record's IPA is the modern statement of the same accent placement. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Abandon"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 4 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: McGuffey's Eclectic Spelling Book rev. 1879, front matter (Accent paragraph and accent-marked word lists). Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "4Rw.02",
+  "covering_objective_text_a3": "Identify stressed and unstressed syllables in multi-syllabic words.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "The Spelling Book's front matter defines Accent ('a stress of voice placed upon some one syllable more than the others') and its graded lists mark the accented syllable of every polysyllabic word — the stressed/unstressed identification this record states, carried as a taught standard of the era.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "abandon — stressed syllable"
+}

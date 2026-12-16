@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000053",
+ "cambridge_k6_mapping": {
+  "description": "Speak audibly and clearly with familiar people — speaking distinctly rather than mumbling, with force enough to be heard by the whole audience",
+  "objective_code": "1SLm.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'distinctly' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 1SLm.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Distinctly').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/dɪˈstɪŋktli/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), carrying objective 1SLm.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "verified_definition": "With distinctness; not confusedly; without the blending of one part or thing with another; clearly; plainly."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000054",
+    "reinforcement_atom_id": "ATOM-ELAI-000021",
+    "remedial_atom_id": "ATOM-ELAI-000053"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000021"
+   ],
+   "trigger_patterns": [
+    "\\bdistinctly\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Fulton & Trueblood, Practical Elements of Elocution, Part I, Ch. V, p. 42): “Every one has felt how much more agreeable it is to listen to one who speaks distinctly than to listen to one who mumbles”; and, for the audible half (Part II, Ch. II, pp. 148–150), of the speaker in a large auditorium: “His Subdued Force must be strong enough to be heard by the entire audience.” Webster 1913 sense check: 'distinctly' is clearly, plainly, without confusion — the clear half of the audible-and-clear speaking Fulton trains.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Distinctly, adv. 1. With distinctness; not confusedly; without the blending of one part or thing another; clearly; plainly; as, to see distinctly.",
+  "webster_1913_headword": "Distinctly"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADVERB",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1SLm.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Part I, Chapter V, Pronunciation (p. 42); carrying line quoted in definition_verification.",
+  "covering_objective_code": "1SLm.01",
+  "covering_objective_text_a3": "Speak audibly and clearly with familiar people.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "distinctly"
+}

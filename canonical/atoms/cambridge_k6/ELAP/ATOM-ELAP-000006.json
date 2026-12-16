@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAP-000006",
+ "cambridge_k6_mapping": {
+  "description": "Identify, discriminate and produce the phoneme /ə/ in high-frequency words (e.g., about, taken, pencil)",
+  "objective_code": "2Ww.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ə/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Hardcoded ELAP spine primitive #06 (vowel_schwa); graphemes a, e, i, o, u; zero runtime LLM token lookup.",
+  "public_domain_source_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "verified_definition": "Schwa: the mid-central unstressed vowel, the most frequent vowel in English; it occurs only in unstressed syllables, as the first sound of 'about' and the last of 'pencil'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000007",
+    "reinforcement_atom_id": "ATOM-ELAP-000007",
+    "remedial_atom_id": "ATOM-ELAP-000005"
+   },
+   "semantic_transformation_rules": [
+    "discriminate_/ə/_from_contrast_pair",
+    "phonemic_decoding_complete"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "CONSONANT_CODA",
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000005"
+   ],
+   "trigger_patterns": [
+    "\\b(about|taken|pencil)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CONSONANT_ONSET",
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Jones read 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914) — the 1914 second edition cited. Part I sections read in full as noted per record.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I.",
+  "date": "2026-12-15",
+  "jones_1914_evidence": "Half-open mixed lax unrounded. Examples: over, ouva, alight, alait. (§171; §173: a is only used in unstressed syllables.)",
+  "jones_1914_symbol": "ə",
+  "note": "FLAGGED — two residues named exactly. Clause by clause: (i) articulatory — Jones §171 heads the sound 'Half-open mixed lax unrounded': 'mixed' is his central tongue position (§§20-23) and half-open his mid height, carrying 'mid-central unstressed vowel'; the name 'schwa' is the modern name for Jones's symbol ə, the sound he describes. (ii) distribution — §173 ('a is only used in unstressed syllables') carries 'it occurs only in unstressed syllables' in substance verbatim, and §173's table (cases occur in which almost all other vowels may be reduced to ə when unstressed) supports the sound's ubiquity in unstressed syllables. (iii) example 'about' — begins with ə in his system (cf. his own §171 example alight, alait). RESIDUE (1): 'the most frequent vowel in English' — Jones states no frequency ranking of the vowels anywhere in Part I; §§171-175 treat this sound's quality, distribution and reduction at length but never claim it is the most frequent, so that clause has no named support. RESIDUE (2): 'the last of pencil' as worded — in Jones's system the final syllable of 'pencil' is syllabic l with no vowel in it (his transcription practice at §199, e.g. people, pi:pl; an ə inserted before a syllabic consonant is a form he records but does not recommend, §52, of m), so ə is not the last sound of 'pencil' in his transcription. The record stays FLAGGED. Definition text not rewritten. Krapp pass (2026-12-15): Krapp, The Pronunciation of Standard English in America (1919), read in full text from the Internet Archive (two copies cross-checked) — Chapter II §66 and Chapter III §§143-155 read in full, and the whole text searched in both copies for frequency rankings ('most frequent', 'commonest vowel', 'most common vowel') and for 'pencil': Krapp §66 carries the articulation and distribution as Jones does ('the so-called obscure vowel, which appears only as a short sound in unstressed syllables, as in about'), and §146 calls the vowel 'a sound of wide occurrence in unstressed position', the sound 'which vowels in general tend to become' when obscured, but he states no frequency ranking of the vowels anywhere in the book, and 'pencil' nowhere appears as an example (his syllabic-l treatment at §47 — middle, table, battle, special, not with an inserted vowel 'except in a very formal pronunciation' — runs the same way as Jones's). Both residues unchanged.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "status": "FLAGGED"
+ },
+ "citation_verification": {
+  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held in the company source library (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Jones 1914 authority Workstream 1 checked for this record was read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR) and is held in the company source library.",
+  "basis": "Cited source as written is 'IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key'; the record's target unit '/ə/' is an IPA phoneme symbol, and the citation was checked on its own terms against Webster's 1913 phonetic key and against whether Workstream 1 re-cited the record to Jones.",
+  "cited_source": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "date": "2026-12-15",
+  "evidence": "Webster's 1913 phonetic key uses its own diacritics, not IPA, so it has no IPA symbol /ə/ to verify, and Workstream 1 did not re-cite this record to Jones — its public_domain_source_citation still stands as written. The Jones evidence on this record's face (Jones 1914 §171: 'Half-open mixed lax unrounded. Examples: over, ouva, alight, alait'; §173: only used in unstressed syllables) is not what the citation as written names; the definition in any case stands FLAGGED on two residues (the 'most frequent vowel in English' frequency clause and 'the last of pencil').",
+  "route": "Route: re-citation of the record to Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, the authority Workstream 1 actually checked for this sound, as worked for the Jones-cited records in this family.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 2 objective for different spellings of common phonemes, including long vowel phonemes Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "2Ww.01",
+  "covering_objective_text_a3": "Explore and use different spellings of common phonemes, including long vowel phonemes",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "/ə/"
+}

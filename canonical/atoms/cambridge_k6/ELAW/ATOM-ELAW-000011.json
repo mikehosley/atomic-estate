@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAW-000011",
+ "cambridge_k6_mapping": {
+  "description": "Make short notes recording information from a text, and use them to inform writing",
+  "objective_code": "4Wp.02",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'note-making' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Note — A brief writing intended to assist the memory; a memorandum; a minute.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈnəʊtˌmeɪkɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Process atom: notes are made while reading and spent while drafting. Distilled 2026-12-15 in the coverage-completion tranche from atoms/year-12/sentence-components/atom--year-12--sentence-components--separable--s21.md, carrying objective 4Wp.02; carrying line quoted: 'note-make from each without copying, paraphrase and synthesise in your own words'.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Making short written notes that record what a text or source gives — in your own words, without copying — and keeping them to inform the writing that follows. A note is a brief writing intended to assist the memory: made while reading, spent while drafting."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000002",
+    "reinforcement_atom_id": "ATOM-ELAW-000001",
+    "remedial_atom_id": "ATOM-ELAW-000011"
+   },
+   "semantic_transformation_rules": [
+    "process_order_enforced",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001",
+    "ATOM-ELAW-000001"
+   ],
+   "trigger_patterns": [
+    "\\bnote-making\\b",
+    "\\bmake notes\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 4 states the record definition's core (the brief memory-assisting writing); v.t. sense 2 ('To record in writing; to make a memorandum of') states the making. The record's own-words/no-copying discipline and its use to inform writing are the carrying stock's process, stated in pragmatic_notes.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A brief writing intended to assist the memory; a memorandum; a minute.",
+  "webster_1913_headword": "Note"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15: covering objective 4Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); carrying stock atoms/year-12/sentence-components/atom--year-12--sentence-components--separable--s21.md, whose statement states the objective's skill. In 0058 an objective code's leading digit is its stage; the claimed stage agrees with the covering objective's stage.",
+  "covering_objective_code": "4Wp.02",
+  "covering_objective_text_a3": "Make short notes to record information from a text and use them to inform writing.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "note-making"
+}

@@ -1,0 +1,170 @@
+{
+ "atom_id": "ATOM-ELIEN-000005",
+ "cambridge_k6_mapping": {
+  "description": "Spell the /iː/ sound with ie in 'believe'",
+  "objective_code": "2Ww.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/bɪˈliːv/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Pattern atom: exceptions (receive, ceiling, weird) are recorded, not hidden.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Spelling pattern atom: 'i before e except after c' covers the common cases — believe, field, piece — with receive and ceiling as the after-c exceptions. A spelling rhyme, not a law; the exceptions are named in the container."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000006",
+    "reinforcement_atom_id": "ATOM-ELIEN-000006",
+    "remedial_atom_id": "ATOM-ELIEN-000004"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000004",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bbelieve\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used). Supplementary searches 2026-12-15 (gap-closure tranche, Workstream 1): McGuffey's Eclectic Spelling Book (1879), Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt), searched in full; Webster's American Spelling Book (1824), read through the Internet Archive full text named there (archive.org/stream/webstersspelling00libg/webstersspelling00libg_djvu.txt, the Donald L. Potter transcription of Webster's 1824 text) and searched by rule phrase and headword.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Flag narrowed in the gap-closure pass (Workstream 1), 2026-12-15; the earlier note's general statement stands corrected to the searches actually run. Searches run: (1) McGuffey's Eclectic Spelling Book (1879), full text searched for the rule phrases 'i before e' and 'except after c' (no hits) and for believe, field, piece, receive, ceiling. What McGuffey carries: Lesson 77's second table, headed 'Words containing ei or ie, promiscuously arranged', lists be lieve', re lief', a piece', pieced beside de ceive', de ceit'ful, re ceiv'er, ceiled — the record's ie words and its after-c ei words side by side in expressly mixed ('promiscuous') order, with no ordering rule stated; field stands only in a general monosyllable list (Lesson 107: slave, field, fierce), and the noun ceiling does not appear (the verb form ceiled does). (2) Webster's American Spelling Book (1824), searched for 'i before e', 'except after c', 'contraction', believe, deceive, receive, piece: no ie/ei rule or pattern table found; the words occur only in the preface and reading lessons. Exact residue left unsupported: the pattern statement itself — 'i before e except after c' as a stated rule covering believe, field, piece, with receive and ceiling as the after-c exceptions. The exemplar spellings (ceiling excepted) are carried in McGuffey's mixed Lesson 77 list, but neither held speller states the rhyme, sorts the words by it, or names the exceptions as exceptions. Definition text unchanged; status remains FLAGGED on that residue only.",
+  "status": "FLAGGED",
+  "webster_1913_headword": "Believe (see Believe)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'believe — i before e' was checked for an entry in that source that carries the record's material: the Believe entry exists, but it is a meaning entry and states no ie/ei spelling rule, so it does not carry this record's pattern material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Webster's Revised Unabridged Dictionary (1913) enters Believe for its senses only. Spot-check in this pass: the entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/believe/) — 'To exercise belief in; to credit upon the authority or testimony of another...' — and states no 'i before e except after c' rule. Definition_verification likewise carries no Webster 1913 entry evidence for the pattern, and its searches show neither held speller states the rule (McGuffey 1879, Lesson 77, lists the ie and ei words in expressly 'promiscuous' order with no ordering rule; Webster's American Spelling Book, 1824, has no ie/ei rule or pattern table).",
+  "route": "Route: a supplementary authority from the held stratum that states the 'i before e except after c' rule as a rule, or re-citation of the record to the Webster 1913 entries for the exemplar words (Believe, Field, Piece, Receive, Ceiling) jointly, which carry their spellings but not the rule.",
+  "status": "FLAGGED"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "VERIFIED_STRAND_ASSIGNED",
+  "evidence": "Every one of this family's 12 canonical records carries a verified 0058 objective in the single strand Ww (Writing — Word structure (spelling)): ATOM-ELIEN-000001=2Ww.02, ATOM-ELIEN-000002=3Ww.02, ATOM-ELIEN-000003=3Ww.02, ATOM-ELIEN-000004=4Ww.02, ATOM-ELIEN-000005=2Ww.01, ATOM-ELIEN-000006=4Ww.02, ATOM-ELIEN-000007=4Ww.02, ATOM-ELIEN-000008=4Ww.03, ATOM-ELIEN-000009=2Ww.06, ATOM-ELIEN-000010=3Ww.03, ATOM-ELIEN-000011=3Ww.03, ATOM-ELIEN-000012=3Ww.03. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+  "family": "ELIEN",
+  "family_name": "English Literacy - Encoding & Spelling Patterns",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELIEN-000001",
+    "objective_code": "2Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000002",
+    "objective_code": "3Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000003",
+    "objective_code": "3Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000004",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000005",
+    "objective_code": "2Ww.01",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000006",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000007",
+    "objective_code": "4Ww.02",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000008",
+    "objective_code": "4Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000009",
+    "objective_code": "2Ww.06",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000010",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000011",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELIEN-000012",
+    "objective_code": "3Ww.03",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Writing / Use of English",
+  "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
+  "verified_0058_strand": "Writing — Word structure (spelling)",
+  "verified_0058_strand_code": "Ww"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Different spellings of common phonemes, including long vowel phonemes; objective sits at Stage 2, the record at Stage 3 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 3 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 2.",
+  "covering_objective_code": "2Ww.01",
+  "covering_objective_text_a3": "Explore and use different spellings of common phonemes, including long vowel phonemes",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "CORRECTED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "believe — i before e"
+}

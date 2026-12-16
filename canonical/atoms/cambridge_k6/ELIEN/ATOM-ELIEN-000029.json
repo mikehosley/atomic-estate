@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000029",
+ "target_lexical_unit": "tough — ough pronounced /ʌf/",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Spell words that share the common letter string ough but are pronounced differently: tough (tuf), trough (trawf), cough (kawf), hough (hok), enough (e nuf)",
+  "objective_code": "4Ww.06",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The letter string ough does not carry one sound: tough is pronounced (tuf), trough (trawf), cough (kawf), hough (hok), and enough (e nuf). Words sharing this common letter string must each be spelled as the whole word is known, since the string alone does not fix the pronunciation.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/tʌf/",
+   "syllable_count": 1,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 230–231, carrying objective 4Ww.06; carrying lines quoted in definition_verification. The framework's through and plough are not in the held lessons read; tough and trough, two of its four examples, are carried verbatim with their pronunciations."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000028"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\btough\\b|\\btrough\\b|\\bcough\\b|\\benough\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000029",
+    "reinforcement_atom_id": "ATOM-ELIEN-000028",
+    "advancement_atom_id": "ATOM-ELIEN-000032"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, Lesson 230, headed 'Words of irregular Pronunciation'; Lesson 231, same heading): Lesson 230: 'tough (tuf)', 'trough (trawf)', 'cough (kawf)', 'hough (hok)'. Lesson 231: 'e nough' (e nuf)', 'hic'cough (hik'kup)'. Clause by clause: (i) one common letter string, ough, across the set — every listed word carries it; (ii) different pronunciations — the bracketed pronunciations differ word by word, which is the lesson's own showing. The framework's through and plough do not appear in the held lessons read and are not claimed; tough and trough are carried verbatim. No clause left unsupported.",
+  "mcguffey_1879_evidence": "Lesson 230: tough (tuf), trough (trawf), cough (kawf), hough (hok). Lesson 231: e nough' (e nuf)."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 4Ww.06 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, Lesson 230, headed 'Words of irregular Pronunciation'; Lesson 231, same heading): Lesson 230: 'tough (tuf)', 'trough (trawf)', 'cough (kawf)', 'hough (hok)'. Lesson 231: 'e nough' (e nuf)', 'hic'cough (hik'kup)'. Clause by clause: (i) one common letter string, ough, across "
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "covering_objective_code": "4Ww.06",
+  "covering_objective_text_a3": "Spell words with common letter strings but different pronunciations, e.g. tough, through, trough, plough.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ww.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

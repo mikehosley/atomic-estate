@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELIEN-000025",
+ "target_lexical_unit": "enough — exception word",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Spell a common exception word accurately: enough is spelled e-n-o-u-g-h but pronounced (e nuf)",
+  "objective_code": "2Ww.09",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "A range of common exception words are spelled accurately as wholes although their pronunciation is irregular: enough (e nuf), sergeant (sar'jent), righteous (ri'chus), hiccough (hik'kup), chamois (sham'my), suffice (suf fiz). Their written forms are the standard spellings, held whole.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "phonetics": {
+   "ipa": "/ɪˈnʌf/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lesson 231, carrying objective 2Ww.09; carrying lines quoted in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000023"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ],
+   "trigger_patterns": [
+    "\\benough\\b|\\bsergeant\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ],
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELIEN-000025",
+    "reinforcement_atom_id": "ATOM-ELIEN-000023",
+    "advancement_atom_id": "ATOM-ELIEN-000026"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "note": "Carrying lines (McGuffey, Lesson 231, headed 'Words of irregular Pronunciation'): 'flam'beau (flam'bo)', 'e nough' (e nuf)', 'right'eous (ri'chus)', 'ser'geant (sar'jent)', 'hic'cough (hik'kup)', 'cham'ois (sham'my)', 'suf fice' (suf fiz)'. Clause by clause: (i) a range of exception words in standard written form — the lesson's list; (ii) their exception status — the heading 'Words of irregular Pronunciation' with bracketed pronunciations departing from the letters. No clause left unsupported.",
+  "mcguffey_1879_evidence": "Lesson 231, 'Words of irregular Pronunciation': e nough' (e nuf), ser'geant (sar'jent), right'eous (ri'chus), hic'cough (hik'kup), cham'ois (sham'my), suf fice' (suf fiz)."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 2Ww.09 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "evidence": "Carrying lines (McGuffey, Lesson 231, headed 'Words of irregular Pronunciation'): 'flam'beau (flam'bo)', 'e nough' (e nuf)', 'right'eous (ri'chus)', 'ser'geant (sar'jent)', 'hic'cough (hik'kup)', 'cham'ois (sham'my)', 'suf fice' (suf fiz)'. Clause by clause: (i) a range of exception words in standar"
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "covering_objective_code": "2Ww.09",
+  "covering_objective_text_a3": "Spell a range of common exception words accurately.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Ww.09 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

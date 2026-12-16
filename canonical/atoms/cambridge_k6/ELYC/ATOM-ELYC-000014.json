@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELYC-000014",
+ "cambridge_k6_mapping": {
+  "description": "Open a sentence with the time phrase 'In the daytime' to place the action before the subject arrives",
+  "objective_code": "3Wv.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'In the daytime \u2014 sentence-opening time phrase' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Daytime \u2014 Daytime, n.: The time during which there is daylight, as distinguished from the night.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u026an \u00f0\u0259 \u02c8de\u026ata\u026am/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-04/elala/container--year-04--elala--bank--wa4elala3.md, carrying objective 3Wv.04. Carrying line: the container's Fill supplement, mining McGuffey's Lesson V 'Two Dogs' (1879): '**When** again, as a prepositional phrase: \"In the daytime, James often uses Sport for his horse.\"' The supplement's writing transfer ('take a bare sentence from a child's own draft and furnish it') is the use this record teaches. The objective's place and manner exemplars ('In the distance', 'Slowly and carefully') are not carried by this record.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Sentence-opening phrase in the language of time: 'in the daytime' \u2014 the time during which there is daylight, as distinguished from the night (Webster, Daytime). Set before the subject, it places the action first and lets the sentence's spine follow: 'In the daytime, James often uses Sport for his horse.' One member of the time/place/manner opening family the objective names; this record carries the time member, as held."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000001",
+    "reinforcement_atom_id": "ATOM-ELYC-000014",
+    "remedial_atom_id": "ATOM-ELYC-000013"
+   },
+   "semantic_transformation_rules": [
+    "select_conventional_partner",
+    "block_free_substitution"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000013",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bin\\s+the\\s+daytime\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "AUXILIARY_VERB"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Daytime, n.: The time during which there is daylight, as distinguished from the night; same as day, 1; as, during the daytime.",
+  "note": "The phrase has no Webster headword of its own; its head word does, quoted in full above, and the phrase is compositional (in + the + daytime). The sentence-opening use is carried by the held stock quoted in pragmatic_notes; the dictionary carries the time meaning, which is the part this verification covers.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Daytime, n.: The time during which there is daylight, as distinguished from the night; same as day, 1; as, during the daytime.",
+  "webster_1913_headword": "Daytime"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-04/elala/container--year-04--elala--bank--wa4elala3.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "3Wv.04",
+  "covering_objective_text_a3": "Use a variety of sentence openings, including using language of time, place and manner, e.g. Later that day, \u2026; In the distance, \u2026; Slowly and carefully, \u2026",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "In the daytime \u2014 sentence-opening time phrase"
+}

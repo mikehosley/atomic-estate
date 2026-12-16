@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000028",
+ "cambridge_k6_mapping": {
+  "description": "Explore quantifiers in texts: either, neither and both as distributive words taken over two",
+  "objective_code": "4Rg.06",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §57: 'Distributive Adjectives show that the persons or things denoted by the noun are taken singly or in separate lots. (c) Either. — (1) One of two, or (2) each of",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈaɪðə ənd ˈnaɪðə/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the harvest-route execution tranche from Nesfield Manual Ch. IV §57 (Distributive Adjectives), carrying objective 4Rg.06, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Either and neither are distributive words used of two: either means one of two, or each of two — that is, both — as in 'You can take either side' and 'The river overflowed on either side'; neither is the negative of either, as in 'You should take neither side'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000029",
+    "reinforcement_atom_id": "ATOM-ELALA-000004",
+    "remedial_atom_id": "ATOM-ELALA-000028"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "negative_counterpart"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000004",
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\beither\\b|\\bneither\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §57: 'Distributive Adjectives show that the persons or things denoted by the noun are taken singly or in separate lots. (c) Either. — (1) One of two, or (2) each of two, — that is, both. (1) You can take either side; that is, one side or the other. (2) The river overflowed on either side; that is, on both sides. (d) Neither. — This is the negative of \"either\": \"You should take neither side\"; neither this nor that.'",
+  "note": "Clause by clause: the distributive class, either's two senses including the 'that is, both' gloss, and neither as the negative of either are Nesfield §57 verbatim in substance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.06 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. IV §57 (Distributive Adjectives).",
+  "covering_objective_code": "4Rg.06",
+  "covering_objective_text_a3": "Explore in texts a range of examples of quantifiers, e.g. either, neither, both.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "either / neither"
+}

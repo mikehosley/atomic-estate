@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELICR-000021",
+ "cambridge_k6_mapping": {
+  "description": "Identify, discuss and compare the purposes and features of different non-fiction text types, including the balanced written argument, which states its own side moderately and does full justice to the side it differs from",
+  "objective_code": "6Ri.05",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'argument' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7\u00a7387, 391.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8b\u00e6l\u0259nst \u02c8\u0251\u02d0\u0261j\u0259m\u0259nt/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), with the target unit's sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.05; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "An argument \u2014 'a reason or reasons offered in proof, to induce belief, or convince the mind' \u2014 written with balance. Nesfield's rule for argumentation: 'a judicious writer is careful (1) to adopt a moderate tone in stating his own side of the question; (2) to do full justice to the side from which he differs'; and the reader 'will not give full confidence to his author, unless he finds the opposite case exhibited with scrupulous and anxious candour'. The balanced argument is one of the non-fiction kinds \u2014 Nesfield lists 'Controversy or argumentation' among the varieties of technical composition \u2014 whose purpose and features the Stage 6 reader identifies and compares."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000025",
+    "reinforcement_atom_id": "ATOM-ELICR-000015",
+    "remedial_atom_id": "ATOM-ELICR-000021"
+   },
+   "semantic_transformation_rules": [
+    "both_sides_stated",
+    "moderate_tone_own_side",
+    "full_justice_other_side"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000015"
+   ],
+   "trigger_patterns": [
+    "\\bbalanced argument\\b|\\bargument\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual \u00a7391: 'Reflective composition, dealing as it does with general principles, about which opinions may differ, is sometimes forced to resort to argumentation. In such a case a judicious writer is careful (1) to adopt a moderate tone in stating his own side of the question; (2) to do full justice to the side from which he differs.' Quoted there from Abbott and Seeley: 'When the reader sees a case made out too clearly, he has time to suspect that the opposite case has been suppressed, and will not give full confidence to his author, unless he finds the opposite case exhibited with scrupulous and anxious candour.' \u00a7387: 'Technical composition is seen in three different varieties \u2014 (a) The formal exposition of theory and fact; (b) The history of inventions and discoveries; (c) Controversy or argumentation.'",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII \u00a7\u00a7387, 391): \u00a7391 states the balance rule clause by clause \u2014 moderate tone for one's own side, full justice to the other, the opposite case exhibited with candour \u2014 and \u00a7387 places argumentation among the non-fiction kinds whose purposes and features Stage 6 compares (companion record: ATOM-ELICR-000015, purpose, 4Ri.05). Webster 1913 sense check: 'Argument' is reasons offered in proof to induce belief.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A reason or reasons offered in proof, to induce belief, or convince the mind; reasoning expressed in words; as, an argument about, concerning, or regarding a proposition, for or in favor of it, or against it.",
+  "webster_1913_headword": "Argument"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII \u00a7\u00a7387, 391; carrying line quoted in definition_verification.",
+  "covering_objective_code": "6Ri.05",
+  "covering_objective_text_a3": "Identify, discuss and compare the purposes and features of different non-fiction text types, including balanced written arguments.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "balanced argument"
+}

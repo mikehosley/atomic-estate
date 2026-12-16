@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELYT-000006",
+ "cambridge_k6_mapping": {
+  "description": "Recognise onomatopoeia and match word to sound",
+  "objective_code": "3Rv.07",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/ˌɒnəˌmætəˈpiːə/",
+   "stress_pattern": "primary",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Trope atom: the Khmer imitative set differs — a named cross-language note for this classroom.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A word that imitates the sound it names: bang, splash, buzz, sizzle. The spelling reaches for the sound; different languages imitate the same sound differently, which this container notes."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYT-000007",
+    "reinforcement_atom_id": "ATOM-ELYT-000007",
+    "remedial_atom_id": "ATOM-ELYT-000005"
+   },
+   "semantic_transformation_rules": [
+    "block_literal_reading",
+    "read_tone_and_context"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "INTERPRETATION",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYT-000005",
+    "ATOM-ELYI-000001"
+   ],
+   "trigger_patterns": [
+    "\\bonomatopoeia\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "DIALOGUE",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster (Philology) states the record definition's substance exactly: a word imitating the sound it names (the entry's own examples include buzz); the record's cross-language note is extension, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The formation of words in imitation of sounds; a figure of speech in which the sound of a word is imitative of the sound of the thing which the word represents; as, the buzz of bees; the hiss of a goose; the crackle of fire.",
+  "webster_1913_headword": "Onomatopoeia"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Onomatopoeia — The formation of words in imitation of sounds; a figure of speech in which the sound of a word is imitative of the sound of the thing which the word...",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "linguistic_container_type": "VERTICAL_FIGURATIVE_IRONY_SARCASM",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify simple figurative language in texts, including sound effects and simple onomatopoeia; objective sits at Stage 3, the record at Stage 4 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 4 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 3.",
+  "covering_objective_code": "3Rv.07",
+  "covering_objective_text_a3": "Identify simple figurative language in texts, including sound effects and simple onomatopoeia",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "CORRECTED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "onomatopoeia"
+}

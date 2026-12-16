@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000038",
+ "cambridge_k6_mapping": {
+  "description": "Suggest how someone’s non-verbal communication reflects their feelings — reading doubt and perplexity from face and gesture",
+  "objective_code": "1SLr.02",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'perplexity' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 1SLr.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Perplexity').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pərˈpleksɪti/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 1SLr.02; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "The quality or state of being perplexed or puzzled; distraction of mind through doubt or difficulty; bewilderment; doubt."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000040",
+    "reinforcement_atom_id": "ATOM-ELAI-000028",
+    "remedial_atom_id": "ATOM-ELAI-000038"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000028"
+   ],
+   "trigger_patterns": [
+    "\\bperplexity\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Cook, The Play Way, Ch. VIII, p. 222): “Momentary hesitation, with a pursing of the lips, shows Doubt. Perplexity is shown by placing the forefinger on the temple and frowning”; “Facial expression alone can easily put a simple query”. Webster 1913 sense check: 'Perplexity' is the state of doubt and bewilderment — the feeling Cook's miming signs let a watcher read from non-verbal communication.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The quality or state of being perplexed or puzzled; complication; intricacy; entanglement; distraction of mind through doubt or difficulty; embarrassment; bewilderment; doubt.",
+  "webster_1913_headword": "Perplexity"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 1SLr.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter VIII, Miming and the Ballads (p. 222); carrying line quoted in definition_verification.",
+  "covering_objective_code": "1SLr.02",
+  "covering_objective_text_a3": "Suggest how someone’s non-verbal communication reflects their feelings.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None claimed: this record covers 1SLr.02 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "perplexity"
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAT-000020",
+ "cambridge_k6_mapping": {
+  "description": "Describe the main stages of a text, from its introduction through its body to its conclusion",
+  "objective_code": "4Rs.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'introduction' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Introduction — That part of a book or discourse which introduces or leads the way to the main subject, or part.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌɪntrəˈdʌkʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 4Rs.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "That part of a book or discourse which introduces or leads the way to the main subject. A text's main stages run from the introduction, through the body it leads to, to the conclusion — the last part of anything; its close, termination, end."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000021",
+    "reinforcement_atom_id": "ATOM-ELAT-000006",
+    "remedial_atom_id": "ATOM-ELAT-000020"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000006",
+    "ATOM-ELAT-000017"
+   ],
+   "trigger_patterns": [
+    "\\bintroduction\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster states both ends of the objective's span: Introduction n. 3 (quoted as the entry evidence) and Conclusion n. 1, 'The last part of anything; close; termination; end.' The staged whole is stated as composition doctrine in Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), 'Letter-Writing': “In writing a letter there are six things to consider — the Heading, the Introduction, the Body of the Letter, the Conclusion, the Folding, and the Superscription” — a text's parts named in their order, introduction before body, conclusion last.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "That part of a book or discourse which introduces or leads the way to the main subject, or part; preliminary matter; preface; proem; exordium.",
+  "webster_1913_headword": "Introduction"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Rs.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "covering_objective_code": "4Rs.01",
+  "covering_objective_text_a3": "Explore and describe the main stages in a text from introduction to conclusion.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "introduction"
+}

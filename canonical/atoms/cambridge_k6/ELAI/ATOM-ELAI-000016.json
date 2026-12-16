@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELAI-000016",
+ "cambridge_k6_mapping": {
+  "description": "Use precise vocabulary when speaking so the meaning is exact and clear",
+  "objective_code": "4SLm.03",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'precise' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Precise \u2014 Having determinate limitations; exactly or sharply defined or stated; definite; exact; nice; not vague or equivocal; as, precise rules of morality.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/pr\u026a\u02c8sa\u026as/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y6/records/elyc/atom--year-06--elyc--separable--wa6elyc2.md, carrying objective 4SLm.03; carrying line quoted: \u201cPlan, create, rehearse and deliver spoken and multimodal presentations that include information, arguments and details that develop a theme or idea, organising ideas using precise topic-specific and technical vocabulary, pitch, tone, pace, volume, and visual and digital features.\u201d",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Exactly or sharply defined or stated; definite; exact; not vague or equivocal. In speaking, precise vocabulary \u2014 the exact topic-specific or technical word, chosen for the presentation \u2014 makes the meaning clear instead of approximate."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000010",
+    "reinforcement_atom_id": "ATOM-ELAI-000008",
+    "remedial_atom_id": "ATOM-ELAI-000016"
+   },
+   "semantic_transformation_rules": [
+    "stance_requires_reason",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "BECAUSE_CLAUSE",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000008",
+    "ATOM-ELAI-000010"
+   ],
+   "trigger_patterns": [
+    "\\bprecise\\b",
+    "\\bprecisely\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "PARTNER_TURN",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster adj. sense 1 states the record definition's core exactly (exactly or sharply defined or stated; not vague or equivocal); the record's spoken-presentation application is the carrying stock's, not contradicted by the entry.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Having determinate limitations; exactly or sharply defined or stated; definite; exact; nice; not vague or equivocal; as, precise rules of morality.",
+  "webster_1913_headword": "Precise"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche (Phase 2 build, 2026-12-15): covering objective 4SLm.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying stock: canonical/scsa_y1_9/y6/records/elyc/atom--year-06--elyc--separable--wa6elyc2.md, whose statement states the objective's skill (carrying line quoted in core_lexical_properties.pragmatic_notes).",
+  "covering_objective_code": "4SLm.03",
+  "covering_objective_text_a3": "Use vocabulary precisely to make the meaning clear.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "precise"
+}

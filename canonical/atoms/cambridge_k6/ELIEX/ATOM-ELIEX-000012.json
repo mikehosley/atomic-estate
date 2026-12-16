@@ -1,0 +1,87 @@
+{
+ "atom_id": "ATOM-ELIEX-000012",
+ "cambridge_k6_mapping": {
+  "description": "Hear how the dialogue verb changes the same spoken line: 'Sit down' whispered, screamed or argued",
+  "objective_code": "3Rv.05",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'whispered / screamed / argued \u2014 dialogue verbs on 'Sit down'' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Whisper \u2014 Whisper, v. i. sense 1: To speak softly, or under the breath, so as to be heard only by one near at hand.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8w\u026asp\u0259d skri\u02d0md \u02c8\u0251\u02d0\u0261ju\u02d0d/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-09/elala/container--year-09--elala--bank--wa9elala4.md, carrying objective 3Rv.05. Carrying line: the container's code example, quoted verbatim in its probe items 1-3: ''Sit down,' she whispered / 'Sit down!' she screamed / 'Sit down?' she argued \u2014 dialogue tags altering tone.' Expressive-vocabulary atom: a reading-side record \u2014 the learner comments on the writer's verb choice and the meaning it adds.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Dialogue-verb set worked on one unchanging spoken line, 'Sit down': whispered (said softly, under the breath \u2014 quiet, confidential), screamed (cried out with a shrill, loud voice \u2014 fright, anger or pain), argued (said in contention, offering reasons \u2014 dispute). The spoken words never change; the writer's chosen introducing verb changes the manner, the mood and so the meaning the reader takes from the speech."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000010",
+    "reinforcement_atom_id": "ATOM-ELIEX-000012",
+    "remedial_atom_id": "ATOM-ELIEX-000005"
+   },
+   "semantic_transformation_rules": [
+    "grade_intensity_before_choosing",
+    "match_register_to_context"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "REVISION_PASS"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000005",
+    "ATOM-ELYC-000001"
+   ],
+   "trigger_patterns": [
+    "\\bwhispered\\b",
+    "\\bscreamed\\b",
+    "\\bargued\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Whisper, v. i. sense 1: To speak softly, or under the breath, so as to be heard only by one near at hand; to utter words without sonant breath. Scream, v. i.: To cry out with a shrill voice; to utter a sudden, sharp outcry, or shrill, loud cry, as in fright or extreme pain; to shriek. Argue, v. i. sense 2: To contend in argument; to dispute; to reason.",
+  "note": "Clause by clause, on the pattern of the verified sibling ATOM-ELIEX-000005: each verb's manner gloss stands in Webster's own entry \u2014 whispered = softly, under the breath; screamed = shrill, loud, as in fright or extreme pain; argued = to contend in argument, to dispute. The set's organising claim \u2014 the verb, not the spoken words, carries the change of meaning \u2014 is carried jointly by the three discriminations and by the held stock's own label, 'dialogue tags altering tone'. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Whisper, v. i. sense 1: To speak softly, or under the breath, so as to be heard only by one near at hand; to utter words without sonant breath. Scream, v. i.: To cry out with a shrill voice; to utter a sudden, sharp outcry, or shrill, loud cry, as in fright or extreme pain; to shriek. Argue, v. i. sense 2: To contend in argument; to dispute; to reason.",
+  "webster_1913_headword": "Whisper (with Scream and Argue)"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-09/elala/container--year-09--elala--bank--wa9elala4.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "3Rv.05",
+  "covering_objective_text_a3": "Explore and comment on how a writer's choice of verbs to introduce and conclude dialogue enhances the meaning.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "whispered / screamed / argued \u2014 dialogue verbs on 'Sit down'"
+}

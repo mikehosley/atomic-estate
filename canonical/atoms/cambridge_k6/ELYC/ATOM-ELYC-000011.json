@@ -1,0 +1,173 @@
+{
+ "atom_id": "ATOM-ELYC-000011",
+ "cambridge_k6_mapping": {
+  "description": "Build and recognise the 'happy' word family",
+  "objective_code": "4Ww.04",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈhæpi/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Word-family atom: demonstrates ELIEN y-to-i and un- prefixing in live members.",
+  "public_domain_source_citation": "Nesfield, J. C. A Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Word family built on 'happy': happy (adjective), happily (adverb), happiness (noun), unhappy (adjective, with the un- prefix reversing the sense). Shows the y-to-i spelling change of ELIEN inside a family."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000012",
+    "reinforcement_atom_id": "ATOM-ELYC-000012",
+    "remedial_atom_id": "ATOM-ELYC-000010"
+   },
+   "semantic_transformation_rules": [
+    "select_conventional_partner",
+    "block_free_substitution"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PREPOSITIONAL_PHRASE",
+    "PUNCTUATION",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000010",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\bhappy\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SUBJECT_NOUN_PHRASE",
+    "DETERMINER",
+    "AUXILIARY_VERB"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Nesfield read 2026-12-15 from the Internet Archive full text (manualofenglishg00nesf_djvu.txt OCR; the 1907-1908 reprint of the 1898 Macmillan edition, as held at KB 033), affix chapters (sections 314-336 and 474-477) read in full. Webster member entries read 2026-12-15 from the GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765.",
+  "cited_source": "Nesfield, J. C. A Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_1898_evidence": "Nesfield, Manual (1898), section 476 (Adverb-forming Suffixes): '-ly, A.S. lic-e: on-ly, happi-ly.' Section 318 (Abstract Nouns, marking state, action, condition): '-ness: good-ness, ho-li-ness.' Prefix list, section 315: 'Un- (not): un-truth, un-real, un-wise, un-told, un-ripe.'",
+  "note": "Clause by clause: (i) happy (adjective) -- the base, Webster Happy a. (ii) happily (adverb) -- Webster's entry carries the form with etymology '[From Happy]'; Nesfield section 476 states the -ly adverb build and gives this very word as his example, spelled 'happi-ly'. (iii) happiness (noun) -- Webster '[From Happy]'; Nesfield section 318 states -ness as the suffix of abstract nouns 'marking state, action, condition' (good-ness). (iv) unhappy (adjective, un- reversing the sense) -- Nesfield's prefix list states 'Un- (not)' with un-truth, un-real, un-wise; Webster Unhappy sense 2 glosses 'not happy'. (v) the y-to-i spelling change shown inside the family -- it stands on the faces of Webster's Happily and Happiness headwords and inside Nesfield's own example 'happi-ly' (compare his plural rule, changing consonant-plus-y to -ies). The prior source (Webster 1913) is preserved as prior_citation: its entries carried the member glosses but stated no family build; Nesfield carries the build. No clause left unsupported.",
+  "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Happily, adv.: [From Happy.] Sense 3: In a happy manner or state. Happiness, n.: [From Happy.] Sense 2: An agreeable feeling or condition of the soul arising from good fortune. Unhappy, a. sense 2: In a degree miserable or wretched; not happy; sad; sorrowful.",
+  "webster_1913_headword": "Happy -- word family (no Webster headword for the family)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and read 2026-12-15 from the Internet Archive full text (manualofenglishg00nesf_djvu.txt OCR; the 1907-1908 reprint of the 1898 Macmillan edition, as held at KB 033), affix chapters (sections 314-336 and 474-477) read in full. Webster member entries read 2026-12-15 from the GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765.",
+  "basis": "Cited source held in the company source library (Nesfield, A Manual of English Grammar and Composition, 1898); the record's target unit 'happy — word family' was checked against that source: the family build the record states is stated in Nesfield's affix chapters — section 476 gives the -ly adverb build with this very word as his example ('happi-ly'), section 318 carries -ness for abstract nouns, and the prefix list in section 315 states 'Un- (not)' — as quoted on this record's face.",
+  "cited_source": "Nesfield, J. C. A Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Evidence stands on this record's face in definition_verification (nesfield_1898_evidence): section 476 (Adverb-forming Suffixes): '-ly, A.S. lic-e: on-ly, happi-ly.' Section 318 (Abstract Nouns): '-ness: good-ness, ho-li-ness.' Prefix list, section 315: 'Un- (not): un-truth, un-real, un-wise, un-told, un-ripe.' Spot-check in this pass: the Nesfield full text was re-read at sections 476, 318 and the section 315 prefix list, and the quoted lines were confirmed (OCR garbling of the djvu text aside).",
+  "status": "VERIFIED"
+ },
+ "family_strand_disposition": {
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
+  "disposition": "HOUSE_LABEL_FLAGGED",
+  "evidence": "No single 0058 strand covers this family: its 12 records' verified objectives span Wv (Writing — Vocabulary and language) × 9, Ww (Writing — Word structure (spelling)) × 3. Per-atom strand mapping below is derived from each record's own verified objective code (A3), never by pattern.",
+  "family": "ELYC",
+  "family_name": "English Lexical & Vertical Silos - Collocations & Word Families",
+  "house_label": "Use of English / Vocabulary",
+  "house_label_status": "HOUSE LABEL — not a 0058 strand. 'Use of English' names no strand of Cambridge Primary English 0058 (verified strand set: Reading Rw/Rv/Rg/Rs/Ri/Ra; Writing Ww/Wv/Wg/Ws/Wc/Wp; Speaking and Listening SLm/SLs/SLg/SLp/SLr, per A3). The family keeps its name as an explicitly flagged house label; it is not renamed or split.",
+  "per_atom_strand_mapping": [
+   {
+    "atom_id": "ATOM-ELYC-000001",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000002",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000003",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000004",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000005",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000006",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000007",
+    "objective_code": "3Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000008",
+    "objective_code": "4Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000009",
+    "objective_code": "2Wv.01",
+    "strand": "Writing — Vocabulary and language",
+    "strand_code": "Wv"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000010",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000011",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   },
+   {
+    "atom_id": "ATOM-ELYC-000012",
+    "objective_code": "4Ww.04",
+    "strand": "Writing — Word structure (spelling)",
+    "strand_code": "Ww"
+   }
+  ],
+  "previous_label": "Use of English / Vocabulary",
+  "verified_0058_strand_code": null
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore and build words with related roots and meanings; objective sits at Stage 4, the record at Stage 3 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 3 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 4.",
+  "covering_objective_code": "4Ww.04",
+  "covering_objective_text_a3": "Explore and build words with related roots and meanings",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "CORRECTED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "happy — word family"
+}

@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000022",
+ "cambridge_k6_mapping": {
+  "description": "Identify abstract nouns as names of qualities, states and actions, and see how they summarise ideas",
+  "objective_code": "5Rg.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a726: 'An Abstract Noun denotes some quality, state, or action, apart from anything possessing the quality, etc. Quality \u2014 Cleverness, height, hu",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8\u00e6bstr\u00e6kt na\u028an/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md (WA9ELALA2) and Nesfield Manual Ch. III \u00a726, carrying objective 5Rg.03, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "An abstract noun denotes a quality, state, or action thought of apart from anything possessing it \u2014 cleverness and hardness (qualities), poverty and youth (states), laughter and choice (actions). It names something that cannot be seen or touched, and abstract nouns and nominalisation can be used to summarise ideas in texts."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000006",
+    "reinforcement_atom_id": "ATOM-ELALA-000002",
+    "remedial_atom_id": "ATOM-ELALA-000002"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "quality_named_apart_from_bearer"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000002"
+   ],
+   "trigger_patterns": [
+    "\\bhardness\\b",
+    "\\bkindness\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual \u00a726: 'An Abstract Noun denotes some quality, state, or action, apart from anything possessing the quality, etc. Quality \u2014 Cleverness, height, humility... State \u2014 Poverty, manhood, bondage, pleasure, youth. Action \u2014 Laughter, movement, flight, choice, revenge... hardness is an abstract noun; while stone or brick or iron is a concrete noun.' Carrying stock WA9ELALA2: 'Understand how abstract nouns and nominalisation can be used to summarise ideas in texts.'",
+  "note": "Definition and example sets are \u00a726's own; the summarising-ideas clause is WA9ELALA2's rung statement. The objective's fewer/less quantifier clause is not carried by this record and is named as such in the tranche report.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md (WA9ELALA2) and Nesfield Manual Ch. III \u00a726.",
+  "covering_objective_code": "5Rg.03",
+  "covering_objective_text_a3": "Explore and discuss different types of nouns, including abstract nouns, and how quantifiers (e.g. fewer, less) relate to countable and uncountable nouns.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "abstract noun"
+}

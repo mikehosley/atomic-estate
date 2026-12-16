@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAT-000006",
+ "cambridge_k6_mapping": {
+  "description": "Map a story onto beginning, middle and end",
+  "objective_code": "2Rs.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/bɪˈɡɪnɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Text atom: the story-shape container for Stages 2-4 narrative work.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The three-part shape of a story: the beginning sets up people and place, the middle carries the problem and events, the end resolves them. The shape is a checking device for both readers and writers."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000007",
+    "reinforcement_atom_id": "ATOM-ELAT-000007",
+    "remedial_atom_id": "ATOM-ELAT-000005"
+   },
+   "semantic_transformation_rules": [
+    "feature_serves_reader",
+    "one_idea_per_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000005",
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bbeginning\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used). Gap-closure pass 2026-12-15 additionally searched: Webster's 1913 member entries in full (Gutenberg eBook #29765 GCIDE text) and the narration / whole-composition treatments in Genung, Practical Elements (1886) ch. V and Outlines (1893) Rules 111-112 and Handbook (1888), Hill, Principles (1878) (Kinds of Composition: Narration) and Foundations (1893), and the full texts of Nesfield (1898), Harvey (1878) and Reed & Kellogg (1896), for a statement of this structure.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "reason": "FLAGGED, residue narrowed 2026-12-15. Carried in part by the rhetoric stratum: a story's frame of beginning and end is stated -- Genung, Practical Elements of Rhetoric (1886), ch. V (Narration): the transaction 'implies at least a rounded and self-contained series of particulars... it suggests something of the aim in planning a narrative... which shall have a beginning, an end, a culmination of interest'; and Hill, Principles of Rhetoric (1878), Narration: 'a narrative should move from the beginning to the end, and it should move with method'. Still unsupported, exactly: (i) the three-part shape itself -- no searched source names a middle as a third structural part between beginning and end; Genung's third term is a culmination of interest, not a middle; (ii) the part-glosses -- beginning as set-up of people and place, middle as carrying the problem and events, end as resolution; Genung's end is a foreseen culmination/denouement, not a resolution of a problem; (iii) the checking-device clause (the shape as a device for readers and writers). Webster's member entries stand as quoted below and state none of it. The definition text is left unchanged and flagged, not rewritten.",
+  "status": "FLAGGED",
+  "webster_1913_entry_evidence": "Beginning: The act of doing that which begins anything; commencement of an action, state, or space of time; entrance into being or upon a course; the first act, effort, or state of a succession of acts or states.",
+  "webster_1913_headword": "Beginning — middle — end (no such headword)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'beginning — middle — end' was checked for an entry in that source; no entry for the unit as a unit was found.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Webster's Revised Unabridged Dictionary (1913) has no entry for the composite unit 'beginning — middle — end': this record's own webster_1913_headword reads 'Beginning — middle — end (no such headword)', the only member evidence quoted on its face is Beginning ('The act of doing that which begins anything; commencement of an action, state, or space of time...'), and definition_verification states that Webster's member entries 'state none of it' — the three-part story shape, its part-glosses and the checking-device clause are stated in no Webster entry (the beginning/end frame carried in part in definition_verification comes from Genung and Hill, not from the cited source).",
+  "route": "Route: a supplementary authority from the held stratum that states the three-part story structure as a structure, or re-citation of the record to the Webster 1913 Beginning, Middle and End entries jointly, as worked for composite units elsewhere in the estate.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Talk about the sequence of events or ideas in a text Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
+  "covering_objective_code": "2Rs.01",
+  "covering_objective_text_a3": "Talk about the sequence of events or ideas in a text",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "beginning — middle — end"
+}

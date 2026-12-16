@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000035",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts, and understand, the use of full stops and the different uses of capital letters",
+  "objective_code": "1Rg.02",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §219: 'The Full Stop or Period indicates the close of a complete sentence. The sentence following must invariably be commenced with a capital letter.' Note on the U",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/fʊl stɒp ənd ˈkæpɪtəl ˈletəz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. XIV §219 with the Note on the Use of Capitals), carrying objective 1Rg.02, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The full stop indicates the close of a complete sentence, and the sentence following is commenced with a capital letter; capital letters are also used for the first letter of proper names, of the names of days and months, of titles of honour or office, for the pronoun 'I', and for the first letter of a quoted speech or sentence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000036",
+    "reinforcement_atom_id": "ATOM-ELALA-000013",
+    "remedial_atom_id": "ATOM-ELALA-000035"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000013",
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\bfull stop\\b|\\bcapital\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §219: 'The Full Stop or Period indicates the close of a complete sentence. The sentence following must invariably be commenced with a capital letter.' Note on the Use of Capitals (close of Ch. XIV): 'Capitals are used for the first letter of a sentence following a full stop (§ 219); for the first letter of a sentence following a note of interrogation (§ 223); for the first letter of proper names; for the first letter of the names of days and months; for the first letter of the name of the Deity; for the pronoun \"I\"; for the first letter of every line of poetry; for the first letters of titles of honour or office; for the first letter of a quoted speech or sentence.'",
+  "note": "Clause by clause: the full-stop close and the capital opening are §219 verbatim; the different uses of capitals are the Note on the Use of Capitals verbatim in substance, listed on the record's face.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 1Rg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. XIV §219 with the Note on the Use of Capitals.",
+  "covering_objective_code": "1Rg.02",
+  "covering_objective_text_a3": "Explore in texts, and understand, the use of full stops and different uses of capital letters.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "full stop and capital letters"
+}

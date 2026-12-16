@@ -1,0 +1,97 @@
+{
+ "atom_id": "ATOM-ELYT-000008",
+ "cambridge_k6_mapping": {
+  "description": "Detect verbal irony from the gap between words and situation",
+  "no_direct_objective": true,
+  "objective_code": "6Ri.08",
+  "objective_coverage": {
+   "a3_basis": "Explore implicit meanings in a range of texts (verbal irony is meaning against the literal)",
+   "a3_citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table)",
+   "a3_class": "code existed, objective did not cover the atom; no direct objective",
+   "direct_objective_in_0058": false,
+   "nearest_covering_objective_code": "6Ri.08",
+   "nearest_covering_objective_text": "Explore implicit meanings in a range of texts",
+   "note": "Cambridge Primary English 0058 v2.1 names no direct objective for this atom's skill. The objective cited on this record is the nearest covering objective, per A3. This flag stands on the record's own face; no other document need be opened to see it.",
+   "status": "NO_DIRECT_OBJECTIVE_IN_0058"
+  },
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/ˈvɜːbəl ˈaɪərəni/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Trope atom: detection depends on shared context — the pragmatic warning is inside the container.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Saying the opposite of what is meant, expecting the listener to detect it from tone and situation: 'Lovely weather', said in a storm. The meaning lives in the gap between words and world."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYT-000009",
+    "reinforcement_atom_id": "ATOM-ELYT-000009",
+    "remedial_atom_id": "ATOM-ELYT-000007"
+   },
+   "semantic_transformation_rules": [
+    "block_literal_reading",
+    "read_tone_and_context"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "INTERPRETATION",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYT-000007",
+    "ATOM-ELYI-000001"
+   ],
+   "trigger_patterns": [
+    "\\bverbal irony\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "DIALOGUE",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 2 states the record definition's substance exactly: speech whose meaning is contrary to its literal sense — the record's 'saying the opposite of what is meant'. The record's unit is the verbal species of the entry's irony.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A sort of humor, ridicule, or light sarcasm, which adopts a mode of speech the meaning of which is contrary to the literal sense of the words.",
+  "webster_1913_headword": "Irony"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Irony — A sort of humor, ridicule, or light sarcasm, which adopts a mode of speech the meaning of which is contrary to the literal sense of the words.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "date": "2026-12-15"
+ },
+ "linguistic_container_type": "VERTICAL_FIGURATIVE_IRONY_SARCASM",
+ "stage_verification": {
+  "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore implicit meanings in a range of texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective. No-direct-objective status stands on the record's own objective_coverage block: A3 class: no direct objective; verbal irony is meaning against the literal; 6Ri.08 is the nearest covering objective.",
+  "covering_objective_code": "6Ri.08",
+  "covering_objective_text_a3": "Explore implicit meanings in a range of texts",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded: A3 records no covering objective for this atom's material at any other stage; the assigned objective above is the sole covering objective of record.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "verbal irony"
+}

@@ -1,0 +1,112 @@
+{
+ "atom_id": "ATOM-ELIEX-000017",
+ "cambridge_k6_mapping": {
+  "description": "Identify and record synonyms from texts: word groups of like meaning, discriminated by shade, as in Crabb's first article 'To Abandon, Desert, Forsake, Relinquish'",
+  "objective_code": "3Rv.02",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited source is held in the company source library. The work is cited as 1816 (first publication); the held text is the Harper & Brothers, New York, 1881 'New Edition with Additions and Corrections' of that work, and that limit stands on this record's face.",
+  "basis": "Cited source held in the company source library (Crabb, English Synonymes Explained, 1816; held text 1881 edition); the record's target unit 'recording synonyms' was checked against that source's title, Preface and first article, and those parts were checked as carrying the record's material.",
+  "cited_source": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
+  "date": "2026-12-15",
+  "evidence": "Title, Preface and first article read in the construction pass; evidence stands on this record's face in definition_verification: title 'English Synonymes Explained, in Alphabetical Order'; Preface, the writer's business 'to mark the nice shades of distinction between words closely allied'; first article 'To Abandon, Desert, Forsake, Relinquish'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/rɪˈkɔːdɪŋ ˈsɪnənɪmz/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Routine record built 2026-12-15 in the harvest-route execution tranche (Step 3 — Process objectives), carrying objective 3Rv.02. Carrying lines: Crabb's title, Preface and first article, quoted verbatim in definition_verification. Process atom: the payload is the recording routine (gather a text's like-meaning words into a group and mark how they differ), not any one synonym group.",
+  "public_domain_source_citation": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
+  "verified_definition": "Routine — recording synonyms: from a text, identify words of like meaning, record them together as a group, and mark the shade that separates each from the others, so the group can inform later writing. Crabb's English Synonymes Explained (1816) is that record kept at full size: its title promises synonymes 'explained, in alphabetical order, with copious illustrations and examples drawn from the best writers'; its Preface names the work as marking 'the nice shades of distinction between words closely allied'; and its first article shows the form — 'To Abandon, Desert, Forsake, Relinquish', four words whose common idea is leaving, separated by the circumstances of the action."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000017",
+    "reinforcement_atom_id": "ATOM-ELIEX-000017",
+    "remedial_atom_id": "ATOM-ELIEX-000018"
+   },
+   "semantic_transformation_rules": [
+    "group_by_like_meaning",
+    "mark_shade_of_difference"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "WRITTEN_WORK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000018",
+    "ATOM-ELIEX-000001"
+   ],
+   "trigger_patterns": [
+    "\\bsynonyms?\\b",
+    "\\binteresting words\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Title page, Preface and first article read 2026-12-15 from the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt), held in the company source library (work 1816; held text the 1881 Harper & Brothers edition, flagged in citation_verification).",
+  "cited_source": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
+  "date": "2026-12-15",
+  "evidence": "Title: 'English Synonymes Explained, in Alphabetical Order, with Copious Illustrations and Examples drawn from the Best Writers.' Preface: 'a writer whose business it was to mark the nice shades of distinction between words closely allied could not do justice to his subject without entering into all the relations of society'; and, of the arrangement within articles, 'I laid down to myself the plan of arranging the words according to the extent or universality of their acceptation, placing those first which had the most general sense and application, and the rest in order.' First article: 'To Abandon, Desert, Forsake, Relinquish. The idea of leaving or separating one's self from an object is common to these terms, which vary in the circumstances of the action.'",
+  "note": "Clause by clause: (i) synonyms identified as a class — the work's whole matter is words 'closely allied' in meaning, its title's 'synonymes'. (ii) recorded — the synonymes are set down in alphabetical order with illustrations and examples; a printed record of groups, each article headed by its group ('To Abandon, Desert, Forsake, Relinquish'). (iii) discriminated, not merely listed — the Preface's 'nice shades of distinction' and the first article's separation of its four words by 'the circumstances of the action' show the recording carrying the difference, which is what makes the record usable to inform writing. The framework's 'interesting and significant' is the learner's selection criterion; the source states the recording-and-discrimination routine the selection feeds. No clause left unsupported.",
+  "status": "VERIFIED",
+  "crabb_1816_entry_evidence": "First article: 'To Abandon, Desert, Forsake, Relinquish. The idea of leaving or separating one's self from an object is common to these terms, which vary in the circumstances of the action.'",
+  "crabb_1816_headword": "To Abandon, Desert, Forsake, Relinquish (first article); Preface"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Crabb, English Synonymes Explained (1816; held text 1881 edition), title, Preface and first article; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "3Rv.02",
+  "covering_objective_text_a3": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objectives 4Rv.03, 5Rv.03 and 6Rv.03 are entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Rv.02 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "recording synonyms",
+ "supplemental_bibliography": [
+  {
+   "objective_code": "4Rv.03",
+   "objective_text": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 3Rv.02: the framework repeats this objective text word for word at Stage 4 as 4Rv.03 (exact twin set, twin register §8 row 9).",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Rv.03",
+   "objective_text": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 3Rv.02: the framework repeats this objective text word for word at Stage 5 as 5Rv.03 (exact twin set, twin register §8 row 9).",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Rv.03",
+   "objective_text": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 3Rv.02: the framework repeats this objective text word for word at Stage 6 as 6Rv.03 (exact twin set, twin register §8 row 9).",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

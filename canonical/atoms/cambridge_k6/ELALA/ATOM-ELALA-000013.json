@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELALA-000013",
+ "cambridge_k6_mapping": {
+  "description": "Read capital letters and full stops as the marks that bound a sentence",
+  "objective_code": "1Rg.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7219: 'The Full Stop or Period indicates the close of a complete sentence. The sentence following must invariably be commenced with a capital le",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u02c8k\u00e6p\u026at\u0259l \u02c8let\u0259 \u0259nd f\u028al st\u0252p/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-01/elala/container--year-01--elala--bank--wa1elala5.md (WA1ELALA5) and Nesfield Manual Ch. XIV \u00a7219 with the Note on the Use of Capitals, carrying objective 1Rg.01, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "A sentence in writing is closed by a full stop, and the sentence following begins with a capital letter; capital letters and full stops together show where one sentence ends and the next begins, and capital letters also mark familiar proper nouns."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000014",
+    "reinforcement_atom_id": "ATOM-ELALA-000001",
+    "remedial_atom_id": "ATOM-ELALA-000013"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "boundary_marks_sentence"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001",
+    "ATOM-ELAP-000001"
+   ],
+   "trigger_patterns": [
+    "\\b[A-Z][a-z]+\\b[^.]*\\."
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual \u00a7219: 'The Full Stop or Period indicates the close of a complete sentence. The sentence following must invariably be commenced with a capital letter.' Carrying stock WA1ELALA5: 'Understand that written language uses punctuation, such as full stops, question marks and exclamation marks, and uses capital letters for familiar proper nouns.'",
+  "note": "Clause by clause: the full-stop close and the capital opening are Nesfield \u00a7219 verbatim in substance; the proper-noun capital use is WA1ELALA5's own rung statement and Nesfield's Note on the Use of Capitals ('Capitals are used for the first letter of proper names').",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 1Rg.01 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-01/elala/container--year-01--elala--bank--wa1elala5.md (WA1ELALA5) and Nesfield Manual Ch. XIV \u00a7219 with the Note on the Use of Capitals.",
+  "covering_objective_code": "1Rg.01",
+  "covering_objective_text_a3": "Re-read text showing understanding of capital letters and full stops to indicate sentences, and simple grammatical links between words, e.g. [The girl] [is playing] with [her ball].",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "capital letter and full stop"
+}

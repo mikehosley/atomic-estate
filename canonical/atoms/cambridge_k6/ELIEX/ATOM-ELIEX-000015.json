@@ -1,0 +1,96 @@
+{
+ "supplemental_bibliography": [
+  {
+   "objective_code": "5Wv.04",
+   "objective_text": "Begin to use figurative language to evoke an imaginative response from the reader.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 6Wv.05: the framework repeats this objective text at Stage 5 as 5Wv.04.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ],
+ "atom_id": "ATOM-ELIEX-000015",
+ "cambridge_k6_mapping": {
+  "description": "Use the figurative phrase 'see which way the wind blows' \u2014 wind direction standing for how things are tending",
+  "objective_code": "6Wv.05",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'see which way the wind blows \u2014 figurative phrase' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Wind \u2014 Wind, n. sense 7: A direction from which the wind may blow; a point of the compass. Wind, n., collocation: To be in the wind, to be suggested or expected.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/si\u02d0 w\u026at\u0283 we\u026a \u00f0\u0259 w\u026and bl\u0259\u028az/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-05/elicr/container--year-05--elicr--bank--wa5elicr1.md, carrying objective 6Wv.05. Carrying line: the container's Fill supplement: 'The first is the printed moral of *The Bat and the Weasels*: \"Look and see which way the wind blows before you commit yourself.\" No wind and no weather are in the advice at all \u2014 the sentence is pure figure: wind direction stands for *how things are tending*, and the whole counsel of prudence is compressed into an image a child can picture.' Figurative unit: literal_compositional is false. Definition verification is FLAGGED on this record's face: Webster carries the phrase's literal base, not the idiom as a unit.",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "Figurative phrase, the printed moral of Aesop's The Bat and the Weasels as held: 'Look and see which way the wind blows before you commit yourself.' No wind and no weather are in the advice at all: wind direction (Webster, Wind n. sense 7: a direction from which the wind may blow; a point of the compass) stands for how things are tending, and the whole counsel of prudence is compressed into an image a reader can picture. The literal reading is blocked; the flat translation ('think about what is likely to happen before you decide') is clearer and weaker, which is the trade the figure makes."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYT-000001",
+    "reinforcement_atom_id": "ATOM-ELIEX-000015",
+    "remedial_atom_id": "ATOM-ELIEX-000013"
+   },
+   "semantic_transformation_rules": [
+    "grade_intensity_before_choosing",
+    "match_register_to_context",
+    "block_literal_single_sense_reading"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "REVISION_PASS"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000013",
+    "ATOM-ELYC-000001"
+   ],
+   "trigger_patterns": [
+    "\\bwhich\\s+way\\s+the\\s+wind\\s+blows\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Wind, n. sense 1: Air naturally in motion with any degree of velocity; a current of air. Wind, n. sense 7: A direction from which the wind may blow; a point of the compass; especially, one of the cardinal points, which are often called the four winds. Wind, n., collocation: To be in the wind, to be suggested or expected; to be a matter of suspicion or surmise. [Colloquial]",
+  "note": "FLAGGED, with route. Carried by Webster: the literal base (wind as moving air; wind as a direction or point of the compass) and a neighbouring figurative collocation, 'to be in the wind' = to be suggested or expected, which shows the wind-to-tendency transfer alive in the 1913 dictionary. Not carried: the idiom 'see which way the wind blows' as a unit, in its counsel sense (judge how things are tending before deciding) \u2014 no Webster entry states it; that sense stands on the held stock quoted in pragmatic_notes (the Aesop moral and the bank's own analysis of it). Route to closure: a public-domain idiom/phrase dictionary harvested into stock, against which the idiom's sense can be quoted. The definition above claims the figurative sense only as the held stock states it, and flags the dictionary gap rather than closing it.",
+  "status": "FLAGGED",
+  "webster_1913_entry_evidence": "Wind, n. sense 1: Air naturally in motion with any degree of velocity; a current of air. Wind, n. sense 7: A direction from which the wind may blow; a point of the compass; especially, one of the cardinal points, which are often called the four winds. Wind, n., collocation: To be in the wind, to be suggested or expected; to be a matter of suspicion or surmise. [Colloquial]",
+  "webster_1913_headword": "Wind"
+ },
+ "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-05/elicr/container--year-05--elicr--bank--wa5elicr1.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "covering_objective_code": "6Wv.05",
+  "covering_objective_text_a3": "Begin to use figurative language to evoke an imaginative response from the reader.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective 5Wv.04 is entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 6Wv.05 alone.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "see which way the wind blows \u2014 figurative phrase"
+}

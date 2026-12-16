@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000052",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts, and understand, grammar and punctuation differences between direct and reported speech",
+  "objective_code": "5Rg.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker.' Part II, 'Direct and Indirect Narrat",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/daɪˈrekt ənd rɪˈpɔːtɪd spiːtʃ/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. XIV §220 and Part II, Direct and Indirect Narration), carrying objective 5Rg.01, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "In direct speech the very words used by the speaker are repeated without any change, set off by inverted commas at their beginning and end; in reported (indirect) speech the words are given with some change of construction: when the reporting verb is in the past tense, the present tense of the reported speech is changed into its corresponding past form (shall into should, will into would, may into might, can into could, is seeing into was seeing, has seen into had seen), and words expressing nearness are changed into words expressing distance (now into then, this into that, here into there, to-day into that day)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000053",
+    "reinforcement_atom_id": "ATOM-ELALA-000018",
+    "remedial_atom_id": "ATOM-ELALA-000052"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000018",
+    "ATOM-ELALA-000050"
+   ],
+   "trigger_patterns": [
+    "\"[^\"]+\"|\\b(said|told)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker.' Part II, 'Direct and Indirect Narration, with Examples': 'A speech is said to be in Direct Narration, when the very words used by the speaker are repeated without any change; in Indirect, when the words are given with some change of construction... when the reporting or principal verb is in the Past tense, the Present tense in the reported speech must be changed into its corresponding Past form. Thus we change: — Shall into should; Will into would; May into might; Can into could; Is seeing into was seeing; Has seen into had seen... an adjective or adverb expressing nearness is similarly changed into one expressing distance. Thus we change: — Now into then; This or these into that or those; Here into there; To-day into that day.'",
+  "note": "Clause by clause: the punctuation of direct speech is §220 verbatim; the direct/indirect distinction and both change-rules (tense and nearness-to-distance) are the Direct and Indirect Narration section verbatim in substance with its change tables.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.01 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. XIV §220 and Part II, Direct and Indirect Narration.",
+  "covering_objective_code": "5Rg.01",
+  "covering_objective_text_a3": "Explore in texts, and understand, grammar and punctuation differences between direct and reported speech.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "direct and reported (indirect) speech"
+}

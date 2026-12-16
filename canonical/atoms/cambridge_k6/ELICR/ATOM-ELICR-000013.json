@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELICR-000013",
+ "cambridge_k6_mapping": {
+  "description": "Recognise the theme of a text \u2014 the big subject it is about \u2014 and spot the same theme in different texts",
+  "objective_code": "3Ri.17",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'theme' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_y1_9/y6/records/elien/atom--year-06--elien--separable--wa6elien1.md is held in the atomic estate and was read in this pass.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Theme \u2014 A subject or topic on which a person writes or speaks; a proposition for discussion or argument; a text.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/\u03b8i\u02d0m/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y6/records/elien/atom--year-06--elien--separable--wa6elien1.md, carrying objective 3Ri.17. Carrying line quoted: \"Identify similarities and differences in literary texts on similar topics, themes or plots.\"",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A subject or topic on which a person writes or speaks. In reading, a text's theme is its governing subject \u2014 the big idea the whole text is about \u2014 and the same theme can be recognised across different texts on similar topics, themes or plots."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000004",
+    "reinforcement_atom_id": "ATOM-ELICO-000004",
+    "remedial_atom_id": "ATOM-ELICR-000013"
+   },
+   "semantic_transformation_rules": [
+    "name_governing_subject",
+    "test_theme_across_whole_text"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000004"
+   ],
+   "trigger_patterns": [
+    "\\btheme\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Webster n. sense 1 states the record definition's core: the subject or topic a text is on. The record's cross-text clause is the carrying stock's own move: identifying similarities in literary texts on similar themes.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A subject or topic on which a person writes or speaks; a proposition for discussion or argument; a text.",
+  "webster_1913_headword": "Theme"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.17 verbatim as quoted here. Carrying stock: canonical/scsa_y1_9/y6/records/elien/atom--year-06--elien--separable--wa6elien1.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "3Ri.17",
+  "covering_objective_text_a3": "Recognise the theme of a text, and common themes in different texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "theme"
+}

@@ -1,0 +1,126 @@
+{
+ "atom_id": "ATOM-ELAT-000031",
+ "target_lexical_unit": "headings",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Use simple organisational features appropriate to the text type — the heading, set off by a blank line after the title or heading of a manuscript",
+  "objective_code": "1Ws.02",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "A simple organisational feature of a written text: its title or heading, set apart from the body so the text's parts stand out for the reader. Strunk, The Elements of Style (1918), IV. A Few Matters of Form, 'Headings': 'Leave a blank line, or its equivalent in space, after the title or heading of a manuscript. On succeeding pages, if using ruled paper, begin on the first line.' The heading is the organisational feature this record carries; subheadings are its repeated form within the text.",
+  "public_domain_source_citation": "Strunk, The Elements of Style (1918)",
+  "phonetics": {
+   "ipa": "/ˈhɛdɪŋz/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Strunk, The Elements of Style (1918), IV. A Few Matters of Form, carrying objective 1Ws.02; carrying line quoted in definition_verification. Primary at Stage 1, the set's lowest stage: Strunk's heading rule best matches the Stage 1–2 text, whose named examples are subheadings and labelled diagrams; the Stage 3–6 codes, whose examples are bulleted and numbered lists, are carried supplementally."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000001"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bheadings?\\b|\\bsubheadings?\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE",
+    "PUNCTUATION"
+   ],
+   "semantic_transformation_rules": [
+    "set_heading_apart",
+    "organise_text_parts"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000031",
+    "reinforcement_atom_id": "ATOM-ELAT-000001",
+    "advancement_atom_id": "ATOM-ELAT-000014"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Strunk, The Elements of Style (1918)",
+  "date": "2026-12-15",
+  "access": "Full text read 2026-12-15 from the Project Gutenberg eBook #37134 text of Strunk's The Elements of Style (https://www.gutenberg.org/ebooks/37134); section IV was read at the carrying part. Source held in the company source library (1918 text only; the later Strunk & White revisions are not drawn on).",
+  "note": "Carrying line (Strunk, The Elements of Style (1918), IV. A Few Matters of Form, 'Headings'): “Leave a blank line, or its equivalent in space, after the title or heading of a manuscript.” Clause by clause: (i) organisational features — the heading is a feature of the manuscript's organisation, not of its sentences, and Strunk's section is the book's form section, where such features are ruled. (ii) appropriate to the text type — the rule is given for a manuscript as such, the Stage 1 writer's text type; a subheading is the same feature repeated at a part boundary. (iii) simple — one blank line is the whole of the act at this stage. The framework's second Stage 1 example, labelled diagrams, is not in Strunk and is not claimed on this record's face beyond the heading feature carried.",
+  "strunk_1918_entry_evidence": "IV. A Few Matters of Form — Headings: 'Leave a blank line, or its equivalent in space, after the title or heading of a manuscript.'",
+  "strunk_1918_headword": "IV. A Few Matters of Form: Headings"
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Strunk, The Elements of Style (1918)",
+  "date": "2026-12-15",
+  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain Project Gutenberg eBook #37134 text (https://www.gutenberg.org/ebooks/37134).",
+  "basis": "Cited source held in the company source library (Strunk, The Elements of Style, 1918); the carrying line for objective 1Ws.02 was read in section IV of that source and is quoted on this record's face in definition_verification.",
+  "evidence": "Carrying line quoted in definition_verification.note; form-section evidence in definition_verification.strunk_1918_entry_evidence."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ws.02",
+  "covering_objective_text_a3": "Use simple organisational features appropriate to the text type, e.g. subheadings, labelled diagrams.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918), IV. A Few Matters of Form; carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ws.03, 3Ws.04, 4Ws.04, 5Ws.03, 6Ws.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ws.02 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Ws.03",
+   "objective_text": "Use simple organisational features appropriate to the text type, e.g. subheadings, labelled diagrams.",
+   "stage": 2,
+   "relation": "Cross-stage twin of this record's covering objective 1Ws.02: the framework repeats this objective text at Stage 2 as 2Ws.03.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "3Ws.04",
+   "objective_text": "Use organisational features appropriate to the text type, e.g. bulleted and numbered lists.",
+   "stage": 3,
+   "relation": "Cross-stage twin of this record's covering objective 1Ws.02: the framework repeats this objective text at Stage 3 as 3Ws.04. The stage-graded difference: at Stages 1–2 the framework's examples are 'subheadings, labelled diagrams' and the objective is qualified 'simple'; from Stage 3 the examples are 'bulleted and numbered lists' and the qualifier is dropped. The substance — organisational features appropriate to the text type — is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "4Ws.04",
+   "objective_text": "Use organisational features appropriate to the text type, e.g. bulleted and numbered lists.",
+   "stage": 4,
+   "relation": "Cross-stage twin of this record's covering objective 1Ws.02: the framework repeats this objective text at Stage 4 as 4Ws.04. The stage-graded difference: at Stages 1–2 the framework's examples are 'subheadings, labelled diagrams' and the objective is qualified 'simple'; from Stage 3 the examples are 'bulleted and numbered lists' and the qualifier is dropped. The substance — organisational features appropriate to the text type — is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "5Ws.03",
+   "objective_text": "Use organisational features appropriate to the text type, e.g. bulleted and numbered lists.",
+   "stage": 5,
+   "relation": "Cross-stage twin of this record's covering objective 1Ws.02: the framework repeats this objective text at Stage 5 as 5Ws.03. The stage-graded difference: at Stages 1–2 the framework's examples are 'subheadings, labelled diagrams' and the objective is qualified 'simple'; from Stage 3 the examples are 'bulleted and numbered lists' and the qualifier is dropped. The substance — organisational features appropriate to the text type — is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  },
+  {
+   "objective_code": "6Ws.04",
+   "objective_text": "Use organisational features appropriate to the text type, e.g. bulleted and numbered lists.",
+   "stage": 6,
+   "relation": "Cross-stage twin of this record's covering objective 1Ws.02: the framework repeats this objective text at Stage 6 as 6Ws.04. The stage-graded difference: at Stages 1–2 the framework's examples are 'subheadings, labelled diagrams' and the objective is qualified 'simple'; from Stage 3 the examples are 'bulleted and numbered lists' and the qualifier is dropped. The substance — organisational features appropriate to the text type — is identical.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

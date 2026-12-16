@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAW-000030",
+ "cambridge_k6_mapping": {
+  "description": "Keep handwriting consistent: the same formation, size and proportion from letter to letter, and words spaced at equal distances from each other",
+  "objective_code": "2Wp.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Consistent — Having agreement with itself or with something else; having harmony among its parts;",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kənˈsɪstənt ˈletəz ənd ˈspeɪsɪŋ/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Wp.01; carrying lines quoted in definition_verification. Process atom: consistency of formation is the Stage 2 discipline laid over the letter formation of ATOM-ELAW-000029, before letters are joined (ATOM-ELAW-000031).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "To ensure consistency in handwriting: to keep every letter in harmony with the others — the same formation, and size adjusted in a suitable proportion, one letter to another and to the whole word — and to keep the spacing of words even, each word at an equal distance from the next."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000031",
+    "reinforcement_atom_id": "ATOM-ELAW-000029",
+    "remedial_atom_id": "ATOM-ELAW-000030"
+   },
+   "semantic_transformation_rules": [
+    "uniformity_before_speed",
+    "mechanics_serve_reader"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "HANDWRITTEN_TEXT"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000029"
+   ],
+   "trigger_patterns": [
+    "\\bconsistent\\b",
+    "\\bproportion\\b",
+    "\\bspacing\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "HANDWRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "note": "Clause by clause: (i) consistency — Webster 'Consistent' sense 2 states the record's governing quality exactly: agreement with itself, 'harmony among its parts', 'uniform; not contradictory'. (ii) size and proportion — 'Proportion' states the relation of one portion to another 'as respect magnitude' and its verb states the act, 'to adjust in a suitable proportion... to proportion the size of' one thing to another; applied to letters, each letter's size is adjusted to its fellows and to the whole. (iii) spacing of words — 'Space' sense 7(b) states the interval 'between words or letters in the lines' and its purpose in the compositor's hands, to 'arrange the words at equal distances from each other in the same line'; the hand writer keeps the same equal distances by hand. No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Consistent, sense 2: 'Having agreement with itself or with something else; having harmony among its parts; possessing unity; accordant; harmonious; congruous; compatible; uniform; not contradictory.' Proportion, noun sense 1: 'The relation or adaptation of one portion to another, or to the whole, as respect magnitude, quantity, or degree; comparative relation; ratio'; verb sense 1: 'To adjust in a suitable proportion, as one thing or one part to another; as, to proportion the size of a building to its height.' Space, sense 7(b): 'The distance or interval between words or letters in the lines'; 'Spaces are of different thicknesses to enable the compositor to arrange the words at equal distances from each other in the same line.'",
+  "webster_1913_headword": "Consistent"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Consistent', 'Proportion' and 'Space'; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Wp.01",
+  "covering_objective_text_a3": "Ensure consistency in formation, size and proportion of letters and the spacing of words.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "consistent letters and spacing"
+}

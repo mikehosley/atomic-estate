@@ -1,0 +1,88 @@
+{
+ "atom_id": "ATOM-ELICR-000020",
+ "cambridge_k6_mapping": {
+  "description": "Recognise, compare and contrast the themes, features and language of texts: comparison puts equals together on likeness of quality, contrast sets opposites against each other",
+  "objective_code": "5Ri.16",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Crabb's English Synonymes (archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited entry was read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Crabb, English Synonymes Explained, 1816); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material. The theme sense was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
+  "cited_source": "Crabb, George. English Synonymes Explained (1816)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: COMPARISON, CONTRAST \u2014 'Likeness in the quality and difference in the degree are requisite for a comparison; likeness in the degree and opposition in the quality are requisite for a contrast.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/k\u0259m\u02c8p\u00e6r\u026as\u0259n \u0259nd \u02c8k\u0252ntr\u0251\u02d0st/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Crabb, English Synonymes Explained (1816), with the theme sense checked against Webster's Revised Unabridged Dictionary (1913), carrying objective 5Ri.16; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Crabb, George. English Synonymes Explained (1816)",
+  "verified_definition": "Comparison is 'the putting together of equals': 'likeness in the quality and difference in the degree are requisite for a comparison'. Contrast is 'the placing one thing opposite to another': 'likeness in the degree and opposition in the quality are requisite for a contrast'. Applied to texts, the reader compares their themes \u2014 each text's subject or topic \u2014 their features and their language where the quality is alike, and contrasts them where the quality is opposed; comparison 'serves to ascertain the true relation of objects'."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000006",
+    "reinforcement_atom_id": "ATOM-ELICR-000004",
+    "remedial_atom_id": "ATOM-ELICR-000020"
+   },
+   "semantic_transformation_rules": [
+    "likeness_of_quality_for_comparison",
+    "opposition_of_quality_for_contrast",
+    "same_point_both_sides"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "EVIDENCE_SPAN",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000013",
+    "ATOM-ELICR-000004"
+   ],
+   "trigger_patterns": [
+    "\\bcomparison\\b|\\bcontrast\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "INSTRUCTION_VERB",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Crabb's English Synonymes (archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited entry was read at the carrying part. Source held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Crabb, George. English Synonymes Explained (1816)",
+  "crabb_1816_entry_evidence": "Crabb, COMPARISON, CONTRAST: 'COMPARISON, from compare, and the Latin comparo, or com and par, equal, signifies the putting together of equals. CONTRAST, in French contraster, Latin contrasto, or contra and sto, to stand against, signifies the placing one thing opposite to another. Likeness in the quality and difference in the degree are requisite for a comparison; likeness in the degree and opposition in the quality are requisite for a contrast: things of the same color are compared; those of an opposite color are contrasted... Comparison is of a practical utility, it serves to ascertain the true relation of objects; contrast is of utility among poets, it serves to heighten the effect of opposite qualities.'",
+  "crabb_1816_headword": "Comparison, Contrast",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Crabb, English Synonymes, entry COMPARISON, CONTRAST, pp. 224\u2013225 of the held edition): the distinction itself is the skill the objective names \u2014 compare on likeness of quality, contrast on opposition of quality \u2014 applied here to the framework's objects (themes, features, language). Webster 1913 sense check for the first object: 'Theme' is 'a subject or topic on which a person writes or speaks'.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "A subject or topic on which a person writes or speaks; a proposition for discussion or argument; a text.",
+  "webster_1913_headword": "Theme"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.16 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Crabb, English Synonymes, COMPARISON, CONTRAST; carrying line quoted in definition_verification.",
+  "covering_objective_code": "5Ri.16",
+  "covering_objective_text_a3": "Recognise, compare and contrast the themes, features and language of texts.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "comparison and contrast"
+}

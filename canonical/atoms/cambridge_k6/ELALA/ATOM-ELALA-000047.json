@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000047",
+ "cambridge_k6_mapping": {
+  "description": "Identify common irregular verb forms in the past tense and relate them to the present tense",
+  "objective_code": "3Rg.11",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §143: 'Tests of a Strong verb: — (a) All verbs, which form the Past tense by changing (not merely shortening) the inside vowel, and do not add on a final -d or -t, ",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ɪˈreɡjələ pɑːst vɜːb fɔːmz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Nesfield Manual Ch. VI §143), carrying objective 3Rg.11, with the carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Common irregular past forms are known by relating each past form to its present: the strong verbs form the past tense by changing (not merely shortening) the inside vowel of the present, without adding a final -d or -t — fight, fought; hold, held; stand, stood — and form the past participle in -en or -n — draw, drew, drawn; shake, shook, shaken; while weak verbs add a -d or -t not in the present (live, lived) or keep past and present the same (cut, cut; put, put)."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000048",
+    "reinforcement_atom_id": "ATOM-ELALA-000012",
+    "remedial_atom_id": "ATOM-ELALA-000047"
+   },
+   "semantic_transformation_rules": [
+    "function_defines_class",
+    "reading_identifies_form"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000046",
+    "ATOM-ELALA-000020"
+   ],
+   "trigger_patterns": [
+    "\\b(fought|held|stood|drew|shook)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE_FRAME",
+    "CLAUSE_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "nesfield_manual_evidence": "Nesfield Manual §143: 'Tests of a Strong verb: — (a) All verbs, which form the Past tense by changing (not merely shortening) the inside vowel, and do not add on a final -d or -t, are Strong: — Fight, fought... Hold, held. Stand, stood. (b) All verbs, which form the Past participle in -en or -n, are either wholly or partly Strong: — Draw, drew, drawn. Shake, shook, shaken.' 'Tests of a Weak verb: — (a) All verbs, whose Past tense ends in a -d or -t, which is not in the Present tense, are Weak: — Live, live-d. Fan, fann-ed... (c) All verbs, whose Past tense is the same as the Present, are Weak: — Cut, cut. Hurt, hurt. Put, put.' §143 Note: 'The names \"Irregular\" and \"Regular\" for Strong and Weak are misleading; for in point of fact the Strong conjugation is, in its own way, not less regular than the Weak.'",
+  "note": "Clause by clause: the present-to-past relating tests are §143 verbatim with his paired present/past examples on both sides (strong and weak), so an irregular past is identified against its present exactly as the objective requires. Nesfield's caution that 'irregular' is a misleading name for the strong conjugation is quoted on the record's face.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Rg.11 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield Manual Ch. VI §143.",
+  "covering_objective_code": "3Rg.11",
+  "covering_objective_text_a3": "Identify common irregular verb forms in the past tense and relate them to the present tense.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "irregular past verb forms — present and past related"
+}

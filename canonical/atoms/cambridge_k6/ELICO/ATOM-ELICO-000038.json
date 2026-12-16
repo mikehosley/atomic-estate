@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELICO-000038",
+ "target_lexical_unit": "non-fiction purposes",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Begin to show awareness that different non-fiction text types have different purposes — technical writing to instruct, history to instruct and please — and begin to identify their features",
+  "objective_code": "1Ri.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The differing aims by which non-fiction kinds are known (Nesfield, Manual, §386): technical composition's 'one aim is to instruct'; history's aim is 'to instruct and also to please'; biography tells 'the private life and personal character of individuals'; description treats 'natural scenery, objects and places of interest, travels, etc.' A type's purpose is read from its aim, and its features — subject and treatment — follow from that purpose.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "phonetics": {
+   "ipa": "/nɒnˈfɪkʃən ˈpɜːpəsɪz/",
+   "syllable_count": 6,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 1Ri.04; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1); the framework's 'begin to' matches the record's scope — awareness of purposes and first identification of features, both stated as aims and subjects in Nesfield's scheme."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000031"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bnon-fiction\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "TEXT"
+   ],
+   "semantic_transformation_rules": [
+    "purpose_defines_type",
+    "features_follow_purpose"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELICO-000038",
+    "reinforcement_atom_id": "ATOM-ELICO-000031",
+    "advancement_atom_id": "ATOM-ELICO-000010"
+   }
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §386, pp. 266–269): the scheme of prose kinds is stated by aim — 'A. Technical composition (non-literary): aim — to instruct'; 'I. History: aim — to instruct and also to please'; 'V. Fiction: aim — to please the imagination' by contrast; and of technical composition, 'Its one aim is to instruct — to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need.' The features follow the purposes in the same section: History's subject is 'the events that mark the life of nations', Biography's 'the private life and personal character of individuals', Description's 'natural scenery, objects and places of interest, travels, etc.' Different non-fiction types have different purposes, and their features are known from them.",
+  "status": "VERIFIED",
+  "nesfield_manual_evidence": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §386, pp. 266–269): the scheme of prose kinds is stated by aim — 'A. Technical composition (non-literary): aim — to instruct'; 'I. History: aim — to instruct and also to please'; 'V. Fiction: aim — to please the imagination' by contrast; and of technical composition, 'Its one aim is to instruct — to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need.' The features follow the purposes in the same section: History's subject is 'the events that mark the life of nations', Biography's 'the private life and personal character of individuals', Description's 'natural scenery, objects and places of interest, travels, etc.' Different non-fiction types have different purposes, and their features are known from them."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+  "evidence": "Nesfield Manual Ch. XXVIII §386 read in the construction pass; evidence stands on this record's face in definition_verification."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ri.04",
+  "covering_objective_text_a3": "Begin to show awareness that different non-fiction text types have different purposes and begin to identify their features.",
+  "date": "2026-12-15",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.05 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.04 alone."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Ri.05",
+   "objective_text": "Begin to show awareness that different non-fiction text types have different purposes and begin to identify their features.",
+   "stage": 2,
+   "relation": "Cross-stage twin of this record's covering objective 1Ri.04: the framework repeats this objective text at Stage 2 as 2Ri.05.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-15"
+  }
+ ]
+}

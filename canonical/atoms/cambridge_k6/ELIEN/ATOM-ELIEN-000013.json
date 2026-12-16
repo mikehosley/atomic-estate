@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELIEN-000013",
+ "cambridge_k6_mapping": {
+  "description": "Use the common irregular plurals: mouse → mice, child → children, sheep → sheep",
+  "objective_code": "2Ww.04",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
+  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 138 was read this pass and checked as carrying the record's irregular-plural material, with Webster's 1913 Mice entry read this pass as the supplementary check.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lesson 138 heading: 'Words in which the Plurals are formed irregularly'; list includes 'mice' and 'chil'dren'. Webster's 1913, entry Mice: 'mice (mīs), noun: plural of Mouse'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/maɪs/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Pattern atom: irregular plurals are learned as entered forms, not derived by rule — the regular -s of ATOM-ELIEN-000006's family does not apply here. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), Lesson 138, carrying objective 2Ww.04; carrying line: 'Words in which the Plurals are formed irregularly' — the lesson's list gives 'mice' and 'chil'dren'.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lesson 138); supplementary: Webster's Revised Unabridged Dictionary (1913), entry Mice.",
+  "verified_definition": "An irregular plural is a plural not formed by adding -s or -es: mouse becomes mice (the vowel changes), child becomes children, and sheep stays sheep — the same form for one and for many."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000014",
+    "reinforcement_atom_id": "ATOM-ELIEN-000007",
+    "remedial_atom_id": "ATOM-ELIEN-000013"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "name_exceptions_in_container"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "PUNCTUATION",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000006",
+    "ATOM-ELIEN-000007"
+   ],
+   "trigger_patterns": [
+    "\\b(mice|children|sheep)\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "DETERMINER"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass. Entry read 2026-12-15 in this pass from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "mcguffey_1879_evidence": "Lesson 138: 'Words in which the Plurals are formed irregularly. As the Plural only is given, the teacher might require the pupil to ascertain the Singular, and to spell it.' The list gives: mice, chil'dren, geese (with cri'ses, ter'mi ni, neb'u lae, a lum'ni, ver'te brae, stra'ta, syn op'ses and the pairs kine/cows, staves/staffs, broth'ers/breth'ren, pease/peas, dies/dice).",
+  "note": "Clause by clause: (i) 'a plural not formed by adding -s or -es' — carried by the lesson's own heading, which sets these plurals apart as 'formed irregularly' against Lessons 136–137's -s, -es and -ves formations. (ii) 'mouse becomes mice' — carried: 'mice' stands in the lesson's irregular list, and the supplementary authority enters it directly: Webster's 1913 reads 'mice (mīs), noun: plural of Mouse'. (iii) 'child becomes children' — carried: 'chil'dren' stands in the same list. (iv) 'sheep stays sheep' — carried by the bank's held container WA5ELAP3 (containers/year-05/elap/container--year-05--elap--bank--wa5elap3.md), whose probe item 6 is 'sheep → sheep' and whose Batch 1 supplement records from Webster's 1913 that the sheep entry 'carries the same form for one and for many, as sheep does'. The record's IPA /maɪs/ is the modern statement of Webster's respelling (mīs). No clause left unsupported.",
+  "status": "VERIFIED",
+  "webster_1913_headword": "Mice"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 2 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: McGuffey's Eclectic Spelling Book rev. 1879, Lesson 138; container WA5ELAP3 for the sheep pair. Claimed stage agrees with the verified stage of the covering objective.",
+  "covering_objective_code": "2Ww.04",
+  "covering_objective_text_a3": "Use common irregular plurals, e.g. mice, sheep.",
+  "date": "2026-12-15",
+  "multi_stage_coverage": "None recorded",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplementary_spelling_authority": {
+  "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
+  "drawn": "2026-12-15",
+  "pd_basis": "VERIFIED for the United States: Project Gutenberg catalogue marks the work public domain in the USA; title page copyright 1879 (Van Antwerp, Bragg & Co.). Author died 1873, so life-plus-70 jurisdictions also expired (1943).",
+  "repository": "Project Gutenberg eBook #15456",
+  "scope_note": "Lesson 138 of the Spelling Book is devoted to 'Words in which the Plurals are formed irregularly' and lists mice and children — the irregular-plural stock this record states, carried as a taught standard of the era.",
+  "url": "https://www.gutenberg.org/ebooks/15456"
+ },
+ "target_lexical_unit": "mice — irregular plural"
+}
