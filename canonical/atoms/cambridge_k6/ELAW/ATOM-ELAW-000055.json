@@ -1,82 +1,110 @@
 {
  "atom_id": "ATOM-ELAW-000055",
- "target_lexical_unit": "oral rehearsal",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Plan writing by speaking aloud — say what the writing will be about, compose the sentence orally before writing it, and sequence spoken sentences into a short narrative, as the DfE Year 1 statutory composition requirements state the performance",
   "objective_code": "1Wc.02",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Read 2026-12-16 at the source's own front door: GOV.UK publication page https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study (published 2013-09-11, last updated 2014-07-16 on the page's face), with the programmes text read in the framework document hosted on the DfE publishing service (assets.publishing.service.gov.uk), Year 1 English, Writing – composition, statutory requirements. Licence on the document's face: © Crown copyright 2013, re-use under the Open Government Licence. Source held as Knowledge Bank 138.",
+  "basis": "Cited source held as Knowledge Bank 138 (DfE, English programmes of study: key stages 1 and 2, 2013); the Year 1 and Year 2 composition passages were read at the GOV.UK-published text in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "cited_source": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note (Year 1, Writing – composition, statutory requirements; Year 2 restatement).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The planning of a piece of writing in speech before any of it is written: the writer says aloud what the writing is going to be about, forms each sentence in speech before writing it, and orders spoken sentences into a short telling. In house words: the mouth drafts first; the pencil follows a sentence the ear has already heard and approved. The DfE Year 1 programme states the act in three parts — saying the subject aloud, composing the sentence orally before writing it, and sequencing sentences to form short narratives — and the Year 2 programme restates it as planning, at the start of writing, by 'planning or saying out loud what they are going to write about' and 'encapsulating what they want to say, sentence by sentence'.",
-  "public_domain_source_citation": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈɔːrəl rɪˈhɜːsəl/",
-   "syllable_count": 5,
-   "stress_pattern": "phrase stress, primary on -hears-"
+   "stress_pattern": "phrase stress, primary on -hears-",
+   "syllable_count": 5
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search phase, 2026-12-16 (worker W6, oracy / spoken-production cluster): distilled from the Department for Education's English programmes of study: key stages 1 and 2 (2013) (Knowledge Bank 138), Year 1 Writing – composition, carrying objective 1Wc.02; carrying lines quoted in definition_verification. This is a modern-source record: the source is Crown copyright, re-usable under the Open Government Licence v3.0 (verified on its face); the citation field carries the source name as the schema requires, and no expression beyond the short statutory carrying lines is reproduced. FULL carriage: every clause of 1Wc.02 is stated (see definition_verification clause check); no partial flag. ID NOTE (2026-12-16): this record was first written as ATOM-ELAW-000053 in a same-minute race with W3's 1Wp.01 record of that number and was renumbered to ATOM-ELAW-000055 by W6 the same day; W3's claim to 000053 stands (see ID-CLAIMS.md collision note)."
+  "pragmatic_notes": "Search phase, 2026-12-16 (worker W6, oracy / spoken-production cluster): distilled from the Department for Education's English programmes of study: key stages 1 and 2 (2013) (Knowledge Bank 138), Year 1 Writing – composition, carrying objective 1Wc.02; carrying lines quoted in definition_verification. This is a modern-source record: the source is Crown copyright, re-usable under the Open Government Licence v3.0 (verified on its face); the citation field carries the source name as the schema requires, and no expression beyond the short statutory carrying lines is reproduced. FULL carriage: every clause of 1Wc.02 is stated (see definition_verification clause check); no partial flag. ID NOTE (2026-12-16): this record was first written as ATOM-ELAW-000053 in a same-minute race with W3's 1Wp.01 record of that number and was renumbered to ATOM-ELAW-000055 by W6 the same day; W3's claim to 000053 stands (see ID-CLAIMS.md collision note).",
+  "public_domain_source_citation": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+  "verified_definition": "The planning of a piece of writing in speech before any of it is written: the writer says aloud what the writing is going to be about, forms each sentence in speech before writing it, and orders spoken sentences into a short telling. In house words: the mouth drafts first; the pencil follows a sentence the ear has already heard and approved. The DfE Year 1 programme states the act in three parts — saying the subject aloud, composing the sentence orally before writing it, and sequencing sentences to form short narratives — and the Year 2 programme restates it as planning, at the start of writing, by 'planning or saying out loud what they are going to write about' and 'encapsulating what they want to say, sentence by sentence'."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000047"
-   ],
-   "valid_preceding_syntactic_types": [
-    "CLASSROOM_TASK",
-    "TEACHER_PROMPT",
-    "WRITING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\boral rehears\\w*\\b",
-    "\\bsay\\w* .*before (you )?writ\\w*\\b",
-    "\\bcompos\\w* .*orally\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "DRAFT_TEXT",
-    "SPOKEN_RESPONSE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000056",
+    "reinforcement_atom_id": "ATOM-ELAW-000047",
+    "remedial_atom_id": "ATOM-ELAW-000055"
+   },
    "semantic_transformation_rules": [
     "say_before_writing",
     "compose_sentence_orally_first",
     "sequence_sentences_aloud"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000055",
-    "reinforcement_atom_id": "ATOM-ELAW-000047",
-    "advancement_atom_id": "ATOM-ELAW-000056"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "DRAFT_TEXT",
+    "SPOKEN_RESPONSE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000047"
+   ],
+   "trigger_patterns": [
+    "\\boral rehears\\w*\\b",
+    "\\bsay\\w* .*before (you )?writ\\w*\\b",
+    "\\bcompos\\w* .*orally\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "WRITING_TASK"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Read 2026-12-16 at the source's own front door: GOV.UK publication page https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study (published 2013-09-11, last updated 2014-07-16 on the page's face), with the programmes text read in the framework document hosted on the DfE publishing service (assets.publishing.service.gov.uk), Year 1 English, Writing – composition, statutory requirements. Licence on the document's face: © Crown copyright 2013, re-use under the Open Government Licence. Source held as Knowledge Bank 138.",
   "cited_source": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
   "date": "2026-12-16",
-  "access": "Read 2026-12-16 at the source's own front door: GOV.UK publication page https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study (published 2013-09-11, last updated 2014-07-16 on the page's face), with the programmes text read in the framework document hosted on the DfE publishing service (assets.publishing.service.gov.uk), Year 1 English, Writing – composition, statutory requirements. Licence on the document's face: © Crown copyright 2013, re-use under the Open Government Licence. Source held as Knowledge Bank 138.",
-  "note": "Carrying lines (DfE, English programmes of study KS1–2 (2013), Key stage 1 – year 1, Writing – composition, Statutory requirements): pupils are taught to 'write sentences by: saying out loud what they are going to write about; composing a sentence orally before writing it; sequencing sentences to form short narratives'. Corroborating restatement (Year 2, Writing – composition): 'consider what they are going to write before beginning by: planning or saying out loud what they are going to write about … encapsulating what they want to say, sentence by sentence'. Clause by clause against 1Wc.02: plan writing by speaking aloud — 'saying out loud what they are going to write about' under the head of writing sentences, restated at Year 2 as a before-beginning planning act; saying sentences — 'composing a sentence orally before writing it'; describing a sequence of events before writing them — 'sequencing sentences to form short narratives', the spoken sentences ordered before/instead of written ones in the same statutory list. FULL carriage, no clause left unstated."
+  "note": "Carrying lines (DfE, English programmes of study KS1–2 (2013), Key stage 1 – year 1, Writing – composition, Statutory requirements): pupils are taught to 'write sentences by: saying out loud what they are going to write about; composing a sentence orally before writing it; sequencing sentences to form short narratives'. Corroborating restatement (Year 2, Writing – composition): 'consider what they are going to write before beginning by: planning or saying out loud what they are going to write about … encapsulating what they want to say, sentence by sentence'. Clause by clause against 1Wc.02: plan writing by speaking aloud — 'saying out loud what they are going to write about' under the head of writing sentences, restated at Year 2 as a before-beginning planning act; saying sentences — 'composing a sentence orally before writing it'; describing a sequence of events before writing them — 'sequencing sentences to form short narratives', the spoken sentences ordered before/instead of written ones in the same statutory list. FULL carriage, no clause left unstated.",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
-  "date": "2026-12-16",
-  "access": "Read 2026-12-16 at the source's own front door: GOV.UK publication page https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study (published 2013-09-11, last updated 2014-07-16 on the page's face), with the programmes text read in the framework document hosted on the DfE publishing service (assets.publishing.service.gov.uk), Year 1 English, Writing – composition, statutory requirements. Licence on the document's face: © Crown copyright 2013, re-use under the Open Government Licence. Source held as Knowledge Bank 138.",
-  "basis": "Cited source held as Knowledge Bank 138 (DfE, English programmes of study: key stages 1 and 2, 2013); the Year 1 and Year 2 composition passages were read at the GOV.UK-published text in this pass and the carrying lines are quoted on this record's face in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.note (Year 1, Writing – composition, statutory requirements; Year 2 restatement)."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000047"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000056",
+   "family": "ELAW",
+   "ordinal": 55,
+   "reinforcement_atom_id": "ATOM-ELAW-000047",
+   "remedial_atom_id": "ATOM-ELAW-000055",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "b54f607fc725be32277840266c86021a1e4ade1d387ca750ec431c9d4c37b728",
+   "substrate_ref": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Search phase, 2026-12-16: covering objective 1Wc.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. The carrying source addresses the same age band (England Year 1, ages 5–6). Carrying source and lines quoted in definition_verification.",
   "covering_objective_code": "1Wc.02",
   "covering_objective_text_a3": "Plan writing by speaking aloud, e.g. saying sentences or describing a sequence of events before writing them.",
   "date": "2026-12-16",
-  "basis": "Search phase, 2026-12-16: covering objective 1Wc.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. The carrying source addresses the same age band (England Year 1, ages 5–6). Carrying source and lines quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; the Year 2 restatement is corroboration within the same source, not a second-stage claim."
+  "multi_stage_coverage": "Primary coverage only on this record's face; the Year 2 restatement is corroboration within the same source, not a second-stage claim.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -85,20 +113,21 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "1Wc.02",
    "objective_text": "Plan writing by speaking aloud, e.g. saying sentences or describing a sequence of events before writing them.",
-   "stage": 1,
    "relation": "NEAR MATCH (supplemental, not coverage). EEF, Improving Literacy in Key Stage 1, 2nd ed. (2020), Recommendation 5 / Box 3: children are 'supported to develop ideas for writing verbally' in prewriting activities 'which support oracy', and its Simple View of Writing passage has text generation 'using oral language skills to put those thoughts into words and sentences' with transcription moving 'oral language into written language'. Closest supporting neighbour: it states verbal idea-development before writing, but not the saying of the sentence itself before writing it, so it supplements and does not carry this record.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing entered in the search-phase NEAR-MATCH-LEDGER (W6 block); NOT coverage; the primary carriage on this record is the DfE source alone.",
-   "date": "2026-12-16"
+   "stage": 1,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing entered in the search-phase NEAR-MATCH-LEDGER (W6 block); NOT coverage; the primary carriage on this record is the DfE source alone."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "1Wc.02",
    "objective_text": "Plan writing by speaking aloud, e.g. saying sentences or describing a sequence of events before writing them.",
-   "stage": 1,
    "relation": "NEAR MATCH (supplemental, not coverage). Voice 21 / Oracy Cambridge, The Oracy Framework (Voice 21 Curriculum Design Toolkit, © Voice 21 2020): Cognitive strand names 'Structure & organisation of talk' and 'Choice of content to convey meaning & intention', and its Year 1 planning tool has pupils 'explain ideas and events in chronological order' — the sequence-describing half of the objective, as talk alone, with no link to writing. Supplemental only.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing entered in the search-phase NEAR-MATCH-LEDGER (W6 block); NOT coverage.",
-   "date": "2026-12-16"
+   "stage": 1,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing entered in the search-phase NEAR-MATCH-LEDGER (W6 block); NOT coverage."
   }
- ]
+ ],
+ "target_lexical_unit": "oral rehearsal"
 }

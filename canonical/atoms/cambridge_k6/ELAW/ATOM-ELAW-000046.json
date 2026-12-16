@@ -1,78 +1,106 @@
 {
  "atom_id": "ATOM-ELAW-000046",
- "target_lexical_unit": "however",
- "linguistic_container_type": "STANDARD_POS_ADVERB",
  "cambridge_k6_mapping": {
   "description": "Use a range of connectives to link paragraphs and sections clearly and cohesively — the adversative connectives (but, however, nevertheless, notwithstanding) that introduce a statement contrary to the preceding, including transitional paragraphs that mark the end of one line of thought and introduce another",
   "objective_code": "6Ws.03",
   "stage": "Stage 6 (Grade 6)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Genung's Practical Elements of Rhetoric (https://archive.org/download/practicalelemen02genugoog/practicalelemen02genugoog_djvu.txt); the cited part was read at the carrying passage. Source held as Knowledge Bank 112 (duplicate register entries 057/084 are the same work).",
+  "basis": "Cited source held as Knowledge Bank 112 (Genung, The Practical Elements of Rhetoric, 1885; held printing 1894); Part I's Conjunctional Relation sections and Part II's paragraph-kind sections were read at the carrying passages in this pass, and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification ('on the other hand'; balanced-argument application).",
+  "cited_source": "Genung, The Practical Elements of Rhetoric (1885; held printing 1894)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (Part I, Conjunctional Relation; Part II, Transitional Paragraphs).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Connectives as the links of a whole composition, as Genung states them in The Practical Elements of Rhetoric (1885), Part I, 'Conjunctional Relation' (§§38-45): conjunctions 'mark every turn, every change of relation' in the writer's expression, and they are classed by the relation they mark — coordinating connectives continue the thought in the same direction (and, also, likewise, moreover), adversative connectives 'introduce a new statement contrary in some respect to the preceding, either as limiting, or as arresting a seeming inference from it' (but, still, yet, however, only, nevertheless, notwithstanding, at the same time, for all that, after all) — and at the paragraph scale, a transitional paragraph is 'a short intermediate paragraph introduced between the principal divisions of a discourse, to mark the end of one line of thought and introduce another' (Part II, The Paragraph). In house words: choose the connective whose relation is the one you mean — addition, contrast, consequence — and the parts of a long piece hold together.",
-  "public_domain_source_citation": "Genung, The Practical Elements of Rhetoric (1885; held printing 1894)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/haʊˈevə/",
-   "syllable_count": 3,
-   "stress_pattern": "primary on second syllable"
+   "stress_pattern": "primary on second syllable",
+   "syllable_count": 3
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Genung, The Practical Elements of Rhetoric (1885) (Knowledge Bank 112), Part I §§38-45 and Part II (Transitional Paragraphs), carrying objective 6Ws.03 FLAGGED — see definition_verification: 'however' and the counter-statement function are carried in so many words; the framework's second example phrase 'on the other hand' does not appear in Genung's connective lists (full-text search this pass: its single occurrence is in a quoted verse passage, not the connective apparatus), and the balanced-argument application is not named by Genung."
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Genung, The Practical Elements of Rhetoric (1885) (Knowledge Bank 112), Part I §§38-45 and Part II (Transitional Paragraphs), carrying objective 6Ws.03 FLAGGED — see definition_verification: 'however' and the counter-statement function are carried in so many words; the framework's second example phrase 'on the other hand' does not appear in Genung's connective lists (full-text search this pass: its single occurrence is in a quoted verse passage, not the connective apparatus), and the balanced-argument application is not named by Genung.",
+  "public_domain_source_citation": "Genung, The Practical Elements of Rhetoric (1885; held printing 1894)",
+  "verified_definition": "Connectives as the links of a whole composition, as Genung states them in The Practical Elements of Rhetoric (1885), Part I, 'Conjunctional Relation' (§§38-45): conjunctions 'mark every turn, every change of relation' in the writer's expression, and they are classed by the relation they mark — coordinating connectives continue the thought in the same direction (and, also, likewise, moreover), adversative connectives 'introduce a new statement contrary in some respect to the preceding, either as limiting, or as arresting a seeming inference from it' (but, still, yet, however, only, nevertheless, notwithstanding, at the same time, for all that, after all) — and at the paragraph scale, a transitional paragraph is 'a short intermediate paragraph introduced between the principal divisions of a discourse, to mark the end of one line of thought and introduce another' (Part II, The Paragraph). In house words: choose the connective whose relation is the one you mean — addition, contrast, consequence — and the parts of a long piece hold together."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000002"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bhowever\\b|\\bnevertheless\\b|\\bnotwithstanding\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "TEXT_REFERENCE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000013",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000046"
+   },
    "semantic_transformation_rules": [
     "mark_the_relation",
     "link_by_contrast",
     "transition_between_divisions"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000046",
-    "reinforcement_atom_id": "ATOM-ELAW-000003",
-    "advancement_atom_id": "ATOM-ELAW-000013"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "trigger_patterns": [
+    "\\bhowever\\b|\\bnevertheless\\b|\\bnotwithstanding\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "FLAGGED",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Genung's Practical Elements of Rhetoric (https://archive.org/download/practicalelemen02genugoog/practicalelemen02genugoog_djvu.txt); the cited part was read at the carrying passage. Source held as Knowledge Bank 112 (duplicate register entries 057/084 are the same work).",
   "cited_source": "Genung, The Practical Elements of Rhetoric (1885; held printing 1894)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Genung's Practical Elements of Rhetoric (https://archive.org/download/practicalelemen02genugoog/practicalelemen02genugoog_djvu.txt); the cited part was read at the carrying passage. Source held as Knowledge Bank 112 (duplicate register entries 057/084 are the same work).",
-  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: Part I, 'Conjunctional Relation' (p. 138): 'More perhaps than on anything else, the progress, the flexibility, and the delicacy of the writer's expression, are dependent on the accurate use of conjunctions. They mark every turn, every change of relation.' Adversative class (§44, p. 141 in the held printing's sequence): 'These introduce a new statement contrary in some respect to the preceding, — either as limiting, or as arresting a seeming inference from it. List. — The representative of adversative particles is but. Others are: still, yet, however, only, nevertheless, notwithstanding, at the same time, for all that, after all.' Transitional paragraphs (Part II): 'By a transitional paragraph is meant a short intermediate paragraph introduced between the principal divisions of a discourse, to mark the end of one line of thought and introduce another.' These carry: a range of connectives, linking at sentence, paragraph and division scale, with however named in the counter-statement (adversative) class. NOT carried, exactly: (i) 'on the other hand' as a listed connective — absent from Genung's lists; (ii) the balanced-argument application named in the framework's example — Genung's adversative class is stated for discourse generally, not for counter-argument in a balanced argument specifically. The definition text is synthesised in house words for this record and stands flagged."
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: Part I, 'Conjunctional Relation' (p. 138): 'More perhaps than on anything else, the progress, the flexibility, and the delicacy of the writer's expression, are dependent on the accurate use of conjunctions. They mark every turn, every change of relation.' Adversative class (§44, p. 141 in the held printing's sequence): 'These introduce a new statement contrary in some respect to the preceding, — either as limiting, or as arresting a seeming inference from it. List. — The representative of adversative particles is but. Others are: still, yet, however, only, nevertheless, notwithstanding, at the same time, for all that, after all.' Transitional paragraphs (Part II): 'By a transitional paragraph is meant a short intermediate paragraph introduced between the principal divisions of a discourse, to mark the end of one line of thought and introduce another.' These carry: a range of connectives, linking at sentence, paragraph and division scale, with however named in the counter-statement (adversative) class. NOT carried, exactly: (i) 'on the other hand' as a listed connective — absent from Genung's lists; (ii) the balanced-argument application named in the framework's example — Genung's adversative class is stated for discourse generally, not for counter-argument in a balanced argument specifically. The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Genung, The Practical Elements of Rhetoric (1885; held printing 1894)",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Genung's Practical Elements of Rhetoric (https://archive.org/download/practicalelemen02genugoog/practicalelemen02genugoog_djvu.txt); the cited part was read at the carrying passage. Source held as Knowledge Bank 112 (duplicate register entries 057/084 are the same work).",
-  "basis": "Cited source held as Knowledge Bank 112 (Genung, The Practical Elements of Rhetoric, 1885; held printing 1894); Part I's Conjunctional Relation sections and Part II's paragraph-kind sections were read at the carrying passages in this pass, and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification ('on the other hand'; balanced-argument application).",
-  "evidence": "Carrying lines quoted in definition_verification.reason (Part I, Conjunctional Relation; Part II, Transitional Paragraphs)."
+ "linguistic_container_type": "STANDARD_POS_ADVERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000013",
+   "family": "ELAW",
+   "ordinal": 46,
+   "reinforcement_atom_id": "ATOM-ELAW-000003",
+   "remedial_atom_id": "ATOM-ELAW-000046",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "55a82754a3085ce25de6104fd73d237dba0a95920d97f18e8cc66cfe9830327a",
+   "substrate_ref": "Genung, The Practical Elements of Rhetoric (1885; held printing 1894)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 6,
-  "verified_stage_string": "Stage 6 (Grade 6)",
-  "previous_stage_string": "Stage 6 (Grade 6)",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 6Ws.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "6Ws.03",
   "covering_objective_text_a3": "Use a range of connectives to link paragraphs and sections clearly and cohesively, e.g. use of however and on the other hand to introduce counter-arguments in a balanced argument.",
   "date": "2026-12-16",
-  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 6Ws.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -81,36 +109,37 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "4Ws.03",
    "objective_text": "Use connectives to establish links between paragraphs, e.g. if, although.",
-   "stage": 4,
    "relation": "Same Conjunctional Relation apparatus at Stage 4's level: Genung's subordinating class (the class of if and although) and the transitional-paragraph doctrine state connectives as the links between paragraphs. Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "3Ws.03",
    "objective_text": "Use sentence openings that establish links between ideas in different sentences, e.g. Later that day, …",
-   "stage": 3,
    "relation": "NEAR MATCH. Partial and named as such: Genung's conjunctional-relation doctrine is the sentence-linking system of which sentence-opening connectives are one form; the framework's named example (a time phrase opening a sentence) is a collocation/opening device Genung treats under other heads, not in the connective lists quoted here. Supplemental only, residue named.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 3,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "5Ws.01",
    "objective_text": "Begin to develop ideas cohesively across longer pieces of writing.",
-   "stage": 5,
    "relation": "Same apparatus at the whole-piece scale: conjunctional relation plus transitional paragraphs are Genung's cohesion machinery for longer pieces. Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "6Ws.01",
    "objective_text": "Manage the development of an idea across an extended piece of writing, e.g. by linking the end to the beginning.",
-   "stage": 6,
    "relation": "NEAR MATCH. Partial and named as such: Genung's plan doctrine (Part II, Invention: the plan traced through its divisions, conclusion answering introduction) manages an idea across an extended piece; the end-to-beginning link as a named device is not stated in the passages read this pass. Supplemental only, residue named.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 6,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   }
- ]
+ ],
+ "target_lexical_unit": "however"
 }

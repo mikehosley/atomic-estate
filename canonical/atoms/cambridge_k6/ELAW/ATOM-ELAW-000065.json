@@ -1,79 +1,107 @@
 {
  "atom_id": "ATOM-ELAW-000065",
- "target_lexical_unit": "whole composition",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Manage the development of an idea across an extended piece of writing — keep the whole composition to one theme, arrange the paragraphs in an orderly way so each carries on the thought suggested by the preceding paragraph, and write the body with the ending fixed in mind",
   "objective_code": "6Ws.01",
   "stage": "Stage 6 (Grade 6)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Canfield Fisher & Carpenter's Elementary Composition (https://archive.org/download/elementarycompo00carpgoog/elementarycompo00carpgoog_djvu.txt; the same text is Project Gutenberg eBook #48673); Chapter VI and §§76-78 were read in full in this pass. Source held as Knowledge Bank 154.",
+  "basis": "Cited source held as Knowledge Bank 154 (Canfield Fisher & Carpenter, Elementary Composition, 1906); Chapter VI (§§33-36) and §78 were read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (the end-to-beginning link).",
+  "cited_source": "Canfield Fisher & Carpenter, Elementary Composition (1906)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (§35, pp. 97-98; Exercise 76, p. 101; §78, p. 197).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Whole-piece management as the writer's discipline, as Canfield Fisher and Carpenter state it in Elementary Composition (1906), Chapter VI, §§33-36: the long composition, like the sentence and the paragraph, must have unity — 'your composition should treat of one theme; that the paragraphs should follow each other in an orderly way, each one carrying on the thought suggested by the preceding paragraph; and that the most important points should be treated at the greatest length' (§35); paragraphs are 'joined by connecting words' where possible, 'but there should always be connection in thought'; the writer selects and rejects material by outline before writing (§36), and in narration 'Fix your mental eye on your ending, and write your story to make that most full of meaning' (§78). In house words: one theme, held from outline to last paragraph, each part carrying the thought forward to an ending the writer has had in view throughout.",
-  "public_domain_source_citation": "Canfield Fisher & Carpenter, Elementary Composition (1906)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/həʊl ˌkɒmpəˈzɪʃən/",
-   "syllable_count": 5,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search Phase W8 (writing-side composition cluster), 2026-12-16: distilled from Canfield Fisher & Carpenter, Elementary Composition (1906) (Knowledge Bank 154), Chapter VI (§§33-36, pp. 88-101) and §78 (p. 197), carrying objective 6Ws.01 FLAGGED — see definition_verification: Canfield states management of an idea across an extended piece in full (one theme, ordered carrying-on, ending held in view); the framework's named example device, linking the end back to the beginning, is not Canfield's statement — it is carried by ATOM-ELAW-000064 (Gardiner, §168)."
+  "pragmatic_notes": "Search Phase W8 (writing-side composition cluster), 2026-12-16: distilled from Canfield Fisher & Carpenter, Elementary Composition (1906) (Knowledge Bank 154), Chapter VI (§§33-36, pp. 88-101) and §78 (p. 197), carrying objective 6Ws.01 FLAGGED — see definition_verification: Canfield states management of an idea across an extended piece in full (one theme, ordered carrying-on, ending held in view); the framework's named example device, linking the end back to the beginning, is not Canfield's statement — it is carried by ATOM-ELAW-000064 (Gardiner, §168).",
+  "public_domain_source_citation": "Canfield Fisher & Carpenter, Elementary Composition (1906)",
+  "verified_definition": "Whole-piece management as the writer's discipline, as Canfield Fisher and Carpenter state it in Elementary Composition (1906), Chapter VI, §§33-36: the long composition, like the sentence and the paragraph, must have unity — 'your composition should treat of one theme; that the paragraphs should follow each other in an orderly way, each one carrying on the thought suggested by the preceding paragraph; and that the most important points should be treated at the greatest length' (§35); paragraphs are 'joined by connecting words' where possible, 'but there should always be connection in thought'; the writer selects and rejects material by outline before writing (§36), and in narration 'Fix your mental eye on your ending, and write your story to make that most full of meaning' (§78). In house words: one theme, held from outline to last paragraph, each part carrying the thought forward to an ending the writer has had in view throughout."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000002"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bwhole composition\\b",
-    "\\bone theme\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "TEXT_REFERENCE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000013",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000065"
+   },
    "semantic_transformation_rules": [
     "hold_one_theme",
     "carry_on_the_thought",
     "write_toward_the_ending"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000065",
-    "reinforcement_atom_id": "ATOM-ELAW-000003",
-    "advancement_atom_id": "ATOM-ELAW-000013"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "trigger_patterns": [
+    "\\bwhole composition\\b",
+    "\\bone theme\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "FLAGGED",
-  "cited_source": "Canfield Fisher & Carpenter, Elementary Composition (1906)",
-  "date": "2026-12-16",
   "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Canfield Fisher & Carpenter's Elementary Composition (https://archive.org/download/elementarycompo00carpgoog/elementarycompo00carpgoog_djvu.txt; the same text is Project Gutenberg eBook #48673); Chapter VI (§§33-36) and §§76-78 were read in full. Source held as Knowledge Bank 154.",
-  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: §35 (pp. 97-98): 'Remember, then, that your composition should treat of one theme; that the paragraphs should follow each other in an orderly way, each one carrying on the thought suggested by the preceding paragraph; and that the most important points should be treated at the greatest length.' And: 'In a good composition, one paragraph leads up to or suggests another... Very often, although not always, you will find paragraphs joined by connecting words; but there should always be connection in thought.' Exercise 76 (p. 101): 'Arrange your paragraphs carefully, using connecting words when possible.' §78 (p. 197): 'Fix your mental eye on your ending, and write your story to make that most full of meaning.' These carry: managing the development of an idea across an extended piece — unity of theme, ordered development paragraph by paragraph, the ending governing the writing of the body. NOT carried, exactly: the framework's example device — linking the end back to the beginning. Canfield's ending is held in view and prepared for, but no passage states the end turning back to the beginning; that device is carried by ATOM-ELAW-000064 (Gardiner, §168). The definition text is synthesised in house words for this record and stands flagged."
- },
- "citation_verification": {
-  "status": "VERIFIED",
   "cited_source": "Canfield Fisher & Carpenter, Elementary Composition (1906)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Canfield Fisher & Carpenter's Elementary Composition (https://archive.org/download/elementarycompo00carpgoog/elementarycompo00carpgoog_djvu.txt; the same text is Project Gutenberg eBook #48673); Chapter VI and §§76-78 were read in full in this pass. Source held as Knowledge Bank 154.",
-  "basis": "Cited source held as Knowledge Bank 154 (Canfield Fisher & Carpenter, Elementary Composition, 1906); Chapter VI (§§33-36) and §78 were read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (the end-to-beginning link).",
-  "evidence": "Carrying lines quoted in definition_verification.reason (§35, pp. 97-98; Exercise 76, p. 101; §78, p. 197)."
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: §35 (pp. 97-98): 'Remember, then, that your composition should treat of one theme; that the paragraphs should follow each other in an orderly way, each one carrying on the thought suggested by the preceding paragraph; and that the most important points should be treated at the greatest length.' And: 'In a good composition, one paragraph leads up to or suggests another... Very often, although not always, you will find paragraphs joined by connecting words; but there should always be connection in thought.' Exercise 76 (p. 101): 'Arrange your paragraphs carefully, using connecting words when possible.' §78 (p. 197): 'Fix your mental eye on your ending, and write your story to make that most full of meaning.' These carry: managing the development of an idea across an extended piece — unity of theme, ordered development paragraph by paragraph, the ending governing the writing of the body. NOT carried, exactly: the framework's example device — linking the end back to the beginning. Canfield's ending is held in view and prepared for, but no passage states the end turning back to the beginning; that device is carried by ATOM-ELAW-000064 (Gardiner, §168). The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000013",
+   "family": "ELAW",
+   "ordinal": 65,
+   "reinforcement_atom_id": "ATOM-ELAW-000003",
+   "remedial_atom_id": "ATOM-ELAW-000065",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "ee57dc6310b3880544d03988b93ad9c014e49b2adab054f692e60c094c2cf92a",
+   "substrate_ref": "Canfield Fisher & Carpenter, Elementary Composition (1906)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 6,
-  "verified_stage_string": "Stage 6 (Grade 6)",
-  "previous_stage_string": "Stage 6 (Grade 6)",
+  "basis": "Search Phase W8 (writing-side composition cluster), 2026-12-16: covering objective 6Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
   "covering_objective_code": "6Ws.01",
   "covering_objective_text_a3": "Manage the development of an idea across an extended piece of writing, e.g. by linking the end to the beginning.",
   "date": "2026-12-16",
-  "basis": "Search Phase W8 (writing-side composition cluster), 2026-12-16: covering objective 6Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -82,20 +110,21 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "5Ws.01",
    "objective_text": "Begin to develop ideas cohesively across longer pieces of writing.",
-   "stage": 5,
    "relation": "Same whole-composition doctrine at Stage 5's level: one theme, paragraphs carrying on the thought, connection in thought throughout a longer piece. Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "6Ws.01",
    "objective_text": "Manage the development of an idea across an extended piece of writing, e.g. by linking the end to the beginning.",
-   "stage": 6,
    "relation": "NEAR MATCH. Partial and named as such: Alexander & Mowat, Elementary Composition (1912) (Knowledge Bank 152), Part III, Chapter V, Arrangement of Material: the introduction gives 'the writer's purpose — the point he wishes to make' (§IV.1) and 'A conclusion is sometimes added to emphasize the point of the composition, to draw a lesson, or to give a sense of completeness or finish' (§IV.2), with details 'arranged in some natural order, e.g. in the case of events, the order in which they happen... in the case of thoughts, the order in which they naturally grow out of one another' (§IV.5). Point stated at the start and emphasised at the close is end-and-beginning in relation, but the link between them is not stated as a device; the named device is carried by ATOM-ELAW-000064 (Gardiner, §168). Supplemental only, residue named.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 6,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   }
- ]
+ ],
+ "target_lexical_unit": "whole composition"
 }

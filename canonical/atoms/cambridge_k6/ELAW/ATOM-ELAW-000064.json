@@ -1,79 +1,107 @@
 {
  "atom_id": "ATOM-ELAW-000064",
- "target_lexical_unit": "conclusion",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Manage the development of an idea across an extended piece of writing by linking the end back to the beginning — set the topics forth in due order and close with a conclusion that sums up what has preceded and refers back to the introduction, showing the promise of the opening fulfilled",
   "objective_code": "6Ws.01",
   "stage": "Stage 6 (Grade 6)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of The Mother Tongue, Book III (https://archive.org/download/mothertongueboo01arnogoog/mothertongueboo01arnogoog_djvu.txt); §168 and §118 were read at the carrying passages. Source held as Knowledge Bank 153.",
+  "basis": "Cited source held as Knowledge Bank 153 (Gardiner, Kittredge & Arnold, The Mother Tongue, Book III, 1902); §168 and §118 were read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "cited_source": "Gardiner, Kittredge & Arnold, The Mother Tongue, Book III: Elements of English Composition (1902)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note (§168, p. 225; §118, pp. 134-135).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The managed whole piece and its closing link, as Gardiner, Kittredge and Arnold state them in The Mother Tongue, Book III (1902), §168, 'The Conclusion in Explanations': the writer sets forth the topics of the piece 'in their due order', then clinches the reader's understanding with a short conclusion that sums up what has preceded in condensed form — and 'Sometimes the conclusion refers back to the introduction, reminding the reader of what you set out to do and showing that you have fulfilled your promise.' The story form of the same management is §118, 'The Conclusion of a Story': 'one must have clearly in mind a definite incident or point to which the details should lead up', so that 'the point marks the height of the reader's interest and should therefore form the natural conclusion'. In house words: plan the piece from its key-sentence, develop it in order, and let the ending turn back to the beginning and close the promise the opening made.",
-  "public_domain_source_citation": "Gardiner, Kittredge & Arnold, The Mother Tongue, Book III: Elements of English Composition (1902)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/kənˈkluːʒən/",
-   "syllable_count": 3,
-   "stress_pattern": "primary on second syllable"
+   "stress_pattern": "primary on second syllable",
+   "syllable_count": 3
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search Phase W8 (writing-side composition cluster), 2026-12-16: distilled from Gardiner, Kittredge & Arnold, The Mother Tongue, Book III (1902) (Knowledge Bank 153), §168 (p. 225) and §118 (pp. 134-136), carrying objective 6Ws.01; carrying lines quoted in definition_verification. §168 states the framework's example device — linking the end to the beginning — in so many words, as a writer's act."
+  "pragmatic_notes": "Search Phase W8 (writing-side composition cluster), 2026-12-16: distilled from Gardiner, Kittredge & Arnold, The Mother Tongue, Book III (1902) (Knowledge Bank 153), §168 (p. 225) and §118 (pp. 134-136), carrying objective 6Ws.01; carrying lines quoted in definition_verification. §168 states the framework's example device — linking the end to the beginning — in so many words, as a writer's act.",
+  "public_domain_source_citation": "Gardiner, Kittredge & Arnold, The Mother Tongue, Book III: Elements of English Composition (1902)",
+  "verified_definition": "The managed whole piece and its closing link, as Gardiner, Kittredge and Arnold state them in The Mother Tongue, Book III (1902), §168, 'The Conclusion in Explanations': the writer sets forth the topics of the piece 'in their due order', then clinches the reader's understanding with a short conclusion that sums up what has preceded in condensed form — and 'Sometimes the conclusion refers back to the introduction, reminding the reader of what you set out to do and showing that you have fulfilled your promise.' The story form of the same management is §118, 'The Conclusion of a Story': 'one must have clearly in mind a definite incident or point to which the details should lead up', so that 'the point marks the height of the reader's interest and should therefore form the natural conclusion'. In house words: plan the piece from its key-sentence, develop it in order, and let the ending turn back to the beginning and close the promise the opening made."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000002"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bconclusion\\b",
-    "\\brefers back to the introduction\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "TEXT_REFERENCE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000013",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000064"
+   },
    "semantic_transformation_rules": [
     "develop_in_due_order",
     "sum_up_what_preceded",
     "refer_back_to_the_introduction"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000064",
-    "reinforcement_atom_id": "ATOM-ELAW-000003",
-    "advancement_atom_id": "ATOM-ELAW-000013"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "trigger_patterns": [
+    "\\bconclusion\\b",
+    "\\brefers back to the introduction\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Gardiner, Kittredge & Arnold, The Mother Tongue, Book III: Elements of English Composition (1902)",
-  "date": "2026-12-16",
   "access": "Full text read 2026-12-16 from the Internet Archive djvu text of The Mother Tongue, Book III (https://archive.org/download/mothertongueboo01arnogoog/mothertongueboo01arnogoog_djvu.txt); §168 and §118 were read at the carrying passages, with the explanation chapter's outline and key-sentence sections (§§ on pp. 214-219). Source held as Knowledge Bank 153.",
-  "note": "Carrying lines: §168, 'The Conclusion in Explanations' (p. 225): 'When you have set forth in their due order the different topics of your explanation, you seem to have come to the end. To stop abruptly, however, may confuse your reader. It is usually better to clinch his understanding of the subject by means of a short conclusion. This conclusion should ordinarily sum up what has preceded. It should bring the results together in a concise form, so that they may be grasped by a single effort of the mind... If you have not used your \"key-sentence\" (p. 215) in the introduction, it may come in here. Sometimes the conclusion refers back to the introduction, reminding the reader of what you set out to do and showing that you have fulfilled your promise.' §118, 'The Conclusion of a Story' (pp. 134-135): 'In writing a story, as we have seen, one must have clearly in mind a definite incident or point to which the details should lead up... If the tale is well constructed, the point marks the height of the reader's interest and should therefore form the natural conclusion, for there is nothing more to be told.' Clause by clause: manage the development of an idea across an extended piece — topics set forth in due order under the piece's key-sentence, details led up to a held point, results brought together at the close; e.g. by linking the end to the beginning — the conclusion referring back to the introduction, in the source's own words. The definition text is synthesised in house words for this record."
- },
- "citation_verification": {
-  "status": "VERIFIED",
   "cited_source": "Gardiner, Kittredge & Arnold, The Mother Tongue, Book III: Elements of English Composition (1902)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of The Mother Tongue, Book III (https://archive.org/download/mothertongueboo01arnogoog/mothertongueboo01arnogoog_djvu.txt); §168 and §118 were read at the carrying passages. Source held as Knowledge Bank 153.",
-  "basis": "Cited source held as Knowledge Bank 153 (Gardiner, Kittredge & Arnold, The Mother Tongue, Book III, 1902); §168 and §118 were read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.note (§168, p. 225; §118, pp. 134-135)."
+  "note": "Carrying lines: §168, 'The Conclusion in Explanations' (p. 225): 'When you have set forth in their due order the different topics of your explanation, you seem to have come to the end. To stop abruptly, however, may confuse your reader. It is usually better to clinch his understanding of the subject by means of a short conclusion. This conclusion should ordinarily sum up what has preceded. It should bring the results together in a concise form, so that they may be grasped by a single effort of the mind... If you have not used your \"key-sentence\" (p. 215) in the introduction, it may come in here. Sometimes the conclusion refers back to the introduction, reminding the reader of what you set out to do and showing that you have fulfilled your promise.' §118, 'The Conclusion of a Story' (pp. 134-135): 'In writing a story, as we have seen, one must have clearly in mind a definite incident or point to which the details should lead up... If the tale is well constructed, the point marks the height of the reader's interest and should therefore form the natural conclusion, for there is nothing more to be told.' Clause by clause: manage the development of an idea across an extended piece — topics set forth in due order under the piece's key-sentence, details led up to a held point, results brought together at the close; e.g. by linking the end to the beginning — the conclusion referring back to the introduction, in the source's own words. The definition text is synthesised in house words for this record.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000013",
+   "family": "ELAW",
+   "ordinal": 64,
+   "reinforcement_atom_id": "ATOM-ELAW-000003",
+   "remedial_atom_id": "ATOM-ELAW-000064",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "5ac6370bba12be6bb7477684a1e59dc4a2623a68ee86ce7da12ca7cf9ed0bcb5",
+   "substrate_ref": "Gardiner, Kittredge & Arnold, The Mother Tongue, Book III: Elements of English Composition (1902)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 6,
-  "verified_stage_string": "Stage 6 (Grade 6)",
-  "previous_stage_string": "Stage 6 (Grade 6)",
+  "basis": "Search Phase W8 (writing-side composition cluster), 2026-12-16: covering objective 6Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
   "covering_objective_code": "6Ws.01",
   "covering_objective_text_a3": "Manage the development of an idea across an extended piece of writing, e.g. by linking the end to the beginning.",
   "date": "2026-12-16",
-  "basis": "Search Phase W8 (writing-side composition cluster), 2026-12-16: covering objective 6Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -82,12 +110,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "5Ws.01",
    "objective_text": "Begin to develop ideas cohesively across longer pieces of writing.",
-   "stage": 5,
    "relation": "Same doctrine one stage down: an idea developed in due order across a whole explanation or story, held together by key-sentence, ordered topics and a summing conclusion, is cohesive development across a longer piece. Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "conclusion"
 }

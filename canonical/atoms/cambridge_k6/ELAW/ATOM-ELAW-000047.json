@@ -1,78 +1,106 @@
 {
  "atom_id": "ATOM-ELAW-000047",
- "target_lexical_unit": "order of events",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Write a logical sequence of events or ideas — follow the order of events in telling a story, giving each transaction its definite place, with a backward reference where explanation requires it",
   "objective_code": "3Ws.01",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Bain's English Composition and Rhetoric, American edition 1867 (https://archive.org/download/englishcompositi00bainuoft/englishcompositi00bainuoft_djvu.txt); Chapter II (Narrative) §§18-27 was read at the carrying passages. Source held as Knowledge Bank 111.",
+  "basis": "Cited source held as Knowledge Bank 111 (Bain, English Composition and Rhetoric, 1866; American edition 1867); Chapter II §§18-27 was read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "cited_source": "Bain, English Composition and Rhetoric (1866; American edition 1867)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note (Ch. II, §§19-22, pp. 167-169).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The production rule for a sequence of events, as Bain states it in English Composition and Rhetoric (1866), Chapter II (Narrative): the first rule of narrative is to follow the order of events (§19, contents and text); chronology is 'the skeleton, the chart, of history', and to assign the date of every transaction 'is to give it a definite place, and to institute one vital bond of connection between it and other transactions' (§20); where explanation requires it, 'a backward reference may be necessary' — a short summary of previous transactions bearing on the present point (§21); and a writer may even commence from a recent state of things and then point out 'by what previous steps that state was arrived at', the inversion of the order of time having 'a view to the explanation of the event' (§22). In house words: put the events in their order so each has its place; go back only to explain, and come back.",
-  "public_domain_source_citation": "Bain, English Composition and Rhetoric (1866; American edition 1867)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈɔːdə əv ɪˈvents/",
-   "syllable_count": 5,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Bain, English Composition and Rhetoric (1866) (Knowledge Bank 111), Chapter II, §§19-22, carrying objective 3Ws.01; carrying lines quoted in definition_verification. Bain states the rule for historical narrative; the framework's 'e.g. to develop the plot of a story' is the same order-of-events discipline applied to story, and Bain's own chapter extends its concurrence rules to 'Romance and the Drama' (§23) — that extension is noted, not stretched: the record's claim is the sequence rule itself."
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Bain, English Composition and Rhetoric (1866) (Knowledge Bank 111), Chapter II, §§19-22, carrying objective 3Ws.01; carrying lines quoted in definition_verification. Bain states the rule for historical narrative; the framework's 'e.g. to develop the plot of a story' is the same order-of-events discipline applied to story, and Bain's own chapter extends its concurrence rules to 'Romance and the Drama' (§23) — that extension is noted, not stretched: the record's claim is the sequence rule itself.",
+  "public_domain_source_citation": "Bain, English Composition and Rhetoric (1866; American edition 1867)",
+  "verified_definition": "The production rule for a sequence of events, as Bain states it in English Composition and Rhetoric (1866), Chapter II (Narrative): the first rule of narrative is to follow the order of events (§19, contents and text); chronology is 'the skeleton, the chart, of history', and to assign the date of every transaction 'is to give it a definite place, and to institute one vital bond of connection between it and other transactions' (§20); where explanation requires it, 'a backward reference may be necessary' — a short summary of previous transactions bearing on the present point (§21); and a writer may even commence from a recent state of things and then point out 'by what previous steps that state was arrived at', the inversion of the order of time having 'a view to the explanation of the event' (§22). In house words: put the events in their order so each has its place; go back only to explain, and come back."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000002"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\border of events\\b|\\bchronolog\\w*\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "TEXT_REFERENCE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000013",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000047"
+   },
    "semantic_transformation_rules": [
     "follow_order_of_events",
     "place_each_event",
     "go_back_only_to_explain"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000047",
-    "reinforcement_atom_id": "ATOM-ELAW-000003",
-    "advancement_atom_id": "ATOM-ELAW-000013"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "trigger_patterns": [
+    "\\border of events\\b|\\bchronolog\\w*\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Bain's English Composition and Rhetoric, American edition 1867 (https://archive.org/download/englishcompositi00bainuoft/englishcompositi00bainuoft_djvu.txt); Chapter II (Narrative) §§18-27 was read at the carrying passages. Source held as Knowledge Bank 111.",
   "cited_source": "Bain, English Composition and Rhetoric (1866; American edition 1867)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Bain's English Composition and Rhetoric, American edition 1867 (https://archive.org/download/englishcompositi00bainuoft/englishcompositi00bainuoft_djvu.txt); Chapter II (Narrative) §§18-27 was read at the carrying passages. Source held as Knowledge Bank 111.",
-  "note": "Carrying lines (Bain, Composition and Rhetoric, Ch. II, Narrative): contents — '19. First rule. — To follow the Order of Events, 167. 20. Importance of Chronology, 167. 21. A backward reference may be necessary, 168. 22. Sometimes what is recent is best to start from, 169.' Text §20 (p. 167): 'Chronology is the skeleton, the chart, of history... Every event is by this means set in a definite position towards every other.' §21 (p. 168): 'For the better explanation of events, a backward reference may be necessary.' §22 (p. 169): 'It is sometimes best to commence by describing a recent state of things more familiar to the persons addressed, and then to point out by what previous steps that state was arrived at. In this case also, the inversion of the order of time has a view to the explanation of the event.' Clause by clause: a logical sequence of events — the order-of-events rule with each event placed; to develop the plot of a story — the rule is stated for narrative as such, and §23 applies the chapter's concurrence doctrine to romance and drama plots in terms."
+  "note": "Carrying lines (Bain, Composition and Rhetoric, Ch. II, Narrative): contents — '19. First rule. — To follow the Order of Events, 167. 20. Importance of Chronology, 167. 21. A backward reference may be necessary, 168. 22. Sometimes what is recent is best to start from, 169.' Text §20 (p. 167): 'Chronology is the skeleton, the chart, of history... Every event is by this means set in a definite position towards every other.' §21 (p. 168): 'For the better explanation of events, a backward reference may be necessary.' §22 (p. 169): 'It is sometimes best to commence by describing a recent state of things more familiar to the persons addressed, and then to point out by what previous steps that state was arrived at. In this case also, the inversion of the order of time has a view to the explanation of the event.' Clause by clause: a logical sequence of events — the order-of-events rule with each event placed; to develop the plot of a story — the rule is stated for narrative as such, and §23 applies the chapter's concurrence doctrine to romance and drama plots in terms.",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Bain, English Composition and Rhetoric (1866; American edition 1867)",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Bain's English Composition and Rhetoric, American edition 1867 (https://archive.org/download/englishcompositi00bainuoft/englishcompositi00bainuoft_djvu.txt); Chapter II (Narrative) §§18-27 was read at the carrying passages. Source held as Knowledge Bank 111.",
-  "basis": "Cited source held as Knowledge Bank 111 (Bain, English Composition and Rhetoric, 1866; American edition 1867); Chapter II §§18-27 was read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.note (Ch. II, §§19-22, pp. 167-169)."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000013",
+   "family": "ELAW",
+   "ordinal": 47,
+   "reinforcement_atom_id": "ATOM-ELAW-000003",
+   "remedial_atom_id": "ATOM-ELAW-000047",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "e39950fedd9fe6bff262f916d0c086daea104c964210cd73fb23637a109be813",
+   "substrate_ref": "Bain, English Composition and Rhetoric (1866; American edition 1867)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 3,
-  "verified_stage_string": "Stage 3 (Grade 3)",
-  "previous_stage_string": "Stage 3 (Grade 3)",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 3Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "3Ws.01",
   "covering_objective_text_a3": "Write a logical sequence of events or ideas, e.g. to develop the plot of a story.",
   "date": "2026-12-16",
-  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 3Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -81,20 +109,21 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "1Ws.01",
    "objective_text": "Develop a simple sequence of known actions or events, e.g. by ordering sentences and then adding to them.",
-   "stage": 1,
    "relation": "NEAR MATCH. Same order-of-events rule at its simplest: events placed in their order is the Stage 1 sequence act in its narrative form; the framework's sentence-ordering classroom form is not Bain's, and is not claimed. Supplemental only.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 1,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "6Rs.01",
    "objective_text": "Explore and describe the progression of ideas in a text, including the handling of time (e.g. to manage flashbacks, or events which are presented out of chronological order).",
-   "stage": 6,
    "relation": "Same passages read from the reading side: Bain's backward reference (§21) and recent-first inversion (§22) are the handling-of-time devices at the centre of 6Rs.01, corroborating ATOM-ELAT-000033 (Genung). Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "order of events"
 }

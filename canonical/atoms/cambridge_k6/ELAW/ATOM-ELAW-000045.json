@@ -1,78 +1,107 @@
 {
  "atom_id": "ATOM-ELAW-000045",
- "target_lexical_unit": "point of view",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Express a viewpoint in fiction through a character's opinions about a setting or other characters — the story's point of view fixed by its main character, and a setting shown through what it makes the persons of the story feel",
   "objective_code": "5Wc.04",
   "stage": "Stage 5 (Grade 5)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
+  "basis": "Cited source held as Knowledge Bank 092 (Baldwin, A College Manual of Rhetoric, 1902); §§158-171 and §§196-198 were read in full in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (stated opinions as the named vehicle).",
+  "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (§§158, 165, 196, 197).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Viewpoint in fiction as Baldwin states it in A College Manual of Rhetoric (1902), Narration and Description chapters: the main character determines the story's point of view — 'He determines the point of view, and so all the light and colour and proportions' (§158) — so that two narratives of the same incidents with different protagonists 'may differ as widely in effect as if they had nothing in common'; the narrator is then chosen to hold that viewpoint (§165: an impersonal narrator, or a personal narrator who is one of the actors or a person outside); and a setting or a person is conveyed through the characters who meet it — description 'tells sometimes not so much what the writer saw, but how it made him, or the persons of his story, feel' (§197), and a man is described by his effects upon the others who meet him (§196, Stevenson's Hyde known by 'the invariable effect of Hyde upon the various persons that met him'). In house words: the writer puts the story's eyes in one character, and lets settings and other characters be seen through that character's impressions and judgments.",
-  "public_domain_source_citation": "Baldwin, A College Manual of Rhetoric (1902)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/pɔɪnt əv vjuː/",
-   "syllable_count": 3,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Baldwin, A College Manual of Rhetoric (1902) (Knowledge Bank 092), §§158, 165, 196-197, carrying objective 5Wc.04 FLAGGED — see definition_verification: Baldwin carries viewpoint determined by the main character and setting/person conveyed through characters' feelings and effects in full; the framework's word 'opinions' is carried in substance (impressions, feelings, judgments of the persons in the story) rather than as a named device of stated opinion, and that residue is named on the face."
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Baldwin, A College Manual of Rhetoric (1902) (Knowledge Bank 092), §§158, 165, 196-197, carrying objective 5Wc.04 FLAGGED — see definition_verification: Baldwin carries viewpoint determined by the main character and setting/person conveyed through characters' feelings and effects in full; the framework's word 'opinions' is carried in substance (impressions, feelings, judgments of the persons in the story) rather than as a named device of stated opinion, and that residue is named on the face.",
+  "public_domain_source_citation": "Baldwin, A College Manual of Rhetoric (1902)",
+  "verified_definition": "Viewpoint in fiction as Baldwin states it in A College Manual of Rhetoric (1902), Narration and Description chapters: the main character determines the story's point of view — 'He determines the point of view, and so all the light and colour and proportions' (§158) — so that two narratives of the same incidents with different protagonists 'may differ as widely in effect as if they had nothing in common'; the narrator is then chosen to hold that viewpoint (§165: an impersonal narrator, or a personal narrator who is one of the actors or a person outside); and a setting or a person is conveyed through the characters who meet it — description 'tells sometimes not so much what the writer saw, but how it made him, or the persons of his story, feel' (§197), and a man is described by his effects upon the others who meet him (§196, Stevenson's Hyde known by 'the invariable effect of Hyde upon the various persons that met him'). In house words: the writer puts the story's eyes in one character, and lets settings and other characters be seen through that character's impressions and judgments."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000013",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "remedial_atom_id": "ATOM-ELAW-000045"
+   },
+   "semantic_transformation_rules": [
+    "fix_viewpoint_in_main_character",
+    "show_setting_through_character"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAW-000002",
     "ATOM-ELAW-000003"
    ],
+   "trigger_patterns": [
+    "\\bpoint of view\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "WRITING_TASK",
     "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bpoint of view\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "TEXT_REFERENCE"
-   ],
-   "semantic_transformation_rules": [
-    "fix_viewpoint_in_main_character",
-    "show_setting_through_character"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000045",
-    "reinforcement_atom_id": "ATOM-ELAW-000003",
-    "advancement_atom_id": "ATOM-ELAW-000013"
-   }
   }
  },
  "definition_verification": {
-  "status": "FLAGGED",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
   "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
-  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: §158 (p. 142): 'He [the main character] determines the point of view, and so all the light and colour and proportions. Two narratives of the same incidents but different protagonists may differ as widely in effect as if they had nothing in common.' §165 (p. 148): 'Decide, then, first whether your story will be unified most easily by an impersonal narrator, as by a spectator whose character is not suggested, or by a personal narrator; and, if the latter, by one of the actors or by some person outside.' §197 (p. 186): 'Not only may a man be described by his effects, but also a scene. Thus description of nature tells sometimes not so much what the writer saw, but how it made him, or the persons of his story, feel.' §196: Stevenson's 'main means of securing the impression of horror is through the invariable effect of Hyde upon the various persons that met him.' These carry: viewpoint in fiction (named, and fixed by character), and viewpoint expressed through characters — a setting through the feelings of the persons in it, a character through the impressions of the characters who meet him. NOT carried, exactly: a character's stated opinions — Baldwin's vehicles are impression, feeling and effect, not a character's voiced opinion about a setting or another character as a named technique. The gap is one of vehicle-wording, not of substance, and is flagged rather than smoothed. The definition text is synthesised in house words for this record and stands flagged."
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: §158 (p. 142): 'He [the main character] determines the point of view, and so all the light and colour and proportions. Two narratives of the same incidents but different protagonists may differ as widely in effect as if they had nothing in common.' §165 (p. 148): 'Decide, then, first whether your story will be unified most easily by an impersonal narrator, as by a spectator whose character is not suggested, or by a personal narrator; and, if the latter, by one of the actors or by some person outside.' §197 (p. 186): 'Not only may a man be described by his effects, but also a scene. Thus description of nature tells sometimes not so much what the writer saw, but how it made him, or the persons of his story, feel.' §196: Stevenson's 'main means of securing the impression of horror is through the invariable effect of Hyde upon the various persons that met him.' These carry: viewpoint in fiction (named, and fixed by character), and viewpoint expressed through characters — a setting through the feelings of the persons in it, a character through the impressions of the characters who meet him. NOT carried, exactly: a character's stated opinions — Baldwin's vehicles are impression, feeling and effect, not a character's voiced opinion about a setting or another character as a named technique. The gap is one of vehicle-wording, not of substance, and is flagged rather than smoothed. The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
-  "basis": "Cited source held as Knowledge Bank 092 (Baldwin, A College Manual of Rhetoric, 1902); §§158-171 and §§196-198 were read in full in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (stated opinions as the named vehicle).",
-  "evidence": "Carrying lines quoted in definition_verification.reason (§§158, 165, 196, 197)."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002",
+    "ATOM-ELAW-000003"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000013",
+   "family": "ELAW",
+   "ordinal": 45,
+   "reinforcement_atom_id": "ATOM-ELAW-000003",
+   "remedial_atom_id": "ATOM-ELAW-000045",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "91ffede201f6306c77e864fda5db06fd79f121bddce1f78f8b44da29a0ad13ab",
+   "substrate_ref": "Baldwin, A College Manual of Rhetoric (1902)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 5,
-  "verified_stage_string": "Stage 5 (Grade 5)",
-  "previous_stage_string": "Stage 5 (Grade 5)",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 5Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "5Wc.04",
   "covering_objective_text_a3": "Express a viewpoint in fiction through a character’s opinions about a setting or other characters.",
   "date": "2026-12-16",
-  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 5Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -81,36 +110,37 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "4Wc.06",
    "objective_text": "Begin to express a viewpoint in fiction through a character's opinions about a setting or other characters.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 5Wc.04 (the framework repeats the text at Stage 4 with 'Begin to'); same carrying lines, same flagged residue. Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "6Wc.04",
    "objective_text": "Include different viewpoints in fiction, e.g. when writing stories with flashbacks.",
-   "stage": 6,
    "relation": "NEAR MATCH. Partial and named as such: Baldwin §165's choice among narrators (impersonal, actor-narrator, outside narrator) and §158's protagonist-determined viewpoint state viewpoint plurality as a construction choice, and ATOM-ELAT-000033 (Genung) carries the flashback example's device; Baldwin does not himself join different viewpoints to flashback stories in one statement. Supplemental only, residue named.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 6,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "2Wc.03",
    "objective_text": "Include simple descriptions of settings and characters when writing stories.",
-   "stage": 2,
    "relation": "Same §§196-197 passages at the lowest level: describing a scene by its effect on the story's persons and a man by his effects on others are simple description-of-setting-and-character devices. Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "4Wc.03",
    "objective_text": "Write character profiles to inform story writing.",
-   "stage": 4,
    "relation": "NEAR MATCH. Partial and named as such: Baldwin §158's opening question for any material — 'Whose story is this for me?' — with the main character fixed first and every incident given 'primary reference to him', is the planning act a character profile serves; the profile as a document form is not stated by Baldwin. Supplemental only, residue named.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 4,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   }
- ]
+ ],
+ "target_lexical_unit": "point of view"
 }

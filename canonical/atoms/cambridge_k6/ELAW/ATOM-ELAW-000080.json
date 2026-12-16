@@ -64,6 +64,35 @@
  },
  "documentation_marker": "documentation_incomplete",
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000033",
+   "family": "ELAW",
+   "ordinal": 80,
+   "reinforcement_atom_id": "ATOM-ELAW-000080",
+   "remedial_atom_id": "ATOM-ELIEX-000001",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "1e34c903d30f7a789eda0ca46d28699805a55858ec0dec97a8513b332869a3a0",
+   "substrate_ref": "Knowledge Bank 186 (Strunk 1918, Ch. III)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Choose and use words and phrases (including noun phrases) to strengthen the impact of writing' at Stage 3, Writing vocabulary strand (Wv). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json.",
   "covering_objective_code": "3Wv.05",
@@ -89,6 +118,14 @@
    "relation": "CORROBORATION — Serl Intermediate, Lesson 240 ('Choice of Adjectives'), with Lesson 247, drills the choosing of the adjective for the noun at grades 5–6. Limit: Serl's criterion is the suitable adjective; impact as a criterion is not hers and is not claimed for her.",
    "stage": 3,
    "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Wv.05",
+   "objective_text": "Choose and use words and phrases (including noun phrases) to strengthen the impact of writing.",
+   "relation": "NEGATIVE finding, filed as supplemental (filing NEG-RI-3Wv.05-SWEET; Reading Initiative Phase 2, 16 Dec 2026). Henry Sweet, A New English Grammar, Logical and Historical, Parts I–II (1892/1898; Knowledge Bank 207) was checked in full text for this record's residue — a period passage naming the noun phrase as the chosen unit (staging entries C1–C2, ~/workspace/reading-initiative-2026-12-16/distilled-sweet.md). The naming passage is not in Sweet: 'noun phrase' and 'noun-group' occur 0 times in either Part, and Sweet rejects the word itself as a grammatical term — 'I reject phrase altogether as a grammatical term, because of the endless confusions that arise between the various arbitrary meanings given to it by different grammarians and its popular meaning' (Preface, p. viii). His chosen intermediate unit is the word-group — words 'joined together grammatically and logically without forming a full sentence' (§50), elaborated at §§440–445, where a word-group 'may be grammatically equivalent to a part of speech' (§444): the noun-headed territory later grammar calls the noun phrase is covered by Sweet under a different name and a different theory. That word-group doctrine is filed in the Reading Initiative near-match ledger as a functional equivalent, differently named; it does not meet a residue that asks for the naming. NEGATIVE: Sweet checked; the naming passage is not in Sweet; the residue stands, as recorded in the footnote register row for this record.",
+   "stage": 3,
+   "treatment": "NEGATIVE SUPPLEMENTAL — filed on this record under the Reading Initiative Phase 2 brief (16 Dec 2026): a bounded negative finding, not a coverage claim. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12); residue stands."
   }
  ],
  "target_lexical_unit": "words and phrases that strengthen impact"

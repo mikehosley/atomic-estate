@@ -6,23 +6,23 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'skim' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_y1_9/y5/records/elya/atom--year-05--elya--separable--wa5elya2.md is held in the atomic estate and was read in this pass.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Skim \u2014 Figuratively: To read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Skim — Figuratively: To read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/sk\u026am/",
+   "ipa": "/skɪm/",
    "stress_pattern": "primary",
    "syllable_count": 1
   },
   "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y5/records/elya/atom--year-05--elya--separable--wa5elya2.md, carrying objective 4Ri.13. Carrying line quoted: \"Navigate and read texts for specific purposes, monitoring meaning using strategies such as skimming, scanning and confirming.\"",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "To read or examine superficially and rapidly, in order to cull the principal facts or thoughts. In reading, skimming is the fast first pass over a text that gains its overall sense \u2014 what it is about and how it is organised \u2014 before any close reading."
+  "verified_definition": "To read or examine superficially and rapidly, in order to cull the principal facts or thoughts. In reading, skimming is the fast first pass over a text that gains its overall sense — what it is about and how it is organised — before any close reading."
  },
  "couplers": {
   "back_coupler": {
@@ -57,15 +57,45 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Webster v.t. figurative sense 4 states the record definition's core exactly: rapid, superficial reading that culls the principal facts or thoughts \u2014 the overall sense the objective names.",
+  "note": "Webster v.t. figurative sense 4 states the record definition's core exactly: rapid, superficial reading that culls the principal facts or thoughts — the overall sense the objective names.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Figuratively: To read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper.",
   "webster_1913_headword": "Skim"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001",
+    "ATOM-ELICO-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICO-000010",
+   "family": "ELICO",
+   "ordinal": 11,
+   "reinforcement_atom_id": "ATOM-ELICO-000005",
+   "remedial_atom_id": "ATOM-ELICO-000011",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "501706e44d2fcac720f63aa61b35a8a481242a4e2c650c2359e2b0746ef3d730",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 4Ri.13 verbatim as quoted here. Carrying stock: canonical/scsa_y1_9/y5/records/elya/atom--year-05--elya--separable--wa5elya2.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
   "covering_objective_code": "4Ri.13",

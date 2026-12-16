@@ -65,6 +65,35 @@
  },
  "documentation_marker": "documentation_incomplete",
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000068"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000073",
+   "family": "ELAW",
+   "ordinal": 75,
+   "reinforcement_atom_id": "ATOM-ELAW-000075",
+   "remedial_atom_id": "ATOM-ELALA-000068",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "746246ca445d0f99a992c79a9bdeb709fe0bd73e977283f63e7e68d7ba2a9ba0",
+   "substrate_ref": "Lindley Murray, English Grammar (1795; 1824 edition) — public domain; substance distilled in house words.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Search Round Two, 2026-12-16: covering objective 6Wg.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Murray, English Grammar (1795; 1824 edition read); carrying lines quoted in definition_verification.",
   "covering_objective_code": "6Wg.08",
@@ -105,6 +134,14 @@
    "relation": "General corroboration at the level of the whole books: West's syntax 'deals with the combination of words in sentences, their government, agreement, and order' (§128), over a complete parts-of-speech system with word-building; Meiklejohn sets his syntax 'forth in the form of Rules… for young learners, who require firm and clear dogmatic statements' (Preface), over the same complete system with derivation. The verb-form and agreement spans drawn from both books are placed in detail on the sibling carriages SUPP-4Wg.07-WM, SUPP-4Wg.08-WM, SUPP-5Wg.05-WM and SUPP-2Wg.09-WM; this filing carries the whole-book frame — two period school grammars standing as complete statements of standard English conventions for the school writer.",
    "stage": 6,
    "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wg.08",
+   "objective_text": "Use the conventions of standard English appropriately in writing, including for different types of texts, e.g. verb forms, sentence structure, use of different word classes.",
+   "relation": "NEGATIVE finding, filed as supplemental (filing NEG-RI-6Wg.08-SWEET; Reading Initiative Phase 2, 16 Dec 2026). Henry Sweet, A New English Grammar, Logical and Historical, Part I (1892; Knowledge Bank 207) was read whole in the relevant apparatus for this record's residue (staging entries B1–B3, ~/workspace/reading-initiative-2026-12-16/distilled-sweet.md). Sweet's own taxonomy is real and is recorded in the staging: logical categories first, grammatical categories second; words, word-groups and sentences; parts of speech fixed by form (declinables under nouns, adjectives and verbs, with pronouns and numerals as special classes, verbals intermediate; indeclinable particles), tested by conversion (Introduction §§28–125). But the residue named on this record — a modern taxonomy of written conventions/forms, text types with conventions assigned to each — is NOT supplied by Sweet, and the absence is principled: he defines language as 'the expression of ideas by means of speech-sounds combined into words' (Introduction §16) and states in his Preface (pp. xii–xiii) that an essential feature of the grammar is that it is on a phonetic basis. Written marks appear only as records of speech (full stop and comma answering to spoken tone, §§453–454); spelling is treated as history and as a reform proposal (Handbook, 1877, Appendix), never as a classification of written forms or conventions. NEGATIVE: Sweet read; no taxonomy of written conventions supplied; the residue stands, restated in the footnote register row for this record. The two carriage rows CARRIAGE-R2F2-6Wg.08-HYDE2 and CARRIAGE-R2F2-6Wg.08-RKH carry a cross-note to this filing in the register.",
+   "stage": 6,
+   "treatment": "NEGATIVE SUPPLEMENTAL — filed on this record under the Reading Initiative Phase 2 brief (16 Dec 2026): a bounded negative finding, not a coverage claim. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12) for the modern taxonomy as such; residue stands, restated."
   }
  ],
  "target_lexical_unit": "standard English conventions in writing"

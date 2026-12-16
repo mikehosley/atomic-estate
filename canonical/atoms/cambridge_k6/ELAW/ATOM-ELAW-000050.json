@@ -1,81 +1,110 @@
 {
  "atom_id": "ATOM-ELAW-000050",
- "target_lexical_unit": "completing a table",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Complete a table or diagram to record information drawn from a text",
   "objective_code": "3Wp.02",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
+  "basis": "Second source for this cluster, held as Knowledge Bank 159 (numbered by the coordinator's pass, 16 Dec 2026); the Week 5 unit was read in full in this pass, its CC BY-NC-SA 4.0 licence verified on its own Acknowledgements, and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
+  "cited_source": "Open University, OpenLearn: Succeed with learning, Week 5; Effective note taking",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (Effective note taking, pattern-notes list; Succeed with learning Week 5, Activity 4 and Table 1).",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Setting information drawn from a text into a table or diagram — rows, columns or linked parts each holding their piece of it — so the information can be seen, compared and used at a glance. In house words: when the information has parts that belong side by side, record it in a table; when it has parts that connect, record it in a diagram.",
-  "public_domain_source_citation": "Open University, OpenLearn: Succeed with learning, Week 5 (CC BY-NC-SA 4.0); Effective note taking (University Ready hub)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/kəmˈpliːtɪŋ ə ˈteɪbəl/",
-   "syllable_count": 4,
-   "stress_pattern": "secondary-primary"
+   "stress_pattern": "secondary-primary",
+   "syllable_count": 4
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Process atom: the tabular member of the Wp recording family. Distilled 2026-12-16 in the search phase from the Open University's OpenLearn units (second source for this cluster, noted to the coordinator for Knowledge Bank numbering), carrying objective 3Wp.02 FLAGGED — see definition_verification: the units state the table as a recording form for compared information and set table-drawing as a study activity; completing a table given by a teacher, filled from a text, is not stated in those words, and that residue is stated on the face."
+  "pragmatic_notes": "Process atom: the tabular member of the Wp recording family. Distilled 2026-12-16 in the search phase from the Open University's OpenLearn units (second source for this cluster, noted to the coordinator for Knowledge Bank numbering), carrying objective 3Wp.02 FLAGGED — see definition_verification: the units state the table as a recording form for compared information and set table-drawing as a study activity; completing a table given by a teacher, filled from a text, is not stated in those words, and that residue is stated on the face.",
+  "public_domain_source_citation": "Open University, OpenLearn: Succeed with learning, Week 5 (CC BY-NC-SA 4.0); Effective note taking (University Ready hub)",
+  "verified_definition": "Setting information drawn from a text into a table or diagram — rows, columns or linked parts each holding their piece of it — so the information can be seen, compared and used at a glance. In house words: when the information has parts that belong side by side, record it in a table; when it has parts that connect, record it in a diagram."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000011"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "SOURCE_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bcompleting\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "TEXT_REFERENCE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000011",
+    "reinforcement_atom_id": "ATOM-ELAW-000011",
+    "remedial_atom_id": "ATOM-ELAW-000050"
+   },
    "semantic_transformation_rules": [
     "record_before_drafting",
     "own_words_not_copying"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000050",
-    "reinforcement_atom_id": "ATOM-ELAW-000011",
-    "advancement_atom_id": "ATOM-ELAW-000011"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000011"
+   ],
+   "trigger_patterns": [
+    "\\bcompleting\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "SOURCE_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "FLAGGED",
+  "access": "Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
   "cited_source": "Open University, OpenLearn: Succeed with learning, Week 5; Effective note taking",
   "date": "2026-12-16",
-  "access": "Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
-  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: Effective note taking (OpenLearn, University Ready hub): 'Table — This is most used when two different things are compared', listed among the pattern-note forms beside 'Mind map — a diagram in which ideas are linked to each other by lines'. Succeed with learning, Week 5, Activity 4: 'Draw up a table similar to the one below. Identify and note down at least four academic skills that you have used', with the two-column Table 1 ('What academic skills did I use and how? | What other ways could I use this skill in the real world?') completed from the learner's course reading. These carry: the table and the diagram as stated forms for recording information, and a table drawn up and filled with information drawn from studied material. NOT carried, exactly: completing a table or diagram provided by someone else, its cells filled from one named text — the units state making and filling one's own table, not completing a given one. The residue is one of who supplies the frame, not of the recording act, and is named rather than smoothed; the definition is synthesised in house words and stands flagged."
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: Effective note taking (OpenLearn, University Ready hub): 'Table — This is most used when two different things are compared', listed among the pattern-note forms beside 'Mind map — a diagram in which ideas are linked to each other by lines'. Succeed with learning, Week 5, Activity 4: 'Draw up a table similar to the one below. Identify and note down at least four academic skills that you have used', with the two-column Table 1 ('What academic skills did I use and how? | What other ways could I use this skill in the real world?') completed from the learner's course reading. These carry: the table and the diagram as stated forms for recording information, and a table drawn up and filled with information drawn from studied material. NOT carried, exactly: completing a table or diagram provided by someone else, its cells filled from one named text — the units state making and filling one's own table, not completing a given one. The residue is one of who supplies the frame, not of the recording act, and is named rather than smoothed; the definition is synthesised in house words and stands flagged.",
+  "status": "FLAGGED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Open University, OpenLearn: Succeed with learning, Week 5; Effective note taking",
-  "date": "2026-12-16",
-  "access": "Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
-  "basis": "Second source for this cluster, held as Knowledge Bank 159 (numbered by the coordinator's pass, 16 Dec 2026); the Week 5 unit was read in full in this pass, its CC BY-NC-SA 4.0 licence verified on its own Acknowledgements, and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason (Effective note taking, pattern-notes list; Succeed with learning Week 5, Activity 4 and Table 1)."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000011"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000011",
+   "family": "ELAW",
+   "ordinal": 50,
+   "reinforcement_atom_id": "ATOM-ELAW-000011",
+   "remedial_atom_id": "ATOM-ELAW-000050",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "a8c7ed6f2a0afb132aa7796155e71de26df0159285a84e6b4a92bf44a2b4fc6c",
+   "substrate_ref": "Open University, OpenLearn: Succeed with learning, Week 5 (CC BY-NC-SA 4.0); Effective note taking (University Ready hub)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 3,
-  "verified_stage_string": "Stage 3 (Grade 3)",
-  "previous_stage_string": "Stage 3 (Grade 3)",
+  "basis": "Search phase W7, 2026-12-16: covering objective 3Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
   "covering_objective_code": "3Wp.02",
   "covering_objective_text_a3": "Complete a table or diagram to record information drawn from a text.",
   "date": "2026-12-16",
-  "basis": "Search phase W7, 2026-12-16: covering objective 3Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
- }
+ },
+ "target_lexical_unit": "completing a table"
 }

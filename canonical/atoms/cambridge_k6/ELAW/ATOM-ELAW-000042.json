@@ -1,80 +1,108 @@
 {
  "atom_id": "ATOM-ELAW-000042",
- "target_lexical_unit": "beginning to write for a purpose",
- "linguistic_container_type": "STANDARD_POS_VERB",
  "cambridge_k6_mapping": {
   "description": "Begin to write for a purpose using basic language and features appropriate for the text type — a first piece written to instruct, or to entertain, in the language of its kind",
   "objective_code": "1Wc.04",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The beginner's first purposeful writing: the piece is written to do one plain thing, and its basic language and features are those of its kind. Nesfield, Manual of English Grammar and Composition (1898), §386: technical composition's 'one aim is to instruct', while non-technical composition, 'even when it has [an instructional aim], never stops there. If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit'; and §387, the type's features follow: technical composition 'cannot dispense with the use of technical terms'. Purpose first, then the language the purpose's kind requires.",
-  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/bɪˈɡɪnɪŋ tə raɪt fɔːr ə ˈpɜːpəs/",
-   "syllable_count": 9,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 9
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §§386–387, carrying objective 1Wc.04; carrying lines quoted in definition_verification. Primary at Stage 1, the set's lowest stage: the §386 instruct/entertain distinction is the first, basic form of the purpose distinction the Stage 3–6 set (ATOM-ELAW-000039) develops across the full scheme."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §§386–387, carrying objective 1Wc.04; carrying lines quoted in definition_verification. Primary at Stage 1, the set's lowest stage: the §386 instruct/entertain distinction is the first, basic form of the purpose distinction the Stage 3–6 set (ATOM-ELAW-000039) develops across the full scheme.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The beginner's first purposeful writing: the piece is written to do one plain thing, and its basic language and features are those of its kind. Nesfield, Manual of English Grammar and Composition (1898), §386: technical composition's 'one aim is to instruct', while non-technical composition, 'even when it has [an instructional aim], never stops there. If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit'; and §387, the type's features follow: technical composition 'cannot dispense with the use of technical terms'. Purpose first, then the language the purpose's kind requires."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000041"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bpurpose\\b|\\baim\\b|\\binstruct\\b|\\bentertain\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "PUNCTUATION",
-    "CLEAN_COPY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000039",
+    "reinforcement_atom_id": "ATOM-ELAW-000041",
+    "remedial_atom_id": "ATOM-ELAW-000042"
+   },
    "semantic_transformation_rules": [
     "name_the_purpose_first",
     "basic_features_follow_kind"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000042",
-    "reinforcement_atom_id": "ATOM-ELAW-000041",
-    "advancement_atom_id": "ATOM-ELAW-000039"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000041"
+   ],
+   "trigger_patterns": [
+    "\\bpurpose\\b|\\baim\\b|\\binstruct\\b|\\bentertain\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "date": "2026-12-15",
   "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
-  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §386): “Technical composition deals with those branches of study that concern the specialist… Its one aim is to instruct”; “Non-Technical composition, like the preceding, may have an instructional aim. But even when it has, it never stops there. If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit.” And §387: “This, as its name implies, cannot dispense with the use of technical terms; and this is one of the causes that place it outside the range of general literature.” Clause by clause: (i) for a purpose — the beginner's two first purposes are stated as the aims that define the two great divisions: to instruct, and to entertain. (ii) basic language and features appropriate for the text type — §387 states the type-feature in its simplest form: the technical kind cannot dispense with its technical terms, and that feature is what marks the kind. The Stage 1 piece takes the basic form of this: words belonging to its kind, chosen because the kind requires them. No clause left unsupported.",
-  "nesfield_manual_evidence": "§386: 'Its one aim is to instruct'; 'If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit.' §387: technical composition 'cannot dispense with the use of technical terms.'",
-  "nesfield_manual_headword": "Ch. XXVIII §§386–387"
- },
- "citation_verification": {
-  "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
-  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence."
+  "nesfield_manual_evidence": "§386: 'Its one aim is to instruct'; 'If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit.' §387: technical composition 'cannot dispense with the use of technical terms.'",
+  "nesfield_manual_headword": "Ch. XXVIII §§386–387",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §386): “Technical composition deals with those branches of study that concern the specialist… Its one aim is to instruct”; “Non-Technical composition, like the preceding, may have an instructional aim. But even when it has, it never stops there. If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit.” And §387: “This, as its name implies, cannot dispense with the use of technical terms; and this is one of the causes that place it outside the range of general literature.” Clause by clause: (i) for a purpose — the beginner's two first purposes are stated as the aims that define the two great divisions: to instruct, and to entertain. (ii) basic language and features appropriate for the text type — §387 states the type-feature in its simplest form: the technical kind cannot dispense with its technical terms, and that feature is what marks the kind. The Stage 1 piece takes the basic form of this: words belonging to its kind, chosen because the kind requires them. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000041"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000039",
+   "family": "ELAW",
+   "ordinal": 42,
+   "reinforcement_atom_id": "ATOM-ELAW-000041",
+   "remedial_atom_id": "ATOM-ELAW-000042",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "ed17831c26b6fb0fb346ef25cd3e7152adf45159f1cbab045bf96472b576796b",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §§386–387 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
   "covering_objective_code": "1Wc.04",
   "covering_objective_text_a3": "Begin to write for a purpose using basic language and features appropriate for the text type.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §§386–387 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wc.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wc.04 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wc.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wc.04 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,12 +111,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Wc.04",
    "objective_text": "Begin to write for a purpose using basic language and features appropriate for the text type.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Wc.04: the framework repeats this objective text at Stage 2 as 2Wc.04.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "beginning to write for a purpose"
 }
