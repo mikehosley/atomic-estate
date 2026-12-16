@@ -10,19 +10,19 @@
   "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a726: 'An Abstract Noun denotes some quality, state, or action, apart from anything possessing the quality, etc. Quality \u2014 Cleverness, height, hu",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §26: 'An Abstract Noun denotes some quality, state, or action, apart from anything possessing the quality, etc. Quality — Cleverness, height, hu",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8\u00e6bstr\u00e6kt na\u028an/",
+   "ipa": "/ˈæbstrækt naʊn/",
    "stress_pattern": "content-word stress",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md (WA9ELALA2) and Nesfield Manual Ch. III \u00a726, carrying objective 5Rg.03, with the carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md (WA9ELALA2) and Nesfield Manual Ch. III §26, carrying objective 5Rg.03, with the carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "verified_definition": "An abstract noun denotes a quality, state, or action thought of apart from anything possessing it \u2014 cleverness and hardness (qualities), poverty and youth (states), laughter and choice (actions). It names something that cannot be seen or touched, and abstract nouns and nominalisation can be used to summarise ideas in texts."
+  "verified_definition": "An abstract noun denotes a quality, state, or action thought of apart from anything possessing it — cleverness and hardness (qualities), poverty and youth (states), laughter and choice (actions). It names something that cannot be seen or touched, and abstract nouns and nominalisation can be used to summarise ideas in texts."
  },
  "couplers": {
   "back_coupler": {
@@ -59,13 +59,42 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Nesfield Manual \u00a726: 'An Abstract Noun denotes some quality, state, or action, apart from anything possessing the quality, etc. Quality \u2014 Cleverness, height, humility... State \u2014 Poverty, manhood, bondage, pleasure, youth. Action \u2014 Laughter, movement, flight, choice, revenge... hardness is an abstract noun; while stone or brick or iron is a concrete noun.' Carrying stock WA9ELALA2: 'Understand how abstract nouns and nominalisation can be used to summarise ideas in texts.'",
-  "note": "Definition and example sets are \u00a726's own; the summarising-ideas clause is WA9ELALA2's rung statement. The objective's fewer/less quantifier clause is not carried by this record and is named as such in the tranche report.",
+  "nesfield_manual_evidence": "Nesfield Manual §26: 'An Abstract Noun denotes some quality, state, or action, apart from anything possessing the quality, etc. Quality — Cleverness, height, humility... State — Poverty, manhood, bondage, pleasure, youth. Action — Laughter, movement, flight, choice, revenge... hardness is an abstract noun; while stone or brick or iron is a concrete noun.' Carrying stock WA9ELALA2: 'Understand how abstract nouns and nominalisation can be used to summarise ideas in texts.'",
+  "note": "Definition and example sets are §26's own; the summarising-ideas clause is WA9ELALA2's rung statement. The objective's fewer/less quantifier clause is not carried by this record and is named as such in the tranche report.",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000006",
+   "family": "ELALA",
+   "ordinal": 22,
+   "reinforcement_atom_id": "ATOM-ELALA-000002",
+   "remedial_atom_id": "ATOM-ELALA-000002",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "54ce8bc7b310197623f41fdfba04427d0416140b58885d5c761427257e0485b3",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md (WA9ELALA2) and Nesfield Manual Ch. III \u00a726.",
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 5Rg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md (WA9ELALA2) and Nesfield Manual Ch. III §26.",
   "covering_objective_code": "5Rg.03",
   "covering_objective_text_a3": "Explore and discuss different types of nouns, including abstract nouns, and how quantifiers (e.g. fewer, less) relate to countable and uncountable nouns.",
   "date": "2026-12-15",

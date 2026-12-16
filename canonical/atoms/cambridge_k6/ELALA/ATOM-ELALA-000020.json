@@ -10,7 +10,7 @@
   "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7146: 'Anomalous is the name given to those verbs that are pieced together from parts of two or more Defective verbs; as, am, was, been; go, wen",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §146: 'Anomalous is the name given to those verbs that are pieced together from parts of two or more Defective verbs; as, am, was, been; go, wen",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
@@ -20,9 +20,9 @@
    "stress_pattern": "primary",
    "syllable_count": 1
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. VI \u00a7146 (Defective, Irregular, and Impersonal Verbs), carrying objective 3Wg.07, with the carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. VI §146 (Defective, Irregular, and Impersonal Verbs), carrying objective 3Wg.07, with the carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "verified_definition": "'Went' is the past tense of 'go', and 'gone' its past participle. The form is not made by adding -ed: go is an anomalous verb, pieced together from parts of different verbs \u2014 go, went, gone \u2014 so the past form must be learned as a whole word."
+  "verified_definition": "'Went' is the past tense of 'go', and 'gone' its past participle. The form is not made by adding -ed: go is an anomalous verb, pieced together from parts of different verbs — go, went, gone — so the past form must be learned as a whole word."
  },
  "couplers": {
   "back_coupler": {
@@ -59,13 +59,43 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Nesfield Manual \u00a7146: 'Anomalous is the name given to those verbs that are pieced together from parts of two or more Defective verbs; as, am, was, been; go, went, gone.' \u00a7143 table also lists 'Wend \u2014 went' among the vowel-shortening past forms.",
-  "note": "The go/went/gone set and the pieced-together explanation are \u00a7146 verbatim in substance; the no-\u2011ed clause follows from the same classification (regular -ed pasts are the Weak conjugation, Ch. VI \u00a713 / ATOM-ELALA-000012).",
+  "nesfield_manual_evidence": "Nesfield Manual §146: 'Anomalous is the name given to those verbs that are pieced together from parts of two or more Defective verbs; as, am, was, been; go, went, gone.' §143 table also lists 'Wend — went' among the vowel-shortening past forms.",
+  "note": "The go/went/gone set and the pieced-together explanation are §146 verbatim in substance; the no-‑ed clause follows from the same classification (regular -ed pasts are the Weak conjugation, Ch. VI §13 / ATOM-ELALA-000012).",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000003",
+    "ATOM-ELALA-000012"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000012",
+   "family": "ELALA",
+   "ordinal": 20,
+   "reinforcement_atom_id": "ATOM-ELALA-000020",
+   "remedial_atom_id": "ATOM-ELALA-000003",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "9e70d2a6a09352e8d19cede3834f272e9cc8b701dea78beef8ea16d478ac8eba",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. VI \u00a7146 (Defective, Irregular, and Impersonal Verbs).",
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. VI §146 (Defective, Irregular, and Impersonal Verbs).",
   "covering_objective_code": "3Wg.07",
   "covering_objective_text_a3": "Use common irregular verb forms accurately in the past tense.",
   "date": "2026-12-15",
@@ -80,5 +110,5 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "went \u2014 irregular past of go"
+ "target_lexical_unit": "went — irregular past of go"
 }

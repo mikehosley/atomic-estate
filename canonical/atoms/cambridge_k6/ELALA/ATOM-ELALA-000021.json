@@ -1,7 +1,7 @@
 {
  "atom_id": "ATOM-ELALA-000021",
  "cambridge_k6_mapping": {
-  "description": "Recognise the apostrophe's two jobs \u2014 omitted letters and possession \u2014 when reading, alongside the comma",
+  "description": "Recognise the apostrophe's two jobs — omitted letters and possession — when reading, alongside the comma",
   "objective_code": "4Rg.02",
   "stage": "Stage 4 (Grade 4)"
  },
@@ -10,17 +10,17 @@
   "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7222: 'The Apostrophe (') is inserted to show that some letter or letters have been omitted: \u2014 don't (for do not); shan't (for shall not); won't",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §222: 'The Apostrophe (') is inserted to show that some letter or letters have been omitted: — don't (for do not); shan't (for shall not); won't",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u0259\u02c8p\u0252str\u0259fi/",
+   "ipa": "/əˈpɒstrəfi/",
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. XIV \u00a7222 (The Apostrophe) and Ch. III \u00a7\u00a743\u201344 (Possessive case), carrying objective 4Rg.02, with the carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. XIV §222 (The Apostrophe) and Ch. III §§43–44 (Possessive case), carrying objective 4Rg.02, with the carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "verified_definition": "The apostrophe (') is inserted to show that some letter or letters have been omitted (don't for do not; 'tis for it is), and it marks possession: the possessive case of a noun is formed by adding 's (man's, men's; after a plural ending in s, the apostrophe alone: horses' tails)."
  },
@@ -59,13 +59,43 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Nesfield Manual \u00a7222: 'The Apostrophe (') is inserted to show that some letter or letters have been omitted: \u2014 don't (for do not); shan't (for shall not); won't (for will not)... and all other instances of the Possessive case.' \u00a743: the Possessive 'is formed by adding 's (called apostrophe s) to Singular nouns... man's... men's'; \u00a744: 'After all plural nouns ending in s... Horses' tails; the birds' nests.'",
-  "note": "Both jobs in the record definition are carried: omission by \u00a7222, possession by \u00a7222's closing clause with the formation rules at \u00a7\u00a743\u201344. The objective's comma half is named in the description as the reading companion; this record's unit is the apostrophe.",
+  "nesfield_manual_evidence": "Nesfield Manual §222: 'The Apostrophe (') is inserted to show that some letter or letters have been omitted: — don't (for do not); shan't (for shall not); won't (for will not)... and all other instances of the Possessive case.' §43: the Possessive 'is formed by adding 's (called apostrophe s) to Singular nouns... man's... men's'; §44: 'After all plural nouns ending in s... Horses' tails; the birds' nests.'",
+  "note": "Both jobs in the record definition are carried: omission by §222, possession by §222's closing clause with the formation rules at §§43–44. The objective's comma half is named in the description as the reading companion; this record's unit is the apostrophe.",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001",
+    "ATOM-ELALA-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000018",
+   "family": "ELALA",
+   "ordinal": 21,
+   "reinforcement_atom_id": "ATOM-ELALA-000021",
+   "remedial_atom_id": "ATOM-ELALA-000001",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "aca185f3d79ae91a007c3c9f5affe87ce2e549e4345fbd0326ce5413b23ed082",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. XIV \u00a7222 (The Apostrophe) and Ch. III \u00a7\u00a743\u201344 (Possessive case).",
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Rg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. XIV §222 (The Apostrophe) and Ch. III §§43–44 (Possessive case).",
   "covering_objective_code": "4Rg.02",
   "covering_objective_text_a3": "Explore in texts, and understand, the use of commas and apostrophes.",
   "date": "2026-12-15",

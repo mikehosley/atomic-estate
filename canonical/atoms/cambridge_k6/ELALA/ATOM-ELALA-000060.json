@@ -64,6 +64,36 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000003",
+    "ATOM-ELALA-000012"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000061",
+   "family": "ELALA",
+   "ordinal": 60,
+   "reinforcement_atom_id": "ATOM-ELALA-000012",
+   "remedial_atom_id": "ATOM-ELALA-000060",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "4d39e950c6fc1b06e229f23a9f212b77ad7f8bd3943143dff8038df460516187",
+   "substrate_ref": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896) (Knowledge Bank 034).",
   "covering_objective_code": "2Wg.07",
