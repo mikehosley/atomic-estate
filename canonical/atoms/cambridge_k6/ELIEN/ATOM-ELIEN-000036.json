@@ -1,81 +1,110 @@
 {
  "atom_id": "ATOM-ELIEN-000036",
- "target_lexical_unit": "pique — qu for the /k/ sound",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Explore and use the different ways of representing consonants at the advanced stock: /k/ as -ck, -k, -ke, ch and -que; /dʒ/ as j-, g- and -dge — the held table carries c, ch and qu for /k/ and g for /dʒ/",
   "objective_code": "6Ww.01",
   "stage": "Stage 6 (Grade 6)"
  },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines (McGuffey, Table of Substitutes and its footnote): 'c for k, as in can'; 'ch for k, as in chaos'; 'qu for k, as in pique'; footnote: 'The u is canceled in this book when qu is sounded like k.'; 'g for j, as in gem'; 'n for ng, as in ink'; 'x for gz, as in exact'. Clause by clause: (i)",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "At the advanced stock the same consonant is represented in many ways. For the /k/ sound the held table gives c in can, ch in chaos, and qu in pique, where 'the u is canceled in this book when qu is sounded like k' — the -que spelling. For the /dʒ/ sound it gives g in gem beside j itself. Choosing the representation a particular word takes is the spelling work.",
-  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/piːk/",
-   "syllable_count": 1,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 1
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Table of Substitutes (Knowledge Bank 029), carrying objective 6Ww.01; carrying lines quoted in definition_verification. The -tch and -dge spellings in the framework's text are not listed in the held table read and are not claimed on this record's face; the /k/ and /dʒ/ representation sets are carried."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Table of Substitutes (Knowledge Bank 029), carrying objective 6Ww.01; carrying lines quoted in definition_verification. The -tch and -dge spellings in the framework's text are not listed in the held table read and are not claimed on this record's face; the /k/ and /dʒ/ representation sets are carried.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "verified_definition": "At the advanced stock the same consonant is represented in many ways. For the /k/ sound the held table gives c in can, ch in chaos, and qu in pique, where 'the u is canceled in this book when qu is sounded like k' — the -que spelling. For the /dʒ/ sound it gives g in gem beside j itself. Choosing the representation a particular word takes is the spelling work."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELIEN-000026"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WORD_BOUNDARY"
-   ],
-   "trigger_patterns": [
-    "\\bpique\\b|\\bchaos\\b|\\bgem\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WORD_BOUNDARY",
-    "SUFFIX_BOUNDARY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000037",
+    "reinforcement_atom_id": "ATOM-ELIEN-000026",
+    "remedial_atom_id": "ATOM-ELIEN-000036"
+   },
    "semantic_transformation_rules": [
     "apply_spelling_pattern",
     "name_exceptions_in_container"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELIEN-000036",
-    "reinforcement_atom_id": "ATOM-ELIEN-000026",
-    "advancement_atom_id": "ATOM-ELIEN-000037"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000026"
+   ],
+   "trigger_patterns": [
+    "\\bpique\\b|\\bchaos\\b|\\bgem\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "mcguffey_1879_evidence": "Table of Substitutes: c for k (can); ch for k (chaos); qu for k (pique), footnote 'The u is canceled in this book when qu is sounded like k'; g for j (gem); x for gz (exact).",
   "note": "Carrying lines (McGuffey, Table of Substitutes and its footnote): 'c for k, as in can'; 'ch for k, as in chaos'; 'qu for k, as in pique'; footnote: 'The u is canceled in this book when qu is sounded like k.'; 'g for j, as in gem'; 'n for ng, as in ink'; 'x for gz, as in exact'. Clause by clause: (i) /k/ represented by c, ch, qu(-que) — the three rows and the footnote; (ii) /dʒ/ represented by g — the gem row. The framework also names -ck, -k, -ke and -tch spellings; those rows are not in the held table read, and this record claims only the carried representations, as its description states. No clause beyond the table is asserted.",
-  "mcguffey_1879_evidence": "Table of Substitutes: c for k (can); ch for k (chaos); qu for k (pique), footnote 'The u is canceled in this book when qu is sounded like k'; g for j (gem); x for gz (exact)."
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines (McGuffey, Table of Substitutes and its footnote): 'c for k, as in can'; 'ch for k, as in chaos'; 'qu for k, as in pique'; footnote: 'The u is canceled in this book when qu is sounded like k.'; 'g for j, as in gem'; 'n for ng, as in ink'; 'x for gz, as in exact'. Clause by clause: (i)"
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000026"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000037",
+   "family": "ELIEN",
+   "ordinal": 36,
+   "reinforcement_atom_id": "ATOM-ELIEN-000026",
+   "remedial_atom_id": "ATOM-ELIEN-000036",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "d6ebb504ecdec0e0d45f80cf33af3d04a51529f5e0e2b4c044370a66c2f165f0",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 6,
-  "verified_stage_string": "Stage 6 (Grade 6)",
-  "previous_stage_string": "Stage 6 (Grade 6)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ww.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ww.01",
   "covering_objective_text_a3": "Explore and use different ways of representing consonants, e.g. -ck, -k, -ke, -que or -ch for /k/; -ch or -tch for /ʧ/; j-, gor -dge for /ʤ/.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ww.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only."
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
- }
+ },
+ "target_lexical_unit": "pique — qu for the /k/ sound"
 }

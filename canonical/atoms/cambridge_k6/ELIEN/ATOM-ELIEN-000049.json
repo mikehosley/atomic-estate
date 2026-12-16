@@ -1,0 +1,115 @@
+{
+ "atom_id": "ATOM-ELIEN-000049",
+ "citation_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "basis": "Cited source held as Knowledge Bank 131; the carrying passages for KCG 5.5(b) were read in this pass at printed p. 81 and the carrying phrases are quoted on this record's face in definition_verification.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "date": "2026-12-16",
+  "evidence": "Carrying phrases quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɪmbəlz/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Kindergarten conversion (minimum viable product), 2026-12-16: distilled from the SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131, Outcome 5, printed p. 81, carrying KCG 5.5(b); carrying phrases quoted in definition_verification. The conversion's period method authorities stand held whole in the substrate: Peabody & Mann 1877 (Knowledge Bank 213), Wilderspin 1840 (Knowledge Bank 214), Blow 1894 (Knowledge Bank 215), Wiggin & Smith 1896 (Knowledge Bank 216), Montessori 1912 (Knowledge Bank 217); they are cited as the conversion's method shelf and no per-record attestation is claimed from them.",
+  "public_domain_source_citation": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "verified_definition": "First steps in operating digital systems: developing simple skills to operate a digital device, exploring simple apps or games on a tablet or computer, engaging and experimenting with a range of tools, media, sounds and graphics in digital-device play and discovery, identifying some digital icons and keys, beginning to navigate with user control methods, and using simple digital technology terms."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000049",
+    "reinforcement_atom_id": "ATOM-ELIEN-000045",
+    "remedial_atom_id": "ATOM-ELIEN-000049"
+   },
+   "semantic_transformation_rules": [
+    "operate_device",
+    "read_digital_symbols"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "READING_TASK",
+    "CLASSROOM_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000045"
+   ],
+   "trigger_patterns": [
+    "\\bsimple digital skills\\b",
+    "\\bdigital icons\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "date": "2026-12-16",
+  "note": "Carrying phrases (Outcome 5, Focus: Developing simple digital skills, printed p. 81): 'developing simple skills to operate a digital device'; 'identifying some digital icons and keys'; 'using simple digital technology terms'. No residue.",
+  "status": "VERIFIED"
+ },
+ "kindergarten_kcg_mapping": {
+  "description": "First steps in operating digital systems: developing simple skills to operate a digital device, exploring simple apps or games on a tablet or computer, engaging and experimenting with a range of tools, media, sounds and graphics in digital-device play and discovery, identifying some digital icons and keys, beginning to navigate with user control methods, and using simple digital technology terms.",
+  "focus_point": "Developing simple digital skills",
+  "framework": "SCSA Kindergarten Curriculum Guidelines — Learning Outcome 5: Communication",
+  "objective_code": "KCG 5.5(b)",
+  "part": "Using digital technologies and media to access information, investigate ideas and represent their thinking",
+  "stage": "Kindergarten (K)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000045"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000049",
+   "family": "ELIEN",
+   "ordinal": 49,
+   "reinforcement_atom_id": "ATOM-ELIEN-000045",
+   "remedial_atom_id": "ATOM-ELIEN-000049",
+   "stage": "K"
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "b4600de024508518d83d4e3d89e543e382194633f5dc3144d8f0a2bb1619fbb0",
+   "substrate_ref": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
+ "stage_verification": {
+  "basis": "Kindergarten conversion, 2026-12-16: covering code KCG 5.5(b) verified against the Guidelines' Outcome 5 table (printed p. 74) and the companion Quick Reference p. 2, which agree. This is a Kindergarten Curriculum Guidelines code, not a Cambridge 0058 code; no 0058 carriage is claimed.",
+  "covering_objective_code": "KCG 5.5(b)",
+  "covering_objective_text_a3": "Developing simple digital skills",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Kindergarten (K)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": "K",
+  "verified_stage_string": "Kindergarten (K)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "digital symbols — icons, keys, controls and simple technology words"
+}

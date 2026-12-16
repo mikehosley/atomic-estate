@@ -5,6 +5,14 @@
   "objective_code": "4Wv.04",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entries checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'said — speech verb set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Said — Ask, v. t. sense 3: To interrogate or inquire of or concerning; to put a question to or about; to question. Reply, n.: That which is said, written, or done in answer to what is said, written, or done by... Spot-check in this pass: the Whisper entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/whisper/) and the quoted line ('To speak softly, or under the breath, so as to be heard only by one near at hand') confirmed.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -55,15 +63,37 @@
   "webster_1913_entry_evidence": "Ask, v. t. sense 3: To interrogate or inquire of or concerning; to put a question to or about; to question. Reply, n.: That which is said, written, or done in answer to what is said, written, or done by another; an answer; a response. Whisper, v. i. sense 1: To speak softly, or under the breath, so as to be heard only by one near at hand. Shout, v. i.: To utter a sudden and loud outcry. Explain, v. t. sense 2: To make plain, manifest, or intelligible; to clear of obscurity; to expound. Promise, v. t. sense 1: To engage to do, give, make, or to refrain from doing... to covenant; to engage.",
   "webster_1913_headword": "Said (set members: Ask, Reply, Whisper, Shout, Explain, Promise)"
  },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entries checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'said — speech verb set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Said — Ask, v. t. sense 3: To interrogate or inquire of or concerning; to put a question to or about; to question. Reply, n.: That which is said, written, or done in answer to what is said, written, or done by... Spot-check in this pass: the Whisper entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/whisper/) and the quoted line ('To speak softly, or under the breath, so as to be heard only by one near at hand') confirmed.",
-  "status": "VERIFIED"
- },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000004",
+    "ATOM-ELYC-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000006",
+   "family": "ELIEX",
+   "ordinal": 5,
+   "reinforcement_atom_id": "ATOM-ELIEX-000006",
+   "remedial_atom_id": "ATOM-ELIEX-000004",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "50128561819669859d1c04fb5efb02540325cfbeb4498f42177627318884f453",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Choose and use words (including verbs) to strengthen the impact of writing Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "4Wv.04",

@@ -1,6 +1,5 @@
 {
  "atom_id": "ATOM-ELIEN-000046",
- "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEN-000041 (3Ww.05) under the Full Pass Phase 2 dictionaries brief, 2026-12-16. Definition of the strategy class only: no source here states the spelling skill itself.",
  "cambridge_k6_mapping": {
   "description": "Supplemental stock for: use effective strategies, including mnemonics, to spell unfamiliar words — three dictionary definitions of mnemonics itself, the art of assisting the memory by precepts and rules",
   "objective_code": "3Ww.05",
@@ -55,23 +54,53 @@
    ]
   }
  },
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEN-000041 (3Ww.05) under the Full Pass Phase 2 dictionaries brief, 2026-12-16. Definition of the strategy class only: no source here states the spelling skill itself.",
  "definition_verification": {
   "access": "Entries read 2026-12-16 from the public-domain Internet Archive full texts named in citation_verification: Webster 1828 Vol. 2, entry MNEMONICS; Ogilvie–Annandale 1882 Vol. 3, entry Mnemonics; The Century Dictionary 1889–91 Part XIII, entry mnemonics; Funk & Wagnalls 1893–95 Vol. 2, entry Mnemonics (US BASIS ONLY for the fourth source).",
+  "century_1889_91_entry_evidence": "The art of improving or developing memory; a system of precepts and rules intended to assist or improve the memory",
+  "century_1889_91_headword": "mnemonics",
   "cited_source": "Webster (1828) Vol. 2; Ogilvie–Annandale (1882) Vol. 3; The Century Dictionary (1889–91) Part XIII; Funk & Wagnalls (1893–95) Vol. 2 — US BASIS ONLY",
   "date": "2026-12-16",
   "evidence": "Webster 1828: 'MNEMONICS, n. [from Gr. mnemonikos, from mnaomai, to remember.] The art of memory; the precepts and rules intended to teach the method of assisting the memory. Bailey.' Ogilvie–Annandale 1882: 'Mnemonics... The art of memory; the precepts and rules intended to teach some method of assisting the memory.' The Century Dictionary (1889–91): 'mnemonics... The art of improving or developing memory; a system of precepts and rules intended to assist or improve the memory.' Funk & Wagnalls 1893–95 (optical-recognition spelling normalised): 'Mnemonics, n. The art or science of artificial memory; a system of principles and formulas designed to assist the recollection in particular instances.'",
-  "note": "Supplemental filing against 3Ww.05 ('Use effective strategies, including spelling patterns, visual memory, mnemonics and segmenting, to spell some unfamiliar regular and exception words correctly'): the objective names mnemonics as one of its strategies; these entries define that named strategy class and nothing more. No entry applies mnemonics to spelling. Near match; primary carriage stands on ATOM-ELIEN-000041.",
-  "webster_1828_entry_evidence": "The art of memory; the precepts and rules intended to teach the method of assisting the memory",
-  "webster_1828_headword": "MNEMONICS",
-  "ogilvie_annandale_1882_entry_evidence": "The art of memory; the precepts and rules intended to teach some method of assisting the memory",
-  "ogilvie_annandale_1882_headword": "Mnemonics",
   "funk_wagnalls_entry_evidence": "The art or science of artificial memory; a system of principles and formulas designed to assist the recollection in particular instances",
   "funk_wagnalls_headword": "Mnemonics",
+  "note": "Supplemental filing against 3Ww.05 ('Use effective strategies, including spelling patterns, visual memory, mnemonics and segmenting, to spell some unfamiliar regular and exception words correctly'): the objective names mnemonics as one of its strategies; these entries define that named strategy class and nothing more. No entry applies mnemonics to spelling. Near match; primary carriage stands on ATOM-ELIEN-000041.",
+  "ogilvie_annandale_1882_entry_evidence": "The art of memory; the precepts and rules intended to teach some method of assisting the memory",
+  "ogilvie_annandale_1882_headword": "Mnemonics",
   "status": "VERIFIED",
-  "century_1889_91_entry_evidence": "The art of improving or developing memory; a system of precepts and rules intended to assist or improve the memory",
-  "century_1889_91_headword": "mnemonics"
+  "webster_1828_entry_evidence": "The art of memory; the precepts and rules intended to teach the method of assisting the memory",
+  "webster_1828_headword": "MNEMONICS"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000041"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000041",
+   "family": "ELIEN",
+   "ordinal": 46,
+   "reinforcement_atom_id": "ATOM-ELIEN-000041",
+   "remedial_atom_id": "ATOM-ELIEN-000046",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "59f0b8d9557e75e8ccdb3bbc5a2229106a14c3c27efaf365912bdfa7074ae22c",
+   "substrate_ref": "Webster, An American Dictionary of the English Language (1828); Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882); The Century Dictionary (1889–91); Funk & Wagnalls, A Standard Dictionary of the English Language (1893–95) — US BASIS ONLY",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base, as carried on the standing record ATOM-ELIEN-000041.",
   "covering_objective_code": "3Ww.05",

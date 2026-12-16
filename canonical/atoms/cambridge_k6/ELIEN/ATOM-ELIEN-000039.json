@@ -1,80 +1,109 @@
 {
  "atom_id": "ATOM-ELIEN-000039",
- "target_lexical_unit": "spelling notebook — record of missed words",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Ask for support in spelling unfamiliar words and use spelling logs to support future writing: the pupil keeps a spelling notebook recording every word missed on a test or in compositions, reviews the frequent misses in a special list, looks a doubtful word up in the dictionary before writing it, and has a parent or friend test him over his missed words",
   "objective_code": "1Ww.07",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Horn-Ashbaugh text read 2026-12-16 from Project Gutenberg eBook #33826 plain text (https://www.gutenberg.org/files/33826/33826.txt), held as Knowledge Bank 156.",
+  "basis": "Cited source held as Knowledge Bank 156 (Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.); the carrying line(s) for objective 1Ww.07 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines (Horn & Ashbaugh, 1920): 'Keep a spelling notebook. … record all words missed on any test or in compositions which you write. If you find that you are frequently missing a word, write it in a special list and review it frequently.'",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "A spelling log is a notebook the pupil keeps himself: 'Keep a spelling notebook. … In this you should record all words missed on any test or in compositions which you write. If you find that you are frequently missing a word, write it in a special list and review it frequently.' The log supports future writing because the recorded errors are the words re-learned and reviewed: the book 'gives him a record of his errors so that when he has time for review work he can utilize it properly.' Support for an unfamiliar word is sought before writing: 'When you are in the slightest doubt as to how to spell a word, look it up in the dictionary before you write it.' FLAGGED: the source carries support-seeking as dictionary lookup, teacher pronunciation of the lesson words, and home testing by a parent or friend ('have your mother or father or some friend test you over all the words you have missed during the year'); it does not use the framework's wording 'ask for support' in a single sentence — the log clause is carried exactly, the support clause in this stated form.",
-  "public_domain_source_citation": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈnəʊtbʊk/",
-   "syllable_count": 2,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 2
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search-phase W1 distillation, 2026-12-16: spelling-log atom distilled from Horn & Ashbaugh (1920), General Directions ('The Spelling Notebook') and Directions to Pupils ('Notebook', 'Reviews', 'Take Pains with Your Spelling in all Writing'), Knowledge Bank 156, carrying objective 1Ww.07; corroborated by Broome & Redway (1912), Knowledge Bank 133, §VI (pupil notebook of misspelled words, Friday review of the pupils' own lists). Carrying lines quoted in definition_verification. FLAGGED on the support clause as stated in verified_definition."
+  "pragmatic_notes": "Search-phase W1 distillation, 2026-12-16: spelling-log atom distilled from Horn & Ashbaugh (1920), General Directions ('The Spelling Notebook') and Directions to Pupils ('Notebook', 'Reviews', 'Take Pains with Your Spelling in all Writing'), Knowledge Bank 156, carrying objective 1Ww.07; corroborated by Broome & Redway (1912), Knowledge Bank 133, §VI (pupil notebook of misspelled words, Friday review of the pupils' own lists). Carrying lines quoted in definition_verification. FLAGGED on the support clause as stated in verified_definition.",
+  "public_domain_source_citation": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+  "verified_definition": "A spelling log is a notebook the pupil keeps himself: 'Keep a spelling notebook. … In this you should record all words missed on any test or in compositions which you write. If you find that you are frequently missing a word, write it in a special list and review it frequently.' The log supports future writing because the recorded errors are the words re-learned and reviewed: the book 'gives him a record of his errors so that when he has time for review work he can utilize it properly.' Support for an unfamiliar word is sought before writing: 'When you are in the slightest doubt as to how to spell a word, look it up in the dictionary before you write it.' FLAGGED: the source carries support-seeking as dictionary lookup, teacher pronunciation of the lesson words, and home testing by a parent or friend ('have your mother or father or some friend test you over all the words you have missed during the year'); it does not use the framework's wording 'ask for support' in a single sentence — the log clause is carried exactly, the support clause in this stated form."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELIEN-000023"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WORD_BOUNDARY"
-   ],
-   "trigger_patterns": [
-    "\\bspelling notebook\\b|\\brecord all words missed\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WORD_BOUNDARY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000040",
+    "reinforcement_atom_id": "ATOM-ELIEN-000023",
+    "remedial_atom_id": "ATOM-ELIEN-000039"
+   },
    "semantic_transformation_rules": [
     "keep_spelling_log",
     "seek_support_before_writing"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELIEN-000039",
-    "reinforcement_atom_id": "ATOM-ELIEN-000023",
-    "advancement_atom_id": "ATOM-ELIEN-000040"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000023"
+   ],
+   "trigger_patterns": [
+    "\\bspelling notebook\\b|\\brecord all words missed\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Horn-Ashbaugh text read 2026-12-16 from Project Gutenberg eBook #33826 plain text (https://www.gutenberg.org/files/33826/33826.txt), held as Knowledge Bank 156.",
   "cited_source": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
   "date": "2026-12-16",
-  "access": "Horn-Ashbaugh text read 2026-12-16 from Project Gutenberg eBook #33826 plain text (https://www.gutenberg.org/files/33826/33826.txt), held as Knowledge Bank 156.",
+  "horn_ashbaugh_1920_evidence": "'Notebook': 'Keep a spelling notebook. … In this you should record all words missed on any test or in compositions which you write.' 'When you are in the slightest doubt as to how to spell a word, look it up in the dictionary before you write it.'",
   "note": "Carrying lines (Horn & Ashbaugh, Directions to Pupils, 'Notebook'): 'Keep a spelling notebook. Whether your teacher requires it or not, you will find it very much worth while to keep a spelling notebook. In this you should record all words missed on any test or in compositions which you write. If you find that you are frequently missing a word, write it in a special list and review it frequently.' General Directions, 'The Spelling Notebook': 'It has been found to be very helpful to have each pupil keep a notebook in which to record words missed in the various spelling tests or in papers written in connection with other subjects. … It also gives him a record of his errors so that when he has time for review work he can utilize it properly.' Support lines: 'When you are in the slightest doubt as to how to spell a word, look it up in the dictionary before you write it.' 'Reviews': 'Occasionally when you are at home, you will find it interesting to have your mother or father or some friend test you over all the words you have missed during the year.' Clause by clause: (i) use spelling logs — exact, pupil-kept notebook of missed words; (ii) to support future writing — the log's words come from tests and compositions and are reviewed for later writing; (iii) ask for support in spelling unfamiliar words — FLAGGED: carried as dictionary lookup before writing, the teacher's pronunciation of new words, and parent/friend testing, not as a single 'ask' sentence.",
-  "horn_ashbaugh_1920_evidence": "'Notebook': 'Keep a spelling notebook. … In this you should record all words missed on any test or in compositions which you write.' 'When you are in the slightest doubt as to how to spell a word, look it up in the dictionary before you write it.'"
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
-  "date": "2026-12-16",
-  "access": "Horn-Ashbaugh text read 2026-12-16 from Project Gutenberg eBook #33826 plain text (https://www.gutenberg.org/files/33826/33826.txt), held as Knowledge Bank 156.",
-  "basis": "Cited source held as Knowledge Bank 156 (Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.); the carrying line(s) for objective 1Ww.07 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines (Horn & Ashbaugh, 1920): 'Keep a spelling notebook. … record all words missed on any test or in compositions which you write. If you find that you are frequently missing a word, write it in a special list and review it frequently.'"
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000023"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000040",
+   "family": "ELIEN",
+   "ordinal": 39,
+   "reinforcement_atom_id": "ATOM-ELIEN-000023",
+   "remedial_atom_id": "ATOM-ELIEN-000039",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "83e0c9053ec8a56e1655e4a31983c9128bfb1e510629600a01ae3adffc0a1a06",
+   "substrate_ref": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 1Ww.07 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.; carrying line quoted in definition_verification.",
   "covering_objective_code": "1Ww.07",
   "covering_objective_text_a3": "Ask for support in spelling unfamiliar words and use spelling logs to support future writing.",
   "date": "2026-12-16",
-  "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 1Ww.07 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.; carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only."
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
- }
+ },
+ "target_lexical_unit": "spelling notebook — record of missed words"
 }

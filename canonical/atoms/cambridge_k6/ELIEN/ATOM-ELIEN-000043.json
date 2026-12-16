@@ -63,6 +63,36 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000041",
+    "ATOM-ELIEN-000042"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000044",
+   "family": "ELIEN",
+   "ordinal": 43,
+   "reinforcement_atom_id": "ATOM-ELIEN-000041",
+   "remedial_atom_id": "ATOM-ELIEN-000043",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "e10ce77e97e05e4b9c5bb08ab08ae2433762ace93deb39b0827e9db61aa870f1",
+   "substrate_ref": "Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 4Ww.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.; carrying lines quoted in definition_verification.",
   "covering_objective_code": "4Ww.08",

@@ -64,6 +64,36 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000009",
+    "ATOM-ELIEN-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000016",
+   "family": "ELIEN",
+   "ordinal": 15,
+   "reinforcement_atom_id": "ATOM-ELIEN-000009",
+   "remedial_atom_id": "ATOM-ELIEN-000015",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "56767373522f985007bc2fd36442dfd54d0287aec20c2e3fef4527d2c2268340",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (punctuation section, 'Of the Marks Used in Writing').",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at Stage 3 in the base, and in 0058 an objective code's leading digit is its stage. Carrying stock: McGuffey's Eclectic Spelling Book rev. 1879, closing punctuation section. Claimed stage agrees with the verified stage of the covering objective.",
   "covering_objective_code": "3Rw.02",

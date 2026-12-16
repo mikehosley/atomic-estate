@@ -60,12 +60,42 @@
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
   "evidence": "Preface, point 2: 'All new words are placed at the head of each lesson, to be learned before the lesson is read. Their number in the early lessons is very small, thus making the first steps easy. All words in these vocabularies are used in the text immediately following.' Suggestions to Teachers, III (Word Method): 'Teach the pupil to identify at sight the words placed at the head of the reading exercises, and to read these exercises without hesitation.'",
-  "note": "Clause by clause: (i) identify — the Suggestions name identifying the lesson's words at sight as the taught act. (ii) record — the Preface states the words are 'placed at the head of each lesson': a written list standing at the head of the text, which is the recording act in this source's form. (iii) from texts, to inform work — 'All words in these vocabularies are used in the text immediately following': the list is drawn from the text and is learned before the text is read, so the record precedes and serves the reading and the writing built on it. The framework's 'interesting and significant' is the learner's selection criterion at later stages; at Stage 1 the source's 'new words' are the words selected. No clause left unsupported.",
-  "status": "VERIFIED",
   "mcguffey_1879_entry_evidence": "Preface, point 2: 'All new words are placed at the head of each lesson, to be learned before the lesson is read.'",
-  "mcguffey_1879_headword": "Preface, point 2; Suggestions to Teachers, III"
+  "mcguffey_1879_headword": "Preface, point 2; Suggestions to Teachers, III",
+  "note": "Clause by clause: (i) identify — the Suggestions name identifying the lesson's words at sight as the taught act. (ii) record — the Preface states the words are 'placed at the head of each lesson': a written list standing at the head of the text, which is the recording act in this source's form. (iii) from texts, to inform work — 'All words in these vocabularies are used in the text immediately following': the list is drawn from the text and is learned before the text is read, so the record precedes and serves the reading and the writing built on it. The framework's 'interesting and significant' is the learner's selection criterion at later stages; at Stage 1 the source's 'new words' are the words selected. No clause left unsupported.",
+  "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000019",
+    "ATOM-ELIEX-000020"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000017",
+   "family": "ELIEX",
+   "ordinal": 18,
+   "reinforcement_atom_id": "ATOM-ELIEX-000018",
+   "remedial_atom_id": "ATOM-ELIEX-000020",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "12f64adf64aa7eba8463291958d82712fb1141375b877e25eb7a7b09783713fe",
+   "substrate_ref": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: McGuffey's First Eclectic Reader, Revised Edition (1879), Preface and Suggestions to Teachers (Knowledge Bank 026); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "1Rv.03",
@@ -82,15 +112,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "recording interesting words",
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Rv.02",
    "objective_text": "Identify and record interesting and significant words from texts to inform own writing.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Rv.03: the framework repeats this objective text word for word at Stage 2 as 2Rv.02 (exact twin set, twin register §8 row 23).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "recording interesting words"
 }

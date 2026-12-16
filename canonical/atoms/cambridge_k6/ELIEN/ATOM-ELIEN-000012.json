@@ -5,6 +5,14 @@
   "objective_code": "3Ww.03",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'kindness — the -ness suffix' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 147: 'Ness is from the Saxon nesse, and means state or quality; as, neatness, state of being neat', listing bleak'ness, fierce'ness, hoarse'ness, calm'ness, smooth'ness, numb'ness, sweet'ness,... Spot-check in this pass: Lesson 147 was re-read in the local McGuffey text (/tmp/gaptranche/mcguffey_spelling.txt) — 'Ness is from the Saxon nesse, and means state or quality; as, neatness' confirmed.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -54,14 +62,6 @@
   "mcguffey_1879_evidence": "Lesson 147: 'Ness is from the Saxon nesse, and means state or quality; as, neatness, state of being neat', listing bleak'ness, fierce'ness, hoarse'ness, calm'ness, smooth'ness, numb'ness, sweet'ness, wrong'ness, come'li ness, drow'si ness, naught'i ness, wea'ri ness; Lesson 144: 'After a consonant y is generally changed into i'.",
   "note": "Clause by clause: (i) 'the suffix -ness turns an adjective into a noun naming the quality' — carried in prose: Lesson 147 states that -ness 'means state or quality; as, neatness, state of being neat' — neat (adjective) becoming the noun naming its state. (ii) 'kind becomes kindness, dark becomes darkness' — kindness and darkness are not themselves listed; the lesson's list shows the identical formation on other adjectives (bleak'ness, calm'ness, sweet'ness, fierce'ness). (iii) 'After consonant + y, the y-to-i rule fires first (happy -> happiness)' — carried by the same list, whose y-final adjectives appear with y changed to i before -ness (come'li ness from comely, drow'si ness, naught'i ness, wea'ri ness), under the general prose rule at Lesson 144 ('After a consonant y is generally changed into i'); happiness itself is not listed. Form of support named honestly: a prose meaning statement with a formation list in Lesson 147; no clause left unsupported.",
   "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "status": "VERIFIED"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'kindness — the -ness suffix' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 147: 'Ness is from the Saxon nesse, and means state or quality; as, neatness, state of being neat', listing bleak'ness, fierce'ness, hoarse'ness, calm'ness, smooth'ness, numb'ness, sweet'ness,... Spot-check in this pass: Lesson 147 was re-read in the local McGuffey text (/tmp/gaptranche/mcguffey_spelling.txt) — 'Ness is from the Saxon nesse, and means state or quality; as, neatness' confirmed.",
   "status": "VERIFIED"
  },
  "family_strand_disposition": {
@@ -150,6 +150,36 @@
   "verified_0058_strand_code": "Ww"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000011",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000001",
+   "family": "ELIEN",
+   "ordinal": 12,
+   "reinforcement_atom_id": "ATOM-ELIEN-000012",
+   "remedial_atom_id": "ATOM-ELIEN-000011",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "450e6042b65a682a9a767530c5ec29222d5110e5d55ab20d76c2eccd708595ea",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Spell words with a range of common prefixes and suffixes, including -ness Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "3Ww.03",

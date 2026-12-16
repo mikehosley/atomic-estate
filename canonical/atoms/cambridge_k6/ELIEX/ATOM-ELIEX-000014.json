@@ -1,22 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "3Wv.01",
-   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
-   "stage": 3,
-   "relation": "Cross-stage twin of this record's covering objective 6Wv.01: the framework repeats this objective text at Stage 3 as 3Wv.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "5Wv.01",
-   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
-   "stage": 5,
-   "relation": "Cross-stage twin of this record's covering objective 6Wv.01: the framework repeats this objective text at Stage 5 as 5Wv.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELIEX-000014",
  "cambridge_k6_mapping": {
   "description": "Use academic vocabulary as the operations of an argument: evidence, consequence, contradiction, acknowledgement",
@@ -25,20 +7,20 @@
  },
  "citation_verification": {
   "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held as Knowledge Bank 038.",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'evidence / consequence / contradiction / acknowledgement \u2014 academic vocabulary set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'evidence / consequence / contradiction / acknowledgement — academic vocabulary set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Evidence \u2014 Evidence, n. sense 1: That which makes evident or manifest; that which furnishes, or tends to furnish, proof.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Evidence — Evidence, n. sense 1: That which makes evident or manifest; that which furnishes, or tends to furnish, proof.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8ev\u026ad\u0259ns \u02c8k\u0252ns\u026akw\u0259ns \u02cck\u0252ntr\u0259\u02c8d\u026ak\u0283\u0259n \u0259k\u02c8n\u0252l\u026ad\u0292m\u0259nt/",
+   "ipa": "/ˈevɪdəns ˈkɒnsɪkwəns ˌkɒntrəˈdɪkʃən əkˈnɒlɪdʒmənt/",
    "stress_pattern": "primary",
    "syllable_count": 14
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-08/elala/container--year-08--elala--bank--wa8elala4.md, carrying objective 6Wv.01. Carrying line: the container's Fill supplement: 'each word names an *operation in an argument* \u2014 evidence is what is produced, consequence is what follows, contradiction is what collides, acknowledgement is what is granted.' The set itself is the container's code example, quoted verbatim in its probe items 1-3: 'evidence, consequence, contradiction, acknowledgement.'",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-08/elala/container--year-08--elala--bank--wa8elala4.md, carrying objective 6Wv.01. Carrying line: the container's Fill supplement: 'each word names an *operation in an argument* — evidence is what is produced, consequence is what follows, contradiction is what collides, acknowledgement is what is granted.' The set itself is the container's code example, quoted verbatim in its probe items 1-3: 'evidence, consequence, contradiction, acknowledgement.'",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "Specialised vocabulary set for academic writing, each member naming an operation in an argument: evidence (that which furnishes, or tends to furnish, proof; the ground of belief or judgement), consequence (that which follows something on which it depends; a result), contradiction (an assertion of the contrary; direct opposition or repugnancy), acknowledgement (the act of acknowledging; admission; recognition of the truth or genuineness of something). Used accurately, each word does its operation in the text; used as decoration, it does none."
  },
@@ -76,16 +58,46 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Evidence, n. sense 1: That which makes evident or manifest; that which furnishes, or tends to furnish, proof; any mode of proof; the ground of belief or judgement. Consequence, n. sense 1: That which follows something on which it depends; that which is produced by a cause; a result. Contradiction, n. sense 1: An assertion of the contrary to what has been said or affirmed; denial of the truth of a statement or assertion; contrary declaration; gainsaying. Contradiction, n. sense 2: Direct opposition or repugnancy; inconsistency. Acknowledgment, n. sense 1: The act of acknowledging; admission; avowal; owning; confession. Acknowledgment, n. sense 2: The act of owning or recognizing in a particular character or relationship; recognition as regards the existence, authority, truth, or genuineness. (Webster's headword is spelled Acknowledgment; the entry's own closing line records the variant: 'Also: Acknowledgement' \u2014 the held stock's spelling.)",
-  "note": "Clause by clause: each member's operation gloss is its Webster sense 1 (with Contradiction sense 2 for 'collides' and Acknowledgment sense 2 for 'recognition of truth'), quoted above. The set's organising claim \u2014 the words name operations in an argument, not synonyms for proof/result/clash/admitting \u2014 is the held supplement's own teaching point, quoted in pragmatic_notes. No clause left unsupported.",
+  "evidence": "Evidence, n. sense 1: That which makes evident or manifest; that which furnishes, or tends to furnish, proof; any mode of proof; the ground of belief or judgement. Consequence, n. sense 1: That which follows something on which it depends; that which is produced by a cause; a result. Contradiction, n. sense 1: An assertion of the contrary to what has been said or affirmed; denial of the truth of a statement or assertion; contrary declaration; gainsaying. Contradiction, n. sense 2: Direct opposition or repugnancy; inconsistency. Acknowledgment, n. sense 1: The act of acknowledging; admission; avowal; owning; confession. Acknowledgment, n. sense 2: The act of owning or recognizing in a particular character or relationship; recognition as regards the existence, authority, truth, or genuineness. (Webster's headword is spelled Acknowledgment; the entry's own closing line records the variant: 'Also: Acknowledgement' — the held stock's spelling.)",
+  "note": "Clause by clause: each member's operation gloss is its Webster sense 1 (with Contradiction sense 2 for 'collides' and Acknowledgment sense 2 for 'recognition of truth'), quoted above. The set's organising claim — the words name operations in an argument, not synonyms for proof/result/clash/admitting — is the held supplement's own teaching point, quoted in pragmatic_notes. No clause left unsupported.",
   "status": "VERIFIED",
-  "webster_1913_entry_evidence": "Evidence, n. sense 1: That which makes evident or manifest; that which furnishes, or tends to furnish, proof; any mode of proof; the ground of belief or judgement. Consequence, n. sense 1: That which follows something on which it depends; that which is produced by a cause; a result. Contradiction, n. sense 1: An assertion of the contrary to what has been said or affirmed; denial of the truth of a statement or assertion; contrary declaration; gainsaying. Contradiction, n. sense 2: Direct opposition or repugnancy; inconsistency. Acknowledgment, n. sense 1: The act of acknowledging; admission; avowal; owning; confession. Acknowledgment, n. sense 2: The act of owning or recognizing in a particular character or relationship; recognition as regards the existence, authority, truth, or genuineness. (Webster's headword is spelled Acknowledgment; the entry's own closing line records the variant: 'Also: Acknowledgement' \u2014 the held stock's spelling.)",
+  "webster_1913_entry_evidence": "Evidence, n. sense 1: That which makes evident or manifest; that which furnishes, or tends to furnish, proof; any mode of proof; the ground of belief or judgement. Consequence, n. sense 1: That which follows something on which it depends; that which is produced by a cause; a result. Contradiction, n. sense 1: An assertion of the contrary to what has been said or affirmed; denial of the truth of a statement or assertion; contrary declaration; gainsaying. Contradiction, n. sense 2: Direct opposition or repugnancy; inconsistency. Acknowledgment, n. sense 1: The act of acknowledging; admission; avowal; owning; confession. Acknowledgment, n. sense 2: The act of owning or recognizing in a particular character or relationship; recognition as regards the existence, authority, truth, or genuineness. (Webster's headword is spelled Acknowledgment; the entry's own closing line records the variant: 'Also: Acknowledgement' — the held stock's spelling.)",
   "webster_1913_headword": "Evidence (set: Consequence, Contradiction, Acknowledgment)"
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000010",
+    "ATOM-ELYC-000006"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000015",
+   "family": "ELIEX",
+   "ordinal": 14,
+   "reinforcement_atom_id": "ATOM-ELIEX-000014",
+   "remedial_atom_id": "ATOM-ELIEX-000010",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "39a8aef60da5ba3942dd1796f8743a095b6e2af17c58bbe8f17ce0d37255bb77",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-08/elala/container--year-08--elala--bank--wa8elala4.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "6Wv.01",
@@ -102,5 +114,23 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "evidence / consequence / contradiction / acknowledgement \u2014 academic vocabulary set"
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "3Wv.01",
+   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
+   "relation": "Cross-stage twin of this record's covering objective 6Wv.01: the framework repeats this objective text at Stage 3 as 3Wv.01.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "5Wv.01",
+   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
+   "relation": "Cross-stage twin of this record's covering objective 6Wv.01: the framework repeats this objective text at Stage 5 as 5Wv.01.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "evidence / consequence / contradiction / acknowledgement — academic vocabulary set"
 }

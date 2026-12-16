@@ -5,6 +5,14 @@
   "objective_code": "3Wv.02",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'big — graded size set' was checked for an entry in that source, and the entry was checked as carrying the record's material. The citation question is distinct from the definition question: the definition stands FLAGGED on the residue named in definition_verification (the big -> large rising step, the 'large' register clause, and the set stated as an ordered scale), which is outside the citation's support; the headword and member entries exist in the cited source and carry the set's members.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Big — Large, a. sense 1: Exceeding most other things of like kind in bulk, capacity, quantity... big; great; capacious; extensive; -- opposed to small. Huge, a.: Very large; enormous; immense; excessive. Enormous,...",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -51,18 +59,39 @@
   "date": "2026-12-15",
   "note": "FLAGGED, residue narrowed 2026-12-15. Carried by Webster's own entries: the opposite pole (Large, a. sense 1: 'Exceeding most other things of like kind in bulk... -- opposed to small'); the top steps' intensity (Huge: 'Very large; enormous; immense; excessive'; Enormous, discrimination paragraph: a thing is enormous when it 'far exceeds its proper average or standard, and becomes -- so to speak -- abnormal in its magnitude'). Still unsupported, exactly: (i) big -> large as a rising step -- Webster equates the two (Big, Syn.: 'Bulky; large; great'; Large sense 1 glosses itself 'big; great'), so no entry grades large above big; (ii) the register clause ('large' neutral and formal) -- no searched source states a register grading for this set; (iii) the set stated as an ordered scale. Genung's synonym doctrine (Practical Elements, diction chapters) carries only the general principle that synonyms differ in shade, not this ordering. The definition stands unchanged.",
   "status": "FLAGGED",
-  "webster_1913_headword": "Big (graded set: no Webster headword for the set)",
-  "webster_1913_entry_evidence": "Large, a. sense 1: Exceeding most other things of like kind in bulk, capacity, quantity... big; great; capacious; extensive; -- opposed to small. Huge, a.: Very large; enormous; immense; excessive. Enormous, discrimination: We speak of a thing as enormous when it overpasses its ordinary law of existence or far exceeds its proper average or standard, and becomes -- so to speak -- abnormal in its magnitude, degree, etc."
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'big — graded size set' was checked for an entry in that source, and the entry was checked as carrying the record's material. The citation question is distinct from the definition question: the definition stands FLAGGED on the residue named in definition_verification (the big -> large rising step, the 'large' register clause, and the set stated as an ordered scale), which is outside the citation's support; the headword and member entries exist in the cited source and carry the set's members.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Big — Large, a. sense 1: Exceeding most other things of like kind in bulk, capacity, quantity... big; great; capacious; extensive; -- opposed to small. Huge, a.: Very large; enormous; immense; excessive. Enormous,...",
-  "status": "VERIFIED"
+  "webster_1913_entry_evidence": "Large, a. sense 1: Exceeding most other things of like kind in bulk, capacity, quantity... big; great; capacious; extensive; -- opposed to small. Huge, a.: Very large; enormous; immense; excessive. Enormous, discrimination: We speak of a thing as enormous when it overpasses its ordinary law of existence or far exceeds its proper average or standard, and becomes -- so to speak -- abnormal in its magnitude, degree, etc.",
+  "webster_1913_headword": "Big (graded set: no Webster headword for the set)"
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000002",
+   "family": "ELIEX",
+   "ordinal": 1,
+   "reinforcement_atom_id": "ATOM-ELIEX-000002",
+   "remedial_atom_id": "ATOM-ELIEX-000001",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "763b4bef75f5f5041a4be257d2553fb02126b67cbf2e1843221f033919c4f151",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore and use synonyms for high frequency words, e.g. big, little, good Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "3Wv.02",

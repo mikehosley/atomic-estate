@@ -7,22 +7,22 @@
  },
  "citation_verification": {
   "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held as Knowledge Bank 038.",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'old / lazy \u2014 describing adjectives' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'old / lazy — describing adjectives' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Old \u2014 Old, a. sense 1: Not young; advanced far in years or life... as, an old horse. Lazy, a. sense 1: Disinclined to action or exertion; averse to labor; idle; shirking work.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Old — Old, a. sense 1: Not young; advanced far in years or life... as, an old horse. Lazy, a. sense 1: Disinclined to action or exertion; averse to labor; idle; shirking work.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u0259\u028ald \u02c8le\u026azi/",
+   "ipa": "/əʊld ˈleɪzi/",
    "stress_pattern": "primary",
    "syllable_count": 3
   },
   "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-02/elala/container--year-02--elala--bank--wa2elala2.md, carrying objective 2Wv.02. Carrying line: the container's code example, quoted verbatim in its probe items 1 and 3: 'one very old, lazy cat'. Expressive-vocabulary atom: the payload is adjective choice for character description, not the noun group frame itself.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "Describing adjective pair from the held worked example 'one very old, lazy cat': old (advanced in years \u2014 Webster, Old a. sense 1, illustrated by 'an old horse') and lazy (disinclined to action or exertion; inactive, slothful). Two adjectives stack inside one noun group, each adding a different property of the character described, so the reader pictures the cat before it acts."
+  "verified_definition": "Describing adjective pair from the held worked example 'one very old, lazy cat': old (advanced in years — Webster, Old a. sense 1, illustrated by 'an old horse') and lazy (disinclined to action or exertion; inactive, slothful). Two adjectives stack inside one noun group, each adding a different property of the character described, so the reader pictures the cat before it acts."
  },
  "couplers": {
   "back_coupler": {
@@ -56,16 +56,46 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Old, a. sense 1: Not young; advanced far in years or life; having lived till toward the end of the ordinary term of living; as, an old man; an old age; an old horse; an old tree. Lazy, a. sense 1: Disinclined to action or exertion; averse to labor; idle; shirking work. Lazy, a. sense 2: Inactive; slothful; slow; sluggish; as, a lazy stream.",
-  "note": "Clause by clause: (i) old as age \u2014 Webster Old sense 1, whose own illustrations include an animal ('an old horse'), the held example's case. (ii) lazy as character \u2014 Webster Lazy senses 1-2 (disinclined to exertion; inactive, slothful). (iii) the stacking claim \u2014 the two adjectives name different properties (age, temperament), which is what the pair of entries jointly shows; the held container's supplement states the general rule in Webster's own test sentence, 'in phrase, \"a wise ruler,\" wise is the adjective, expressing a property of ruler'. No clause left unsupported.",
+  "note": "Clause by clause: (i) old as age — Webster Old sense 1, whose own illustrations include an animal ('an old horse'), the held example's case. (ii) lazy as character — Webster Lazy senses 1-2 (disinclined to exertion; inactive, slothful). (iii) the stacking claim — the two adjectives name different properties (age, temperament), which is what the pair of entries jointly shows; the held container's supplement states the general rule in Webster's own test sentence, 'in phrase, \"a wise ruler,\" wise is the adjective, expressing a property of ruler'. No clause left unsupported.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Old, a. sense 1: Not young; advanced far in years or life; having lived till toward the end of the ordinary term of living; as, an old man; an old age; an old horse; an old tree. Lazy, a. sense 1: Disinclined to action or exertion; averse to labor; idle; shirking work. Lazy, a. sense 2: Inactive; slothful; slow; sluggish; as, a lazy stream.",
   "webster_1913_headword": "Old (with Lazy)"
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000009",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000001",
+   "family": "ELIEX",
+   "ordinal": 11,
+   "reinforcement_atom_id": "ATOM-ELIEX-000011",
+   "remedial_atom_id": "ATOM-ELYC-000009",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "8273226564640e5f27bf640982a9ea8c698a29a5392ba1b13de2390f8d1874c3",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-02/elala/container--year-02--elala--bank--wa2elala2.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "2Wv.02",
@@ -82,5 +112,5 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "old / lazy \u2014 describing adjectives"
+ "target_lexical_unit": "old / lazy — describing adjectives"
 }

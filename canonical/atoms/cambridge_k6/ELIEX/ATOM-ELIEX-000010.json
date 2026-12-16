@@ -5,6 +5,14 @@
   "objective_code": "5Wv.02",
   "stage": "Stage 5 (Grade 5)"
  },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Look (with Glance and Stare) — Look v.i. 1: To direct the eyes for the purpose of seeing something; to direct the eyes toward an object. Glance n. 2: A quick cast of the eyes;",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -55,15 +63,37 @@
   "webster_1913_entry_evidence": "Look v.i. 1: To direct the eyes for the purpose of seeing something; to direct the eyes toward an object. Glance n. 2: A quick cast of the eyes; a quick or a casual look; a swift survey; a glimpse. Stare v.i. 1: To look with fixed eyes wide open, as through fear, wonder, surprise, impudence, etc.; to fasten an earnest and prolonged gaze on some object.",
   "webster_1913_headword": "Look (with Glance and Stare)"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Look (with Glance and Stare) — Look v.i. 1: To direct the eyes for the purpose of seeing something; to direct the eyes toward an object. Glance n. 2: A quick cast of the eyes;",
-  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held as Knowledge Bank 038.",
-  "date": "2026-12-15"
- },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000009",
+    "ATOM-ELYC-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYT-000001",
+   "family": "ELIEX",
+   "ordinal": 10,
+   "reinforcement_atom_id": "ATOM-ELIEX-000010",
+   "remedial_atom_id": "ATOM-ELIEX-000009",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "1ca212538dee156bd1ce3fc2dde9d9a22cc963b85cae2c7a30e5f2524b21d104",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Explore synonyms and words conveying shades of meaning, and use them accurately in own writing Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "5Wv.02",

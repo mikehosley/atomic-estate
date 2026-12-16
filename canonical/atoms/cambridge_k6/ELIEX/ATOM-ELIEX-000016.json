@@ -66,6 +66,36 @@
   "websters_new_standard_1911_headword": "Alphabetical order (Preface)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000019",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000016",
+   "family": "ELIEX",
+   "ordinal": 16,
+   "reinforcement_atom_id": "ATOM-ELIEX-000016",
+   "remedial_atom_id": "ATOM-ELIEX-000019",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "c4d7b7b8c068995464273c582f126f16817528fb48f8c26d137c678829291b47",
+   "substrate_ref": "Webster's New Standard Dictionary of the English Language (1911) — US BASIS ONLY",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Webster's New Standard Dictionary of the English Language (1911), Preface (Knowledge Bank 128; US basis only, flagged on this record's face); carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "2Rv.03",
@@ -82,15 +112,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "alphabetical order",
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "5Rv.04",
    "objective_text": "Locate words efficiently in alphabetically organised lists.",
-   "stage": 5,
    "relation": "Same locating routine as this record's covering objective 2Rv.03, restated at Stage 5 as 5Rv.04: the framework text differs (it is not a cross-stage twin under the twin register's threshold), but no graded content is added — 'efficiently' names what the carrying line itself states, the strictly alphabetical arrangement 'making quick reference easy'. The difference is quoted here on the merits, and the substance — locating a word by alphabetical order — is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "alphabetical order"
 }

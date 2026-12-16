@@ -59,12 +59,41 @@
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
   "evidence": "Preface, point 4: 'The illustrations have been designed and engraved specially for the lessons in which they occur. Many of the engravings will serve admirably as the basis for oral lessons in language.' Lesson I: head words 'dog the ran'; '[Illustration: Running dog.]'; text: 'The dog. The dog ran.' Preface, point 2 (the placement the illustration shares): 'All new words are placed at the head of each lesson, to be learned before the lesson is read.'",
-  "note": "Clause by clause: (i) pictures in texts — every lesson carries an illustration, designed and engraved specially for that lesson, not stock decoration. (ii) as cues — the illustration is placed with the lesson's new words, before the reading text (Lesson I: the running dog stands between the head words 'dog, the, ran' and the sentences 'The dog. The dog ran.'), so the pictured referent is in front of the learner at the moment the unfamiliar word is met. (iii) to support understanding — the Preface's stated second use, engravings serving 'as the basis for oral lessons in language', is the picture carrying the word's meaning into talk. Limit stated plainly: no sentence in this source uses the framework's word 'cue'; the definition states the routine only as far as the source's design statement and lesson placement present it, and no further. No clause beyond that limit is claimed.",
-  "status": "VERIFIED",
   "mcguffey_1879_entry_evidence": "Preface, point 4: 'The illustrations have been designed and engraved specially for the lessons in which they occur.'",
-  "mcguffey_1879_headword": "Preface, point 4; Lesson I"
+  "mcguffey_1879_headword": "Preface, point 4; Lesson I",
+  "note": "Clause by clause: (i) pictures in texts — every lesson carries an illustration, designed and engraved specially for that lesson, not stock decoration. (ii) as cues — the illustration is placed with the lesson's new words, before the reading text (Lesson I: the running dog stands between the head words 'dog, the, ran' and the sentences 'The dog. The dog ran.'), so the pictured referent is in front of the learner at the moment the unfamiliar word is met. (iii) to support understanding — the Preface's stated second use, engravings serving 'as the basis for oral lessons in language', is the picture carrying the word's meaning into talk. Limit stated plainly: no sentence in this source uses the framework's word 'cue'; the definition states the routine only as far as the source's design statement and lesson placement present it, and no further. No clause beyond that limit is claimed.",
+  "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000019"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000018",
+   "family": "ELIEX",
+   "ordinal": 20,
+   "reinforcement_atom_id": "ATOM-ELIEX-000020",
+   "remedial_atom_id": "ATOM-ELIEX-000020",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "62c9d339704f78eaad6a3c85c853737457a74bbc9b325769f04dcdb3f7387f43",
+   "substrate_ref": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: McGuffey's First Eclectic Reader, Revised Edition (1879), Preface and Lesson I (Knowledge Bank 026); carrying lines quoted in definition_verification, with the limit of the source's wording stated there. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "1Rv.02",

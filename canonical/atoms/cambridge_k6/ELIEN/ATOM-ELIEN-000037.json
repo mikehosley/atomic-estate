@@ -1,81 +1,110 @@
 {
  "atom_id": "ATOM-ELIEN-000037",
- "target_lexical_unit": "collect — con- becomes col-",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Further develop how prefixes and suffixes are added and when the root or prefix changes: in- becomes im-, il-, ir-; con- becomes com-, col-, co-, cor-; ad- becomes ac-, af-, ag-, al-, ap-, ar-, as- — each 'for the sake of sound'",
   "objective_code": "6Ww.03",
   "stage": "Stage 6 (Grade 6)"
  },
+ "citation_verification": {
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.03 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines (McGuffey, Lessons 157, 164, 165): Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' (l",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Adding a prefix can change the prefix itself, and adding a suffix can change the root's end. 'In ... often becomes im, il, ir, or ig, for the sake of sound' (improper, illegal, irregular). 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation' (compress, collect, cohere, correct). 'Ad signifies to, and for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as'. At the root's end, suffixes bring the standing changes: final consonant doubled, silent e dropped, y changed to i.",
-  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/kəˈlɛkt/",
-   "syllable_count": 2,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 2
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 157, 164 and 165 (Knowledge Bank 029), carrying objective 6Ww.03; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 157, 164 and 165 (Knowledge Bank 029), carrying objective 6Ww.03; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "verified_definition": "Adding a prefix can change the prefix itself, and adding a suffix can change the root's end. 'In ... often becomes im, il, ir, or ig, for the sake of sound' (improper, illegal, irregular). 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation' (compress, collect, cohere, correct). 'Ad signifies to, and for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as'. At the root's end, suffixes bring the standing changes: final consonant doubled, silent e dropped, y changed to i."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELIEN-000032"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WORD_BOUNDARY"
-   ],
-   "trigger_patterns": [
-    "\\bcollect\\b|\\bcompress\\b|\\bcorrect\\b|\\billegal\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WORD_BOUNDARY",
-    "SUFFIX_BOUNDARY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000038",
+    "reinforcement_atom_id": "ATOM-ELIEN-000017",
+    "remedial_atom_id": "ATOM-ELIEN-000037"
+   },
    "semantic_transformation_rules": [
     "apply_spelling_pattern",
     "name_exceptions_in_container"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELIEN-000037",
-    "reinforcement_atom_id": "ATOM-ELIEN-000017",
-    "advancement_atom_id": "ATOM-ELIEN-000038"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SUFFIX_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000032"
+   ],
+   "trigger_patterns": [
+    "\\bcollect\\b|\\bcompress\\b|\\bcorrect\\b|\\billegal\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "mcguffey_1879_evidence": "Lesson 157: 'In ... often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con ... takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' Lesson 164: 'Ad ... for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as.'",
   "note": "Carrying lines (McGuffey, Lessons 157, 164, 165): Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' (lists con vert', com press', col lect', co here', cog'nate, cor rect'). Lesson 164: 'Ad signifies to, and for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as; as ad and verto, advert, to turn to.' Root-end changes under suffixes are the same book's Lessons 139 (doubling), 140 (drop e) and 143 ('Y is sometimes changed into i'). Clause by clause: (i) prefixes added to roots — the three lessons' lists; (ii) when the form changes — each lesson states the change and its ground (sound, ease of pronunciation, euphony); (iii) root changes under suffixes — Lessons 139/140/143 as cited on ATOM-ELIEN-000002/000003/000004's family ground. No clause left unsupported.",
-  "mcguffey_1879_evidence": "Lesson 157: 'In ... often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con ... takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' Lesson 164: 'Ad ... for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as.'"
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.03 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines (McGuffey, Lessons 157, 164, 165): Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' (l"
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000032"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000038",
+   "family": "ELIEN",
+   "ordinal": 37,
+   "reinforcement_atom_id": "ATOM-ELIEN-000017",
+   "remedial_atom_id": "ATOM-ELIEN-000037",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "34bbd745e319a0a1914f82a2e86e179afd4c59c7206a2d4f2d86342057b299ac",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 6,
-  "verified_stage_string": "Stage 6 (Grade 6)",
-  "previous_stage_string": "Stage 6 (Grade 6)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ww.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ww.03",
   "covering_objective_text_a3": "Further develop understanding of how to add prefixes and suffixes to root words, and when the root word changes.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ww.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.; carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only."
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
- }
+ },
+ "target_lexical_unit": "collect — con- becomes col-"
 }

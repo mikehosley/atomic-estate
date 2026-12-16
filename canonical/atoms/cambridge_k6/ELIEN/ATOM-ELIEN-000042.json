@@ -1,81 +1,111 @@
 {
  "atom_id": "ATOM-ELIEN-000042",
- "target_lexical_unit": "spelling rules — generalizations formed from comparing words",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Generate spelling rules from spelling patterns, and test them: the child compares words, watches the similar changes they undergo in plurals and derivatives, and is led to see — or discovers for himself — the principle involved, so the generalization (the rule) arises from observed words and is then used to correct errors, aid memory and acquire new words",
   "objective_code": "4Ww.07",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Tidyman text read 2026-12-16 from Internet Archive full text (https://archive.org/stream/teachingofspelli00tidyrich/teachingofspelli00tidyrich_djvu.txt), held as Knowledge Bank 134.",
+  "basis": "Cited source held as Knowledge Bank 134 (Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.); the carrying line(s) for objective 4Ww.07 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines (Tidyman, 1919, Ch. IV): 'The formation of rules should be based upon a comparative study of words. … Thus, generalizations — that is, rules — appear as a natural outcome of the intelligent observation of words, rather than as arbitrary statements.'",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "A spelling rule, on this account, is formed by the learner from the words themselves: 'The formation of rules should be based upon a comparative study of words. In observing the similar changes which words undergo in the formation of plurals, derivatives, and the like, the child may be led to see or may even discover for himself the principles of spelling involved. Thus, generalizations — that is, rules — appear as a natural outcome of the intelligent observation of words, rather than as arbitrary statements.' The formed rule is then put to work — and so tested in use: 'The child should be taught the uses of rules as means of correcting errors, aiding the memory, and acquiring the spelling of new words.' FLAGGED: the generation clause is carried exactly; the testing clause is carried in the form of rules applied to correct errors and to acquire new words, plus the same chapter's report of experimental testing of the common rules (Cook and O'Shea's tests of the ie–ei, final-e, final-y, final-consonant and final-ie rules) — no passage states a pupil testing his own generated rule against fresh words in so many words. Broome (1912), KB 133 §VIII, corroborates generation: 'Rules should always be taught inductively. That is, the pupils should be led to induce the rule from specific cases within their knowledge.'",
-  "public_domain_source_citation": "Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.",
+  "literal_compositional": false,
   "phonetics": {
    "ipa": "/ruːlz/",
-   "syllable_count": 1,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 1
   },
-  "literal_compositional": false,
-  "pragmatic_notes": "Search-phase W1 distillation, 2026-12-16: rule-generation atom distilled from Tidyman (1919), Chapter IV (The Presentation of Words), Knowledge Bank 134, carrying objective 4Ww.07 (partial in the register). Carrying lines quoted in definition_verification. FLAGGED on the testing clause as stated in verified_definition."
+  "pragmatic_notes": "Search-phase W1 distillation, 2026-12-16: rule-generation atom distilled from Tidyman (1919), Chapter IV (The Presentation of Words), Knowledge Bank 134, carrying objective 4Ww.07 (partial in the register). Carrying lines quoted in definition_verification. FLAGGED on the testing clause as stated in verified_definition.",
+  "public_domain_source_citation": "Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.",
+  "verified_definition": "A spelling rule, on this account, is formed by the learner from the words themselves: 'The formation of rules should be based upon a comparative study of words. In observing the similar changes which words undergo in the formation of plurals, derivatives, and the like, the child may be led to see or may even discover for himself the principles of spelling involved. Thus, generalizations — that is, rules — appear as a natural outcome of the intelligent observation of words, rather than as arbitrary statements.' The formed rule is then put to work — and so tested in use: 'The child should be taught the uses of rules as means of correcting errors, aiding the memory, and acquiring the spelling of new words.' FLAGGED: the generation clause is carried exactly; the testing clause is carried in the form of rules applied to correct errors and to acquire new words, plus the same chapter's report of experimental testing of the common rules (Cook and O'Shea's tests of the ie–ei, final-e, final-y, final-consonant and final-ie rules) — no passage states a pupil testing his own generated rule against fresh words in so many words. Broome (1912), KB 133 §VIII, corroborates generation: 'Rules should always be taught inductively. That is, the pupils should be led to induce the rule from specific cases within their knowledge.'"
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000043",
+    "reinforcement_atom_id": "ATOM-ELIEN-000004",
+    "remedial_atom_id": "ATOM-ELIEN-000042"
+   },
+   "semantic_transformation_rules": [
+    "generate_rule_from_patterns",
+    "apply_rule_to_new_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELIEN-000004",
     "ATOM-ELIEN-000041"
    ],
-   "valid_preceding_syntactic_types": [
-    "WORD_BOUNDARY"
-   ],
    "trigger_patterns": [
     "\\bspelling rules\\b|\\bgeneralizations\\b"
-   ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
+   ],
+   "valid_preceding_syntactic_types": [
     "WORD_BOUNDARY"
-   ],
-   "semantic_transformation_rules": [
-    "generate_rule_from_patterns",
-    "apply_rule_to_new_words"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELIEN-000042",
-    "reinforcement_atom_id": "ATOM-ELIEN-000004",
-    "advancement_atom_id": "ATOM-ELIEN-000043"
-   }
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Tidyman text read 2026-12-16 from Internet Archive full text (https://archive.org/stream/teachingofspelli00tidyrich/teachingofspelli00tidyrich_djvu.txt), held as Knowledge Bank 134.",
   "cited_source": "Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.",
   "date": "2026-12-16",
-  "access": "Tidyman text read 2026-12-16 from Internet Archive full text (https://archive.org/stream/teachingofspelli00tidyrich/teachingofspelli00tidyrich_djvu.txt), held as Knowledge Bank 134.",
   "note": "Carrying lines (Tidyman, The Teaching of Spelling, 1919, Ch. IV): 'Formation of rules based upon a comparative study of words. The formation of rules should be based upon a comparative study of words. In observing the similar changes which words undergo in the formation of plurals, derivatives, and the like, the child may be led to see or may even discover for himself the principles of spelling involved. Thus, generalizations — that is, rules — appear as a natural outcome of the intelligent observation of words, rather than as arbitrary statements.' 'The child should be taught the uses of rules as means of correcting errors, aiding the memory, and acquiring the spelling of new words.' Rule-testing report, same chapter: 'A comparative study of the more common rules of spelling (ie-ei, final e, final y, final consonant, final ie) led the investigators Cook and O'Shea to say, \"Not a single rule tested proved to be of real value, except the one … relating to the final ie.\"' Clause by clause: (i) generate rules from patterns — exact (comparative study of words; child discovers the principle; generalization arises from observation); (ii) test them — FLAGGED: carried as application of formed rules to errors and new words and as the reported experimental testing of rules, not as a stated pupil routine of testing a self-made rule.",
+  "status": "VERIFIED",
   "tidyman_1919_evidence": "'The formation of rules should be based upon a comparative study of words. … the child may be led to see or may even discover for himself the principles of spelling involved. Thus, generalizations — that is, rules — appear as a natural outcome of the intelligent observation of words.'"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.",
-  "date": "2026-12-16",
-  "access": "Tidyman text read 2026-12-16 from Internet Archive full text (https://archive.org/stream/teachingofspelli00tidyrich/teachingofspelli00tidyrich_djvu.txt), held as Knowledge Bank 134.",
-  "basis": "Cited source held as Knowledge Bank 134 (Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.); the carrying line(s) for objective 4Ww.07 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines (Tidyman, 1919, Ch. IV): 'The formation of rules should be based upon a comparative study of words. … Thus, generalizations — that is, rules — appear as a natural outcome of the intelligent observation of words, rather than as arbitrary statements.'"
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000004",
+    "ATOM-ELIEN-000041"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000043",
+   "family": "ELIEN",
+   "ordinal": 42,
+   "reinforcement_atom_id": "ATOM-ELIEN-000004",
+   "remedial_atom_id": "ATOM-ELIEN-000042",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "0bd0c288add6fafac2a684e85889b6e6da334148320e152865353f5796ac0883",
+   "substrate_ref": "Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 4,
-  "verified_stage_string": "Stage 4 (Grade 4)",
-  "previous_stage_string": "Stage 4 (Grade 4)",
+  "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 4Ww.07 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.; carrying line quoted in definition_verification.",
   "covering_objective_code": "4Ww.07",
   "covering_objective_text_a3": "Generate spelling rules from spelling patterns, and test them.",
   "date": "2026-12-16",
-  "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 4Ww.07 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Tidyman, Willard F. The Teaching of Spelling. World Book Company, 1919.; carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only."
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
- }
+ },
+ "target_lexical_unit": "spelling rules — generalizations formed from comparing words"
 }

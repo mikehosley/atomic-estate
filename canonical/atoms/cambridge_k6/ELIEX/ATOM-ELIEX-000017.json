@@ -58,14 +58,44 @@
  "definition_verification": {
   "access": "Title page, Preface and first article read 2026-12-15 from the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt), held as Knowledge Bank 126 (work 1816; held text the 1881 Harper & Brothers edition, flagged in citation_verification).",
   "cited_source": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
+  "crabb_1816_entry_evidence": "First article: 'To Abandon, Desert, Forsake, Relinquish. The idea of leaving or separating one's self from an object is common to these terms, which vary in the circumstances of the action.'",
+  "crabb_1816_headword": "To Abandon, Desert, Forsake, Relinquish (first article); Preface",
   "date": "2026-12-15",
   "evidence": "Title: 'English Synonymes Explained, in Alphabetical Order, with Copious Illustrations and Examples drawn from the Best Writers.' Preface: 'a writer whose business it was to mark the nice shades of distinction between words closely allied could not do justice to his subject without entering into all the relations of society'; and, of the arrangement within articles, 'I laid down to myself the plan of arranging the words according to the extent or universality of their acceptation, placing those first which had the most general sense and application, and the rest in order.' First article: 'To Abandon, Desert, Forsake, Relinquish. The idea of leaving or separating one's self from an object is common to these terms, which vary in the circumstances of the action.'",
   "note": "Clause by clause: (i) synonyms identified as a class — the work's whole matter is words 'closely allied' in meaning, its title's 'synonymes'. (ii) recorded — the synonymes are set down in alphabetical order with illustrations and examples; a printed record of groups, each article headed by its group ('To Abandon, Desert, Forsake, Relinquish'). (iii) discriminated, not merely listed — the Preface's 'nice shades of distinction' and the first article's separation of its four words by 'the circumstances of the action' show the recording carrying the difference, which is what makes the record usable to inform writing. The framework's 'interesting and significant' is the learner's selection criterion; the source states the recording-and-discrimination routine the selection feeds. No clause left unsupported.",
-  "status": "VERIFIED",
-  "crabb_1816_entry_evidence": "First article: 'To Abandon, Desert, Forsake, Relinquish. The idea of leaving or separating one's self from an object is common to these terms, which vary in the circumstances of the action.'",
-  "crabb_1816_headword": "To Abandon, Desert, Forsake, Relinquish (first article); Preface"
+  "status": "VERIFIED"
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000018",
+    "ATOM-ELIEX-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000017",
+   "family": "ELIEX",
+   "ordinal": 17,
+   "reinforcement_atom_id": "ATOM-ELIEX-000017",
+   "remedial_atom_id": "ATOM-ELIEX-000018",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "63d8bd5627528dcaf466eeceb0b673ab25423dca12f0add65254f4cd17db7ae7",
+   "substrate_ref": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Crabb, English Synonymes Explained (1816; held text 1881 edition), title, Preface and first article (Knowledge Bank 126); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "3Rv.02",
@@ -82,31 +112,31 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "recording synonyms",
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "4Rv.03",
    "objective_text": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 3Rv.02: the framework repeats this objective text word for word at Stage 4 as 4Rv.03 (exact twin set, twin register §8 row 9).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Rv.03",
    "objective_text": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
-   "stage": 5,
    "relation": "Cross-stage twin of this record's covering objective 3Rv.02: the framework repeats this objective text word for word at Stage 5 as 5Rv.03 (exact twin set, twin register §8 row 9).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Rv.03",
    "objective_text": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
-   "stage": 6,
    "relation": "Cross-stage twin of this record's covering objective 3Rv.02: the framework repeats this objective text word for word at Stage 6 as 6Rv.03 (exact twin set, twin register §8 row 9).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "recording synonyms"
 }
