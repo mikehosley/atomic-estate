@@ -1,1 +1,268 @@
-{"$schema":"https://json-schema.org/draft/2020-12/schema","properties":{"atom_id":{"pattern":"^ATOM-[A-Z]{3,6}-[0-9]{6}$","type":"string"},"core_lexical_properties":{"properties":{"literal_compositional":{"type":"boolean"},"phonetics":{"properties":{"ipa":{"type":"string"},"stress_pattern":{"type":"string"},"syllable_count":{"type":"integer"}},"required":["ipa","syllable_count","stress_pattern"],"type":"object"},"pragmatic_notes":{"type":"string"},"public_domain_source_citation":{"type":"string"},"verified_definition":{"type":"string"}},"required":["verified_definition","public_domain_source_citation","phonetics","literal_compositional"],"type":"object"},"couplers":{"properties":{"back_coupler":{"properties":{"downstream_routing_pointers":{"properties":{"advancement_atom_id":{"type":"string"},"reinforcement_atom_id":{"type":"string"},"remedial_atom_id":{"type":"string"}},"required":["remedial_atom_id","reinforcement_atom_id","advancement_atom_id"],"type":"object"},"semantic_transformation_rules":{"items":{"type":"string"},"type":"array"},"valid_succeeding_syntactic_types":{"items":{"type":"string"},"type":"array"}},"required":["valid_succeeding_syntactic_types","semantic_transformation_rules","downstream_routing_pointers"],"type":"object"},"front_coupler":{"properties":{"prerequisite_atom_ids":{"items":{"type":"string"},"type":"array"},"trigger_patterns":{"items":{"type":"string"},"type":"array"},"valid_preceding_syntactic_types":{"items":{"type":"string"},"type":"array"}},"required":["prerequisite_atom_ids","valid_preceding_syntactic_types","trigger_patterns"],"type":"object"}},"required":["front_coupler","back_coupler"],"type":"object"},"linguistic_container_type":{"enum":["STANDARD_POS_NOUN","STANDARD_POS_VERB","STANDARD_POS_ADJECTIVE","STANDARD_POS_ADVERB","VERTICAL_HOMOPHONE_HOMONYM","VERTICAL_SYNONYM_ANTONYM","VERTICAL_IDIOM_NON_COMPOSITIONAL","VERTICAL_FIGURATIVE_IRONY_SARCASM"],"type":"string"},"status_diagnostics":{"properties":{"build_validation_passed":{"type":"boolean"},"is_populated":{"type":"boolean"},"requires_ingestion_fill":{"type":"boolean"}},"required":["is_populated","requires_ingestion_fill","build_validation_passed"],"type":"object"},"target_lexical_unit":{"type":"string"}},"required":["atom_id","target_lexical_unit","linguistic_container_type","core_lexical_properties","couplers","status_diagnostics"],"title":"AtomicSkillsBankEntry","type":"object"}
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "properties": {
+  "atom_id": {
+   "pattern": "^ATOM-[A-Z]{3,6}-[0-9]{6}$",
+   "type": "string"
+  },
+  "core_lexical_properties": {
+   "properties": {
+    "literal_compositional": {
+     "type": "boolean"
+    },
+    "phonetics": {
+     "properties": {
+      "ipa": {
+       "type": "string"
+      },
+      "stress_pattern": {
+       "type": "string"
+      },
+      "syllable_count": {
+       "type": "integer"
+      }
+     },
+     "required": [
+      "ipa",
+      "syllable_count",
+      "stress_pattern"
+     ],
+     "type": "object"
+    },
+    "pragmatic_notes": {
+     "type": "string"
+    },
+    "public_domain_source_citation": {
+     "type": "string"
+    },
+    "verified_definition": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "verified_definition",
+    "public_domain_source_citation",
+    "phonetics",
+    "literal_compositional"
+   ],
+   "type": "object"
+  },
+  "couplers": {
+   "properties": {
+    "back_coupler": {
+     "properties": {
+      "downstream_routing_pointers": {
+       "properties": {
+        "advancement_atom_id": {
+         "type": "string"
+        },
+        "reinforcement_atom_id": {
+         "type": "string"
+        },
+        "remedial_atom_id": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "remedial_atom_id",
+        "reinforcement_atom_id",
+        "advancement_atom_id"
+       ],
+       "type": "object"
+      },
+      "semantic_transformation_rules": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      "valid_succeeding_syntactic_types": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     },
+     "required": [
+      "valid_succeeding_syntactic_types",
+      "semantic_transformation_rules",
+      "downstream_routing_pointers"
+     ],
+     "type": "object"
+    },
+    "front_coupler": {
+     "properties": {
+      "prerequisite_atom_ids": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      "trigger_patterns": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      "valid_preceding_syntactic_types": {
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      }
+     },
+     "required": [
+      "prerequisite_atom_ids",
+      "valid_preceding_syntactic_types",
+      "trigger_patterns"
+     ],
+     "type": "object"
+    }
+   },
+   "required": [
+    "front_coupler",
+    "back_coupler"
+   ],
+   "type": "object"
+  },
+  "linguistic_container_type": {
+   "enum": [
+    "STANDARD_POS_NOUN",
+    "STANDARD_POS_VERB",
+    "STANDARD_POS_ADJECTIVE",
+    "STANDARD_POS_ADVERB",
+    "VERTICAL_HOMOPHONE_HOMONYM",
+    "VERTICAL_SYNONYM_ANTONYM",
+    "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+    "VERTICAL_FIGURATIVE_IRONY_SARCASM"
+   ],
+   "type": "string"
+  },
+  "status_diagnostics": {
+   "properties": {
+    "build_validation_passed": {
+     "type": "boolean"
+    },
+    "is_populated": {
+     "type": "boolean"
+    },
+    "requires_ingestion_fill": {
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "is_populated",
+    "requires_ingestion_fill",
+    "build_validation_passed"
+   ],
+   "type": "object"
+  },
+  "target_lexical_unit": {
+   "type": "string"
+  },
+  "packet_header": {
+   "type": "object",
+   "description": "Packet header (format ASB-PACKET-1), added 2026-12-16 under the six-gap packet-switching programme: per-record verification (substrate reference + substance hash), rests-on/sequence fields, priority class, and review-by (TTL). Carried by every canonical atom record from 2026-12-16; re-verified standing by estate-tools/validation/integrity_sweep.py.",
+   "required": [
+    "format",
+    "verification",
+    "rests_on",
+    "sequence",
+    "priority_class",
+    "review_by"
+   ],
+   "properties": {
+    "format": {
+     "const": "ASB-PACKET-1"
+    },
+    "verification": {
+     "type": "object",
+     "required": [
+      "substrate_ref",
+      "substance_sha256",
+      "verified_on"
+     ],
+     "properties": {
+      "substrate_ref": {
+       "type": [
+        "string",
+        "null"
+       ]
+      },
+      "substance_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "verified_on": {
+       "type": "string"
+      }
+     }
+    },
+    "rests_on": {
+     "type": "object",
+     "required": [
+      "prerequisite_atom_ids",
+      "necessity"
+     ],
+     "properties": {
+      "prerequisite_atom_ids": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "necessity": {
+       "enum": [
+        "NECESSARY",
+        "NONE_DECLARED"
+       ]
+      }
+     }
+    },
+    "sequence": {
+     "type": "object",
+     "required": [
+      "family",
+      "ordinal"
+     ],
+     "properties": {
+      "stage": {
+       "type": [
+        "integer",
+        "string",
+        "null"
+       ]
+      },
+      "family": {
+       "type": "string"
+      },
+      "ordinal": {
+       "type": "integer"
+      }
+     }
+    },
+    "priority_class": {
+     "enum": [
+      "EXAM_LOAD_BEARING",
+      "STANDARD",
+      "SUPPLEMENTAL"
+     ]
+    },
+    "review_by": {
+     "type": "string",
+     "format": "date"
+    }
+   }
+  }
+ },
+ "required": [
+  "atom_id",
+  "target_lexical_unit",
+  "linguistic_container_type",
+  "core_lexical_properties",
+  "couplers",
+  "status_diagnostics"
+ ],
+ "title": "AtomicSkillsBankEntry",
+ "type": "object"
+}
