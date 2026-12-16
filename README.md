@@ -76,7 +76,7 @@ file.
 
 This standard is published for reading and study, and all rights are
 reserved by the proprietor. The whole bank as a downloadable copy is
-a product, priced at US$15,000: to buy it, open a pull request from
+a product, priced at US$150,000: to buy it, open a pull request from
 your named GitHub account stating who you are and the use you
 intend, and the copy is delivered on approval and payment. Querying
 the bank and building on the answers you receive is welcome; taking
