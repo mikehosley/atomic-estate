@@ -29,8 +29,9 @@ the standard, without compromise.
 | Australian spine (SCSA), Years 1–12 | **REAL — skeleton** | 273 curriculum codes standing as the load-bearing spine |
 | Senior book, Grades 10–12 | **REAL — decomposed** | 558 lessons resolved into 5,554 atom occurrences, 3,439 distinct atoms |
 | Remedial containers, Years 1–9 | **REAL** | 246 containers in 18 volumes |
+| Senior containers, Year 10 | **GAP — named** | Three draft containers stand in `containers/year-10/`; there is no complete Year 10 container layer yet |
 | Cambridge Years 7–12 | **PLANNED — in progress** | Crosswalk from the Australian spine is the current tranche ([register](docs/scsa-y1-12-atomic-enrichment-register.md)) |
-| WA5ELAP2 / WA6ELAP2 containers | **GAP — named** | No source document exists; the gap is carried on the face of the containers manifest, not filled by invention |
+| WA5ELAP2 / WA6ELAP2 containers | **GAP — named** | A container text for each code stands in `containers/` (Years 5 and 6), held from the bank's local file of record; neither text is placed in the 18 semester volumes, and the containers manifest still carries both as an open gap. Nothing was invented to fill the volumes; the placement is the unfinished step |
 | Pre-primary (WA0) | **GAP — named** | The arc begins at Year 1; no Pre-primary atoms yet |
 | Retrieval proof | **GAP — named** | The bank is mapped at catalogue addresses; a formal retrieval test over the whole stock has not yet been run |
 
