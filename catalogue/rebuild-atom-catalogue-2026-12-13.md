@@ -8,6 +8,8 @@
 
 **Counts.** Atoms by family: ELAP 44 · ELALA 48 · ELAT 22 · ELYA 28 · ELYC 36 · ELAI 19 · ELIEN 14 · ELICR 9 · ELICO 9 · ELYI 10 · ELYT 9 · ELIEX 20 · ELAW 5 = **273**. Separation (per atom): SEPARABLE 262 · FUSED–EXEMPLAR 10 · FUSED–STATEMENT 1 — the bank's confirmed fused containers are 6, all in ELAP; the fused atoms are those containers' atoms.
 
+**Amendment — 16 Dec 2026 (evening), tranche T-S4.** The entries headed WA5ELAP2 and WA6ELAP2 in the ELAP section were extracted on 13 Dec from the step-2 records of the spelling/morphology bodies then holding those numbers. Those atoms now stand as the spelling rungs WA5ELAP1-RUNG-SPELLING / WA6ELAP1-RUNG-SPELLING (re-identified 16 Dec 2026), and the two entries stand as their catalogue entries under that identity, each carrying a supersession note on its face. The codes' standing atoms — the reading-fluency atoms, converted into the y5/y6 chunks on 16 Dec 2026 — are **adopted into this catalogue** by the adoption addendum at the end of the ELAP section, in this catalogue's own pattern. The catalogue therefore now carries **275 atom entries** (ELAP 46); the 273 above stands as the count of the 13 Dec assembly. Reconciliation of record: `docs/ts4-wa5elap2-wa6elap2-reconciliation-2026-12-16.md`.
+
 **Carried forward to Phase 2 as intake evidence (the digestible criterion).** Density, from the pilot checkpoint: G11 carries 1,353 book atoms = **17.3 atoms per delivered day**; G12 1,337 = **17.1 per delivered day**; the pilot module M7 rose under consolidation from 15.2 to 16.3 extracted atoms/day. Fit in Phase 2 is measured against the calendar AND against this intake evidence — what a teacher and a student can actually take in per day — not against load alone.
 
 **Next sector (named, not folded in).** The 21 senior sentence components (`components/` S01–S21) are a different kind, held separately; their catalogue pass is the next sector after this one. WA10ELAW1 remains a hole (no container exists). Nothing in this catalogue pre-builds Phase 2's consolidation — the phase gate is real.
@@ -509,6 +511,8 @@ Parent container: WA5ELAP1 · family ELAP · divided part 3 of 3 · separation f
 **Voice: voice carries the capture — the read-aloud performance and its diction are the evidence; no written artefact is owed.**
 
 ### WA5ELAP2
+**Superseded as this code's entry — 16 Dec 2026 (evening), tranche T-S4.** The entry below is the spelling/morphology atom extracted 13 Dec 2026. That atom now stands as WA5ELAP1-RUNG-SPELLING (re-identified 16 Dec 2026), and this entry stands as its catalogue entry under that identity. The code WA5ELAP2 is carried by the reading-fluency atom adopted into this catalogue by the adoption addendum at the end of the ELAP section. Reconciliation: `docs/ts4-wa5elap2-wa6elap2-reconciliation-2026-12-16.md`.
+
 Parent container: WA5ELAP2 · family ELAP · separation flag (step 2): SEPARABLE
 
 **Statement.** Build and spell new words from known words — bases, prefixes, suffixes, origins, letter patterns and spelling rules working together.
@@ -574,6 +578,8 @@ Parent container: WA6ELAP1 · family ELAP · divided part 2 of 2 · separation f
 **Voice: written artefact stands (spelling is the evidence); voice may carry rehearsal and dictation-response only.**
 
 ### WA6ELAP2
+**Superseded as this code's entry — 16 Dec 2026 (evening), tranche T-S4.** The entry below is the spelling/morphology atom extracted 13 Dec 2026. That atom now stands as WA6ELAP1-RUNG-SPELLING (re-identified 16 Dec 2026), and this entry stands as its catalogue entry under that identity. The code WA6ELAP2 is carried by the reading-fluency atom adopted into this catalogue by the adoption addendum at the end of the ELAP section. Reconciliation: `docs/ts4-wa5elap2-wa6elap2-reconciliation-2026-12-16.md`.
+
 Parent container: WA6ELAP2 · family ELAP · separation flag (step 2): SEPARABLE
 
 **Statement.** Spell new words, including technical words, by working from known words, origins and roots, bases, prefixes, suffixes, letter patterns and spelling rules.
@@ -585,6 +591,36 @@ Parent container: WA6ELAP2 · family ELAP · separation flag (step 2): SEPARABLE
 **Separation.** Separated — the structure statement stands clean of its Australian rendering; the rendering (examples, word stock, delivery) belongs to the Australian silo and forms no part of this record.
 
 **Voice: written artefact stands (spelling is the evidence); voice may carry rehearsal and dictation-response only.**
+
+## Adoption addendum — 16 Dec 2026 (evening), tranche T-S4
+
+The two entries below are adopted into this catalogue as the entries of record for WA5ELAP2 and WA6ELAP2, in the catalogue's own pattern, transcribed from the standing chunk atom records (converted 16 Dec 2026). They replace, as the codes' entries, the spelling/morphology entries above, which stand re-headed to the spelling-rung atoms by the supersession notes on their faces. Checker verification for both atoms: y5/y6 chunk checker-verification notes, 16 Dec 2026 (evening). Reconciliation: `docs/ts4-wa5elap2-wa6elap2-reconciliation-2026-12-16.md`.
+
+### WA5ELAP2
+Parent container: WA5ELAP2 · family ELAP · separation flag (step 2): SEPARABLE
+
+**Statement.** Read Year 5 texts aloud and silently with phrasing and fluency — grouping words into meaningful phrases, using contextual, grammatical and phonic knowledge to work through difficulty — and monitor meaning while reading: noticing when the text stops making sense, stopping, and repairing it (re-reading, reading on, or re-checking a word) without being prompted.
+
+**Characteristics.** Performance class: skill performance (phonics). Mode: print-receptive (reading). Grain: single performance at the skill kind's floor — the parent container was already an atom. Repertoire: no inventory — the performance is the whole content. Direction: reading.
+
+**Load-bearing.** Carries: WA curriculum code WA5ELAP2, whole — this atom is the code's single performance. Rests on it: the ELAP family's own Year 6 rung builds on it; and ELYA2's reading process at every year (monitored fluent reading is its operating performance).
+
+**Separation.** Separated — the structure statement stands clean of its Australian rendering; the rendering (examples, word stock, delivery) belongs to the Australian silo and forms no part of this record.
+
+**Voice: voice carries the capture — the read-aloud performance and its diction are the evidence; no written artefact is owed.**
+
+### WA6ELAP2
+Parent container: WA6ELAP2 · family ELAP · separation flag (step 2): SEPARABLE
+
+**Statement.** Read Year 6 texts with phrasing and fluency, monitor meaning and repair breakdowns unprompted, and evaluate how a text is built — naming the text structure the writer has used, identifying the language features doing the work, and saying what meaning or effect each choice creates for the reader.
+
+**Characteristics.** Performance class: skill performance (phonics). Mode: print-receptive (reading). Grain: single performance at the skill kind's floor — the parent container was already an atom. Repertoire: no inventory — the performance is the whole content. Direction: reading.
+
+**Load-bearing.** Carries: WA curriculum code WA6ELAP2, whole — this atom is the code's single performance. Rests on it: nothing later in its own family — a terminal rung of its line; and ELYA2's reading process at every year (monitored fluent reading and the evaluation of text structure and language features are its operating performance at this weight).
+
+**Separation.** Separated — the structure statement stands clean of its Australian rendering; the rendering (examples, word stock, delivery) belongs to the Australian silo and forms no part of this record.
+
+**Voice: voice carries the capture — the read-aloud performance and its diction are the evidence; no written artefact is owed.**
 
 ## Family ELALA — language analysis (48 atoms)
 

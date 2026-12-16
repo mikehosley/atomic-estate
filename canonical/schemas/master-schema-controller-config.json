@@ -249,6 +249,23 @@
    "framework": "SCSA (Western Australian) curriculum",
    "role": "Proof and quarry: the Australian estate is parked as the gift; its lessons are applied to Cambridge. Cambridge is the first market; SCSA is the first work (owner ruling, 15 Dec 2026).",
    "years": "Pre-primary to Year 12 (the estate's load-bearing spine runs Year 1–12; Pre-primary WA0 is a named gap)"
+  },
+  "wa_kindergarten": {
+   "dialect": "Australian English",
+   "framework": "SCSA Kindergarten Curriculum Guidelines (Western Australian)",
+   "source": "Held harvest KB 131 — the Kindergarten Curriculum Guidelines and their companion Quick Reference; the 42 records were verified against the Guidelines' outcome tables (Kindergarten build, 16 Dec 2026).",
+   "stage_key": "K",
+   "stage_string": "Kindergarten (K)",
+   "grade_value": 0,
+   "code_form": "KCG <outcome>.<part>(<sub-part>) — e.g. KCG 5.4(a)/(b)",
+   "outcomes": {
+    "1": "Identity",
+    "2": "Connecting and Contributing",
+    "3": "Wellbeing",
+    "4": "Learning and Thinking",
+    "5": "Communication"
+   },
+   "standing": "42 atom records in canonical/atoms/cambridge_k6 carry kindergarten_kcg_mapping against this framework: 43 of 43 focus points covered-verified (ATOM-ELAT-000067 carries 5.4(a)/(b) jointly). These records claim no Cambridge 0058 carriage — 0058 has no Kindergarten stage; they stand inside the K-6 frame at stage K by position. Declared 2026-12-16 (evening) so the A13 grade-stage and framework rules can exercise the band (closure of the config cause under FIX-A13-D1-007–010)."
   }
  },
  "grade_stage_map": {
@@ -278,9 +295,33 @@
    "Stage 3": "Grade 2-3",
    "Stage 4": "Grade 3-4",
    "Stage 5": "Grade 4-5",
-   "Stage 6": "Grade 5-6"
+   "Stage 6": "Grade 5-6",
+   "Stage K": "Kindergarten"
   },
-  "note": "The Cambridge K in the K-6 build is a stage label; there is no K-year atom content. The WA arc starts at Year 1.",
+  "wa_bands": {
+   "Kindergarten": [
+    0
+   ],
+   "Primary": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "Lower Secondary": [
+    7,
+    8,
+    9
+   ],
+   "Upper Secondary": [
+    10,
+    11,
+    12
+   ]
+  },
+  "note": "The Cambridge K in the K-6 build is a stage label. Amended 2026-12-16 (evening): WA Kindergarten atom content now stands in the bank — 42 records carrying Kindergarten Curriculum Guidelines (KCG) codes, placed by the Kindergarten build of 16 Dec 2026 — and the Kindergarten band is declared in this map (wa_bands.Kindergarten, grade value 0; cambridge_primary_stages_as_used_in_records 'Stage K') and under frameworks.wa_kindergarten. The WA spine arc starts at Year 1; Kindergarten is a separate band under its own Guidelines framework, not a spine year. (The earlier sentence of this note — 'there is no K-year atom content' — stood from compilation until this amendment and is superseded by it.)",
   "subjects": {
    "English": [
     1,
@@ -399,13 +440,13 @@
   "docs/a3-cambridge-objective-verification-2026-12-15.md (verified 0058 strand codes)",
   "Owner rulings of 15 Dec 2026 (voice, sequence, monetization, single-hand rule) — these govern wherever a source draft conflicts"
  ],
- "status": "compiled — validation window (register A13) not yet run",
+ "status": "compiled — validation window (register A13) run; amended 2026-12-16 (evening): Kindergarten band declared (grade_stage_map.wa_bands + frameworks.wa_kindergarten), closing the config cause under FIX-A13-D1-007–010",
  "validation": {
   "a13_window": "PLANNED — the four-day system validation window starts once this configuration lands; it is not part of the A9 compilation run.",
   "entry_schema": "canonical/schemas/atomic_skills_bank_entry.schema.json",
   "validator": "scripts/hooks/validate_atomic_skills_bank.py"
  },
- "version": "1.0.0",
+ "version": "1.1.0",
  "voice": {
   "accent": "The American R stays hard, unapologised for.",
   "ingestion": "Student voice enters anonymously: clip and diction grading live in the student's own file only; only metadata crosses to the Knowledge Bank, hashed back to the student ID. Student voice never enters the engine or any repository.",

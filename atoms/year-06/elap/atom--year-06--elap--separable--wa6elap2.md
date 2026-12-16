@@ -6,8 +6,8 @@ family: "ELAP"
 mode: "voice-carried"
 mode_basis: "DERIVED"
 separation: "SEPARABLE"
-catalogue_source: "desk-built 2026-12-16 in the pattern of rebuild-atom-catalogue-2026-12-13.md (not an entry in that catalogue)"
-checker_status: "to be verified"
+catalogue_source: "rebuild-atom-catalogue-2026-12-13.md — adopted into the catalogue of record by the adoption addendum of 16 Dec 2026 (evening), tranche T-S4"
+checker_status: "verified 2026-12-16 (evening) — checker-verification--wa6elap2-2026-12-16.md (canonical/scsa_y1_9/y6)"
 ---
 
 # WA6ELAP2

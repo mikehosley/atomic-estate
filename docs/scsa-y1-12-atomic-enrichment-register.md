@@ -149,6 +149,23 @@ Named GAPs already on the record (`containers/manifest.json`):
 - **T-S4 — WA5ELAP2 / WA6ELAP2 source decision.** Owner/desk decision on
   placing the two local container texts into semester-volume Docs; only
   then migration.
+  - **STATUS — RUN 16 Dec 2026 (evening).** The reconciliation is recorded
+    at `docs/ts4-wa5elap2-wa6elap2-reconciliation-2026-12-16.md`.
+    Determination: the codes are carried by the reading-fluency bodies
+    (SCSA's revised v8.0 sentences for both codes are fluency sentences in
+    both SCSA versions — phonics currency check, 12 Dec 2026; the gather's
+    spelling sentences match neither); the spelling/morphology bodies
+    stand as spelling rungs under WA5ELAP1 / WA6ELAP1, their
+    `former_number` carried as history, with no claim on the ELAP2 codes.
+    The fluency container texts stand in the Year 5 / Year 6 Semester 1
+    volumes, verified by read-back the same evening; migration (the
+    16 Dec placement conversion) stands completed. The spine skeleton's
+    sentences for the two codes are not rewritten — the skeleton is
+    uniformly the gather's text, and the divergence stands named on the
+    reconciliation record. Both codes' five closing items were closed in
+    the same sitting (checker verification notes in the y5/y6 chunks;
+    catalogue adoption addendum in
+    `catalogue/rebuild-atom-catalogue-2026-12-13.md`).
 - **T-S5 — Verification.** Retrieval test re-run against the enlarged
   estate; AssetOS manifest regenerated from the repo census (the
   `sync-assetos-manifest` automation is itself a GAP — see Part 5).

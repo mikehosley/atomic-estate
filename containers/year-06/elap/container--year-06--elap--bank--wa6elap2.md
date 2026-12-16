@@ -7,6 +7,7 @@ source_kind: "local desk file — the bank's container file of record (no Google
 source_path: "files/skills-bank-components/remedial-containers/WA6ELAP2-container-2026-12-13.md (teaching goal files)"
 source_container_id: "WA6ELAP2"
 source_state: "Sector-2 GAP per containers/manifest.json: text held only as a local desk file, placed in no semester-volume Doc. Placed into containers/ by the first pour, 15 Dec 2026; body verbatim from the file of record."
+volume_placement: "Skills Bank — Remedial Layer — Year 6 Semester 1 (Google Doc 1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc): this container's full text stands in the volume under the heading 'Remedial container — WA6ELAP2 (Year 6, phonics spine, build order 1)'; verified by read-back 2026-12-16 (evening). The source_state line above stands as the first-pour provenance note; it is superseded on placement by this field."
 ---
 
 # Remedial container — WA6ELAP2 (Year 6, phonics spine, build order 1)
@@ -56,3 +57,13 @@ This container adds structure evaluation to the Year 5 fluency operation: reader
 **Bibliography — Batch 2 draw.** Public domain: McGuffey, *McGuffey's Second Eclectic Reader* (1879), Project Gutenberg #14668 — Preface and Contents, quoted exactly.
 
 **Fill note.** Original container text above is unchanged; this supplement is appended only and is keyed to this container's own rung, not generic bulk.
+
+## Closure note — 16 Dec 2026 (evening), tranche T-S4
+
+Appended only; the container text above is unchanged. The five closing items for WA6ELAP2 are closed in this sitting:
+
+- **Checker status: VERIFIED.** The probe line and the State line above carry "to be verified" as built 13 Dec 2026; the verification now stands recorded at `canonical/scsa_y1_9/y6/checker-verification--wa6elap2-2026-12-16.md` (code sentence exact against SCSA's revised v8.0 sentence per the phonics currency check of 12 Dec 2026; statement coverage read clause by clause; chunk conversion sample exact).
+- **Catalogue of record.** This container's atom stands adopted into `catalogue/rebuild-atom-catalogue-2026-12-13.md` by the adoption addendum of 16 Dec 2026 (evening).
+- **Bibliography.** Supported — the Batch 2 supplement above (McGuffey, *McGuffey's Second Eclectic Reader*, 1879, PG #14668), the authority held whole in the substrate (KB 212, resident 29); quotations re-verified against the held text the same evening.
+- **Two-body reconciliation (T-S4).** Recorded at `docs/ts4-wa5elap2-wa6elap2-reconciliation-2026-12-16.md`: this fluency body carries the code; the spelling body stands as the rung WA6ELAP1-RUNG-SPELLING and carries no claim on WA6ELAP2.
+- **Semester-volume placement.** This container's text stands in *Skills Bank — Remedial Layer — Year 6 Semester 1* (see the `volume_placement` field in this file's frontmatter), verified by read-back 16 Dec 2026 (evening) — the volume carries the heading, code sentence, rung statement, probe, practice element, routing lines, dose and the Batch 2 supplement. The Sector-2 GAP wording in `source_state` stands as first-pour provenance; placement is recorded by the frontmatter field.
