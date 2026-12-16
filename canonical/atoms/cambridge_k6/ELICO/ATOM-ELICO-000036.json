@@ -48,7 +48,7 @@
   }
  },
  "definition_verification": {
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held in the company source library. Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held as Knowledge Bank 026. Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
   "note": "Carrying lines (McGuffey's First Eclectic Reader, Preface, point 4): 'The illustrations have been designed and engraved specially for the lessons in which they occur. Many of the engravings will serve admirably as the basis for oral lessons in language.' The visual element is made for the lesson it stands in and itself carries lesson work. Dictionary check (Webster 1913, 'Illustration', n. 3): 'A picture designed to decorate a volume or elucidate a literary work.'",
@@ -62,8 +62,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's target unit 'illustration' was checked against that source's Preface, and the Preface was checked as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held as Knowledge Bank 026.",
+  "basis": "Cited source held as Knowledge Bank 026 (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's target unit 'illustration' was checked against that source's Preface, and the Preface was checked as carrying the record's material.",
   "evidence": "Preface point 4 read in the construction pass; evidence stands on this record's face in definition_verification."
  },
  "stage_verification": {

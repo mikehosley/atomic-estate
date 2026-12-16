@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAT-000082",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts sentences that contain and — notice the joining word and what it connects",
+  "objective_code": "1Rg.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 from Internet Archive full texts: Arnold & Kittredge, The Mother Tongue, Book I (1900), at https://archive.org/stream/mothertonguebook00arno_0/mothertonguebook00arno_0_djvu.txt (sections 354-355 read at the carrying passage); Dunton & Kelley, Inductive Course in English — Language Lessons for Grammar Grades (copyright 1901-1903; 1905 printing), at https://archive.org/stream/languagelessons01kellgoog/languagelessons01kellgoog_djvu.txt (Lessons CXXVII-CXXVIII read at the carrying passage). The companion First Book (1900) was also read in full text and contains no conjunction lesson; that negative finding is recorded in Knowledge Bank 172.",
+  "basis": "Cited sources held as Knowledge Bank 155 (Arnold & Kittredge, The Mother Tongue, Book I, 1900 — held in the search phase; the conjunction sections drawn here were not drawn in that entry's substance note, which is recorded in report R2-B) and Knowledge Bank 172 (Dunton & Kelley, Inductive Course in English). Both are pre-1930 United States publications, public domain; the records distil substance in house words under the standing lawful-distillation method, with short carrying lines quoted for verification. LANE-LEAD CORRECTION: the search lane's attribution (Loomis Dunton & C. Edward Clark, 'First Primary Language Book', 1901) is false — that title is O. S. Reimold's (World Book Co., 1906/1914) and Dunton's language-course collaborator was Kelley; the correction stands on the face of Knowledge Bank 172.",
+  "cited_source": "Arnold & Kittredge, The Mother Tongue, Book I (1900), sections 354-355; Dunton & Kelley, Inductive Course in English — Language Lessons for Grammar Grades, Lessons CXXVII-CXXVIII",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: Mother Tongue section 354 ('And is called a conjunction because it joins or connects words') with its grouped example sentences and section 355's find-the-conjunction exercise; Dunton & Kelley Lesson CXXVIII ('Study the little words and, but, or, and if in the sentences just given') and Lesson CXXVII's compound-sentence specimen containing and.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ənd/",
+   "stress_pattern": "unstressed (weak form); strong form /ænd/",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-B): distilled from Arnold & Kittredge (1900), sections 354-355, and Dunton & Kelley, Lessons CXXVII-CXXVIII, carrying objective 1Rg.04 — the Stage 1 floor of the conjunction family whose Stage 2 form (and, but, because, if, when) already stands at ATOM-ELALA-000038. The period exercise form is identical at both levels: sentences are set before the child in groups, the joining word is found inside them, and what it connects is named. Stated limit on the face: the Mother Tongue is the series' entry book for the youngest pupils and carries the exercise at this level directly; the Dunton & Kelley conjunction lessons stand in the course's Grammar Grades volume, one step up the same graded course — the stage placement of this record rests on the objective itself and on the Mother Tongue's primary-level form.",
+  "public_domain_source_citation": "Arnold, S. L. & Kittredge, G. L. The Mother Tongue, Book I (Ginn & Company, 1900); Dunton, L. & Kelley, A. H. Inductive Course in English (Thompson, Brown & Co., copyright 1901-1903) — public-domain texts; substance distilled in house words.",
+  "verified_definition": "Some sentences carry the little word 'and', and the word is there because it joins. Two thoughts that could stand as two sentences — 'Mary went to Boston yesterday' and 'Kate went to Boston yesterday' — can be carried in one sentence because 'and' connects the parts: 'Mary and Kate went to Boston yesterday.' Exploring sentences that contain 'and' means finding the word inside real sentences in a text, seeing the two parts it stands between, and saying what it joins — two names, two actions, or two whole thoughts, as in 'Men have fought and bled and died for their country.' A word that joins parts of a sentence in this way is a conjunction, and 'and' is the first of them a reader meets."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000038",
+    "reinforcement_atom_id": "ATOM-ELAT-000082",
+    "remedial_atom_id": "ATOM-ELALA-000001"
+   },
+   "semantic_transformation_rules": [
+    "find_the_joining_word_and_in_a_text_sentence",
+    "name_what_and_connects"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE",
+    "CLAUSE_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\band\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying sources read 2026-12-16 from the Internet Archive full texts named in citation_verification; the Mother Tongue sections 354-355 at pages 245-246 of the book, the Dunton & Kelley lessons CXXVII-CXXVIII at pages 185-188.",
+  "cited_source": "Arnold & Kittredge, The Mother Tongue, Book I (1900), sections 354-355; Dunton & Kelley, Language Lessons for Grammar Grades, Lessons CXXVII-CXXVIII",
+  "date": "2026-12-16",
+  "note": "Carrying lines. Mother Tongue, section 354 (Conjunctions): the lesson sets three groups of sentences before the pupil — '1. Mary went to Boston yesterday. 2. Kate went to Boston yesterday. 3. Mary and Kate went to Boston yesterday.' and 'Men have fought and bled and died for their country' — then: 'It is possible to express the two thoughts in one sentence because we have the help of the little word and. ... And is called a conjunction because it joins or connects words. This is its work in the sentence.' and 'Certain words connect words or groups of words in a sentence. These are called Conjunctions.' Section 355: 'Find conjunctions in the following sentences, and tell what parts of the sentence are connected by them' — fifteen text sentences follow. Dunton & Kelley, Lesson CXXVIII (Conjunctions): opens '1. John and James went to Chicago. 2. John went to Chicago and James went to New York.' and directs 'Study the little words and, but, or, and if in the sentences just given. Notice the parts of the sentences which these little words connect', ruling 'Words like and, but, or, and if, in the sentences just studied, used to connect parts of sentences, are called conjunctions', with the exercise 'Point out the conjunctions in the following sentences'. Lesson CXXVII takes as its compound-sentence specimen 'A selfish man is usually unhappy, and he often makes those about him unhappy'. The objective's whole act — explore, in texts, sentences that contain and — is the stated exercise form of both sources.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 1Rg.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources: Arnold & Kittredge, The Mother Tongue, Book I (1900), sections 354-355 (Knowledge Bank 155), and Dunton & Kelley, Inductive Course in English (Knowledge Bank 172); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "1Rg.04",
+  "covering_objective_text_a3": "Explore in texts sentences that contain and.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "and — the joining word found inside text sentences"
+}

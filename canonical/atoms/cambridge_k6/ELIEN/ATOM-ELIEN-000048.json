@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELIEN-000048",
+ "cambridge_k6_mapping": {
+  "description": "Relate rhyme to known spelling patterns, e.g. whale, snail: one rhyme can be carried by two different known patterns — snail spelled -ail and whale spelled -ale stand as perfect rhymes in one view",
+  "objective_code": "2Ww.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier rhymingdictionar00walk) at https://archive.org/stream/rhymingdictionar00walk/rhymingdictionar00walk_djvu.txt — Longmuir revision, Routledge, 1894; the Index of Allowable Rhymes under AIL, with the cross-reference 'ALE, see AIL', and the editor's preface read in this pass.",
+  "basis": "Cited source held as Knowledge Bank 169 (Walker, The Rhyming Dictionary of the English Language, revised and enlarged by J. Longmuir, 1894; original 1775). Public domain; substance distilled in house words under the standing lawful-distillation method; carrying lines quoted short and attributed on this record's face.",
+  "cited_source": "John Walker. The Rhyming Dictionary of the English Language, revised and enlarged by J. Longmuir (Routledge, 1894), editor's preface and Index of Allowable Rhymes under AIL/ALE",
+  "date": "2026-12-16",
+  "evidence": "Index lines quoted in definition_verification.note: under AIL, snail is listed among the -ail words and whale (spelled wale) among their perfect rhymes from the -ale pattern; the Index carries the cross-reference 'ALE, see AIL'; the preface states that terminations similar in sound although not in orthography are brought into one view.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/weɪl/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-A): distilled from Walker/Longmuir (1894), Knowledge Bank 169, carrying objective 2Ww.03 — the advance on ATOM-ELIEN-000047 (1Ww.03), where the rhyming words share one pattern. Here the patterns differ and are both already known (-ail from the Stage 2 long-vowel spelling work, ATOM-ELIEN-000005's family; -ale the split-digraph pattern of ATOM-ELIEN-000001): the skill is to relate the one rhyme to both patterns at once. Stated limit on the face: the Index prints whale in its older spelling 'wale'; the word and the -ale pattern are the same, and the record names the spelling as printed rather than silently modernising it. Walker is a reference work, not a Stage-2 syllabus; the stage placement rests on the objective itself.",
+  "public_domain_source_citation": "John Walker. The Rhyming Dictionary of the English Language, rev. J. Longmuir (1894) — public domain; substance distilled in house words.",
+  "verified_definition": "A rhyme is a likeness of sound, and one sound can be written in more than one known spelling pattern. Snail is spelled with -ail; whale is spelled with -ale; the endings are written differently and sounded the same. Walker's Rhyming Dictionary handles exactly this case in its Index of Allowable Rhymes: under AIL it lists snail with its -ail family, and then gives as perfect rhymes the -ale words — male, pale, tale, whale — and the Index cross-refers the two terminations to each other ('ALE, see AIL'), bringing terminations similar in sound, although not in orthography, into one view. To relate rhyme to known spelling patterns is to hold both facts together: the patterns are two and known, the rhyme is one."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000024",
+    "reinforcement_atom_id": "ATOM-ELIEN-000048",
+    "remedial_atom_id": "ATOM-ELIEN-000020"
+   },
+   "semantic_transformation_rules": [
+    "match_one_rhyme_across_two_known_spelling_patterns",
+    "cross_refer_terminations_similar_in_sound_not_in_spelling"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD",
+    "SPELLING_PATTERN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000005"
+   ],
+   "trigger_patterns": [
+    "\\bwhale\\b",
+    "\\bsnail\\b",
+    "\\brhyme"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD",
+    "SPELLING_PATTERN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text at https://archive.org/stream/rhymingdictionar00walk/rhymingdictionar00walk_djvu.txt",
+  "cited_source": "John Walker. The Rhyming Dictionary of the English Language, rev. J. Longmuir (1894), preface and Index under AIL/ALE",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Walker, Rhyming Dictionary, Longmuir revision, 1894). Editor's preface: 'A Rhyming Dictionary, properly so called, ought to bring together all those words that have the same terminal sound, although they may not end in the same letters'; the Index/Appendix brings 'terminations similar in sound, although not in orthography... into one view'. Index of Allowable Rhymes, under AIL: 'Ail, tail, fail, hail, jail, mail, nail, pail, quail, rail, frail, snail, trail, assail, avail, retail, countervail, &c. Perfect rhymes, male, pale, sale, tale, vale, wale [whale], impale, exhale...' And the cross-reference stands in the Index: 'ALE, see AIL.' The objective's two example words — snail under its own -ail pattern, whale under the -ale pattern — are thus joined by the book itself as perfect rhymes across two known spelling patterns.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 2Ww.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Walker/Longmuir (1894); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Ww.03",
+  "covering_objective_text_a3": "Relate rhyme to known spelling patterns, e.g. whale, snail.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "whale — rhymes with snail across two known spelling patterns, -ale and -ail"
+}

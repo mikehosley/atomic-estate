@@ -59,9 +59,9 @@
  "citation_verification": {
   "status": "VERIFIED",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Conclude — To reach as an end of reasoning; to infer, as from premises; to close, as an argument, by inferring.",
-  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held as Knowledge Bank 038.",
   "date": "2026-12-15"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",

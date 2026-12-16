@@ -1,0 +1,82 @@
+{
+ "atom_id": "ATOM-ELAP-000065",
+ "cambridge_k6_mapping": {
+  "description": "American-basis counterpart for 5Ww.01: unstressed vowels at the end of words reduce to Krapp's obscure vowel — fellow, yellow, piano in popular speech against the fuller standard forms",
+  "objective_code": "5Ww.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 120 (https://archive.org/stream/pronunciationst01krapgoog/pronunciationst01krapgoog_djvu.txt); sections 66 and 94 and the Introduction were read at the carrying places. OCR artefacts silently regularised in quotation.",
+  "basis": "Cited source held as Knowledge Bank 120 (Krapp, 1919), verified public domain on both bases (US pre-1930; author died 1934, life-plus-70 expired 2004), as recorded on the entry's face.",
+  "cited_source": "Krapp, George Philip. The Pronunciation of Standard English in America (Oxford University Press, American Branch, 1919)",
+  "date": "2026-12-16",
+  "evidence": "Krapp, section 66: the obscure vowel 'appears only as a short sound in unstressed syllables, as in about, nation, national'; 'Vowels which ordinarily have distinct values when they stand in stressed position may all of them become this vowel in the unstressed position (see section 94), especially in popular speech, as in the popular pronunciations fellow, yellow, piano' against the standard forms.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ə/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Full Pass Phase 2 record, remainder cluster, 2026-12-16: distilled from Krapp, The Pronunciation of Standard English in America (1919) (Knowledge Bank 120). BASIS FLAG: objective 5Ww.01 was closed in Phase 2 from Jones (1922)/Walker on a British basis; this is the American-basis body for the same ground and is filed as supplemental carriage relative to that closure, stated on this record's face. Krapp was already cited on the faces of ATOM-ELAP-000007 and ATOM-ELAP-000042 for two points; sections 66/94 were not carried on any record before this pass. Written in our own words.",
+  "public_domain_source_citation": "Krapp, George Philip. The Pronunciation of Standard English in America (Oxford University Press, American Branch, 1919)",
+  "verified_definition": "In American standard speech the vowel of an unstressed syllable slackens into one neutral sound — Krapp's obscure vowel — whatever vowel letter stands in the spelling. It is the only vowel that lives solely in unstressed syllables: the first syllable of about and the middle of nation carry it. At the end of a word the reduction goes furthest in popular speech: fellow, yellow and piano end in the obscure vowel there, where the standard forms keep a fuller final vowel. The spelling lesson runs backwards from the sound: because the final unstressed vowel gives no clue to its letter, the word must be spelled from its known written form, not from how its ending sounds."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000065",
+    "reinforcement_atom_id": "ATOM-ELAP-000065",
+    "remedial_atom_id": "ATOM-ELAP-000065"
+   },
+   "semantic_transformation_rules": [
+    "expect_reduction_in_final_unstressed_syllable",
+    "spell_from_written_form_not_reduced_sound"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [],
+   "trigger_patterns": [
+    "\\bfellow\\b",
+    "\\byellow\\b",
+    "\\bpiano\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "WRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 120 (https://archive.org/stream/pronunciationst01krapgoog/pronunciationst01krapgoog_djvu.txt); sections 66 and 94 and the Introduction were read at the carrying places. OCR artefacts silently regularised in quotation.",
+  "cited_source": "Krapp, George Philip. The Pronunciation of Standard English in America (Oxford University Press, American Branch, 1919)",
+  "date": "2026-12-16",
+  "evidence": "Krapp, section 66 (Description of Sounds): the obscure vowel is 'mid flat slack neutral', formed with the tongue almost level and the muscles slack, 'as they naturally would be in an unstressed syllable'; examples about, nation, national; and at word end, popular fellow/yellow/piano against standard forms with a fuller final vowel.",
+  "note": "Clause by clause against 5Ww.01 ('Explore and use spellings of unstressed vowel phonemes at the end of words'): (i) unstressed vowel phoneme — Krapp's obscure vowel is exactly the vowel that unstressed syllables reduce to, described on the American standard; (ii) at the end of words — his fellow/yellow examples are final unstressed syllables, where popular speech reduces the vowel fully and standard speech keeps it fuller, which is the spelling-to-sound choice the objective teaches (the final -ow is not sounded as written); (iii) explore and use spellings — the record's routine is to meet a final unstressed syllable, expect reduction, and spell from the word's written form. BASIS FLAG, on the face: 5Ww.01 stands closed in Phase 2 from Jones (1922) and Walker on a British basis; this record is the American-basis counterpart for the same ground, filed as supplemental carriage relative to the coverage map, not as a second primary closure.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Krapp (1919), sections 66 and 94 (Knowledge Bank 120). Coverage status: 5Ww.01 closed in Phase 2 on a British basis; this record is the American-basis counterpart, flagged on its face.",
+  "covering_objective_code": "5Ww.01",
+  "covering_objective_text_a3": "Explore and use spellings of unstressed vowel phonemes at the end of words, e.g. /ɜː/ (‘er’) at the end of butter, /iː/ ('ee’) at the end of city.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only, as flagged on this record's face where the objective already stands covered elsewhere.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "obscure vowel (final unstressed syllables)"
+}

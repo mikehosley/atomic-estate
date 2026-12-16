@@ -24,6 +24,6 @@ Parent source: Bain, English Composition and Rhetoric (KB 111) · family DEEP-HA
 
 **Voice: written artefact stands (the built paragraph, topic sentence marked, is the evidence).**
 
-**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the paragraph doctrine. the company source library (closures gather, PD verified both bases); second holding KB 071. Flank: Gardiner, Kittredge & Arnold, A Manual of Composition and Rhetoric (1907), KB 046. Carries this record's doctrine.
+**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the paragraph doctrine. Knowledge Bank 111 (closures gather, PD verified both bases); second holding KB 071. Flank: Gardiner, Kittredge & Arnold, A Manual of Composition and Rhetoric (1907), KB 046. Carries this record's doctrine.
 
 **Address.** DH08 · Bain, English Composition and Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

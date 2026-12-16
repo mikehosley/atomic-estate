@@ -24,6 +24,6 @@ Parent source: Harvey's English Grammar (KB 031) · family DEEP-HARVEST · kind 
 
 **Voice: written artefact stands (the parsed sentence, every word accounted for, is the evidence).**
 
-**Bibliography.** Harvey, Thomas W. A Practical Grammar of the English Language. 1878 — parsing in the syntax parts. the company source library (US basis, recorded on its face). Flank: Nesfield, Manual of English Grammar and Composition (1898), KB 033. Carries this record's performance.
+**Bibliography.** Harvey, Thomas W. A Practical Grammar of the English Language. 1878 — parsing in the syntax parts. Knowledge Bank 031 (US basis, recorded on its face). Flank: Nesfield, Manual of English Grammar and Composition (1898), KB 033. Carries this record's performance.
 
 **Address.** DH17 · Harvey's English Grammar · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

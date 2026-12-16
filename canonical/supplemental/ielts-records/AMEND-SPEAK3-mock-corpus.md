@@ -1,0 +1,7 @@
+# AMENDMENT (staged) — INT-IELTS-SPEAK3 · evidence extension from the mock corpus
+
+**State: STAGED AMENDMENT** (Phase 2 mop-up, 16 Dec 2026). The finished record INT-IELTS-SPEAK3.md is not altered; this amendment extends its evidence basis and is filed beside it for the coordinator's merge. Standard-neutral, house words; attribution in `mock-accounting.md` only.
+
+**Basis.** The finished record rested on one course lesson and the crash course's structure. The mock corpus evidences the discussion part's defining mechanic, which the record presupposes but does not state: the discussion theme is the long-turn theme generalised — the examiner's transition to general questions on the same theme occurs in 44 of 45 samples — and the question forms shift accordingly (*do you think* ~143, *why* ~205, country-anchored frames ~50, past/present comparison and future projection throughout). Corpus performances also confirm the record's no-rehearsal clause from the assessor side: feedback segments penalise memorised-sounding discussion answers. The statement stands unchanged.
+
+**Amendment proposed:** (1) Evidence basis line — add "and the 45-sample held performance corpus (mop-up pass, 16 Dec 2026): the discussion part's theme-continuation mechanic and generalising question forms observed across 44 samples." (2) A basis note for the coordinator: if a wording touch is ever wanted, the theme-continuation mechanic is the one corpus fact the statement could carry — not proposed here, per the no-wholesale-rebuild rule.

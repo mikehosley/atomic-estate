@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the front-matter Accent paragraph was read this pass and checked as carrying the record's stressed/unstressed syllable material, with Webster's 1913 Abandon entry read this pass as the supplementary check.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the front-matter Accent paragraph was read this pass and checked as carrying the record's stressed/unstressed syllable material, with Webster's 1913 (Knowledge Bank 038) Abandon entry read this pass as the supplementary check.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Accent paragraph: 'Accent is a stress of voice placed upon some one syllable more than the others... denoted by a mark (') at the end of the accented syllable; as, mid'night, a ban'don.'",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary (syllable 2)",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Pattern atom: the accent mark sits at the end of the accented syllable in the source's own notation (a ban'don); the unstressed syllables are the ones carrying no mark. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), front matter 'Of Syllables and Words', carrying objective 4Rw.02; carrying line: 'Accent is a stress of voice placed upon some one syllable more than the others... as, mid'night, a ban'don'.",
+  "pragmatic_notes": "Pattern atom: the accent mark sits at the end of the accented syllable in the source's own notation (a ban'don); the unstressed syllables are the ones carrying no mark. Distilled 2026-12-15 in the coverage-completion tranche from knowledge-bank/029-pd-textbook-mcguffey-eclectic-spelling-book-1879-2026-12-15.md (full text: Project Gutenberg eBook #15456), front matter 'Of Syllables and Words', carrying objective 4Rw.02; carrying line: 'Accent is a stress of voice placed upon some one syllable more than the others... as, mid'night, a ban'don'.",
   "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879; supplementary: Webster's Revised Unabridged Dictionary (1913), entry Abandon.",
   "verified_definition": "In a word of more than one syllable, one syllable is accented — spoken with a stress of voice more than the others — and the remaining syllables are unstressed: a-BAN-don, MID-night. The accent is written with a mark (') at the end of the accented syllable: a ban'don, mid'night."
  },

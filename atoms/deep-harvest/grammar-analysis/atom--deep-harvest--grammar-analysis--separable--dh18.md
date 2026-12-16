@@ -24,6 +24,6 @@ Parent source: Nesfield, English Grammar Past and Present (KB 032) · family DEE
 
 **Voice: written artefact stands (the resolved sentence, parts and offices named, is the evidence).**
 
-**Bibliography.** Nesfield, J. C. English Grammar, Past and Present. 1898 — the syntax and analysis parts. the company source library (PD verified both bases). Form flank: Reed & Kellogg, Higher Lessons in English / Graded Lessons (1896), KB 034 — the diagram as analysis drawn. Carries this record's performance.
+**Bibliography.** Nesfield, J. C. English Grammar, Past and Present. 1898 — the syntax and analysis parts. Knowledge Bank 032 (PD verified both bases). Form flank: Reed & Kellogg, Higher Lessons in English / Graded Lessons (1896), KB 034 — the diagram as analysis drawn. Carries this record's performance.
 
 **Address.** DH18 · Nesfield, English Grammar Past and Present · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

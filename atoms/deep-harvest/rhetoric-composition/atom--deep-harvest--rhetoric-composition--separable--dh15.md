@@ -24,6 +24,6 @@ Parent source: Blair, Lectures on Rhetoric (KB 088) · family DEEP-HARVEST · ki
 
 **Voice: written artefact stands (the critical judgement, with its grounds stated, is the evidence).**
 
-**Bibliography.** Blair, Hugh. Lectures on Rhetoric and Belles Lettres. 1783 — taste, style and perspicuity. the company source library (PD verified both bases). Identification record: University of Virginia catalogue 1858 (Professor McGuffey's requisite list), KB 083. Carries this record's doctrine.
+**Bibliography.** Blair, Hugh. Lectures on Rhetoric and Belles Lettres. 1783 — taste, style and perspicuity. Knowledge Bank 088 (PD verified both bases). Identification record: University of Virginia catalogue 1858 (Professor McGuffey's requisite list), KB 083. Carries this record's doctrine.
 
 **Address.** DH15 · Blair, Lectures on Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

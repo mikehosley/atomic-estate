@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELIEX-000038",
+ "cambridge_k6_mapping": {
+  "description": "SUPPLEMENTAL (near match) carriage on ATOM-ELIEX-000036 for 2Rv.01: the 1911 Webster's school dictionary — its Preface states the strict alphabetical arrangement a reader uses to locate an unfamiliar word, and its definitions are meaning stock for the identification step",
+  "objective_code": "2Rv.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 128 (https://dn720401.ca.archive.org/0/items/webstersnewstand00webs/webstersnewstand00webs_djvu.txt); the Preface and the Table of Contents were read at the carrying places. OCR artefacts silently regularised in quotation.",
+  "basis": "Cited source held as Knowledge Bank 128 (Webster's New Standard Dictionary, 1911), US basis only, flagged on the entry's face and on this record's face. Its Preface was searched in earlier passes and carries first-letter alphabetical ordering only; it does NOT carry the two-letter guide-word apparatus of 3Rv.03, and no such claim is made here.",
+  "cited_source": "Webster's New Standard Dictionary of the English Language (Syndicate Publishing Company, New York, 1911) — US BASIS ONLY (editors' death years not verified; no life-plus-70 claim), as flagged in Knowledge Bank 128",
+  "date": "2026-12-16",
+  "evidence": "Webster's New Standard (1911), Preface (as recorded on the face of Knowledge Bank 128): the words of the vocabulary are arranged in strictly alphabetical order, making quick reference easy. Table of Contents (held text) lists, after the main vocabulary, a Synonyms and Antonyms section, a Key to Pronunciation, Principles of Grammar, The Art of Correct Spelling, and supplementary reference sections.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌælfəˈbetɪkəl əˈreɪndʒmənt/",
+   "stress_pattern": "primary",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Full Pass Phase 2 record, remainder cluster, 2026-12-16: distilled from Webster's New Standard Dictionary (1911) (Knowledge Bank 128), US BASIS ONLY, flagged. SUPPLEMENTAL / NEAR MATCH: primary carriage of 2Rv.01 stands on ATOM-ELIEX-000036 (search phase, W2). This body does NOT carry 3Rv.03: its Preface states first-letter alphabetical ordering only — the recorded ruling from the earlier passes stands and was not re-chased this pass. Written in our own words.",
+  "public_domain_source_citation": "Webster's New Standard Dictionary of the English Language (Syndicate Publishing Company, New York, 1911) — US BASIS ONLY (editors' death years not verified; no life-plus-70 claim), as flagged in Knowledge Bank 128",
+  "verified_definition": "SUPPLEMENTAL RECORD — near match, labelled on its face. A school dictionary is found by its arrangement before it is used for its meanings. The Preface of Webster's New Standard Dictionary (1911) states that arrangement in one plain rule: the words of the vocabulary stand in strictly alphabetical order, so a reader who meets an unfamiliar word can go straight to the place where its entry stands and read the meanings given there. That locating step is the part of the dictionary routine this small dictionary itself teaches; the fuller routine — read all the meanings and select the one that fits the passage — is carried by ATOM-ELIEX-000036, on which this record is filed as supplemental carriage."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000038",
+    "reinforcement_atom_id": "ATOM-ELIEX-000038",
+    "remedial_atom_id": "ATOM-ELIEX-000038"
+   },
+   "semantic_transformation_rules": [
+    "locate_word_by_strict_alphabetical_order",
+    "read_meanings_given_at_the_entry"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [],
+   "trigger_patterns": [
+    "\\balphabetical order\\b",
+    "\\bdictionary\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "WRITING_TASK"
+   ]
+  }
+ },
+ "coverage_treatment": "SUPPLEMENTAL_NEAR_MATCH — carriage on ATOM-ELIEX-000036; not a primary coverage claim",
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 128 (https://dn720401.ca.archive.org/0/items/webstersnewstand00webs/webstersnewstand00webs_djvu.txt); the Preface and the Table of Contents were read at the carrying places. OCR artefacts silently regularised in quotation.",
+  "cited_source": "Webster's New Standard Dictionary of the English Language (Syndicate Publishing Company, New York, 1911) — US BASIS ONLY (editors' death years not verified; no life-plus-70 claim), as flagged in Knowledge Bank 128",
+  "date": "2026-12-16",
+  "evidence": "Preface statement of strict alphabetical arrangement (Knowledge Bank 128, face). Table of Contents of the held text, read this pass: 'Dictionary of the English Language; Origin, Composition and Derivation of the English Language; Principles of Grammar; The Art of Correct Spelling; ... Key to Pronunciation; ... Synonyms and Antonyms; ... Dictionary of Commercial and Legal Terms; Familiar Allusions Used in Literature and Conversation; Famous Characters in Poetry and Prose' and further reference sections.",
+  "note": "NEAR MATCH, labelled on the face: 2Rv.01 ('Identify possible meanings of unfamiliar words encountered in reading') is carried primarily by ATOM-ELIEX-000036 (McCall & Houser; Rice; Wiswell). This record's carriage is supplemental and narrower: the 1911 Webster's is a compact school dictionary whose own Preface states the arrangement a young reader uses to locate a word (strict alphabetical order), and whose definitions are the stock the reader identifies meanings from. It does not state the select-the-fitting-definition routine that 000036 carries, and its arrangement is first-letter only, so it supports the locating step of 2Rv.01 and nothing of 3Rv.03. Filed as supplemental carriage on ATOM-ELIEX-000036, not as a primary coverage claim.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Webster's New Standard Dictionary (1911), Preface and Table of Contents (Knowledge Bank 128; US basis only). Treatment: supplemental near-match carriage on ATOM-ELIEX-000036.",
+  "covering_objective_code": "2Rv.01",
+  "covering_objective_text_a3": "Identify possible meanings of unfamiliar words encountered in reading.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only, as flagged on this record's face where the objective already stands covered elsewhere.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wv.02 / 5Wv.03 / 6Wv.02",
+   "objective_text": "Alternatives for overused words; words for feeling and mood; shades of meaning.",
+   "relation": "SUPPLEMENTAL apparatus: the Synonyms and Antonyms section listed in the 1911 Webster's Table of Contents is a second, compact synonym stock behind the Crabb/Roget records ATOM-ELAT-000078, 000079 and 000068. It lists equivalents without Crabb's discriminations, so it is filed as apparatus, not carriage.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL apparatus / bibliography — filed, not discarded; no primary claim made for it."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "n/a (bibliography)",
+   "objective_text": "Balance of the 1911 volume: grammar, spelling, versification and general reference sections listed in its Table of Contents.",
+   "relation": "Bibliography placement: the balance of Webster's New Standard (1911) beyond its Preface, vocabulary and Synonyms and Antonyms section — Principles of Grammar, The Art of Correct Spelling, Simplified Spelling Rules, Versification Forms and Rules, Key to Pronunciation and the general reference sections — duplicates ground already carried from larger sources (Webster's Revised Unabridged 1913, KB 038, is the house rule for definitions) and is filed to the bibliography, not distilled.",
+   "stage": 2,
+   "treatment": "Bibliography — filed, not discarded; no claim made for it."
+  }
+ ],
+ "target_lexical_unit": "alphabetical arrangement (Webster's New Standard, 1911)"
+}

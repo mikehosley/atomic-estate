@@ -56,8 +56,8 @@
   "webster_1913_headword": "Said (set members: Ask, Reply, Whisper, Shout, Explain, Promise)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entries checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'said — speech verb set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entries checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913), Project Gutenberg eBook #29765 (the MICRA/GCIDE text; identical to the per-word edition at websters1913.timcieplowski.com used in the prior pass).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'said — speech verb set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Said — Ask, v. t. sense 3: To interrogate or inquire of or concerning; to put a question to or about; to question. Reply, n.: That which is said, written, or done in answer to what is said, written, or done by... Spot-check in this pass: the Whisper entry was re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/whisper/) and the quoted line ('To speak softly, or under the breath, so as to be heard only by one near at hand') confirmed.",

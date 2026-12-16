@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Nesfield Manual §295, Note (2): 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.' §16: 'An adverb is a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun.'",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 4Rv.06. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), §§295, 12 and 16, quoted verbatim in definition_verification. The phrase 'shades of meaning' is the source's own, at §295. Crabb's discrimination of synonyms (the company source library; companion record ATOM-ELIEX-000017) is the same work at dictionary scale.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15. Carrying objective 4Rv.06. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), §§295, 12 and 16, quoted verbatim in definition_verification. The phrase 'shades of meaning' is the source's own, at §295. Crabb's discrimination of synonyms (Knowledge Bank 126; companion record ATOM-ELIEX-000017) is the same work at dictionary scale.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "verified_definition": "Shades of meaning are the small differences between words of near meaning: 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content' (Nesfield, Manual §295, Note). A writer enhances meaning by choosing at the right shade, and by adding the words that enlarge it: an adjective enlarges the meaning of its noun (§12), an adverb extends the meaning of the word it qualifies (§16). Commenting on shades is naming which shade was chosen and what it adds."
  },
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Nesfield Manual §295, Note (2): 'Different shades of meaning are expressed in end and aim; also in good, pleasure, ease, content.' §12: 'An adjective is a word that enlarges the meaning and narrows the application of a noun.' §16: 'An adverb is a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun.'",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXII §295 Note and Ch. II §§12, 16 (Adjective; Adverb); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXII §295 Note and Ch. II §§12, 16 (Adjective; Adverb) (Knowledge Bank 033); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "4Rv.06",
   "covering_objective_text_a3": "Explore and comment on how a writer's choice of words, including adjectives and adverbs, enhances the meaning (shades of meaning).",
   "date": "2026-12-15",

@@ -1,0 +1,43 @@
+{
+ "filing_id": "SUPP-WA1ELAI2",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "apparatus": "Supplemental apparatus (apparatus 2: extra-credit / supplemental material, per the placement ruling of 6 Dec 2026) — staged Phase 2 filing; not a canonical Skills Bank record; claims no Cambridge coverage.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock",
+ "wa_source": {
+  "atom_id": "WA1ELAI2",
+  "parent_code": "WA1ELAI2",
+  "wa_year": 1,
+  "family": "ELAI",
+  "atom_file": "atoms/year-01/elai/atom--year-01--elai--separable--wa1elai2.md",
+  "crosswalk": "canonical/crosswalk/a11-ts1-crosswalk-2026-12-15.json",
+  "container_file": "containers/year-01/elai/container--year-01--elai--bank--wa1elai2.md"
+ },
+ "cambridge_objectives_named": [
+  {
+   "code": "1Ra.04",
+   "framework_text": "Talk about texts heard or read, including making links with own experiences and expressing likes and dislikes.",
+   "role": "partial neighbour"
+  },
+  {
+   "code": "2Ra.03",
+   "framework_text": "Discuss texts read or heard, including giving reasons for likes and dislikes.",
+   "role": "nearest for the reasons element — Stage 2, discussion side"
+  },
+  {
+   "code": "2Wg.06",
+   "framework_text": "Begin to write multi-clause sentences using simple connectives, e.g. because, if, when.",
+   "role": "crosswalk nearest — writing side, orientation only"
+  }
+ ],
+ "partial_carriage": "The WA skill explores the language a speaker uses to back a preference with a reason — the because-clause and the grading words for strong likes and dislikes. It partially neighbours 1Ra.04 (expressing likes and dislikes in talk about texts) and anticipates the reasons element that 0058 first names at Stage 2 in 2Ra.03. Filed as supplemental spoken-language material.",
+ "what_does_not_cross": "As written, no Stage 1 objective includes giving reasons, and the WA framing — exploring language forms — is not the discussion performance 0058 names. The A3 no-direct-objective watch set (spoken reason clauses) stands: no build.",
+ "verification": {
+  "wa_side": "WA record read in full in this pass (atom file and, where a container exists, the container rung statement); WA spine-sentence fidelity stands VERIFIED 273/273 in the crosswalk (evidence: docs/sentence-defect-repair-ledger-2026-12-15.md).",
+  "cambridge_side": "Every Cambridge code named was checked verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json; the fit was tested against the objective as written, not against the nearest code alone.",
+  "yield_rule_applied": "Build only where the distilled WA statement carries the objective as written. This item neighbours or partially carries the named objective(s) only, so it is filed, not built — the house refusal of false carriage, as in the crosswalk dispositions."
+ },
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "placement_ruling": "Owner placement-speed ruling, 16 Dec 2026 08:34: supplemental material is placed on the supplemental pages of the closest near match, labelled NEAR MATCH on its face, and logged in ~/workspace/coverage-closeout/phase2/NEAR-MATCH-LEDGER.md.",
+ "near_match_home": "The supplemental apparatus filing for the WA item itself, naming the closest Cambridge objective(s) listed in cambridge_objectives_named; on integration, this filing rides as a supplemental page attached to the canonical record(s) carrying the named objective(s)."
+}

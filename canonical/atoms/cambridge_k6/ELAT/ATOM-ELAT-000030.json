@@ -49,7 +49,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Carrying line (Webster 1913, 'Structure', n., sense 3): 'Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence.' A text's structure is its arrangement of parts. The features are named in held stock by kind: Nesfield, Manual, §385 — composition may be classified by matter or by form; §397 — 'There are four different forms of prose-composition, — Conversation, Letter-writing, Speech-making, Narration'; §398(3), of the playscript's form: 'In dramatic composition the whole of the story, excepting the short directions given to the stage manager, is told in the conversations of the dramatis personae'; and Ch. XXX (§§421–431) divides poetry by kind (epic, lyric, dramatic) on the same plan.",
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'structure' was checked for an entry in that source, and the entry was checked as carrying the record's material. Feature evidence: Nesfield Manual (KB 033), §§385, 397–398 and Ch. XXX.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'structure' was checked for an entry in that source, and the entry was checked as carrying the record's material. Feature evidence: Nesfield Manual (KB 033), §§385, 397–398 and Ch. XXX.",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Structure — Arrangement of parts… as, the structure of a sentence."
  },
  "stage_verification": {

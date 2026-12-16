@@ -1,0 +1,90 @@
+{
+ "atom_id": "ATOM-ELAT-000094",
+ "cambridge_k6_mapping": {
+  "description": "Follow written instructions to carry out an activity — read a set of written steps in order, hold their measures, times and sequence, and do the activity by following them",
+  "objective_code": "3Ri.09",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "citations": [
+   {
+    "claim": "The Boy Mechanic (Popular Mechanics Co., 1913) is a period book of 700 step-by-step written instruction sets addressed to young readers; its ski-making article directs the reader in sequence — select two strips of Norway pine of stated dimensions, dress and groove them, place the pointed end in boiling water for at least 1 hour, leave the bent pieces tied 48 hours, finish with boiled linseed oil — an activity that can only be carried out by following the written steps",
+    "source": "The Boy Mechanic, Vol. 1 (1913), 'Making Skis and Toboggans'; Project Gutenberg #12655; Knowledge Bank 189",
+    "verified": true
+   },
+   {
+    "claim": "Earhart (1909) attests the same act as a taught, testable classroom skill: children are given a lesson slip together with a slip of written directions and requirements and carry them out, finding the lesson's subject 'to a considerable extent … when they are required to do so' though they do not without definite directions",
+    "source": "Lida B. Earhart, Teaching Children to Study (1909), Ch. V; Internet Archive teachingchildren00earh; Knowledge Bank 188",
+    "verified": true
+   }
+  ],
+  "status": "verified"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈfɑloʊ ˈrɪtən ɪnˈstrʌkʃənz/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 7
+  },
+  "pragmatic_notes": "Integration normalisation, 2026-12-16: this record was authored in search round two (worker R2-D) in a dialect form and held out of the estate at integration; it is carried here into the bank's standard form — linguistic_container_type from its part_of_speech; couplers rebuilt with the record's own routing ids in downstream_routing_pointers, the remedial atom as front-coupler prerequisite, and transformation rules drawn from its definition and grammatical pattern; status_diagnostics in the standard three-flag form (the worker's container_class, coverage and crosswalk_status stood as: container_class='reading — instructional texts', coverage='single', crosswalk_status='new record, search round two R2-D (2026-12-16)'); core_lexical_properties gained verified_definition and public_domain_source_citation from its definition_verification and phonetics from its ipa_us; the worker's lexical fields stand in this note, the atom core holding only the five schema keys (A22). Worker's lexical fields, as filed: antonyms = []; collocations = [\"follow the instructions\", \"step by step\", \"first … then … next\", \"you will need\"]; connotation = \"neutral\"; domain = \"reading / instructional texts\"; examples = [\"'Select two strips of Norway pine, 1 in. thick, 4 in. wide and 7 or 8 ft. long.' — a written instruction to follow.\", \"'They should remain tied to the ladder 48 hours.' — a step that fixes how long to wait.\", \"Reading all the steps first, then doing them in order, is following written instructions.\"]; frequency_band = \"core\"; grammatical_pattern = \"imperative sequence (verb + object + measure/time) read and enacted in order\"; ipa_us = \"/ˈfɑloʊ ˈrɪtən ɪnˈstrʌkʃənz/\"; morphology = \"follow (verb) + written (adjective) + instructions (plural noun)\"; part_of_speech = \"verb phrase (reading skill)\"; register = \"school reading / practical\"; semantic_field = \"instructional text / procedures\"; synonyms = [\"follow directions\", \"carry out the steps\"].",
+  "public_domain_source_citation": "Knowledge Bank 189 (Boy Mechanic 1913) with Knowledge Bank 188 (Earhart 1909)",
+  "verified_definition": "To read a set of written instructions — steps given in order, with the materials, measures and times they name — and to carry out the activity by doing what the steps say, in the order they say it"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000012",
+    "reinforcement_atom_id": "ATOM-ELAT-000094",
+    "remedial_atom_id": "ATOM-ELICO-000028"
+   },
+   "semantic_transformation_rules": [
+    "read_instructions_in_order_before_acting",
+    "carry_out_each_step_as_written"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000028"
+   ],
+   "trigger_patterns": [
+    "\\binstructions\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "basis": "Exemplar attestation: The Boy Mechanic (1913) presents activities wholly as written steps to be followed by a young reader (KB 189); pedagogy corroboration: Earhart (1909) shows elementary children carrying out written direction slips as a taught skill (KB 188). Route reasoning stated on the face: the objective names a reading act performed on instructional texts; the period exemplar attests the act itself, and the period pedagogy attests it as teachable — together they attest the objective; neither alone states it in the objective's exact terms.",
+  "definition": "To read a set of written instructions — steps given in order, with the materials, measures and times they name — and to carry out the activity by doing what the steps say, in the order they say it",
+  "method": "period-attestation (exemplar text + pedagogy corroboration)",
+  "source_citation": "Knowledge Bank 189 (Boy Mechanic 1913) with Knowledge Bank 188 (Earhart 1909)",
+  "verified": true
+ },
+ "documentation_marker": "methodology_substitution",
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Follow written instructions to carry out an activity' at Stage 3, Reading comprehension strand (Ri). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json. The exemplar text was written for young readers and Earhart's subjects were elementary-age children, so the stage fit is faced and sound.",
+  "covering_objective_code": "3Ri.09",
+  "covering_objective_text_a3": "Follow written instructions to carry out an activity.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "pragmatic_notes": "Safety: the 1913 exemplar contains period projects involving hazards; only the benign ski-making article is drawn on, and the KB 189 entry carries the transcriber's safety note. The book's gendered 1913 address is a period feature, recorded in KB 189, not adopted. Documentation marker basis: The objective is attested by an exemplar-text holding (the period's own instruction book for young readers, KB 189) corroborated by period pedagogy (Earhart, KB 188), rather than by a pedagogy text that states instruction-following for practical activities in the objective's own terms — a methodology substitution, stated here. Earhart's activities are study activities, not making activities; that residue is named in KB 188 and in report R2-D. Named residue: a period pedagogy source teaching children to follow written instructions for a practical (making/doing) activity in so many words",
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "follow written instructions"
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000090",
+ "cambridge_k6_mapping": {
+  "description": "Identify whether someone's non-verbal communication matches their verbal communication — action's purpose is to modify or reenforce speech, when it does not do this it is superfluous, and the velocity of movement should correspond with the thought, feeling or emotion expressed",
+  "objective_code": "2SLr.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 123 and read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'correspond' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 123 (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 2SLr.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-16",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Correspond').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌkɒrɪˈspɒnd/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-16 in the coverage close-out tranche from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902) (Knowledge Bank 123), carrying objective 2SLr.03; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "verified_definition": "To be adapted; to be congruous; to suit; to agree; to fit; to answer; -- followed by to."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000064",
+    "reinforcement_atom_id": "ATOM-ELAI-000075",
+    "remedial_atom_id": "ATOM-ELAI-000090"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000038"
+   ],
+   "trigger_patterns": [
+    "\\bcorrespond\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held as Knowledge Bank 123. Dictionary check: Entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Fulton & Trueblood, Practical Elements of Elocution, Part III, Introduction, p. 335): of action — expression by countenance, position, attitude and movement — “It is, then, the purpose of action to modify or reenforce speech; when it does not do this it is superfluous”; and (§III, Requisites of Action, 2. Force of Gesture, pp. 345–346): the strength of gesture's movements “in turn should correspond with the thought, feeling or emotion expressed. The more majestic or gloomy the emotion the slower the movement, the more abrupt the utterance the quicker the movement, and the more explosive the passion the more instantaneous the movement” — the standard by which a watcher tells whether what the body says matches what the words say. Webster 1913 sense check: to 'Correspond' is to be adapted, to be congruous, to suit, to agree, to fit — the match the learner identifies.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "To be like something else in the dimensions and arrangement of its parts; -- followed by with or to. To be adapted; to be congruous; to suit; to agree; to fit; to answer; -- followed by to.",
+  "webster_1913_headword": "Correspond"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Coverage close-out tranche, 2026-12-16: covering objective 2SLr.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Part III, Introduction (p. 335) and §III, Requisites of Action (pp. 345–346) (Knowledge Bank 123); carrying line quoted in definition_verification.",
+  "covering_objective_code": "2SLr.03",
+  "covering_objective_text_a3": "Identify whether someone's non-verbal communication matches their verbal communication.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "correspond"
+}

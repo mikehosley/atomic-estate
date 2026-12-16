@@ -24,6 +24,6 @@ Parent source: Wendell, English Composition (KB 044) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the unified piece, with the struck wanderings shown, is the evidence).**
 
-**Bibliography.** Wendell, Barrett. English Composition. Charles Scribner's Sons, 1891 — the lectures on the principles of composition: unity. the company source library (PD verified both bases; forms limited — the drawable form is the worked analysis). Carries this record's principle.
+**Bibliography.** Wendell, Barrett. English Composition. Charles Scribner's Sons, 1891 — the lectures on the principles of composition: unity. Knowledge Bank 044 (PD verified both bases; forms limited — the drawable form is the worked analysis). Carries this record's principle.
 
 **Address.** DH05 · Wendell, English Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

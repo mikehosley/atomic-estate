@@ -1,0 +1,109 @@
+{
+ "atom_id": "ATOM-ELAW-000073",
+ "cambridge_k6_mapping": {
+  "description": "Use the verb to be accurately, including subject-verb agreement for different verb forms.",
+  "objective_code": "4Wg.08",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of Nesfield's English Grammar Past and Present (identifier englishgrammarpa00nesfuoft), Chapter V, section 14, and the Syntax agreement rule. Corroboration read the same day in Mason's English Grammar (1881), section 250 (Knowledge Bank 192).",
+  "basis": "Cited source already held as Knowledge Bank 032; this pass's drawing is filed as Knowledge Bank 180, a supplemental drawing cross-referencing Knowledge Bank 032 and not a silent duplicate. Public domain (1898); substance distilled in house words, carrying lines quoted short and attributed.",
+  "cited_source": "J. C. Nesfield. English Grammar Past and Present (Macmillan, 1898), Chapter V, section 14, and Syntax; corroborated by C. P. Mason, English Grammar (1881), section 250 (Knowledge Bank 192)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: Nesfield's full paradigm of BE (am/is/are; was/were, by person and number, with subjunctive, infinitive, imperative and participles); his two uses of the verb; and the Syntax rule, 'The verb must agree with its subject in Number and Person.' Mason's section 250 gives the same paradigm independently.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/tə biː/",
+   "stress_pattern": "primary-final",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C): the verb to be is where subject-verb agreement is hardest, because it alone keeps a different shape for almost every subject — I am, he is, they are; I was, they were. Nesfield lays the whole paradigm out person by person and states the governing rule without qualification; Mason's section 250 lays out the same paradigm independently and is cited as corroboration (his thou-forms, art and wast, are period furniture and are not part of the record's substance). Paradigm plus rule attests the objective's whole span — accurate use of to be, including agreement across its different forms — and no marker is carried.",
+  "public_domain_source_citation": "J. C. Nesfield, English Grammar Past and Present (London: Macmillan, 1898) — public domain; substance distilled in house words.",
+  "verified_definition": "The verb be has more shapes than any other verb, and each subject takes its own: I am, you are, he is, we are, they are in the present; I was, he was, we were, they were in the past. To use it accurately is to choose the shape that agrees with the subject in number and in person — the rule for every verb, biting hardest on this one, because here the wrong choice is visible in the word itself."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000068",
+    "reinforcement_atom_id": "ATOM-ELAW-000073",
+    "remedial_atom_id": "ATOM-ELALA-000012"
+   },
+   "semantic_transformation_rules": [
+    "choose_the_be_form_that_agrees_with_the_subject",
+    "carry_agreement_across_present_and_past_forms"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000012"
+   ],
+   "trigger_patterns": [
+    "\\bto be\\b",
+    "\\bam is are was were\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT",
+    "SENTENCE"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier englishgrammarpa00nesfuoft), Chapter V, section 14; corroboration from Mason's English Grammar (1881), section 250.",
+  "cited_source": "Nesfield, English Grammar Past and Present (1898), Ch. V section 14 and Syntax; Mason, English Grammar (1881), section 250",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Nesfield, English Grammar Past and Present, 1898). Chapter V, section 14 ('Auxiliary, Defective, and Anomalous verbs') gives the full paradigm of BE: Present Indicative am / (art) / is / are, Subjunctive be; Past was / (wast) / was / were, Subjunctive were / (wert) / were / were; Infinitive 'to be', Imperative 'be', Present Participle 'being', Perfect Participle 'having been'; and distinguishes the verb's two uses — intransitive of complete or incomplete predication, and auxiliary forming all passive tenses and all continuous active tenses. Syntax rule: 'The verb must agree with its subject in Number and Person.' Corroboration (Mason, English Grammar, 1881, section 250): the same paradigm — Present 'I am; [thou] art; [he] is' / 'we are; you are; they are'; Past 'I was... [he] was' / 'we were; you were; they were'. Two independent period grammars, one paradigm, one rule.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 4Wg.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, English Grammar Past and Present (1898); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "4Wg.08",
+  "covering_objective_text_a3": "Use the verb to be accurately, including subject-verb agreement for different verb forms.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.08",
+   "objective_text": "Use the verb to be accurately, including subject-verb agreement for different verb forms.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), Lesson LV (Singular and Plural Forms of Verbs): after the regular s-form rule ('walk, walks; go, goes'), be is produced as the verb whose forms are special: 'He is here. He was there. They are here. They were there. He has the book. They have the book… I am, thou art, he is.' Book I (Knowledge Bank 198) teaches the same forms two years earlier as pure agreement habit: Part First, Lesson VII (Is and Are) leads the pupil to state when is and when are is used — in statements about one, and in statements about more than one — and Lesson XII (Was and Were) does the same for the past forms. Held as Knowledge Bank 199 (Book I: 198).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage (Nesfield, Knowledge Bank 180/032, with Mason, Knowledge Bank 192) is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.08",
+   "objective_text": "Use the verb to be accurately, including subject-verb agreement for different verb forms.",
+   "relation": "Alonzo Reed & Brainerd Kellogg, Graded Lessons in English (Revised Edition 1901; Knowledge Bank 202), Lesson 94 (Conjugation of the Verb Be) sets out the whole paradigm by person and number — Indicative Present 'I am; you are (thou art); he is / we are; you are; they are', Past 'I was… we were', Future, Present Perfect 'I have been', Past Perfect, and the Potential Mode of be itself ('I may be; I might be; I may have been') — and Lesson 95 (Agreement of the Verb) states the rule the paradigm serves: 'the verb must agree with its subject in number and person', with the be-forms (is, am, are, was, were) named first among the forms the pupil must place correctly. The host record's paradigm (Nesfield, Knowledge Bank 180/032) is here matched by a full school conjugation of the same verb. Held as Knowledge Bank 202 (the work is also held thinly at Knowledge Bank 034).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.08",
+   "objective_text": "Use the verb to be accurately, including subject-verb agreement for different verb forms.",
+   "relation": "Period corroboration: West — 'The parts of the auxiliary verb be are used with the perfect participle of a transitive verb to form the passive voice: \"I am injured,\" \"You were beaten,\" \"He is captured\"', with §83 distinguishing 'I am come', 'He is gone' (active perfects) from the passive forms; and the same forms stand under his concord rule — '\"He is,\" \"They are,\" \"Men work,\" not \"He are,\" \"They is\"' (§148). Meiklejohn's Rule XXVI ('A Finite Verb must agree with its subject in Number and Person') states the agreement half generally (Knowledge Bank 191). Stated limit: neither book prints a school paradigm table of be in the portions drawn on here (West's conjugation table stands in his Elements, not in the Beginners volume held); the corroboration is by forms in worked sentences, as stated.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "to be — am, is, are, was, were"
+}

@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Preface and diphthong section, carrying objective 2Ww.08; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Preface and diphthong section (Knowledge Bank 029), carrying objective 2Ww.08; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Preface, December 1879; and 'Of the Consonants' preliminaries on diphthongs): Preface: 'In arranging the text of the several lessons, the object has been not to appeal merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent, which would tend to aid the pupil in acquiring a knowledge of our language.' Diphthong section: 'When only one of the vowels is sounded, the diphthong is called IMPROPER, because then, as one of the vowels is silent, it is not properly a DIPHTHONG, though it takes that name; as, oa in boat, ui in suit, where a and i are silent.' Clause by clause: (i) spelling by sound-and-pattern knowledge rather than memory — the Preface's stated method; (ii) a worked pattern — oa/ui as improper diphthongs. No clause left unsupported.",
   "mcguffey_1879_evidence": "Preface: 'the object has been not to appeal merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent'. Diphthongs: 'oa in boat, ui in suit, where a and i are silent.'"
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 2Ww.08 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 2Ww.08 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Preface, December 1879; and 'Of the Consonants' preliminaries on diphthongs): Preface: 'In arranging the text of the several lessons, the object has been not to appeal merely to arbitrary memory, but to associate each lesson with some principle of sound, meaning, or accent,"
  },
  "stage_verification": {

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000083",
+ "cambridge_k6_mapping": {
+  "description": "Speak with accuracy and sometimes at length in a range of familiar contexts — formal speech alone allowed in Littleman lectures, correct pronunciation insisted on by the hammer-boy, in speeches from ten minutes to the twelve-fit lecture",
+  "objective_code": "4SLm.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'accuracy' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 4SLm.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-16",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Accuracy').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈækjərəsi/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-16 in the coverage close-out tranche from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 4SLm.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "The state of being accurate; freedom from mistakes, this exemption arising from carefulness; exact conformity to truth, or to a rule or model; precision; exactness; nicety; correctness; as, the value of testimony depends on its accuracy."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000084",
+    "reinforcement_atom_id": "ATOM-ELAI-000053",
+    "remedial_atom_id": "ATOM-ELAI-000083"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000081"
+   ],
+   "trigger_patterns": [
+    "\\baccuracy\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Cook, The Play Way, Ch. IV, Littleman Lectures, pp. 92–93): “Among us there is a formal speech and an 'informal' speech. During lectures the formal is the only one allowed, and the hammer-boy insists upon 'away' instead of 'erway,' 'question' instead of 'quesch'n,' 'possible' instead of 'posserble,' 'general' instead of 'gen'rle'” — accuracy of speech enforced as the lecture-room rule; and for the length half (pp. 97–98): “There are not only long lectures which are divided into fits, and lectures which just fill ten minutes or so,” rising on Cook's graduated scale “culminating in the twelve-fit lecture” — the same familiar platform carrying speech at length. Webster 1913 sense check: 'Accuracy' is freedom from mistakes arising from carefulness, exact conformity to a rule — the standard the hammer-boy's raps enforce.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The state of being accurate; freedom from mistakes, this exemption arising from carefulness; exact conformity to truth, or to a rule or model; precision; exactness; nicety; correctness; as, the value of testimony depends on its accuracy.",
+  "webster_1913_headword": "Accuracy"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage close-out tranche, 2026-12-16: covering objective 4SLm.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (pp. 92–93 and pp. 97–98) (Knowledge Bank 122); carrying line quoted in definition_verification.",
+  "covering_objective_code": "4SLm.01",
+  "covering_objective_text_a3": "Speak with accuracy and sometimes at length in a range of familiar contexts.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "accuracy"
+}

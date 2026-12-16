@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held in the company source library.",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Rush, v. i. sense 1: To move forward with impetuosity, violence, and tumultuous rapidity or haste; as, armies rush to battle; waters rush down a precipice. Go, v. i. sense 1 (imperfect Went): To pass from one place to another; to be in motion; to be in a state not motionless or at rest; to proceed; to advance; to make progress.",
@@ -67,7 +67,7 @@
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Webster's Revised Unabridged Dictionary (1913), entries 'Rush' and 'Go'; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Webster's Revised Unabridged Dictionary (1913), entries 'Rush' and 'Go' (Knowledge Bank 038); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "4Rv.05",
   "covering_objective_text_a3": "Explore and comment on how a writer's choice of words, including verbs, strengthens the impact on the reader, e.g. rushed instead of went.",
   "date": "2026-12-15",

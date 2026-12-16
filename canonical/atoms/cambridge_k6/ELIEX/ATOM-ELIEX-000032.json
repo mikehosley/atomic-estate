@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Nesfield Manual §293: 'The most obvious, and yet the most difficult, mode of attaining brevity is to choose such words as express the greatest amount of meaning in the smallest space.' §349: 'The mixing of metaphors, far from increasing the effect, weakens it by the sense of incongruity that it excites.' §351: 'a metaphor is especially appropriate and forcible when the comparison is backed by some fact of a kindred character.'",
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Nesfield Manual §293: 'The most obvious, and yet the most difficult, mode of attaining brevity is to choose such words as express the greatest amount of meaning in the smallest space.' §349: 'The mixing of metaphors, far from increasing the effect, weakens it by the sense of incongruity that it excites.' §351: 'a metaphor is especially appropriate and forcible when the comparison is backed by some fact of a kindred character.'",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXII §293 (The Choice of Words) and Ch. XXVI §§349, 351; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXII §293 (The Choice of Words) and Ch. XXVI §§349, 351 (Knowledge Bank 033); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "6Rv.04",
   "covering_objective_text_a3": "Comment on a writer’s choice of language, demonstrating some awareness of the impact on the reader.",
   "date": "2026-12-15",

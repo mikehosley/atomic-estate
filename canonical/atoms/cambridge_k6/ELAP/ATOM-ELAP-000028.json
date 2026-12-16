@@ -5,6 +5,16 @@
   "objective_code": "1Rw.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source checked 2026-12-16 against Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR), held as Knowledge Bank 037; edition confirmed from the text itself (title page: SECOND EDITION, Cambridge, at the University Press, 1914).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). The record's present citation was re-cited in the 2026-12-15 passes from the as-written citation preserved in this block as prior_citation; this pass checked the re-cited source on its own terms at the locators named in evidence.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "date": "2026-12-16",
+  "evidence": "Checked in the Jones text in this pass: §44 reads 'g. Voiced velar plosive. Example go, gou.' — symbol g, identical to the record's /g/, and 'go' is Jones's own §44 example as well as the record's. §44 is the voiced counterpart of §41 k under §14 ('To every breathed consonant corresponds a voiced consonant ... with voice substituted for breath'), and the velar plosive articulation is spelled out at §28 (back of the tongue raised to touch the soft palate, tongue suddenly removed, explosive sound; §17(1) gives the general plosive mechanism): together these carry the record's whole definition ('as /k/ but voiced'). The record's second example 'ghost' begins with the same sound. This confirms the record's definition_verification clause analysis, which stands VERIFIED on the same evidence (§44; §14; §28; §17(1)).",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

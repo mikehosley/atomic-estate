@@ -1,0 +1,101 @@
+{
+ "atom_id": "ATOM-ELIEN-000047",
+ "cambridge_k6_mapping": {
+  "description": "Relate rhyme to shared spelling patterns, e.g. rock, clock, sock: words that rhyme stand together in one termination group because they share the same ending spelled the same way — the -ock family",
+  "objective_code": "1Ww.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier rhymingdictionar00walk) at https://archive.org/stream/rhymingdictionar00walk/rhymingdictionar00walk_djvu.txt — Longmuir revision, Routledge, 1894 (title page read); the OCK termination group in the body (printed p. 230) and the editor's preface read in this pass. Walker's original work dates from 1775, as the editor's preface states.",
+  "basis": "Cited source held as Knowledge Bank 169 (Walker, The Rhyming Dictionary of the English Language, revised and enlarged by J. Longmuir, 1894; original 1775). Public domain; substance distilled in house words under the standing lawful-distillation method; carrying lines quoted short and attributed on this record's face.",
+  "cited_source": "John Walker. The Rhyming Dictionary of the English Language, revised and enlarged by J. Longmuir (Routledge, 1894), editor's preface and the OCK termination group",
+  "date": "2026-12-16",
+  "evidence": "Body entries quoted in definition_verification.note place Rock, Clock and Sock in the one OCK termination sequence; the editor's preface states the arrangement principle — words brought together on account of the similarity of their spelling, the whole language arranged according to its terminations.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/rɒk/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-A): distilled from Walker/Longmuir (1894), Knowledge Bank 169, carrying objective 1Ww.03. The dictionary's arrangement is itself the attestation: the whole language is set out by terminations, so a child who finds rock finds clock and sock standing with it in the -ock group — rhyme made visible as a shared spelling pattern, not merely heard as a shared sound. The Stage 2 twin (2Ww.03, ATOM-ELIEN-000048) takes the harder case, one rhyme across two different patterns. Stated limit on the face: Walker is a reference work, not a Stage-1 syllabus; the stage placement rests on the objective itself.",
+  "public_domain_source_citation": "John Walker. The Rhyming Dictionary of the English Language, rev. J. Longmuir (1894) — public domain; substance distilled in house words.",
+  "verified_definition": "Words rhyme because they end alike, and when they are spelled alike at the end, the spelling itself shows the rhyme. Rock, clock and sock share one spelling pattern, -ock: same final letters, same final sound. In Walker's Rhyming Dictionary the whole language is arranged according to its terminations, so these words stand together in a single group with block, lock, flock, mock, knock, crock, frock and stock — a family held together by the pattern they share. To relate rhyme to a shared spelling pattern is to see that the likeness the ear hears in rock, clock and sock is written on the page as the same ending, and that a word spelled with that ending can be expected to rhyme with the family."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000024",
+    "reinforcement_atom_id": "ATOM-ELIEN-000047",
+    "remedial_atom_id": "ATOM-ELIEN-000020"
+   },
+   "semantic_transformation_rules": [
+    "group_rhyming_words_by_their_shared_ending_spelling",
+    "predict_a_rhyme_from_the_termination_pattern"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD",
+    "SPELLING_PATTERN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000020"
+   ],
+   "trigger_patterns": [
+    "\\brock\\b",
+    "\\b-ock\\b",
+    "\\brhyme"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD",
+    "SPELLING_PATTERN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text at https://archive.org/stream/rhymingdictionar00walk/rhymingdictionar00walk_djvu.txt",
+  "cited_source": "John Walker. The Rhyming Dictionary of the English Language, rev. J. Longmuir (1894), preface and OCK group",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Walker, Rhyming Dictionary, Longmuir revision, 1894). The arrangement principle (editor's preface, summarising Walker's design): the dictionary 'ought to bring together all those words that have the same terminal sound'; in the body, words are 'brought together on account of the similarity of their spelling', the whole language 'arranged according to its terminations'. The OCK group (body, printed p. 230), entries standing in one termination sequence: 'Rock — A vast mass of stone; protection.' 'Clock — An instrument to show time; part of a stocking; a beetle.' 'Sock — Something put between the foot and shoe; the shoe of the ancient comic actors.' The same sequence carries block, lock, flock, mock, knock, crock, frock and stock. All three of the objective's example words stand in the one group, related by the shared -ock spelling pattern.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 1Ww.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Walker/Longmuir (1894); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "1Ww.03",
+  "covering_objective_text_a3": "Relate rhyme to shared spelling patterns, e.g. rock, clock, sock.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Ww.03",
+   "objective_text": "Relate rhyme to shared spelling patterns, e.g. rock, clock, sock.",
+   "relation": "MARGINAL CORROBORATION — the Aldine course studies rhymes as wholes, spelling included, at grades 3–4. Limit stated: it does not relate rhyme to shared spelling patterns, names no word families, and contains no phonic analysis; its weight for this objective is small and is recorded as such.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Ww.03",
+   "objective_text": "Relate rhyme to shared spelling patterns, e.g. rock, clock, sock.",
+   "relation": "CORROBORATION — Serl Intermediate, Lesson 73, drills the rhyme relation as word-list production and stanza-making at grades 4–6. Limit: rhyme is the named relation; shared spelling patterns are present in the material but not named as the teaching point.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  }
+ ],
+ "target_lexical_unit": "rock — the -ock family: rhyme carried by one shared spelling pattern"
+}

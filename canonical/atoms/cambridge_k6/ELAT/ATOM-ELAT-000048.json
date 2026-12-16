@@ -1,0 +1,90 @@
+{
+ "atom_id": "ATOM-ELAT-000048",
+ "target_lexical_unit": "writer",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Develop preferences about favourite writers and share recommendations with others — writer: the author a reader settles on as a favourite, whose next book the reader seeks out, and whose name he passes to other readers as a recommendation",
+  "objective_code": "5Ra.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "In house words, from Cremin & Coles (2022) and the DfE Reading Framework (2023): children's favourite authors are real, nameable and strongly held — a survey of 1,194 children aged 8–11 could discern most children's favourite authors from the favourite books they named, and choosing the next book by the same author was the second commonest way of choosing; preferences develop through wide reading and book talk, and the profession's stated direction is to strengthen opportunities for sharing text recommendations within, between and beyond classrooms. A Stage 5 preference for a favourite writer is that settled allegiance, shared as a recommendation.",
+  "public_domain_source_citation": "Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber) ; Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "phonetics": {
+   "ipa": "/ˈraɪtɚ/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from Cremin & Coles, Children's Reading Choices (Open University, 2022) (Knowledge Bank 157), with the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8, carrying recommendation-sharing. FLAGGED on the evidence-form residue named in definition_verification. Stage twin of ATOM-ELAT-000047 (favourite books) at the writers level, and twin-in-subject of ATOM-ELAT-000037's taste doctrine at the modern-pedagogy stratum."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000047"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bwriter\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000048",
+    "reinforcement_atom_id": "ATOM-ELAT-000047",
+    "advancement_atom_id": "ATOM-ELAT-000037"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber) ; Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Open University Reading for Pleasure site PDF (https://cdn.ourfp.org/wp-content/uploads/20220825152734/Childrens-Reading-Choices-2022.pdf), read throughout. Source held as Knowledge Bank 157 (interim number). Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "reason": "Carrying lines: (Cremin & Coles, Children's Reading Choices, OU, 2022, 'The young people's favourite authors'): 'It was thus possible to discern the favourite authors of most of the children' — from the favourite book or story each child named; the most-mentioned were Rowling, Walliams, Kinney and Dahl. (Same report, 'Choosing what to read next'): 'Choosing a book by the same author/writer was the second most popular strategy (32%)'. (Same report, Conclusion): schools will want to 'strengthen the opportunities for sharing text recommendations within, between and beyond classrooms'. (DfE, Section 8): book club is the space 'for pupils to make recommendations to each other', and through wide reading and book talk pupils 'gradually develop their personal tastes and interests'. FLAGGED on this residue: the OU report states favourite-writer preferences as survey findings about children (what their preferences are) rather than as a prescribed pupil performance, and the recommendation-sharing is carried by the Framework's book-club passage at book level; the definition joins preference-for-writers with shared recommendation in house words across the two banked sources, and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber) ; Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Open University Reading for Pleasure site PDF (https://cdn.ourfp.org/wp-content/uploads/20220825152734/Childrens-Reading-Choices-2022.pdf), read throughout. Source held as Knowledge Bank 157 (interim number). Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Ra.03",
+  "covering_objective_text_a3": "Develop preferences about favourite writers and share recommendations with others.",
+  "date": "2026-12-16",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 5Ra.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6Ra.03",
+   "objective_text": "Begin to choose a more diverse range of books to read, including writers or genres which compare or contrast with previous reading.",
+   "stage": 6,
+   "relation": "NEAR MATCH. The closest carried material states widening as the adults' work and the reader's direction of travel, not as the pupil's own choosing act: (Cremin & Coles, Conclusion): 'Teachers and librarians will want to introduce children to old but gold and new and bold writers to enable them to encounter the richest variety of diverse voices, to widen their repertoires' and to support reading 'which stretches beyond the children's comfort zones as readers'; the survey also found very few favourite authors from diverse cultural heritages, and the same-author strategy (32%) 'may hold some children back from reading beyond their comfort zone'. (DfE, Section 8): recommendations serve in 'steering individuals out of their comfort zone and encouraging them to try new books'. No passage in any of the three sources states the pupil himself beginning to choose a more diverse range, including unfamiliar writers or genres contrasted with his previous reading. Supplemental only; gap 6Ra.03 marked ADVANCED, not closed.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  }
+ ]
+}

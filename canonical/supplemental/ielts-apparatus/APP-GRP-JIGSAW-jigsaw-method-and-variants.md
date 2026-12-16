@@ -1,0 +1,19 @@
+# Supplemental filing — The jigsaw method and its variants
+
+**Home:** Supplemental Apparatus (apparatus 2 — extra-credit / supplemental information, parallel lesson plans). **Placement class: NEAR MATCH** — placed on the supplemental page of the closest near match (group reading/comprehension lessons); supplemental material only, never coverage of an objective. **State:** distilled in this pass (Phase 2, 16 Dec 2026), in house words.
+
+## Contents, distilled
+
+**The method (ten steps, in house words).** Divide the class into home groups of five or six, deliberately mixed. Appoint a leader in each group. Cut the day's material into as many segments as there are members. Give each member one segment — and only that segment. Allow reading time, more than once, with no memorisation demanded. Form temporary expert groups of everyone holding the same segment, to agree the main points and rehearse presenting them. Return to home groups. Each member teaches their segment while the others question and clarify. The teacher circulates, observes, and intervenes only where a member dominates or disrupts, coaching the leader to handle it until the leader can. Close with an individual quiz on the *whole* material.
+
+**The variant set (six, plus one).** (1) The original form, as above. (2) A softened form in which every member also receives the whole content, and a team score is built by summing individual scores — dependence reduced, team reward added. (3) A form inserting a checked quiz immediately after the expert phase, so no one carries a misunderstanding home — designed for classes of mixed language proficiency, and little used. (4) A form adding a teacher-led introduction and quizzes after both phases, with an optional reteaching phase for what the quizzes expose. (5) A reversed form: expert groups report to the whole class through a chosen reporter instead of teaching home groups — aimed at interpretation and judgement rather than comprehension. (6) A subject form: home groups each take a different subtopic while expert groups mix across subtopics — the most complex. (7) A communication form, adapting the structure to teach scholarly communication itself.
+
+**Doctrine carried.** Interdependence is engineered by the structure, not requested: each member's piece is the group's only source of that information. Accountability is individual and covers the whole topic. Expert-group rehearsal means nobody teaches unprepared. Groups are mixed by design, to make status equals of students a competitive classroom ranks. The teacher's authority is deliberately handed to the group leader over time.
+
+## Placement
+
+Supplements **group reading and comprehension lessons** as parallel lesson plans. Layer-3 matching (Knowledge Bank 004) found no lesson in the book whose stated work is a jigsaw — the format is filed here as supplemental/parallel stock, not discarded: mismatch is a filing event. It is also the specified form behind the two-part jigsaw named in APP-GRP-BC and behind the split-text activities in APP-GRP-INFOGAP.
+
+## Attribution
+
+Sources named here only: Elliot Aronson's official Jigsaw Classroom site (the method was created by Aronson and his graduate students in Austin, Texas, in 1971, and published in 1978); Vives et al., "Learning With Jigsaw: A Systematic Review… More Than 40 Years Later," *Review of Educational Research* 95(3), 2025; the Communication Jigsaw paper, *iJET*, 2018. Held as Knowledge Bank file `a4-group-field-jigsaw-2026-12-06.md`. The fifty-years-of-refinement doctrine: this method has been in continuous classroom use and empirical study from 1971 to the 2025 first exhaustive synthesis — over fifty years of refinement stand behind the steps above, which is why they are filed as doctrine-grade group-work stock rather than as one teacher's tip.

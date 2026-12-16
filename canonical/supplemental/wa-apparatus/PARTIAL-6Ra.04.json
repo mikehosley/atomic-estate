@@ -1,0 +1,41 @@
+{
+ "filing_id": "PARTIAL-6Ra.04",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "6Ra.04",
+  "framework_text": "Comment on how readers might react differently to the same text, depending on where or when they are reading it.",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA6ELICO1",
+   "parent_code": "WA6ELICO1",
+   "atom_file": "atoms/year-06/elico/atom--year-06--elico--separable--wa6elico1.md",
+   "crosswalk_objectives": [
+    "6Ra.02",
+    "6Ra.04"
+   ],
+   "crosswalk_gap_elements": [
+    "Author-corpus specification: no 0058 counterpart."
+   ]
+  },
+  {
+   "atom_id": "WA6ELYT1",
+   "parent_code": "WA6ELYT1",
+   "atom_file": "atoms/year-06/elyt/atom--year-06--elyt--separable--wa6elyt1.md",
+   "crosswalk_objectives": [
+    "6Ra.04"
+   ],
+   "crosswalk_gap_elements": [
+    "Creation-context examination of texts (including media texts and period stereotypes): no direct 0058 counterpart."
+   ]
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "As at Stage 5 (5Ra.04): WA Year 6 work examines how texts reflect the setting they were made in — the when-and-where dimension, from the text side. Filed as supplemental context material.",
+ "what_still_stands": "Not closed — the direction differs, as at 5Ra.04: 0058 turns on the reader's when and where; WA turns on the text's. The author-corpus specification in the WA6ELICO1 container stays WA-side. Objective stays covered-partial, supplemented."
+}

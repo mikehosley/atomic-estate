@@ -24,6 +24,6 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the abstract passage made concrete is the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of definite, specific, concrete language. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of definite, specific, concrete language. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH24 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

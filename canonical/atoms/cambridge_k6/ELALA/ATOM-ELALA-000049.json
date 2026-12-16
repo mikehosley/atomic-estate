@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §16 (Summary of Ch. II): 'Adverb: a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun (§ 16).' §153: 'Simple ",
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "nesfield_manual_evidence": "Nesfield Manual §16 (Summary of Ch. II): 'Adverb: a word that extends the meaning and narrows the application of any part of speech except a noun or pronoun (§ 16).' §153: 'Simple Adverbs. — These can be distinguished from one another according to their meaning: — (1) Time. — He did this before, and you have done it since... (2) Place. — We must rest here, and not there... (3) Number. — He did this once, but he will not do it again... (4) Description. — He did his work slowly, but surely... (5) Quantity, Extent, or Degree. — He is almost, but not quite, the cleverest boy in the class... (6) Affirming or Denying. — He did not come after all.' §20 (Summary): 'Adverbial phrase: one which does the work of an adverb.' §7: 'That grief drove him mad all of a sudden. Here... the meaning of \"drove\" is extended... by the adverbial phrase all of a sudden.'",

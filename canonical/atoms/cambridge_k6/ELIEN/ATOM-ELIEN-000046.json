@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELIEN-000046",
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEN-000041 (3Ww.05) under the Full Pass Phase 2 dictionaries brief, 2026-12-16. Definition of the strategy class only: no source here states the spelling skill itself.",
+ "cambridge_k6_mapping": {
+  "description": "Supplemental stock for: use effective strategies, including mnemonics, to spell unfamiliar words — three dictionary definitions of mnemonics itself, the art of assisting the memory by precepts and rules",
+  "objective_code": "3Ww.05",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 from their public-domain full texts at Internet Archive: Webster, An American Dictionary of the English Language (1828), Vol. 2 (https://archive.org/download/americandictiona02websrich/americandictiona02websrich_djvu.txt), held as Knowledge Bank 096; Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882), Vol. 3 (https://archive.org/download/imperialdictinew03ogiluoft/imperialdictinew03ogiluoft_djvu.txt), held as Knowledge Bank 103; Funk & Wagnalls, A Standard Dictionary of the English Language (1893–95), Vol. 2 (https://archive.org/download/standarddictiona02funkuoft/standarddictiona02funkuoft_djvu.txt), held as Knowledge Bank 105 — US BASIS ONLY for KB 105 (held on the United States public-domain basis alone; no life-plus-70 claim is made). All three downloads were verified byte-complete against the Archive's own file sizes (8,931,352 / 11,120,583 / 28,517,633 bytes) before searching. The Century Dictionary (1889–91), Part XIII (https://archive.org/download/centurydictipt1300whituoft/centurydictipt1300whituoft_djvu.txt), held as Knowledge Bank 104; that download was likewise verified byte-complete (4,834,987 bytes).",
+  "basis": "Cited sources held as Knowledge Bank 096, 103, 104 and 105 (KB 105 US basis only, flagged) and read 2026-12-16 from their public-domain full texts; the MNEMONICS entry was read in each source at the place named in definition_verification.",
+  "cited_source": "Webster, An American Dictionary of the English Language (1828), Vol. 2, entry MNEMONICS; Ogilvie–Annandale, The Imperial Dictionary (1882), Vol. 3, entry Mnemonics; The Century Dictionary (1889–91), Part XIII, entry mnemonics; Funk & Wagnalls, A Standard Dictionary (1893–95), Vol. 2, entry Mnemonics — US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "The four MNEMONICS entries quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/nɪˈmɒnɪks/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "SUPPLEMENTAL record built 2026-12-16 in the Full Pass Phase 2 dictionaries tranche: the entry MNEMONICS as defined in four of the bodies emptied in that tranche — Webster 1828 Vol. 2 (Knowledge Bank 096), Ogilvie–Annandale 1882 Vol. 3 (Knowledge Bank 103), The Century Dictionary 1889–91 Part XIII (Knowledge Bank 104) and Funk & Wagnalls 1893–95 Vol. 2 (Knowledge Bank 105, US BASIS ONLY). Filed as supplemental carriage on ATOM-ELIEN-000041 (objective 3Ww.05, primary carriage Bryce, Sherman & Kallom 1921). Same filing class as Worcester 1860's MNEMONICS entry in the Phase 2 dictionary pass: a definition of the strategy class named in the objective, not a statement of the spelling strategy itself — near match, NOT coverage. The four definitions agree across 1828–1895: mnemonics is the art of memory, taught by precepts and rules (1828, 1882, 1889–91) / a system of principles and formulas (1893–95) for assisting or improving the memory or the recollection.",
+  "public_domain_source_citation": "Webster, An American Dictionary of the English Language (1828); Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882); The Century Dictionary (1889–91); Funk & Wagnalls, A Standard Dictionary of the English Language (1893–95) — US BASIS ONLY",
+  "verified_definition": "Mnemonics is the art of memory: a set of precepts and rules — in the latest of the three sources, a system of principles and formulas — intended to teach a method of assisting the memory, or to assist the recollection in particular instances."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000041",
+    "reinforcement_atom_id": "ATOM-ELIEN-000041",
+    "remedial_atom_id": "ATOM-ELIEN-000046"
+   },
+   "semantic_transformation_rules": [
+    "define_memory_art",
+    "name_the_strategy_class"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPELLING_STRATEGY",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000041"
+   ],
+   "trigger_patterns": [
+    "\\bmnemonics\\b",
+    "\\bart of memory\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SPELLING_STRATEGY",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entries read 2026-12-16 from the public-domain Internet Archive full texts named in citation_verification: Webster 1828 Vol. 2, entry MNEMONICS; Ogilvie–Annandale 1882 Vol. 3, entry Mnemonics; The Century Dictionary 1889–91 Part XIII, entry mnemonics; Funk & Wagnalls 1893–95 Vol. 2, entry Mnemonics (US BASIS ONLY for the fourth source).",
+  "cited_source": "Webster (1828) Vol. 2; Ogilvie–Annandale (1882) Vol. 3; The Century Dictionary (1889–91) Part XIII; Funk & Wagnalls (1893–95) Vol. 2 — US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "Webster 1828: 'MNEMONICS, n. [from Gr. mnemonikos, from mnaomai, to remember.] The art of memory; the precepts and rules intended to teach the method of assisting the memory. Bailey.' Ogilvie–Annandale 1882: 'Mnemonics... The art of memory; the precepts and rules intended to teach some method of assisting the memory.' The Century Dictionary (1889–91): 'mnemonics... The art of improving or developing memory; a system of precepts and rules intended to assist or improve the memory.' Funk & Wagnalls 1893–95 (optical-recognition spelling normalised): 'Mnemonics, n. The art or science of artificial memory; a system of principles and formulas designed to assist the recollection in particular instances.'",
+  "note": "Supplemental filing against 3Ww.05 ('Use effective strategies, including spelling patterns, visual memory, mnemonics and segmenting, to spell some unfamiliar regular and exception words correctly'): the objective names mnemonics as one of its strategies; these entries define that named strategy class and nothing more. No entry applies mnemonics to spelling. Near match; primary carriage stands on ATOM-ELIEN-000041.",
+  "webster_1828_entry_evidence": "The art of memory; the precepts and rules intended to teach the method of assisting the memory",
+  "webster_1828_headword": "MNEMONICS",
+  "ogilvie_annandale_1882_entry_evidence": "The art of memory; the precepts and rules intended to teach some method of assisting the memory",
+  "ogilvie_annandale_1882_headword": "Mnemonics",
+  "funk_wagnalls_entry_evidence": "The art or science of artificial memory; a system of principles and formulas designed to assist the recollection in particular instances",
+  "funk_wagnalls_headword": "Mnemonics",
+  "status": "VERIFIED",
+  "century_1889_91_entry_evidence": "The art of improving or developing memory; a system of precepts and rules intended to assist or improve the memory",
+  "century_1889_91_headword": "mnemonics"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base, as carried on the standing record ATOM-ELIEN-000041.",
+  "covering_objective_code": "3Ww.05",
+  "covering_objective_text_a3": "Use effective strategies, including spelling patterns, visual memory, mnemonics and segmenting, to spell some unfamiliar regular and exception words correctly (including for compound words).",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "SUPPLEMENTAL ONLY: no primary coverage is claimed. Filed as supplemental carriage on ATOM-ELIEN-000041.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "SUPPLEMENTAL_CARRIAGE_NOT_COVERAGE",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "mnemonics"
+}

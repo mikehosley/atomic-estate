@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §110: 'Tense is the form assumed by a verb (by means of inflexion or with the help of Auxiliaries) for indicating either (a) the time in which an event occurs, or (",
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "nesfield_manual_evidence": "Nesfield Manual §110: 'Tense is the form assumed by a verb (by means of inflexion or with the help of Auxiliaries) for indicating either (a) the time in which an event occurs, or (b) the degree of completeness ascribed to an event at the time of its occurrence. As regards the question of time, the verb may tell you: — (1) That an action is done in Present time; as, \"he comes.\" (2) That it was done in Past time; as, \"he came.\" (3) That it will be done in Future time; as, \"he will come.\"' §111: 'I. Indefinite; which denotes Present, Past, or Future time in its simplest form; as, \"I see,\" \"I saw,\" \"I shall see.\" II. Continuous; which denotes that the event (in Present, Past, or Future time) is still continuing, and is not yet completed; as, \"I am seeing,\" \"I was seeing,\" \"I shall be seeing.\" III. Perfect; which denotes that the event (in Present, Past, or Future time) is in a completed or perfect state; as, \"I have seen,\" \"I had seen,\" \"I shall have seen.\"'",

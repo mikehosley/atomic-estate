@@ -5,6 +5,14 @@
   "objective_code": "1Wg.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'capital letter' has no headword of its own in that source and was checked at the Capital entries, as the record's definition_verification records, and those entries were checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-16",
+  "evidence": "Entry re-read in this pass at the per-word GCIDE edition (websters1913.timcieplowski.com/word/capital/) and the quoted collocation confirmed, cross-referencing this record's definition_verification: Capital letter (Printing), under Capital, a. — a leading or heading letter, used at the beginning of a sentence and as the first letter of certain words, distinguished, for the most part, both by different form and larger size, from the small (lower-case) letters, which form the greater part of common print or writing.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

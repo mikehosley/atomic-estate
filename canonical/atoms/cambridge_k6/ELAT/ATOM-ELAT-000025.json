@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'cohesion' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'cohesion' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Cohesion — Logical agreement and dependence; as, the cohesion of ideas.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Rs.03; carrying line quoted in definition_verification. The objective's chapter-and-flashback example is not carried: no held source states the management of flashbacks or of events out of chronological order (see the residue reported for 6Rs.01 in this tranche); the record carries the objective's main clause and its however example only.",
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 6Rs.03; carrying line quoted in definition_verification. The objective's chapter-and-flashback example is not carried: no held source states the management of flashbacks or of events out of chronological order (see the residue reported for 6Rs.01 in this tranche); the record carries the objective's main clause and its however example only.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "The act or state of sticking together; close union; logical agreement and dependence, as the cohesion of ideas. Across a whole text, cohesion is ideas organised and linked so that the parts hold together: a paragraph's relation to what precedes it is expressed by a linking word or a sentence of transition, and contrast is carried into a new paragraph by however — nevertheless, notwithstanding, yet — or by on the other hand."
  },
@@ -59,14 +59,14 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Webster states the record definition's core: Cohesion n. 1 and n. 3 (quoted as the entry evidence). The objective's named linking word stands in the same dictionary: However, conjunction — 'Nevertheless; notwithstanding; yet; still; though'. The linking mechanism across paragraphs is stated in Strunk, The Elements of Style (1918), Rule 9: a paragraph's relation to what precedes 'may need to be expressed' by 'a mere word or phrase (again; therefore; for the same reason) in the topic sentence', or by sentences of transition set apart as a separate paragraph. Distinguish 'coherence' (ATOM-ELAT-000014): coherence is the logical order of a text's parts; cohesion is their sticking together, link by link, across the whole.",
+  "note": "Webster states the record definition's core: Cohesion n. 1 and n. 3 (quoted as the entry evidence). The objective's named linking word stands in the same dictionary: However, conjunction — 'Nevertheless; notwithstanding; yet; still; though'. The linking mechanism across paragraphs is stated in Strunk, The Elements of Style (1918) (Knowledge Bank 035), Rule 9: a paragraph's relation to what precedes 'may need to be expressed' by 'a mere word or phrase (again; therefore; for the same reason) in the topic sentence', or by sentences of transition set apart as a separate paragraph. Distinguish 'coherence' (ATOM-ELAT-000014): coherence is the logical order of a text's parts; cohesion is their sticking together, link by link, across the whole.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "The act or state of sticking together; close union. Logical agreement and dependence; as, the cohesion of ideas. — Locke",
   "webster_1913_headword": "Cohesion"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Rs.03",
   "covering_objective_text_a3": "Explore and recognise how ideas are organised and linked cohesively across a text, e.g. new chapters to manage flashbacks or events which are presented out of chronological order; use of however and on the other hand to introduce a new paragraph in a balanced argument.",
   "date": "2026-12-15",

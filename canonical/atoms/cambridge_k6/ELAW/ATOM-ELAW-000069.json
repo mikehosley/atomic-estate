@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELAW-000069",
+ "cambridge_k6_mapping": {
+  "description": "In more extended writing, end some sentences with a full stop.",
+  "objective_code": "1Wg.02",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of The Mother Tongue, Book I (identifier mothertonguebook00arno_0), the same copy held as Knowledge Bank 155. Corroborating source read the same day in the Internet Archive full text of Mason's English Grammar (1881), section 602 (Knowledge Bank 192).",
+  "basis": "Cited source held as Knowledge Bank 155 (Arnold & Kittredge, The Mother Tongue, Book I, 1900). The holding's own drawing took the story-retelling and sequence substance; the full-stop material attested here was read in the artefact in this pass and was NOT drawn by the holding — stated plainly on this record and in report R2-C; any addendum to Knowledge Bank 155 is the coordinator's to file. Public domain; substance distilled in house words under the standing lawful-distillation method, carrying lines quoted short and attributed.",
+  "cited_source": "Sarah Louise Arnold and George Lyman Kittredge. The Mother Tongue, Book I (1900), section 27 and the summaries; corroborated by C. P. Mason, English Grammar (1881), section 602 (Knowledge Bank 192)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: the Mother Tongue rule in display type, 'Every written Statement should end with a Period', set at the end of a written exercise in which the child writes a statement about each of a list of things, and repeated in the book's summaries; Mason, section 602: 'The Full Stop is used at the end of a complete and independent sentence.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈfʊl stɒp/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C): the Stage 1 step from naming the full stop to using it — in writing that runs to more than a sentence or two, the child ends some of his sentences with the mark. The Mother Tongue teaches it exactly at this pitch: first the child writes statements of his own, then the rule is given in display type as the summary of what he has just done, and the rule returns in the book's summaries as the writing grows longer (the following sections are extended written descriptions). Mason's section 602 states the same rule in its general form and is cited as corroboration only. The objective's measure is modest — 'some sentences', 'more extended writing' — and the attestation matches it without strain: no marker is carried.",
+  "public_domain_source_citation": "Arnold & Kittredge, The Mother Tongue, Book I (Boston: Ginn, 1900) — public domain; substance distilled in house words.",
+  "verified_definition": "The full stop is the mark that closes a written sentence. When a child's writing grows beyond a line or two, he ends some of his sentences with it: the statement he has written is complete, and the period tells the reader so. The rule the period books give the beginner is plain: every written statement should end with a period."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000007",
+    "reinforcement_atom_id": "ATOM-ELAW-000069",
+    "remedial_atom_id": "ATOM-ELAW-000005"
+   },
+   "semantic_transformation_rules": [
+    "close_each_written_statement_with_a_full_stop",
+    "carry_the_rule_into_longer_writing"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000005"
+   ],
+   "trigger_patterns": [
+    "\\bfull stop\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier mothertonguebook00arno_0); corroboration read the same day from the Internet Archive full text of Mason's English Grammar (1881), section 602.",
+  "cited_source": "Arnold & Kittredge, The Mother Tongue, Book I (1900), section 27; Mason, English Grammar (1881), section 602",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Arnold & Kittredge, The Mother Tongue, Book I, 1900). Preface: 'The uses of punctuation marks and capital letters are explained and exemplified in the first half of the book, and ample opportunity is afforded for applying the rules as fast as they are learned.' Section 27 (Written Exercise, 'Statements', pp. 29-30): the child writes a statement about each of a list of things, and the section closes with the rule in display type: 'Every written Statement should end with a Period.' The rule is repeated in the book's summaries. Corroboration (Mason, English Grammar, 1881, section 602): 'The Full Stop is used at the end of a complete and independent sentence.' Both sources state the beginner's act itself: a written sentence of the child's own, closed with the full stop.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 1Wg.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Arnold & Kittredge, The Mother Tongue, Book I (1900); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "1Wg.02",
+  "covering_objective_text_a3": "In more extended writing, end some sentences with a full stop.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Wg.02",
+   "objective_text": "In more extended writing, end some sentences with a full stop.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book I (1887; Knowledge Bank 198), Part First, Lesson II (Statements): 'A statement should begin with a capital letter. A period should be placed after every complete statement' — followed at once by the written exercise in which the pupil writes statements of his own (about a dog, a fish, oranges, a rose, a boy), each closed by the period he has just been taught. The rule and the extended-writing application stand in one lesson, at first-school pitch. Held as Knowledge Bank 198.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the R2-F2 brief; the host's coverage (the Mother Tongue, Knowledge Bank 155, with Mason, Knowledge Bank 192) is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Wg.02",
+   "objective_text": "In more extended writing, end some sentences with a full stop.",
+   "relation": "Period corroboration: Meiklejohn's Punctuation chapter states the rule the objective practises — 'The full stop (.) or period marks the close of a sentence' — in a list of the points 'used in sentences to mark off their different parts, and to show the relation of each part to the organic whole'. West is not cited here: his beginners' grammar contains no punctuation treatment at all (negative finding, Knowledge Bank 190).",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "full stop — ending some sentences in more extended writing"
+}

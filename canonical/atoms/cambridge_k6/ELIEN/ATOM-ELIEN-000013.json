@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 138 was read this pass and checked as carrying the record's irregular-plural material, with Webster's 1913 Mice entry read this pass as the supplementary check.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 138 was read this pass and checked as carrying the record's irregular-plural material, with Webster's 1913 (Knowledge Bank 038) Mice entry read this pass as the supplementary check.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Lesson 138 heading: 'Words in which the Plurals are formed irregularly'; list includes 'mice' and 'chil'dren'. Webster's 1913, entry Mice: 'mice (mīs), noun: plural of Mouse'.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 1
   },
-  "pragmatic_notes": "Pattern atom: irregular plurals are learned as entered forms, not derived by rule — the regular -s of ATOM-ELIEN-000006's family does not apply here. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), Lesson 138, carrying objective 2Ww.04; carrying line: 'Words in which the Plurals are formed irregularly' — the lesson's list gives 'mice' and 'chil'dren'.",
+  "pragmatic_notes": "Pattern atom: irregular plurals are learned as entered forms, not derived by rule — the regular -s of ATOM-ELIEN-000006's family does not apply here. Distilled 2026-12-15 in the coverage-completion tranche from knowledge-bank/029-pd-textbook-mcguffey-eclectic-spelling-book-1879-2026-12-15.md (full text: Project Gutenberg eBook #15456), Lesson 138, carrying objective 2Ww.04; carrying line: 'Words in which the Plurals are formed irregularly' — the lesson's list gives 'mice' and 'chil'dren'.",
   "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lesson 138); supplementary: Webster's Revised Unabridged Dictionary (1913), entry Mice.",
   "verified_definition": "An irregular plural is a plural not formed by adding -s or -es: mouse becomes mice (the vowel changes), child becomes children, and sheep stays sheep — the same form for one and for many."
  },

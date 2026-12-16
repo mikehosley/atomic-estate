@@ -24,6 +24,6 @@ Parent source: Sweet, Handbook of Phonetics (KB 036) · family DEEP-HARVEST · k
 
 **Voice: the performance is spoken — the transcribed utterance, broad against narrow, is the evidence, and voice ingestion is its native capture.**
 
-**Bibliography.** Sweet, Henry. A Handbook of Phonetics. 1877 — broad and narrow Romic. the company source library (PD verified both bases). Flank: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922 of the 1918 work), KB 116 (US basis, Jones flag on its face). Carries this record's doctrine.
+**Bibliography.** Sweet, Henry. A Handbook of Phonetics. 1877 — broad and narrow Romic. Knowledge Bank 036 (PD verified both bases). Flank: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922 of the 1918 work), KB 116 (US basis, Jones flag on its face). Carries this record's doctrine.
 
 **Address.** DH28 · Sweet, Handbook of Phonetics · Primary–Senior (foundation) · DEEP-HARVEST · oral/spoken · SEPARABLE

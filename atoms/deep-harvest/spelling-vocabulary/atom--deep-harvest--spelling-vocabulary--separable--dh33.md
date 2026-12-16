@@ -24,6 +24,6 @@ Parent source: Webster, The American Spelling Book (KB 030) · family DEEP-HARVE
 
 **Voice: written artefact stands (the divided and accented word list is the evidence).**
 
-**Bibliography.** Webster, Noah. The American Spelling Book. 1824 text (the draw is on the 1824 text only, as KB 030 records) — syllabication and accent in the graduated tables. the company source library (PD verified both bases for the 1824 text). Carries this record's performance.
+**Bibliography.** Webster, Noah. The American Spelling Book. 1824 text (the draw is on the 1824 text only, as KB 030 records) — syllabication and accent in the graduated tables. Knowledge Bank 030 (PD verified both bases for the 1824 text). Carries this record's performance.
 
 **Address.** DH33 · Webster, The American Spelling Book · Primary–Senior (foundation) · DEEP-HARVEST · written-artefact · SEPARABLE

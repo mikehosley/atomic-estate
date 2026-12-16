@@ -24,6 +24,6 @@ Parent source: Bain, English Composition and Rhetoric (KB 111) · family DEEP-HA
 
 **Voice: written artefact stands (the same matter written loose, periodic and balanced is the evidence).**
 
-**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the sentence in composition. the company source library (PD verified both bases). Flank: Genung, John Franklin. The Practical Elements of Rhetoric (1885), KB 112. Carries this record's doctrine.
+**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the sentence in composition. Knowledge Bank 111 (PD verified both bases). Flank: Genung, John Franklin. The Practical Elements of Rhetoric (1885), KB 112. Carries this record's doctrine.
 
 **Address.** DH09 · Bain, English Composition and Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

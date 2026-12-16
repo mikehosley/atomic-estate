@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 157, 164 and 165, carrying objective 6Ww.03; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 157, 164 and 165 (Knowledge Bank 029), carrying objective 6Ww.03; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Lessons 157, 164, 165): Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' (lists con vert', com press', col lect', co here', cog'nate, cor rect'). Lesson 164: 'Ad signifies to, and for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as; as ad and verto, advert, to turn to.' Root-end changes under suffixes are the same book's Lessons 139 (doubling), 140 (drop e) and 143 ('Y is sometimes changed into i'). Clause by clause: (i) prefixes added to roots — the three lessons' lists; (ii) when the form changes — each lesson states the change and its ground (sound, ease of pronunciation, euphony); (iii) root changes under suffixes — Lessons 139/140/143 as cited on ATOM-ELIEN-000002/000003/000004's family ground. No clause left unsupported.",
   "mcguffey_1879_evidence": "Lesson 157: 'In ... often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con ... takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' Lesson 164: 'Ad ... for euphony takes the forms of ac, af, ag, al, an, ap, ar, and as.'"
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.03 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.03 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Lessons 157, 164, 165): Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' Lesson 165: 'Con (Latin cum, with) signifies with or together; it takes the forms of com, col, co, cog, and cor, for ease in pronunciation.' (l"
  },
  "stage_verification": {

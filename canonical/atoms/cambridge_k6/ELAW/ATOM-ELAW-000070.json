@@ -1,0 +1,102 @@
+{
+ "atom_id": "ATOM-ELAW-000070",
+ "cambridge_k6_mapping": {
+  "description": "Write clear statements, commands/instructions and questions.",
+  "objective_code": "2Wg.04",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Attesting lessons read 2026-12-16 in the Internet Archive full text of Baker & Thorndike, Everyday English, Book Two (identifiers everydayenglish02bakegoog and everydayenglish02thorgoog). Book One (1912), the lane's named volume, was verified in catalogue only: HathiTrust Record 100395665, with a review in The English Journal, November 1912. Both volumes are held as Knowledge Bank 176, with the catalogue/artefact split stated on its face.",
+  "basis": "Cited source held as Knowledge Bank 176 (Baker & Thorndike, Everyday English, 1912/1913). Public domain; substance distilled in house words under the standing lawful-distillation method, carrying lines quoted short and attributed. Stated plainly: the attestation stands in Book Two, the continuation volume of the same two-book course, because that is the copy the Archive holds open; no lesson is attributed to Book One that was not seen.",
+  "cited_source": "Franklin T. Baker and Ashley Horace Thorndike. Everyday English, Book Two (copyright 1913; copy read is the 1920 printing), Lessons 2, 3 and 4; Book One (Macmillan, 1912) verified in catalogue",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: Lesson 2 on the end marks of statement and question; Lesson 3, 'Kinds of Sentences' (pp. 5-7), defining the declarative, interrogative, imperative and exclamatory kinds; Lesson 4, 'Building Sentences', setting the child to write imperative and interrogative sentences and to convert between kinds.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɛntəns kaɪndz/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C): the Stage 2 writer produces three of the sentence kinds on purpose — a statement that tells, a command or instruction that directs, a question that asks — and makes each one clear, with its capital at the head and its own mark at the close. Baker & Thorndike teach the kinds as a writing skill, not a parsing label: the child writes sentences of each kind, changes questions into statements and back, and corrects a partner's page for capitals and punctuation. The lane lead named Book One (1912); the defect is named in citation_verification — the readable artefact is Book Two — and the record claims nothing for Book One beyond its catalogued existence. No marker is carried: the attestation is whole, in the continuation volume of the named course.",
+  "public_domain_source_citation": "Baker & Thorndike, Everyday English (New York: Macmillan, 1912/1913) — public domain; substance distilled in house words.",
+  "verified_definition": "Sentences do different work, and the writer chooses the kind that does the work he wants. A statement tells something. A command or instruction tells someone to do something. A question asks something. Each kind is written clearly when it is shaped as its kind requires: it begins with a capital letter, and it closes with its own mark — a full stop after a statement or a command, a question mark after a question."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000019",
+    "reinforcement_atom_id": "ATOM-ELAW-000070",
+    "remedial_atom_id": "ATOM-ELAW-000007"
+   },
+   "semantic_transformation_rules": [
+    "choose_the_sentence_kind_that_does_the_work",
+    "convert_between_statement_question_and_command",
+    "close_each_kind_with_its_own_mark"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000007"
+   ],
+   "trigger_patterns": [
+    "\\bsentence kinds\\b",
+    "\\bstatements commands and questions\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text of Everyday English, Book Two (identifiers everydayenglish02bakegoog, everydayenglish02thorgoog), Lessons 2-4.",
+  "cited_source": "Baker & Thorndike, Everyday English, Book Two (1913), Lessons 2, 3 and 4",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Baker & Thorndike, Everyday English, Book Two). Lesson 2: the pause at the end of a written sentence is 'indicated by a period (.) after a statement, and by a question mark (?) after a question. A sentence always begins with a capital letter.' Lesson 3, 'Kinds of Sentences' (pp. 5-7): the declarative, interrogative, imperative and exclamatory sentences defined by the work each does; the imperative gives a command or makes a request ('Close the door'); exercises convert sentences from one kind to another. Lesson 4, 'Building Sentences': 'Write five imperative sentences and five exclamatory sentences. Write five interrogative sentences and change them to declarative form. Exchange papers. Correct for capitalization and punctuation.' The objective's three kinds — statements, commands/instructions, questions — are here defined, exemplified and set as the child's own written production.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 2Wg.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Baker & Thorndike, Everyday English (1912/1913); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Wg.04",
+  "covering_objective_text_a3": "Write clear statements, commands/instructions and questions.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Wg.04",
+   "objective_text": "Write clear statements, commands/instructions and questions.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book I (1887; Knowledge Bank 198), Part First: Lesson I (The Sentence), Lesson II (Statements — the pupil writes statements of his own, each closed with a period), Lesson III (Questions), and Lesson XLII (The Command — 'Give a command that you might use in speaking to a dog; as, Lie down… Give a request that you might make of one of your playmates', then commands and requests copied and composed in writing). Part Second, Lesson LI (Review) examines the pupil on the same trio with the exclamation added: 'Point out the statements, the questions, the commands, and the exclamations, in the following.' Held as Knowledge Bank 198.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the R2-F2 brief; the host's coverage (Baker & Thorndike, Knowledge Bank 176) is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Wg.04",
+   "objective_text": "Write clear statements, commands/instructions and questions.",
+   "relation": "Period corroboration: West classifies sentences as '(1) Declaratory, (2) Imperative, (3) Interrogative, (4) Optative', cross-classed as Simple, Compound or Complex — ''Go and see' is an Imperative Compound sentence… 'Did you find him and tell him?' is Interrogative and Compound' — the statement/command/question family named as kinds in a beginners' book, with the imperative exemplified by bare command sentences of the instruction kind. Meiklejohn's mood treatment (indicative, imperative, subjunctive, infinitive) stands in the same tradition and is accounted in Knowledge Bank 191.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "sentence kinds — statements, commands and questions written clearly"
+}

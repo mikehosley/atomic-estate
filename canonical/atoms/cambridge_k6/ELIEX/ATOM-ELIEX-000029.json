@@ -6,8 +6,8 @@
   "stage": "Stage 5 (Grade 5)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Nesfield Manual §314: 'A prefix (Lat. prae, \"before\") is a particle placed at the beginning of a stem; a suffix (Lat. sub, \"after\") is a particle placed at the end of one. Prefixes alter the meanings of words, while suffixes alter their functions. There is a radical difference of meaning between teach and unteach; bid and for-bid; con-vert and sub-vert. On the other hand, suffixes form nouns, adjectives, verbs, and adverbs... Thus the stem dark becomes a noun in dark-ness, a verb in dark-en, and an adverb in dark-ly.'",
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Nesfield Manual §314: 'A prefix (Lat. prae, \"before\") is a particle placed at the beginning of a stem; a suffix (Lat. sub, \"after\") is a particle placed at the end of one. Prefixes alter the meanings of words, while suffixes alter their functions. There is a radical difference of meaning between teach and unteach; bid and for-bid; con-vert and sub-vert. On the other hand, suffixes form nouns, adjectives, verbs, and adverbs... Thus the stem dark becomes a noun in dark-ness, a verb in dark-en, and an adverb in dark-ly.'",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXV §314 (Prefixes, Suffixes, Affixes); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Nesfield Manual Ch. XXV §314 (Prefixes, Suffixes, Affixes) (Knowledge Bank 033); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "5Rv.01",
   "covering_objective_text_a3": "Deduce the meanings of unfamiliar words, including using context and knowledge of root words, prefixes and suffixes.",
   "date": "2026-12-15",

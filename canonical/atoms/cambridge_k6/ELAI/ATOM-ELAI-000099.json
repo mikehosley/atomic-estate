@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELAI-000099",
+ "cambridge_k6_mapping": {
+  "description": "Begin to explain variations in communication, including register — style shifting: a speaker's adjustment of how often they use each variant of a variable as the context moves between formal and casual, measured in speech itself",
+  "objective_code": "6SLr.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 on the book's own eCampusOntario Pressbooks site (Chapter 10, §§10.2 and 10.4) and on LibreTexts (Essentials of Linguistics Remix 2.0, §7.10 Social Norms, by Sarah Harmon). Sources held as Knowledge Bank 144.",
+  "basis": "Cited source held as Knowledge Bank 144 (Essentials of Linguistics, 2nd edition, 2022, CC BY-NC-SA 4.0); the carrying lines for objective 6SLr.02 were read in that source at the section named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Anderson, Bjorkman, Denis, Doner, Grant, Sanders & Taniguchi, Essentials of Linguistics, 2nd edition (eCampusOntario, 2022), Chapter 10, §10.4",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: §10.4's definition of style shifting and the Fischer (1958) -ing figures across formal, semi-formal and informal spoken contexts. Repair, 16 Dec 2026: the Fischer (1958) study narrative was moved out of the verified definition into definition_verification.note as evidence (component separation, rule CS-E2); the shortened definition was re-verified against the carriers named here on the same date, and the status stands VERIFIED.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/staɪl ˈʃɪftɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-16 in the Search Phase from Essentials of Linguistics, 2nd edition (2022), §10.4 (Knowledge Bank 144), carrying objective 6SLr.02 alongside companion record ATOM-ELAI-000098 ('register'). This record carries the explanation half of the objective in the textbook's own terms: variation is not random but shifts measurably with the formality of the spoken context, and the book gives the learner three explanations to begin with — attention paid to speech, audience design, and speaker design. No partial flag on this record: 'style shifting' is named and defined on the carrying section's face.",
+  "public_domain_source_citation": "Essentials of Linguistics, 2nd edition (2022), CC BY-NC-SA 4.0, and its LibreTexts remix — openly licensed; substance distilled in house words with attribution.",
+  "verified_definition": "Style shifting is the adjustment a speaker makes, as the context changes, in how often they use each of the available ways of saying the same thing. A language may offer two variants of the same item — for example, pronouncing the end of 'fishing' with the standard [ɪŋ] or the non-standard [ɪn]. The same speaker uses the standard variant more in formal situations and less in casual ones. Communication varies, then, because speakers shift style with the formality of the occasion, the audience they are designing their talk for, and the identity they mean to present — which is the beginning of explaining register."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000099",
+    "reinforcement_atom_id": "ATOM-ELAI-000098",
+    "remedial_atom_id": "ATOM-ELAI-000099"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000098"
+   ],
+   "trigger_patterns": [
+    "\\bstyle shifting\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying sources read 2026-12-16 on the book's own eCampusOntario Pressbooks site (Chapter 10, §§10.2 and 10.4) and on LibreTexts (Essentials of Linguistics Remix 2.0, §7.10 Social Norms, by Sarah Harmon). Sources held as Knowledge Bank 144.",
+  "cited_source": "Anderson, Bjorkman, Denis, Doner, Grant, Sanders & Taniguchi, Essentials of Linguistics, 2nd edition (eCampusOntario, 2022), Chapter 10, §10.4",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Anderson et al., Essentials of Linguistics, 2nd edition, §10.4, Language conveys more than semantic meaning): 'This adjustment to the frequency of use of variants in different contexts is called style shifting.' And the measurement behind it: 'In the most formal context, the psychological test, the boy used the standardized variant [ɪŋ] 97% of the time, in the formal interview, his use of [ɪŋ] dropped to 49%, and in the most casual context, the informal interview, he used [ɪŋ] only 37% of the time.' And the explanations: 'Labov's idea was that the formal-casual continuum correlates with the standardized-non-standardized continuum because both of these more directly correlate with the amount of self-monitoring that takes place while speaking/signing'; 'We might style shift in response to our interlocutor (more formal with a stranger and more casual with friend) or even in response to people who might be eavesdropping on our conversation. This is called the audience design model.' Section 10.2 states the general fact the record rests on: 'there can also be variation within a single language or variety, and even within a single person depending on the context.' Clause by clause: (i) variations in communication — variation within one speaker, in speech, across contexts, stated and measured. (ii) including register — style shifting is the mechanism by which a speaker moves between the formal and casual levels that the companion record ATOM-ELAI-000098 names as register. (iii) begin to explain — the section supplies three named explanations (attention paid to speech, audience design, speaker design) at a level a Stage 6 learner can begin to use. No clause left unsupported. Component-separation repair, 16 Dec 2026 (rule CS-E2): the Fischer (1958) study narrative that stood inside the verified definition has been moved here, into the evidence apparatus, carried in full in the words the definition carried it: in the study the textbook reports, one boy used the standard variant 97% of the time in a formal test, 49% in a formal interview and only 37% in an informal interview (Fischer 1958, reported in Essentials of Linguistics, 2nd edition, §10.4). The definition as shortened was re-verified clause by clause on 16 Dec 2026 against the same carriers (§10.4 read at the book's own eCampusOntario Pressbooks site): its first sentence restates the section's definition line quoted above; its variant illustration and its formal/casual clause restate the section's statement that variants that are standardized tend to be more frequent in formal contexts and variants that are not standardized tend to be more frequent in casual contexts, measured in the one boy's Fischer figures quoted above; its closing clause rests on the section's three explanations named above (attention paid to speech, audience design, speaker design). No clause of the shortened definition is left unsupported, and the status stands VERIFIED on that basis.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 6SLr.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Essentials of Linguistics, 2nd edition (2022), Chapter 10, §§10.2 and 10.4 (Knowledge Bank 144); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6SLr.02",
+  "covering_objective_text_a3": "Begin to explain variations in communication, including register.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "style shifting"
+}

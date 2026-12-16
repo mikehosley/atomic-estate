@@ -1,80 +1,79 @@
 {
  "atom_id": "ATOM-ELAW-000041",
- "target_lexical_unit": "writing stories and poems",
- "linguistic_container_type": "STANDARD_POS_VERB",
  "cambridge_k6_mapping": {
   "description": "Begin to write simple stories and poems, including using the structures of familiar stories and poems — the tale or poem made into a chap-book, the short poem set on a broadside",
   "objective_code": "1Wc.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying lines for the objective were read in that source at the passages named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; passage evidence in definition_verification.cook_1917_entry_evidence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Beginning writing of stories and poems in the familiar made forms. Cook, The Play Way (1917): 'The writing of poems and ballads seems to me a good thing for a boy's study of language and literature'; 'When the story of an Ilond is written it is bound up into the form of a chap-book'; 'Any tale can be bound up in a chap-book with its own illustrations. A long ballad, a short play or a collection of little poems will each make a chap-book.' The beginner writes a simple tale or poem and gives it the structure of the familiar form — chap-book or broadside — that such pieces are made in.",
-  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈraɪtɪŋ ˈstɔːriz ənd ˈpoʊəmz/",
-   "syllable_count": 7,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 7
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Cook, The Play Way (1917; held text 2nd ed. 1919), the chap-book passages, carrying objective 1Wc.01; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), the chap-book passages, carrying objective 1Wc.01; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "Beginning writing of stories and poems in the familiar made forms. Cook, The Play Way (1917): 'The writing of poems and ballads seems to me a good thing for a boy's study of language and literature'; 'When the story of an Ilond is written it is bound up into the form of a chap-book'; 'Any tale can be bound up in a chap-book with its own illustrations. A long ballad, a short play or a collection of little poems will each make a chap-book.' The beginner writes a simple tale or poem and gives it the structure of the familiar form — chap-book or broadside — that such pieces are made in."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000001"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bstor(y|ies)\\b|\\bpoems?\\b|\\bballads?\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "PUNCTUATION",
-    "CLEAN_COPY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000042",
+    "reinforcement_atom_id": "ATOM-ELAW-000043",
+    "remedial_atom_id": "ATOM-ELAW-000041"
+   },
    "semantic_transformation_rules": [
     "write_in_familiar_form",
     "make_the_piece_into_a_book"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000041",
-    "reinforcement_atom_id": "ATOM-ELAW-000043",
-    "advancement_atom_id": "ATOM-ELAW-000042"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000001"
+   ],
+   "trigger_patterns": [
+    "\\bstor(y|ies)\\b|\\bpoems?\\b|\\bballads?\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Cook's The Play Way (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the cited passages were read at the carrying part. Source held as Knowledge Bank 122.",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
-  "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Cook's The Play Way (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the cited passages were read at the carrying part. Source held in the company source library.",
-  "note": "Carrying lines (Cook, The Play Way, chap-book passages): “The writing of poems and ballads seems to me a good thing for a boy's study of language and literature. A boy may fancy he cannot make poems, or is not interested enough to try… many a boy who cared little for poems for their own sake has put his whole heart into making them, and making them good enough to pass chap-book standard”; “When the story of an Ilond is written it is bound up into the form of a chap-book”; “The use of the chap-book is, of course, not restricted to Ilonds and their stories. Any tale can be bound up in a chap-book with its own illustrations. A long ballad, a short play or a collection of little poems will each make a chap-book. For short poems, generally light verses, we use the broadside.” Clause by clause: (i) simple stories — the Ilond story and 'any tale' are the beginner's story kinds in this source. (ii) poems — the writing and making of poems and ballads is named outright as the boy's work. (iii) structures of familiar stories and poems — the chap-book (bound, covered, titled, illustrated) and the broadside are the familiar structures into which the tale, the ballad and the little poems are put; the piece is written to take that form. No clause left unsupported.",
   "cook_1917_entry_evidence": "'The writing of poems and ballads seems to me a good thing for a boy's study of language and literature'; 'When the story of an Ilond is written it is bound up into the form of a chap-book'; 'Any tale can be bound up in a chap-book with its own illustrations.'",
-  "cook_1917_headword": "Chap-book passages; 'Ilonds and Chap-Books'"
- },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "cook_1917_headword": "Chap-book passages; 'Ilonds and Chap-Books'",
   "date": "2026-12-15",
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
-  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying lines for the objective were read in that source at the passages named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines quoted in definition_verification.note; passage evidence in definition_verification.cook_1917_entry_evidence."
+  "note": "Carrying lines (Cook, The Play Way, chap-book passages): “The writing of poems and ballads seems to me a good thing for a boy's study of language and literature. A boy may fancy he cannot make poems, or is not interested enough to try… many a boy who cared little for poems for their own sake has put his whole heart into making them, and making them good enough to pass chap-book standard”; “When the story of an Ilond is written it is bound up into the form of a chap-book”; “The use of the chap-book is, of course, not restricted to Ilonds and their stories. Any tale can be bound up in a chap-book with its own illustrations. A long ballad, a short play or a collection of little poems will each make a chap-book. For short poems, generally light verses, we use the broadside.” Clause by clause: (i) simple stories — the Ilond story and 'any tale' are the beginner's story kinds in this source. (ii) poems — the writing and making of poems and ballads is named outright as the boy's work. (iii) structures of familiar stories and poems — the chap-book (bound, covered, titled, illustrated) and the broadside are the familiar structures into which the tale, the ballad and the little poems are put; the piece is written to take that form. No clause left unsupported.",
+  "status": "VERIFIED"
  },
+ "linguistic_container_type": "STANDARD_POS_VERB",
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), the chap-book passages, including 'Ilonds and Chap-Books' (Knowledge Bank 122); carrying lines quoted in definition_verification.",
   "covering_objective_code": "1Wc.01",
   "covering_objective_text_a3": "Begin to write simple stories and poems, including using the structures of familiar stories and poems.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), the chap-book passages, including 'Ilonds and Chap-Books'; carrying lines quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wc.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wc.01 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wc.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wc.01 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,12 +82,31 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Wc.01",
    "objective_text": "Begin to write simple stories and poems, including using the structures of familiar stories and poems.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Wc.01: the framework repeats this objective text at Stage 2 as 2Wc.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "authors": "Henry Seidel Canby, Frederick Erastus Pierce, Henry Noble MacCracken, Alfred Arundel May, Thomas Goddard Wright (narrative chapters by Canby)",
+   "date": "copyright 1909; published October 1909 (edition read: 1910 reprint)",
+   "entry_id": "KB179-CANBY-ENGLISH-COMPOSITION",
+   "kind": "period composition textbook (narrative chapters)",
+   "knowledge_bank": "KB 179 — filed by sibling worker R2-C in search round two; NOT yet landed in ~/workspace/knowledge-bank/ at the close of this pass (checked 2026-12-16) — coordinator to reconcile the citation when the entry lands",
+   "publisher": "The Macmillan Company, New York",
+   "repository": "Internet Archive, full text read in this pass (identifier englishcompositi00canbiala; also englishcomposit04wriggoog); catalogue existence verified in HathiTrust (Record 006507391) and the Library of Congress catalogue",
+   "title": "English Composition in Theory and Practice"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Wv.02",
+   "objective_text": "Begin to use some formulaic language, e.g. Once upon a time …",
+   "relation": "STRENGTHENING ATTESTATION — the formulaic story opening is prescribed as taught language in Serl's Intermediate Language Lessons (Lessons 5 and 155: 'Begin your story in this way: Once upon a time...') and modelled throughout Serl's Primary Language Lessons' tale stock at grades 2–3. Stage note: the prescription is pitched at grades 4–6 and the modelling at grades 2–3; no period source in this pass prescribes the formula at Stage 1 itself.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
   }
- ]
+ ],
+ "target_lexical_unit": "writing stories and poems"
 }

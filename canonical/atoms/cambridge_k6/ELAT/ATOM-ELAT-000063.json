@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELAT-000063",
+ "cambridge_k6_mapping": {
+  "description": "Deduce the meanings of unfamiliar phrases from their context, including phrases which are no longer common in modern times — 'to chop logic', to bandy words or altercate, met in the quarrel scene Brewer quotes from Romeo and Juliet and worked out from that context",
+  "objective_code": "6Rv.01",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 via browser.open from the Internet Archive djvu text of Brewer's Dictionary of Phrase and Fable (1895) (https://dn790003.ca.archive.org/0/items/dictionaryofphra01brew/dictionaryofphra01brew_djvu.txt); the cited entries were read at the carrying part. Source held as Knowledge Bank 143.",
+  "basis": "Cited source held as Knowledge Bank 143 (Brewer, Dictionary of Phrase and Fable, 1895); the record's target phrase was checked for an entry in that source, and the entry was checked as carrying the record's material, including a quoted literary context for the phrase.",
+  "cited_source": "Brewer, E. Cobham. Dictionary of Phrase and Fable (new edition, revised, corrected and enlarged, 100th thousand, 1895)",
+  "date": "2026-12-16",
+  "evidence": "Brewer entry 'Chop Logic (To)': 'To bandy words; to altercate', with Bacon's 'Let not the council chop with the judge' and the Shakespeare quotation from Romeo and Juliet, iii. 5, quoted verbatim in definition_verification.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/tʃɒp ˈlɒdʒɪk/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Search Phase record, 2026-12-16 (worker W11): distilled from Brewer, Dictionary of Phrase and Fable (1895) (Knowledge Bank 143), carrying objective 6Rv.01. The phrase is non-compositional: neither 'chop' nor 'logic' in its modern everyday sense yields the meaning, so the meaning must be deduced from the context in which the phrase stands — in the quoted scene a father rounding on his daughter in a quarrel, answering her words with his — and then checked against Brewer's entry. The phrase is no longer common in modern times: it survives in the Shakespeare text, not in current everyday speech. NEAR MATCH supplemental stock filed in the search-phase ledger: Brewer's 'taken aback' entry, filed on this record's supplemental pages (see supplemental_bibliography).",
+  "public_domain_source_citation": "Brewer, E. Cobham. Dictionary of Phrase and Fable (new edition, revised, corrected and enlarged, 100th thousand, 1895)",
+  "verified_definition": "To chop logic is to bandy words — to argue back and forth with someone, answering point with point in a dispute (Brewer, Dictionary of Phrase and Fable, entry 'Chop Logic'). A reader who meets the phrase in its context can deduce this: in the passage Brewer quotes, Capulet turns on Juliet mid-quarrel — 'How now, how now, chop logic! What is this? 'Proud,' and 'I thank you,' and 'I thank you not,' and yet 'not proud'' (Shakespeare, Romeo and Juliet, iii. 5) — where the surrounding speech is nothing but the throwing back and forth of the words 'proud' and 'thank you', so the phrase in its place can only mean bandying words. Bacon's use, quoted in the same entry — 'Let not the council chop with the judge' — confirms the deduction: the council is not to bandy words with the judge. The entry is the check the deduction is read against."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000064",
+    "reinforcement_atom_id": "ATOM-ELIEX-000029",
+    "remedial_atom_id": "ATOM-ELAT-000063"
+   },
+   "semantic_transformation_rules": [
+    "deduce_phrase_meaning_from_surrounding_speech",
+    "check_deduction_against_phrase_dictionary_entry"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000029"
+   ],
+   "trigger_patterns": [
+    "\\bchop logic\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 via browser.open from the Internet Archive djvu text of Brewer's Dictionary of Phrase and Fable (1895) (https://dn790003.ca.archive.org/0/items/dictionaryofphra01brew/dictionaryofphra01brew_djvu.txt); the cited entries were read at the carrying part. Source held as Knowledge Bank 143.",
+  "cited_source": "Brewer, E. Cobham. Dictionary of Phrase and Fable (new edition, revised, corrected and enlarged, 100th thousand, 1895)",
+  "date": "2026-12-16",
+  "evidence": "Brewer, entry 'Chop Logic (To)': 'To bandy words; to altercate. Lord Bacon says, \"Let not the council chop with the judge.\" (See Chop and Change.) \"How now, how now, chop logic! What is this? 'Proud,' and 'I thank you,' and 'I thank you not,' And yet 'not proud.'\" — Shakespeare: Romeo and Juliet, iii. 5.' (Entry read in the Internet Archive djvu text of the 1895 edition; OCR artefacts in the held text silently regularised in quotation.)",
+  "note": "Clause by clause: (i) unfamiliar phrases — the phrase is not guessable from its parts in their modern senses, and the record's target unit is the whole phrase. (ii) deduce meanings from context — the entry itself supplies the context (the Romeo and Juliet quarrel, where the phrase is spoken over an exchange of bandied words) and the deduction is the reading of the phrase off that exchange; Bacon's sentence is a second, independent context giving the same sense. (iii) phrases no longer common in modern times — 'chop logic' is current in no modern everyday register; it is met in the early-modern text Brewer quotes and in the phrase dictionary, which is exactly the objective's archaic-phrase case. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 6Rv.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Brewer, Dictionary of Phrase and Fable (1895), entry 'Chop Logic' (Knowledge Bank 143); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6Rv.01",
+  "covering_objective_text_a3": "Deduce the meanings of unfamiliar phrases from their context, including phrases which are no longer common in modern times.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Rv.01",
+   "objective_text": "Deduce the meanings of unfamiliar phrases from their context, including phrases which are no longer common in modern times.",
+   "relation": "NEAR MATCH supplemental: Brewer's entry 'Aback' — 'I was taken aback — I was greatly astonished — taken by surprise — startled. It is a sea term. A ship is \"taken aback\" when the sails are suddenly carried by the wind back against the mast' — is a phrase whose literal (nautical) sense must likewise be deduced and checked, and it is filed here as supplemental stock. It is a near match, not primary carriage, because 'taken aback' survives in modern everyday use, so it meets the objective's deduction clause fully but its no-longer-common clause only weakly.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work, labelled NEAR MATCH in the search-phase NEAR-MATCH-LEDGER; not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "chop logic"
+}

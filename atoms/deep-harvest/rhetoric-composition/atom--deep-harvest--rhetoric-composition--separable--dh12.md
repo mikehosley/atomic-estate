@@ -24,6 +24,6 @@ Parent source: Harvard English A/B sequence (KB 039) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the theme itself, written to the set subject, is the evidence).**
 
-**Bibliography.** Harvard University Catalogue 1894–95 — English A (freshman rhetoric) and English B 'Twelve Themes' (sophomore), read from the catalogue's own English section. the company source library (syllabus source, PD verified). Exercise stock: Carpenter, George Rice. Exercises in Rhetoric and English Composition (1891), KB 114. Carries this record's form and its place in the sequence.
+**Bibliography.** Harvard University Catalogue 1894–95 — English A (freshman rhetoric) and English B 'Twelve Themes' (sophomore), read from the catalogue's own English section. Knowledge Bank 039 (syllabus source, PD verified). Exercise stock: Carpenter, George Rice. Exercises in Rhetoric and English Composition (1891), KB 114. Carries this record's form and its place in the sequence.
 
 **Address.** DH12 · Harvard English A/B sequence · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

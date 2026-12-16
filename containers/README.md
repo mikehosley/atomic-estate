@@ -14,4 +14,4 @@ live Google Docs — the bank — under Mike's ruling of 13 Dec 2026.
 
 Full reconciliation: `containers/manifest.json` (population 254 reconciled
 items = 248 remedial + 1 WA10 DRAFT + 5 IELTS parents; 252 files written;
-2 GAPs). Generator: a desk migration script.
+2 GAPs). Generator: `~/workspace/atomic-estate-tools/migrate_containers_sector2.py`.

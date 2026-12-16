@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELALA-000076",
+ "cambridge_k6_mapping": {
+  "description": "Identify different word classes in texts and understand their purposes — the adjective class and what adjectives are for",
+  "objective_code": "6Rg.05",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/anewenglishgram00sweegoog/anewenglishgram00sweegoog_djvu.txt), held as Knowledge Bank 118. Dictionary check: entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank stock (dictionary and reference stratum) and read 2026-12-16 from its public-domain full text at the register's access location; the carrying lines for objective 6Rg.05 were read in that source at the places named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Sweet, Henry. A New English Grammar, Logical and Historical, Part I (1892)",
+  "date": "2026-12-16",
+  "evidence": "Sweet, Preface and §181, quoted in definition_verification.note; Webster 1913 sense evidence in definition_verification.webster_1913_entry_evidence ('Adjective').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈædʒɪktɪv/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Phase 2 total-distillation tranche, 2026-12-16 (dictionary and reference stratum): distilled from Sweet, A New English Grammar, Logical and Historical, Part I (1892), Preface and §§180–181 (Knowledge Bank 118), carrying objective 6Rg.05; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Sweet, Henry. A New English Grammar, Logical and Historical, Part I (1892)",
+  "verified_definition": "A word class is known by the work it does. The adjective's primary use, as regards meaning, is to express the attributes of substance-words: big, green and good are pure attribute-adjectives, words that say what a thing is like. To identify the class in a text is to pick out the attribute-words from the substance-words they qualify; Sweet's grammar is founded on defining the parts of speech accurately, class by class."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000074",
+    "reinforcement_atom_id": "ATOM-ELALA-000001",
+    "remedial_atom_id": "ATOM-ELALA-000076"
+   },
+   "semantic_transformation_rules": [
+    "identify_word_class_by_function",
+    "state_the_class_purpose"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "NOUN_PHRASE",
+    "WRITTEN_WORK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\badjective\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE",
+    "WRITTEN_WORK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/anewenglishgram00sweegoog/anewenglishgram00sweegoog_djvu.txt), held as Knowledge Bank 118. Dictionary check: entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), Knowledge Bank 038.",
+  "cited_source": "Sweet, Henry. A New English Grammar, Logical and Historical, Part I (1892)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Sweet, New English Grammar, Part I): Preface: 'It will be seen that I have taken considerable trouble to define accurately not only the parts of speech, but also the primary grammatical categories.' §181 (Meaning): 'The primary use of adjectives as regards their meaning is to express the attributes of substance-words. Such adjectives as big, green, good are pure attribute-adjectives: they express simple attributes.' §§180–181 set the class off from the substance-words (nouns) it qualifies and state its purpose — the two halves of the objective (identify the class; understand its purpose) for the adjective class, in the grammar whose stated method is accurate definition of every part of speech.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Added to a substantive as an attribute; of the nature of an adjunct; as, an adjective word or sentence.",
+  "webster_1913_headword": "Adjective"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Phase 2 total-distillation tranche (dictionary and reference stratum), 2026-12-16: covering objective 6Rg.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Sweet, Henry. A New English Grammar, Logical and Historical, Part I (1892); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6Rg.05",
+  "covering_objective_text_a3": "Identify different word classes in texts and understand their purposes.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "adjective"
+}

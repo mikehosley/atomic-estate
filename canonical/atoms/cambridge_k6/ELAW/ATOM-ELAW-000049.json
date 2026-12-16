@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAW-000049",
+ "target_lexical_unit": "recording key information",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Record key information drawn from a non-fiction text, listing key topic words",
+  "objective_code": "2Wp.03",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Picking out the key information a factual text carries and writing it down briefly, in your own words — the main points arranged, the topic's key words listed — so the information is kept where it can be found and used. In house words: find the fundamental idea, note down concisely what hangs on it, and list the words the topic turns on.",
+  "public_domain_source_citation": "Swain, How to Study (1917)",
+  "phonetics": {
+   "ipa": "/rɪˈkɔːdɪŋ kiː ˌɪnfəˈmeɪʃən/",
+   "syllable_count": 5,
+   "stress_pattern": "primary-secondary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Process atom: recording drawn from reading, the Stage 2 member of the Wp recording family beside ATOM-ELAW-000011 (4Wp.02). Distilled 2026-12-16 in the search phase from Swain, How to Study (1917) (Knowledge Bank 139), carrying objective 2Wp.03 FLAGGED — see definition_verification: Swain states selecting and recording the key matter of a text in full; the framework's 'key topic words' as a named listing form and the word 'non-fiction' are not his, and both residues are stated on the face."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000011"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "SOURCE_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\brecording\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ],
+   "semantic_transformation_rules": [
+    "record_before_drafting",
+    "own_words_not_copying"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000049",
+    "reinforcement_atom_id": "ATOM-ELAW-000011",
+    "advancement_atom_id": "ATOM-ELAW-000011"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Swain, How to Study (1917)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Swain's How to Study (https://archive.org/stream/cu31924013075332/cu31924013075332_djvu.txt; Cornell University Library copy, copyright 1917 on its face, front matter stating no known US copyright restrictions; also Project Gutenberg eBook #30309). Cited sections read at the carrying passages. Source held as Knowledge Bank 139.",
+  "reason": "FLAGGED, honestly, on the residues named here. Carrying lines: §III(a) (p. 42): 'Discover the Fundamental Idea of the Subject. — Strip off the detail and get down to the root of the thing. See the really important point. Then, after this has been clearly perceived and mastered, arrange the details in their proper relations to the fundamentals.' §III(c) (p. 45): 'Classify and Arrange What You Have Learned. — When you have finished part of a subject, stop and think over the ground that has been covered, and arrange the various points made. Draw up a topical index and compare it with the table of contents... Note down concisely the steps of an argument in your own words.' These carry: key information drawn from a text, selected against its fundamental idea, and recorded concisely in the student's own words, with a topical index — a list of the topic's heads — as the stated form. NOT carried, exactly: (1) 'listing key topic words' as the framework's named example — Swain's topical index lists heads and points, not single topic words as such; (2) the framework's 'non-fiction text' — Swain's texts are study subjects generally, not labelled non-fiction. Both residues are named rather than smoothed; the definition is synthesised in house words and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Swain, How to Study (1917)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Swain's How to Study (https://archive.org/stream/cu31924013075332/cu31924013075332_djvu.txt; Cornell University Library copy, copyright 1917 on its face, front matter stating no known US copyright restrictions; also Project Gutenberg eBook #30309). Cited sections read at the carrying passages. Source held as Knowledge Bank 139.",
+  "basis": "Cited source held as Knowledge Bank 139 (Swain, How to Study, 1917); §III was read in full in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residues named in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason (§III(a) p. 42; §III(c) p. 45)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "covering_objective_code": "2Wp.03",
+  "covering_objective_text_a3": "Record key information drawn from a non-fiction text, e.g. listing key topic words.",
+  "date": "2026-12-16",
+  "basis": "Search phase W7, 2026-12-16: covering objective 2Wp.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

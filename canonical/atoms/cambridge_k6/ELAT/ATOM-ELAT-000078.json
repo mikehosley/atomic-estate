@@ -1,0 +1,82 @@
+{
+ "atom_id": "ATOM-ELAT-000078",
+ "cambridge_k6_mapping": {
+  "description": "Explore and use alternatives for the overused size words: great, large and big discriminated by the kind of size each one properly names (Crabb's GREAT, LARGE, BIG article)",
+  "objective_code": "4Wv.02",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 126 (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited articles were read at the carrying places. OCR artefacts in the held text silently regularised in quotation.",
+  "basis": "Cited source held as Knowledge Bank 126 (Crabb, English Synonymes Explained, 1816; held text 1881); the GREAT, LARGE, BIG article was checked as carrying the record's material.",
+  "cited_source": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+  "date": "2026-12-16",
+  "evidence": "Crabb, article 'GREAT, LARGE, BIG': great is 'applied to all kinds of dimensions in which things can grow or increase'; large is 'properly applied to space, extent, and quantity'; big 'denotes great as to expansion or capacity'; 'a noise, a distance, a multitude, a number, a power... is termed great, but not large'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ɡreɪt/ | /lɑːdʒ/ | /bɪɡ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Full Pass Phase 2 record, remainder cluster, 2026-12-16: distilled from Crabb, English Synonymes Explained (1816; held text 1881) (Knowledge Bank 126), carrying objective 4Wv.02, which stood on the true-gap list of 2026-12-16 as not covered with no route named. Crabb's method is discrimination, not listing: the record teaches the choice among alternatives, in our own words; no expression is lifted beyond the short quoted evidence in definition_verification.",
+  "public_domain_source_citation": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+  "verified_definition": "Three words all reach for size, and Crabb's article separates them by the kind of size each properly names. Great is the widest: it fits anything that can grow or increase, and it alone stretches to things that are not physical size at all — a great noise, distance, number or power. Large belongs to space, extent and quantity: a large room, a large portion, a large share. Big names expansion or bulk, the swelling-out of a thing: an animal or a mountain can be big, and an event can be big with what it carries. Choosing among the three is choosing which kind of size the writing means."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000078",
+    "reinforcement_atom_id": "ATOM-ELAT-000078",
+    "remedial_atom_id": "ATOM-ELAT-000078"
+   },
+   "semantic_transformation_rules": [
+    "replace_overused_size_word",
+    "match_alternative_to_kind_of_size"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [],
+   "trigger_patterns": [
+    "\\bgreat\\b",
+    "\\blarge\\b",
+    "\\bbig\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "WRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 126 (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited articles were read at the carrying places. OCR artefacts in the held text silently regularised in quotation.",
+  "cited_source": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+  "date": "2026-12-16",
+  "evidence": "Crabb, 'GREAT, LARGE, BIG' (held djvu text): 'A house, a room, a heap, a pile, an army, etc, is great or large; an animal or a mountain is great or big: a road, a city, a street, and the like, is termed rather great than large... Great is used generally in the improper sense; large and big are used only occasionally: a noise, a distance, a multitude, a number, a power, and the like, is termed great, but not large: we may, however, speak of a large portion, a large share, a large quantity.'",
+  "note": "Clause by clause against 4Wv.02 ('Explore and use alternatives for overused words and phrases'): (i) alternatives — the article supplies three alternatives for the overused size word and discriminates them, which is the exploration the objective names; (ii) use — each alternative is tied to the nouns it properly goes with (great for number, power, distance; large for space, extent, quantity and shares; big for expansion and capacity), so the choice is a use rule, not a bare list. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16, where 4Wv.02 stood classed 'not covered'; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Crabb (1816; 1881), article 'GREAT, LARGE, BIG' (Knowledge Bank 126).",
+  "covering_objective_code": "4Wv.02",
+  "covering_objective_text_a3": "Explore and use alternatives for overused words and phrases.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only, as flagged on this record's face where the objective already stands covered elsewhere.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "great / large / big"
+}

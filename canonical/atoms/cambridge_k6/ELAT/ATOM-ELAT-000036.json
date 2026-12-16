@@ -1,0 +1,91 @@
+{
+ "atom_id": "ATOM-ELAT-000036",
+ "target_lexical_unit": "tragedy",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Recognise and compare the dramatic conventions of playscripts — tragedy's conventions: a moving and interesting story conducted in a natural and probable manner, built to affect the heart through pity and terror, its characters and settings developed under a stricter imitation of life than epic allows",
+  "objective_code": "5Ri.08",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The dramatic conventions of the playscript kind Blair treats at length, in Lectures on Rhetoric and Belles Lettres (1783), Lecture XLV (Tragedy): tragedy is defined by its design on the audience — in Aristotle's account, to purge the passions by means of pity and terror; in Blair's shorter definition, to improve our virtuous sensibility — and its conventions follow from that design: the story must be moving and interesting and conducted in a natural and probable manner; tragedy demands a stricter imitation of the life and actions of men than epic poetry, because its end is not to elevate the imagination but to affect the heart; and unravellings that turn on the interposition of deities are condemned as destroying the story's probability. In house words: a tragedy's rules of construction — probability, closeness to life, feeling carried by the action — are how its characters and their situations are developed on the stage.",
+  "public_domain_source_citation": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+  "phonetics": {
+   "ipa": "/ˈtrædʒədi/",
+   "syllable_count": 3,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Blair, Lectures on Rhetoric and Belles Lettres (1783) (Knowledge Bank 088), Lecture XLV, carrying objective 5Ri.08 FLAGGED — see definition_verification: Blair carries the playscript half (tragedy's conventions, compared against epic) in full; films are 20th-century subject matter, stated in no held body, and are not claimed."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000034"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\btraged\\w*\\b|\\bdrama\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "convention_follows_design",
+    "probability_develops_character"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000036",
+    "reinforcement_atom_id": "ATOM-ELAT-000034",
+    "advancement_atom_id": "ATOM-ELAT-000006"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Blair's Lectures (https://archive.org/stream/lecturesonrhetor00blai/lecturesonrhetor00blai_djvu.txt); Lectures II (Taste) and XLV (Tragedy) were read at the carrying passages. Source held as Knowledge Bank 088.",
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines (Blair, Lectures, Lecture XLV, 'Tragedy', p. 508 of the held edition): 'The account which Aristotle gives of the design of tragedy is, that it is intended to purge our passions by means of pity and terror... the intention of tragedy may, I think, be more shortly and clearly defined, to improve our virtuous sensibility.' And: 'the first requisite is, that he choose some moving and interesting story, and that he conduct it in a natural and probable manner. For we must observe, that the natural and the probable must always be the basis of tragedy; and are infinitely more important there, than in epic poetry.' And: 'tragedy demands a stricter imitation of the life and actions of men. For the end which it pursues is not so much to elevate the imagination, as to affect the heart.' These carry: dramatic conventions of playscripts (tragedy's construction rules), comparison (against epic, in the same passage), and contribution to character/setting development (the probable, life-close conduct of the action is what develops persons and situations credibly). NOT carried, exactly: films — the objective's second term is a 20th-century medium; no body in the stratum treats film conventions, and none is claimed. Route to full closure: a post-1930 dramatic/film source admitted by a separate ruling, as with the other post-1930 blockers in the Phase 1 register. The definition text is synthesised in house words for this record and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Blair's Lectures (https://archive.org/stream/lecturesonrhetor00blai/lecturesonrhetor00blai_djvu.txt); Lectures II (Taste) and XLV (Tragedy) were read at the carrying passages. Source held as Knowledge Bank 088.",
+  "basis": "Cited source held as Knowledge Bank 088 (Blair, Lectures on Rhetoric and Belles Lettres, 1783; held edition 1829); Lecture XLV was read at the carrying passages in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (films).",
+  "evidence": "Carrying lines quoted in definition_verification.reason (Lecture XLV, p. 508 of the held edition)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Ri.08",
+  "covering_objective_text_a3": "Recognise and compare the dramatic conventions of playscripts and films, including how they contribute to the development of characters and settings.",
+  "date": "2026-12-16",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 5Ri.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6Rg.07",
+   "objective_text": "Explore differences between written and spoken English by comparing narrative and dialogue.",
+   "stage": 6,
+   "relation": "NEAR MATCH. Blair's tragedy/epic comparison in the same lecture is a comparison of dramatic (spoken, acted) with narrative (recited) kinds — the comparison axis of 6Rg.07 at the level of kinds, carried supplementally; the language-level comparison (narrative prose vs dialogue wording) is not stated by Blair and is not claimed.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  }
+ ]
+}

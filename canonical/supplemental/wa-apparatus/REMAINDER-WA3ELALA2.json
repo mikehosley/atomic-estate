@@ -1,0 +1,26 @@
+{
+ "filing_id": "REMAINDER-WA3ELALA2",
+ "filing_type": "NAMED_REMAINDER",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock",
+ "wa_source": {
+  "atom_id": "WA3ELALA2",
+  "parent_code": "WA3ELALA2",
+  "wa_year": 3,
+  "family": "ELALA",
+  "atom_file": "atoms/year-03/elala/atom--year-03--elala--separable--wa3elala2.md",
+  "crosswalk": "canonical/crosswalk/a11-ts1-crosswalk-2026-12-15.json",
+  "container_file": "containers/year-03/elala/container--year-03--elala--bank--wa3elala2.md"
+ },
+ "nearest_objective_for_orientation_only": {
+  "code": "3Rg.07",
+  "framework_text": "Explore the purpose and grammar of nouns, verbs and adjectives in sentences.",
+  "role": "nearest — orientation only, no carriage claimed"
+ },
+ "reason": "The WA statement classifies verbs by the kind of process they represent — acting, feeling, thinking, speaking, and being in a relation. That five-way process taxonomy is Australian functional-grammar metalanguage, fused to the SCSA curriculum framework; Cambridge 0058 names no process-type classification at any primary stage, and 3Rg.07 (the purpose and grammar of word classes) is a different skill, not a partial carriage of this one. The item is out of Cambridge scope as written.",
+ "disposition": "Labelled and held on the WA side as a named remainder. Not discarded; not filed as supplemental, because no Cambridge objective is even partially carried. Re-test only if a future framework base (e.g. a Lower Secondary harvest) names process-type verb classification.",
+ "verification": {
+  "wa_side": "WA atom and container read in full in this pass; spine fidelity VERIFIED 273/273 in the crosswalk.",
+  "cambridge_side": "Full framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json) searched: no objective names verb process types; the word \"process\" appears in no objective text."
+ }
+}

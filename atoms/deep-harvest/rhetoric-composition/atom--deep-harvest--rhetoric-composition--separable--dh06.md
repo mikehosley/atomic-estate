@@ -24,6 +24,6 @@ Parent source: Wendell, English Composition (KB 044) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the blocked outline, with emphasis marked, is the evidence).**
 
-**Bibliography.** Wendell, Barrett. English Composition. 1891 — the principle of mass. the company source library (PD verified both bases; forms limited). Carries this record's principle.
+**Bibliography.** Wendell, Barrett. English Composition. 1891 — the principle of mass. Knowledge Bank 044 (PD verified both bases; forms limited). Carries this record's principle.
 
 **Address.** DH06 · Wendell, English Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

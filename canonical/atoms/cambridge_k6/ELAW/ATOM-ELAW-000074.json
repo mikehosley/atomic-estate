@@ -1,0 +1,110 @@
+{
+ "atom_id": "ATOM-ELAW-000074",
+ "cambridge_k6_mapping": {
+  "description": "Use a wide range of modal verbs accurately to express degrees of possibility, e.g. should, would, could.",
+  "objective_code": "5Wg.05",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of Nesfield's Outline of English Grammar (identifier outlineofenglish0000jcne), Part II, Chapter XIII, sections 79-84. The copy read is the 1903 reprint; its title page states 'First Edition, February 1900'. Corroboration read the same day in Nesfield's English Grammar Past and Present (Knowledge Bank 032/180) and in Mason's English Grammar (1881), section 263 (Knowledge Bank 192).",
+  "basis": "Cited source held as Knowledge Bank 181 (J. C. Nesfield, Outline of English Grammar, first edition February 1900; 1903 reprint read). The lane's date of 1908 and the brief's note of 1904 are both wrong; the edition cited is the edition read, from its title page. Public domain; substance distilled in house words, carrying lines quoted short and attributed. MARKED documentation_incomplete (disclaimer instrument, footnote 12): the residue is stated in core_lexical_properties.pragmatic_notes.",
+  "cited_source": "J. C. Nesfield. Outline of English Grammar (Macmillan, first edition February 1900; 1903 reprint read), Part II, Chapter XIII, sections 79-84; corroborated by Nesfield, English Grammar Past and Present (1898) (Knowledge Bank 032/180) and C. P. Mason, English Grammar (1881), section 263 (Knowledge Bank 192)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: the six auxiliaries of section 79; the shall/will doctrine of section 80; section 81, 'May, might; should, would', with its condition-and-consequence example; the defective verbs of section 84; the Past and Present gloss 'It may be true. (Possibility.)'; Mason's section 263 readings of could, would and might in live sentences.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈməʊdəl vɜːbz/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C). MARKER BASIS (documentation_incomplete, footnote 12): the held sources attest the verbs and their accurate uses whole — the closed auxiliary set, each verb's named force (possibility, permission, intention, command, condition and consequence, ability, compulsion, obligation), the objective's own examples should, would and could among them — and Nesfield's companion grammar glosses may with the very word 'Possibility'. RESIDUE NAMED: the graded scale of possibility as such — the modern curriculum's presentation of the modals as a ladder of degrees — is not stated in the period sources; they teach each verb's force singly, and the ladder is the curriculum's arrangement of those forces. The marker is carried for that residue only.",
+  "public_domain_source_citation": "J. C. Nesfield, Outline of English Grammar (London: Macmillan, 1900) — public domain; substance distilled in house words.",
+  "verified_definition": "The modal verbs are a small closed set of helpers — can and could, may and might, shall and will, should and would, must, ought — and each carries its own degree of force. May opens a possibility (it may be true) or gives permission; might is its softer, more doubtful form. Should and would work together in conditions and their consequences: if he should meet me, he would know me. Could looks back at ability or opens a possibility under a condition; must compels; ought obliges. To use them accurately is to choose the verb whose force matches how possible, how permitted or how necessary the thing is."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000068",
+    "reinforcement_atom_id": "ATOM-ELAW-000074",
+    "remedial_atom_id": "ATOM-ELALA-000012"
+   },
+   "semantic_transformation_rules": [
+    "choose_the_modal_whose_force_matches_the_degree",
+    "pair_should_and_would_across_condition_and_consequence"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000012"
+   ],
+   "trigger_patterns": [
+    "\\bmodal verbs\\b",
+    "\\bshould would could\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT",
+    "SENTENCE"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier outlineofenglish0000jcne), Part II, Chapter XIII, sections 79-84; corroboration from English Grammar Past and Present (1898) and Mason's English Grammar (1881), section 263.",
+  "cited_source": "Nesfield, Outline of English Grammar (1900), Part II Ch. XIII sections 79-84; Nesfield, English Grammar Past and Present (1898); Mason, English Grammar (1881), section 263",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Nesfield, Outline of English Grammar, Part II, Ch. XIII). Section 79: the auxiliary verbs are six — have, be, shall, will, may, do. Section 80: shall and will in the future — will in the first person expresses intention; shall in the second and third persons expresses an order, a promise or a threat. Section 81, 'May, might; should, would': may and might serve purpose and wish ('May he live long...'); should and would serve 'a condition and its consequence' ('If he should meet me, he would know me'). Section 84: the defective verbs — can/could, must, ought. Corroboration (Nesfield, English Grammar Past and Present, 1898): 'It may be true. (Possibility.) You may now go. (Permission.)' Corroboration (Mason, English Grammar, 1881, section 263): 'He could not lift the weight' read as ability, 'He told me that I might go' as permission — the modal forces read off live sentences. The verbs and their forces are attested; the graded ladder is the curriculum's arrangement, as the marker states.",
+  "status": "VERIFIED"
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 5Wg.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Outline of English Grammar (1900); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "5Wg.05",
+  "covering_objective_text_a3": "Use a wide range of modal verbs accurately to express degrees of possibility, e.g. should, would, could.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "5Wg.05",
+   "objective_text": "Use a wide range of modal verbs accurately to express degrees of possibility, e.g. should, would, could.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), Lesson LXXIX (Manner of Asserting) names the modal forces in one sentence: 'May or might is used with another verb to express permission or possibility; can or could, to express power or ability; must, to express necessity' — and sets the pupil to use them by force in sentences of his own: 'Write sentences, using — May to express permission. May to express possibility. Might to express possibility. Can to express ability. Could to express ability. Must to express necessity.' Lesson LXXIII (May and Can) separates permission from power ('May I go home? Can Ralph sail a boat? — What word is used to express permission? What word expresses the power of doing?'); Lessons LXIX–LXXI teach shall/will and should/would in correspondence ('Should and would are, in corresponding cases, used in the same manner as shall and will'), covering the host objective's own examples should and would. Where the host record's primary (Nesfield's Outline, Knowledge Bank 181) glosses may with the word 'Possibility' inside a reference grammar, Hyde states the possibility force of may/might as a school rule and exercises it. Held as Knowledge Bank 199.",
+   "stage": 5,
+   "treatment": "STRENGTHENING — filed against the residue named on ATOM-ELAW-000074 under the R2-F2 brief. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12) for the graded ladder as such, as stated in this filing."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "5Wg.05",
+   "objective_text": "Use a wide range of modal verbs accurately to express degrees of possibility, e.g. should, would, could.",
+   "relation": "Alonzo Reed & Brainerd Kellogg, Graded Lessons in English (Revised Edition 1901; Knowledge Bank 202) gathers the modal auxiliaries into a mode of their own: Lesson 90 (Mode, Tense, Number, and Person) introduces it from the contrast '“James walks” — I assert the walking as a fact; “James may walk” — I do not assert the action as a fact, but as a possible action', and defines it: 'The Potential Mode asserts the power, liberty, possibility, or necessity of acting or being.' Lesson 91 fixes the instrument set: 'The auxiliaries are do, be, have, shall, will, may, can, and must.' Lesson 92 then conjugates the potential mode through its tenses — Present 'I may see', Past 'I might see', Present Perfect 'I may have seen', Past Perfect 'I might have seen' — and Lesson 94 does the same for be. Higher Lessons (Knowledge Bank 203), Lesson 131, restates the same definition at advanced pitch and defends the mode in an appendix (pp. 370–374) against the grammarians who would dissolve it. Where the host record's sources (Nesfield's Outline, Knowledge Bank 181; Mason, Knowledge Bank 192) teach the forces verb by verb, Reed & Kellogg teaches them as one system under one name, with possibility as one of its four stated forces. Held as Knowledge Bank 202 (Higher Lessons: 203).",
+   "stage": 5,
+   "treatment": "STRENGTHENING — filed against the residue named on ATOM-ELAW-000074 under the R2-F2 brief. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12) for the graded ladder as such, as stated in this filing."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "5Wg.05",
+   "objective_text": "Use a wide range of modal verbs accurately to express degrees of possibility, e.g. should, would, could.",
+   "relation": "Period corroboration from both grammars. West: 'The Auxiliary Verbs are these:—be, have, shall, will, may, do'; 'May and might, should and would, are used as signs of the Subjunctive: \"Strive that you may succeed\"' — the objective's own should/would named, in the mood of the not-certain; can and must stand in his bare-infinitive list ('I can do it… You must go'). Meiklejohn: 'Can (or its past tense Could) and Must are always and invariably Principal verbs… a distinct and independent meaning of power, possibility, or obligation attaches to them… I could have gone, if I had been present = I had the opportunity'; may as permission ('He may go = He has leave to go') and possibility; and Rule XXXVI, the subjunctive 'to express doubt, possibility, supposition, consequence (which may or may not happen), or wish'. Stated limit: neither book arranges the modals as a graded scale of degrees of possibility in so many words; possibility is attested as the meaning these verbs carry, verb by verb, as stated.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "modal verbs — should, would, could"
+}

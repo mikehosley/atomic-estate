@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 139–140 and 146, carrying objective 5Ww.05; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 139–140 and 146 (Knowledge Bank 029), carrying objective 5Ww.05; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -51,7 +51,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Lessons 139, 140, 142, 146): Lesson 140: 'Words ending in e silent, generally drop the e in adding ing.' and 'The final e is retained when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word.' — its retained-e list includes 'blue'ness' alongside hoe'ing, singe'ing, dye'ing and the -able words change'a ble, trace'able. Lesson 139: 'The following words, in taking their suffix, double the final letter. The last letter is doubled when the word ends with a single consonant preceded by a single vowel.' Lesson 142 states the same doubling for -ed. Lesson 146: 'Ly is an abbreviation of like; as manly for man-like' — -ly added with the root unchanged (bright'ly, no'bly). Clause by clause: (i) vowel-initial suffix rules — drop-e (Lesson 140) and doubling (Lessons 139/142), both stated for -ing/-ed; (ii) consonant-initial suffix behaviour — the root stands: e retained before -ness (blue'ness in Lesson 140's own list) and -ly added straight (Lesson 146); (iii) the exception — Lesson 140's retention statement. The book states these as separate lesson rules; the vowel-initial/consonant-initial contrast is the record's arrangement of them, and each side of the contrast is carried by a quoted line. No clause left unsupported.",
   "mcguffey_1879_evidence": "Lesson 140: 'Words ending in e silent, generally drop the e in adding ing.'; retained-e list includes blue'ness, singe'ing, dye'ing, change'a ble, trace'able. Lesson 139: 'The last letter is doubled when the word ends with a single consonant preceded by a single vowel.' Lesson 146: manly, bright'ly with root unchanged."
  },
@@ -59,8 +59,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Lessons 139, 140, 142, 146): Lesson 140: 'Words ending in e silent, generally drop the e in adding ing.' and 'The final e is retained when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word.' — its retained-e list includes 'blue'ness"
  },
  "stage_verification": {

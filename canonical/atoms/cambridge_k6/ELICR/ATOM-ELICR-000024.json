@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Information n. 1\u20132, Scan v.t. 4, Relevant a. 2.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.13; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 6Ri.13; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "Knowledge derived from reading, observation, or instruction. At Stage 6 the reader locates it confidently and efficiently: examining the text quickly, from point to point, in search of the specific thing required \u2014 Webster's reading sense of scan \u2014 testing what is found for relevance, 'bearing upon, or properly applying to, the case in hand', and drawing it together from one or more points in a text, or from different texts, for use."
  },
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Scan and Relevant; carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Scan and Relevant (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ri.13",
   "covering_objective_text_a3": "Locate and use relevant information from one or more points in a text, or from different texts, confidently and efficiently.",
   "date": "2026-12-15",

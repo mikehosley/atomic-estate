@@ -11,15 +11,15 @@
   "containers/manifest.json",
   "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
  ],
- "atoms_in": 30,
+ "atoms_in": 31,
  "atoms_by_separation": {
   "FUSED-EXEMPLAR": 3,
-  "SEPARABLE": 27
+  "SEPARABLE": 28
  },
  "atoms_by_family": {
   "ELAI": 2,
   "ELALA": 5,
-  "ELAP": 6,
+  "ELAP": 7,
   "ELAT": 2,
   "ELICO": 1,
   "ELICR": 1,
@@ -31,19 +31,17 @@
   "ELYT": 1
  },
  "distinct_parents": 26,
- "parents_with_container_in_repo": 25,
- "parents_gap_no_container": [
-  "WA5ELAP2"
- ],
- "records_produced": 30,
+ "parents_with_container_in_repo": 26,
+ "parents_gap_no_container": [],
+ "records_produced": 31,
  "records_by_separation": {
   "FUSED-EXEMPLAR": 3,
-  "SEPARABLE": 27
+  "SEPARABLE": 28
  },
  "records_by_family": {
   "ELAI": 2,
   "ELALA": 5,
-  "ELAP": 6,
+  "ELAP": 7,
   "ELAT": 2,
   "ELICO": 1,
   "ELICR": 1,
@@ -56,22 +54,19 @@
  },
  "leftover_unatomised_container_stock": {
   "container": "leftovers/leftover--y5--unatomised-container-stock.md",
-  "count": 1,
-  "ids": [
-   "WA5ELAP1-RUNG-SPELLING"
-  ]
+  "count": 0,
+  "ids": []
  },
  "cross_chunk_couplers": {
-  "total_instances": 59,
+  "total_instances": 62,
   "by_destination_chunk": {
-   "canonical-spine": 30,
-   "wa-containers": 29
+   "canonical-spine": 31,
+   "wa-containers": 31
   },
-  "distinct_targets": 51
+  "distinct_targets": 53
  },
  "not_yet_supported_fields": [
   "bibliography (per-atom: no bibliography field or section in the catalogue atom record or its parent container file in this repo)",
-  "parent container text for WA5ELAP2 / WA6ELAP2 (GAP in containers/manifest.json; register tranche T-S4) \u2014 y5/y6 records only",
   "dependency couplers beyond explicit WA-code references (the Load-bearing prose also names generic family/rung dependencies that are not code-addressable)",
   "v2.0-schema JSON record form (records are markdown catalogue form, matching the senior chunks and the source catalogue records)"
  ],
@@ -380,17 +375,53 @@
    }
   },
   {
-   "id": "WA5ELAP2",
-   "parent": "WA5ELAP2",
+   "id": "WA5ELAP1-RUNG-SPELLING",
+   "parent": "WA5ELAP1",
+   "former_number": "WA5ELAP2",
    "family": "ELAP",
    "separation": "SEPARABLE",
    "mode": "written-artefact",
    "mode_basis": "DERIVED",
    "level": "Year 5",
+   "source_atom": "atoms/year-05/elap/atom--year-05--elap--separable--wa5elap1-rung-spelling.md",
+   "record_path": "records/elap/atom--year-05--elap--separable--wa5elap1-rung-spelling.md",
+   "container_path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA5ELAP1-RUNG-SPELLING",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
+    {
+     "target": "WA5ELAP1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA5ELAP2",
+   "parent": "WA5ELAP2",
+   "family": "ELAP",
+   "separation": "SEPARABLE",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "level": "Year 5",
    "source_atom": "atoms/year-05/elap/atom--year-05--elap--separable--wa5elap2.md",
    "record_path": "records/elap/atom--year-05--elap--separable--wa5elap2.md",
-   "container_path": null,
+   "container_path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap2.md",
    "cross_chunk_couplers": [
+    {
+     "target": "WA5ELAP2",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-05/elap/container--year-05--elap--bank--wa5elap2.md",
+     "relation": "parent container text (remedial container stock) for this atom"
+    },
     {
      "target": "WA5ELAP2",
      "destination_chunk": "canonical-spine",

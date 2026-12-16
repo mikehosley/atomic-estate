@@ -24,6 +24,6 @@ Parent source: Walker, Critical Pronouncing Dictionary (KB 109) · family DEEP-H
 
 **Voice: the performance is spoken — the respelled word sounded aloud is the evidence, and voice ingestion is its native capture.**
 
-**Bibliography.** Walker, John. A Critical Pronouncing Dictionary. 1791. the company source library (PD verified both bases). American flank: Worcester, Joseph E. A Dictionary of the English Language (1860), KB 100. Carries this record's method.
+**Bibliography.** Walker, John. A Critical Pronouncing Dictionary. 1791. Knowledge Bank 109 (PD verified both bases). American flank: Worcester, Joseph E. A Dictionary of the English Language (1860), KB 100. Carries this record's method.
 
 **Address.** DH30 · Walker, Critical Pronouncing Dictionary · Primary–Senior (foundation) · DEEP-HARVEST · oral/spoken · SEPARABLE

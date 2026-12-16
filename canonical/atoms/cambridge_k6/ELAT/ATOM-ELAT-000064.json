@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELAT-000064",
+ "cambridge_k6_mapping": {
+  "description": "Deduce the meanings of unfamiliar phrases from their context, including phrases which are no longer common in modern times — 'cheek by jowl', close beside in intimate talk, met in the line Brewer quotes from A Midsummer Night's Dream and worked out from that context",
+  "objective_code": "6Rv.01",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 via browser.open from the Internet Archive djvu text of Brewer's Dictionary of Phrase and Fable (1895) (https://dn790003.ca.archive.org/0/items/dictionaryofphra01brew/dictionaryofphra01brew_djvu.txt); the cited entries were read at the carrying part. Source held as Knowledge Bank 143.",
+  "basis": "Cited source held as Knowledge Bank 143 (Brewer, Dictionary of Phrase and Fable, 1895); the record's target phrase was checked for an entry in that source, and the entry was checked as carrying the record's material, including a quoted literary context for the phrase.",
+  "cited_source": "Brewer, E. Cobham. Dictionary of Phrase and Fable (new edition, revised, corrected and enlarged, 100th thousand, 1895)",
+  "date": "2026-12-16",
+  "evidence": "Brewer entry 'Cheek by Jowl': 'In intimate confabulation; tête-à-tête', its parts traced to the Anglo-Saxon words for cheek-bone and jaw, with the Shakespeare quotation from A Midsummer Night's Dream, iii. 2, quoted verbatim in definition_verification.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/tʃiːk baɪ dʒaʊl/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Search Phase record, 2026-12-16 (worker W11): distilled from Brewer, Dictionary of Phrase and Fable (1895) (Knowledge Bank 143), carrying objective 6Rv.01. 'Jowl' is no longer a common modern word, so the phrase cannot be built up from familiar parts; its meaning is deduced from the context in which it stands — in the quoted line a speaker promising to go along with another, side by side — and checked against Brewer's entry, which also gives the phrase's tale: cheek (Anglo-Saxon ceac, ceac-ban, cheek-bone) and jowl (Anglo-Saxon ceole, the jaw). The phrase belongs to older literary English and is no longer common in modern everyday speech.",
+  "public_domain_source_citation": "Brewer, E. Cobham. Dictionary of Phrase and Fable (new edition, revised, corrected and enlarged, 100th thousand, 1895)",
+  "verified_definition": "Cheek by jowl means close beside someone, in intimate talk — tête-à-tête (Brewer, Dictionary of Phrase and Fable, entry 'Cheek by Jowl'). A reader who meets the phrase in its context can deduce this: in the line Brewer quotes — 'I'll go with thee, cheek by jowl' (Shakespeare, A Midsummer Night's Dream, iii. 2) — the speaker is promising to accompany the other, and the phrase in its place can only mean right alongside, cheek against jaw. The entry is the check the deduction is read against: cheek is the Anglo-Saxon word for the cheek-bone and jowl for the jaw, so the picture the phrase paints is two faces pressed close together."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000031",
+    "reinforcement_atom_id": "ATOM-ELAT-000063",
+    "remedial_atom_id": "ATOM-ELAT-000064"
+   },
+   "semantic_transformation_rules": [
+    "deduce_phrase_meaning_from_surrounding_speech",
+    "check_deduction_against_phrase_dictionary_entry"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000063",
+    "ATOM-ELIEX-000029"
+   ],
+   "trigger_patterns": [
+    "\\bcheek by jowl\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 via browser.open from the Internet Archive djvu text of Brewer's Dictionary of Phrase and Fable (1895) (https://dn790003.ca.archive.org/0/items/dictionaryofphra01brew/dictionaryofphra01brew_djvu.txt); the cited entries were read at the carrying part. Source held as Knowledge Bank 143.",
+  "cited_source": "Brewer, E. Cobham. Dictionary of Phrase and Fable (new edition, revised, corrected and enlarged, 100th thousand, 1895)",
+  "date": "2026-12-16",
+  "evidence": "Brewer, entry 'Cheek by Jowl': 'In intimate confabulation; tête-à-tête. Cheek is the Anglo-Saxon ceac, ceac-ban, cheek-bone; and jowl is the Anglo-Saxon ceole (the jaw); Irish, gial. \"I'll go with thee, cheek by jowl.\" — Shakespeare: Midsummer Night's Dream, iii. 2.' (Entry read in the Internet Archive djvu text of the 1895 edition; OCR artefacts in the held text silently regularised in quotation.)",
+  "note": "Clause by clause: (i) unfamiliar phrases — the whole phrase is the unit, and one of its parts ('jowl') is itself unfamiliar in modern English. (ii) deduce meanings from context — the entry supplies the context (the Midsummer Night's Dream line, a promise to go with someone) and the deduction reads the phrase off that act of accompanying; the entry's own gloss is the check. (iii) phrases no longer common in modern times — the phrase is a survival of older literary English, met in Shakespeare and the phrase dictionary rather than in current everyday speech. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 6Rv.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Brewer, Dictionary of Phrase and Fable (1895), entry 'Cheek by Jowl' (Knowledge Bank 143); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6Rv.01",
+  "covering_objective_text_a3": "Deduce the meanings of unfamiliar phrases from their context, including phrases which are no longer common in modern times.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "cheek by jowl"
+}

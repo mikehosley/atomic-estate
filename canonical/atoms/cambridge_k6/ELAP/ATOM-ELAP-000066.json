@@ -1,0 +1,90 @@
+{
+ "atom_id": "ATOM-ELAP-000066",
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing records ATOM-ELAP-000059 (5Ww.01) and ATOM-ELAP-000060 (5Ww.02) under the Full Pass Phase 2 dictionaries brief, 2026-12-16.",
+ "cambridge_k6_mapping": {
+  "description": "Supplemental doctrine for: unstressed (unaccented) vowels sink toward one neutral vowel sound — the general rule behind the final unstressed vowels of 5Ww.01 and the weakened syllables of 5Ww.02",
+  "objective_code": "5Ww.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 from their public-domain full texts at Internet Archive: Webster–Porter, An American Dictionary of the English Language (1864; Archive copy the 1865 print) (https://archive.org/download/americandictiona00websuoft/americandictiona00websuoft_djvu.txt), held as Knowledge Bank 098; Webster's International Dictionary of the English Language (1890; Archive copy the 1898 Australasian printing of the 1890 edition) (https://archive.org/download/webstersinternat00port/webstersinternat00port_djvu.txt), held as Knowledge Bank 099. Both downloads were verified byte-complete against the Archive's own file sizes (27,829,904 and 38,964,407 bytes) before searching.",
+  "basis": "Cited sources held as Knowledge Bank 098 and 099 and read 2026-12-16 from their public-domain full texts; the carrying passages were read in each source at the places named in definition_verification.",
+  "cited_source": "Webster–Porter, An American Dictionary of the English Language (1864), Principles of Pronunciation §§43–47; with Webster's International Dictionary (1890), Guide to Pronunciation §§17, 39",
+  "date": "2026-12-16",
+  "evidence": "Porter 1864 §44 on unaccented a and Webster 1890 §39 on the remission of accent, both quoted in definition_verification.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ə/",
+   "stress_pattern": "unstressed",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "SUPPLEMENTAL record built 2026-12-16 in the Full Pass Phase 2 dictionaries tranche (Full Pass), from the two Webster-line pronunciation apparatuses in that field: Webster–Porter (1864), Principles of Pronunciation, the section 'Vowels in Unaccented Syllables' (p. xliv; §§43–47), Knowledge Bank 098; and Webster's International (1890), Guide to Pronunciation §§17 and 39, Knowledge Bank 099. Filed as supplemental carriage on ATOM-ELAP-000059 (5Ww.01, carried by Jones 1922) and ATOM-ELAP-000060 (5Ww.02, carried by Jones 1922 with Walker 1791). The doctrine here is the general rule — an unaccented vowel is slighted and obscured toward the neutral vowel — stated a generation before Jones; it does not carry either objective's named example words (city, butter, library, interest), so it is near-match supplemental stock, NOT coverage. The 1890 Guide is also the volume searched for the guide-word apparatus in this tranche: no statement of that apparatus was found there (see the tranche log, KB 099 section).",
+  "public_domain_source_citation": "Webster–Porter, An American Dictionary of the English Language (1864); Webster's International Dictionary of the English Language (1890)",
+  "verified_definition": "The neutral vowel is the vowel sound made with the least effort, heard only in unaccented syllables. When accent is taken off a syllable, its vowel is slighted and obscured and sinks toward this neutral sound: an unaccented a (as in Cuba, amuse, America) becomes in ordinary speech indistinguishable from the neutral vowel, and the other short vowels show the same tendency on the remission of accent."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000060",
+    "reinforcement_atom_id": "ATOM-ELAP-000059",
+    "remedial_atom_id": "ATOM-ELAP-000066"
+   },
+   "semantic_transformation_rules": [
+    "reduce_unaccented_vowel_to_neutral",
+    "hear_unstressed_syllable_weakening"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PRONUNCIATION_NOTE",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006",
+    "ATOM-ELAP-000059"
+   ],
+   "trigger_patterns": [
+    "\\bneutral vowel\\b",
+    "\\bunaccented\\b",
+    "\\bunstressed\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "PRONUNCIATION_NOTE",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Passages read 2026-12-16 from the public-domain Internet Archive full texts named in citation_verification: Porter (1864), Principles of Pronunciation, 'Vowels in Unaccented Syllables', §§43–47; Webster's International (1890), Guide to Pronunciation, §§17 and 39.",
+  "cited_source": "Webster–Porter, An American Dictionary of the English Language (1864); Webster's International Dictionary of the English Language (1890)",
+  "date": "2026-12-16",
+  "evidence": "Porter (1864), §44: the unaccented a 'has properly a brief sound of the Italians, as in Cu'ba, a-muse', A-mer'i-ca; but, in familiar speech, it is almost always so slighted and obscured as to be indistinguishable from the neutral vowel, or u in urge, murmur, &c.'; §45: in other words the unaccented vowel is 'more obscure, verging toward short e, as in ul'ti-mate, night'in-gale, preface... in some instances it is apt to verge toward short i, as in vil'lage.' Webster's International (1890), §17: the neutral vowel is 'the vocal sound produced with the least articulative effort, or with none at all, and heard, except as a glide, only in unaccented syllables'; §39: 'In the other naturally short vowels, there is a general tendency, on the remission of accent, to fall towards or sink into the neutral-vowel sound (§ 17).'",
+  "note": "Supplemental filing against 5Ww.01 and 5Ww.02: both objectives turn on what happens to vowels and syllables without stress; these two apparatuses state that general doctrine in so many words, in the Webster line's own pronunciation guides of 1864 and 1890. Neither passage names the objectives' example words, and neither is a spelling exercise; the filing is therefore near match, and primary carriage remains with Jones 1922 on ATOM-ELAP-000059 / ATOM-ELAP-000060.",
+  "porter_1864_entry_evidence": "in familiar speech, it is almost always so slighted and obscured as to be indistinguishable from the neutral vowel",
+  "porter_1864_headword": "Vowels in Unaccented Syllables (Principles of Pronunciation, §§43–47)",
+  "webster_1890_entry_evidence": "there is a general tendency, on the remission of accent, to fall towards or sink into the neutral-vowel sound",
+  "webster_1890_headword": "Guide to Pronunciation, §§17, 39 (the neutral vowel)",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective texts taken verbatim from the held framework base, as carried on the standing records ATOM-ELAP-000059 and ATOM-ELAP-000060.",
+  "covering_objective_code": "5Ww.01",
+  "covering_objective_text_a3": "Explore and use spellings of unstressed vowel phonemes at the end of words, e.g. /з:/ (‘er’) at the end of butter, /i:/ ('ee’) at the end of city.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "SUPPLEMENTAL ONLY: no primary coverage is claimed for 5Ww.01 or for 5Ww.02 ('Explore and use ‘silent’ vowels and syllables in polysyllabic words, e.g. library, interest.'). Filed as supplemental carriage on ATOM-ELAP-000059 / ATOM-ELAP-000060.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "SUPPLEMENTAL_CARRIAGE_NOT_COVERAGE",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "neutral vowel — unaccented vowels sinking toward it"
+}

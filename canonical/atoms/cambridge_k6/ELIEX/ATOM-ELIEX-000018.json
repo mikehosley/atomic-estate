@@ -6,8 +6,8 @@
   "stage": "Stage 1 (Grade 1)"
  },
  "citation_verification": {
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640-images.html); the cited source is held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's target unit 'recording interesting words' was checked against that source's Preface and its Suggestions to Teachers, and those parts were checked as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640-images.html); the cited source is held as Knowledge Bank 026.",
+  "basis": "Cited source held as Knowledge Bank 026 (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's target unit 'recording interesting words' was checked against that source's Preface and its Suggestions to Teachers, and those parts were checked as carrying the record's material.",
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
   "evidence": "Preface point 2 and Suggestions to Teachers III read in the construction pass; evidence stands on this record's face in definition_verification: 'All new words are placed at the head of each lesson, to be learned before the lesson is read.'",
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Preface and Suggestions to Teachers read 2026-12-15 from the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640-images.html), held in the company source library.",
+  "access": "Preface and Suggestions to Teachers read 2026-12-15 from the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640-images.html), held as Knowledge Bank 026.",
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
   "evidence": "Preface, point 2: 'All new words are placed at the head of each lesson, to be learned before the lesson is read. Their number in the early lessons is very small, thus making the first steps easy. All words in these vocabularies are used in the text immediately following.' Suggestions to Teachers, III (Word Method): 'Teach the pupil to identify at sight the words placed at the head of the reading exercises, and to read these exercises without hesitation.'",
@@ -67,7 +67,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: McGuffey's First Eclectic Reader, Revised Edition (1879), Preface and Suggestions to Teachers; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: McGuffey's First Eclectic Reader, Revised Edition (1879), Preface and Suggestions to Teachers (Knowledge Bank 026); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "1Rv.03",
   "covering_objective_text_a3": "Identify and record interesting and significant words from texts to inform own writing.",
   "date": "2026-12-15",

@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Running hand — a style of rapid writing in which the letters are usually slanted and the words formed without lifting the pen.",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 8
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 4Wp.01; carrying lines quoted in definition_verification. Process atom: Stage 4 adds rate to the Stage 3 pair (ATOM-ELAW-000034); the record's rule, stated in definition_verification, is that speed never displaces legibility.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 4Wp.01; carrying lines quoted in definition_verification. Process atom: Stage 4 adds rate to the Stage 3 pair (ATOM-ELAW-000034); the record's rule, stated in definition_verification, is that speed never displaces legibility.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "To write legibly, fluently and with increasing speed: to keep the handwriting legible — capable of being read, distinct to the eye, plain — and fluent, flowing and easy in the running hand, while the hand's rate of motion increases; the running hand is Webster's 'style of rapid writing', and speed is 'the act or state of moving swiftly... rate of motion; dispatch', raised by degrees without surrendering legibility."
  },
@@ -67,7 +67,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Legible', 'Running' and 'Speed'; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Legible', 'Running' and 'Speed' (Knowledge Bank 038); carrying lines quoted in definition_verification.",
   "covering_objective_code": "4Wp.01",
   "covering_objective_text_a3": "Write legibly, fluently and with increasing speed.",
   "date": "2026-12-15",

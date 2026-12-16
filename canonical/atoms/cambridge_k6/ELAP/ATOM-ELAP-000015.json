@@ -56,8 +56,8 @@
   "status": "VERIFIED"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library; checked 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914).",
-  "basis": "Cited source held in the company source library (Jones, Daniel. The Pronunciation of English. Second edition, 1914, Part I); the record's target unit '/ʊə/' was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 037; checked 2026-12-15 from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR). Edition confirmed from the text itself: title page reads SECOND EDITION, Cambridge, at the University Press, 1914 (First Edition 1909; Preface to the Second Edition dated University College, London, August 1914).",
+  "basis": "Cited source held as Knowledge Bank 037 (Jones, Daniel. The Pronunciation of English. Second edition, 1914, Part I); the record's target unit '/ʊə/' was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
   "date": "2026-12-15",
   "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: In StP besides occurring independently, the sound u occurs as the first element of the diphthong ua. Example poor, pua. (§163; cure, kjua, §164.)",

@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'chapter' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'chapter' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Chapter — A division of a book or treatise.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ws.02; carrying line quoted in definition_verification. The objective's flashback example is not carried: no held source states the management of flashbacks or of events out of chronological sequence (see the residue reported for 6Rs.01 in this tranche); the record carries the objective's main clause only.",
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 6Ws.02; carrying line quoted in definition_verification. The objective's flashback example is not carried: no held source states the management of flashbacks or of events out of chronological sequence (see the residue reported for 6Rs.01 in this tranche); the record carries the objective's main clause only.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "A division of a book or treatise; to divide a book into chapters. Chapters are the largest scale at which a writer organises ideas: paragraphs group sentences, sections group paragraphs, and chapters divide the whole book, so that a long text's parts hold together in close union — the cohesion of the whole."
  },
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ws.02",
   "covering_objective_text_a3": "Use paragraphs, sections and chapters to organise ideas and support overall cohesion of a text, e.g. new chapters to manage flashbacks or events which are presented out of chronological sequence.",
   "date": "2026-12-15",

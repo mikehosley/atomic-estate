@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAW-000067",
+ "citation_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "basis": "Cited source held as Knowledge Bank 131; the carrying passages for KCG 5.2(b) were read in this pass at printed p. 78 and the carrying phrases are quoted on this record's face in definition_verification.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131",
+  "date": "2026-12-16",
+  "evidence": "Carrying phrases quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈriːdɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Full Pass Phase 2 Kindergarten distillation, 2026-12-16: distilled from the SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131, Outcome 5, printed p. 78, carrying KCG code KCG 5.2(b); carrying phrases quoted in definition_verification.",
+  "public_domain_source_citation": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "verified_definition": "Behaving as a reader and writer before conventional reading and writing: exploring mark-making with drawing, symbols and familiar letters to construct and convey messages, recognising familiar written symbols in context, showing reading-, writing- and viewing-like behaviours in play, using books appropriately — turning pages and identifying the front cover — and enjoying sharing print and multimodal texts with others."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000067",
+    "reinforcement_atom_id": "ATOM-ELAW-000066",
+    "remedial_atom_id": "ATOM-ELAW-000067"
+   },
+   "semantic_transformation_rules": [
+    "behave_as_reader_and_writer",
+    "mark_make_to_mean"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "READING_TASK",
+    "CLASSROOM_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000066"
+   ],
+   "trigger_patterns": [
+    "\\breading.*writing.*viewing behaviours\\b",
+    "\\bmark-making\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131",
+  "date": "2026-12-16",
+  "note": "Carrying phrases (Outcome 5, Focus: Engaging in reading, writing and viewing behaviours, printed p. 78): 'exploring mark-making using drawing, symbols and familiar letters to construct and convey messages'; 'displaying reading-, writing- and/or viewing-like behaviours in play'; 'using books/texts appropriately, turning pages and identifying the front cover'; 'showing interest in reading, writing and viewing behaviours'. EXCLUDED from this record: the focus detail's first bullet — arm, hand and finger strength, dexterity and hand/eye coordination for a functional pencil grip — is motor development, not English; it is named as remainder in the Kindergarten list file. The record carries the literacy behaviours only.",
+  "status": "VERIFIED"
+ },
+ "kindergarten_kcg_mapping": {
+  "description": "Behaving as a reader and writer before conventional reading and writing: exploring mark-making with drawing, symbols and familiar letters to construct and convey messages, recognising familiar written symbols in context, showing reading-, writing- and viewing-like behaviours in play, using books appropriately — turning pages and identifying the front cover — and enjoying sharing print and multimodal texts with others.",
+  "focus_point": "Engaging in reading, writing and viewing behaviours",
+  "framework": "SCSA Kindergarten Curriculum Guidelines — Learning Outcome 5: Communication",
+  "objective_code": "KCG 5.2(b)",
+  "part": "Engaging in and extending literacy practices in personally meaningful ways",
+  "stage": "Kindergarten (K)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Full Pass Phase 2, 2026-12-16: covering code KCG 5.2(b) verified against the Guidelines' Outcome 5 table (printed p. 74) and the companion Quick Reference p. 2, which agree. This is a Kindergarten Curriculum Guidelines code, not a Cambridge 0058 code; no 0058 carriage is claimed.",
+  "covering_objective_code": "KCG 5.2(b)",
+  "covering_objective_text_a3": "Engaging in reading, writing and viewing behaviours",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Kindergarten (K)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": "K",
+  "verified_stage_string": "Kindergarten (K)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "reading and writing behaviours — handling books and making marks that mean"
+}

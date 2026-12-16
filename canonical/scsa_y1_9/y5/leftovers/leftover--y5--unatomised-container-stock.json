@@ -2,11 +2,6 @@
  "chunk": "y5",
  "year": 5,
  "label": "unatomised-container-stock",
- "count": 1,
- "containers": [
-  {
-   "id": "WA5ELAP1-RUNG-SPELLING",
-   "path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md"
-  }
- ]
+ "count": 0,
+ "containers": []
 }

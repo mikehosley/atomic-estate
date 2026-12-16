@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 4Wc.04 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 034 and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 034 (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 4Wc.04 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Imagination').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 5
   },
-  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), carrying objective 4Wc.04; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896) (Knowledge Bank 034), carrying objective 4Wc.04; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
   "verified_definition": "The reader's power to call up mental images, which a description works on: a description is a painting in words, and its touches of fancy or imagination — with something left for the reader to supply — are what make the picture of a setting or a person seize and hold him."
  },
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held as Knowledge Bank 034. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
   "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
   "date": "2026-12-15",
   "note": "Carrying lines (Reed & Kellogg, Graded Lessons in English, Revised Edition 1896, exercises on the George Eliot selection, 'Descriptive Writing' and 'Some Features of a Good Description'): “It is purely descriptive. It is a painting in words — a vivid picture of a very pretty scene”; “Does not some of the charm of a description lie in the reader's having something left him to supply?”; “Do these touches of fancy or imagination help the picture? … and do they therefore stimulate your fancy or imagination?” — description of a scene developed so as to capture the reader's imagination. Webster 1913 sense check: 'Imagination' is the representative, creative power of the mind.",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896) (Knowledge Bank 034); carrying line quoted in definition_verification.",
   "covering_objective_code": "4Wc.04",
   "covering_objective_text_a3": "Develop descriptions of settings and characters to capture the reader's imagination.",
   "date": "2026-12-15",

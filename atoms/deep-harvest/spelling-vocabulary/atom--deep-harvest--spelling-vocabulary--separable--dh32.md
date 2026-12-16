@@ -24,6 +24,6 @@ Parent source: Ayres, A Measuring Scale for Ability in Spelling (KB 119) · fami
 
 **Voice: written artefact stands (the attempted list, with the level read from it, is the evidence).**
 
-**Bibliography.** Ayres, Leonard P. A Measuring Scale for Ability in Spelling. Russell Sage Foundation, 1915 (held copy the February 1919 reprint, printing history on its face listing reprints only). the company source library (closures gather, PD verified both bases). Carries this record's method.
+**Bibliography.** Ayres, Leonard P. A Measuring Scale for Ability in Spelling. Russell Sage Foundation, 1915 (held copy the February 1919 reprint, printing history on its face listing reprints only). Knowledge Bank 119 (closures gather, PD verified both bases). Carries this record's method.
 
 **Address.** DH32 · Ayres, A Measuring Scale for Ability in Spelling · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

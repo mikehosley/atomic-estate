@@ -1,0 +1,117 @@
+{
+ "atom_id": "ATOM-ELAW-000071",
+ "cambridge_k6_mapping": {
+  "description": "Use pronouns in writing, and ensure grammatical agreement of nouns and pronouns with verbs.",
+  "objective_code": "2Wg.09",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of Bain's A Higher English Grammar, new edition (identifier higherenglishgra00bainrich), Syntax, 'Concord', pp. 299-310. Corroboration read the same day in Mason's English Grammar (1881), Syntax (Knowledge Bank 192).",
+  "basis": "Cited source held as Knowledge Bank 177 (Alexander Bain, A Higher English Grammar, new edition revised and enlarged, 1879; copy read is the Henry Holt printing of 1880). Public domain; substance distilled in house words, carrying lines quoted short and attributed. Bain's English Composition and Rhetoric (Knowledge Bank 071 and 111) is a different book and is not cited for this objective.",
+  "cited_source": "Alexander Bain. A Higher English Grammar (new edition, 1879), Syntax, 'Concord', pp. 299-310; corroborated by C. P. Mason, English Grammar (1881), Syntax (Knowledge Bank 192)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: Bain's definition of concord; the pronoun rule ('Speaking of a man we have to say he, of a woman she, of a plurality of persons, they'); the verb rule ('A Verb must agree with its Subject in Number and in Person'); the plural inflexion example ('they call', not calls); and the dedicated section 'Concord of Adjective and of Pronoun with Noun' (p. 309). Mason states the same agreement rule in his Syntax.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈprəʊnaʊn vɜːb əˈɡriːmənt/",
+   "stress_pattern": "primary on agreement",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C): agreement is one discipline with two faces, and Bain's Concord chapter is built on exactly that unity — the pronoun must match the noun it stands for (he for a man, she for a woman, they for more than one), and the verb must match its subject in number and person, changing its form for a plural subject. The objective joins pronoun use in writing to the agreement of nouns and pronouns with verbs; the period source joins them the same way, in one chapter, under one principle. Bain is pitched above Stage 2 as a reference grammar, but pitch is not the test the estate applies: the substance attested is the objective's substance whole, and no marker is carried.",
+  "public_domain_source_citation": "Alexander Bain, A Higher English Grammar (new edition, 1879) — public domain; substance distilled in house words.",
+  "verified_definition": "Words joined in a sentence must agree. A pronoun takes the gender, number and person of the noun it stands for: he for a man, she for a woman, they for more than one. A verb takes the number and person of its subject: a singular subject has the singular form, and a plural subject has the plural form — they call, not they calls. The writer who keeps noun, pronoun and verb in agreement is following one rule, not three."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000024",
+    "reinforcement_atom_id": "ATOM-ELAW-000071",
+    "remedial_atom_id": "ATOM-ELALA-000006"
+   },
+   "semantic_transformation_rules": [
+    "match_pronoun_to_its_noun_in_gender_number_and_person",
+    "match_verb_to_its_subject_in_number_and_person"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000006"
+   ],
+   "trigger_patterns": [
+    "\\bpronoun-verb agreement\\b",
+    "\\bagreement of nouns and pronouns\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT",
+    "SENTENCE"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text of A Higher English Grammar, new edition (identifier higherenglishgra00bainrich), pp. 299-310.",
+  "cited_source": "Alexander Bain, A Higher English Grammar (new edition, 1879), Syntax, 'Concord'",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Bain, A Higher English Grammar, 1879, Concord, pp. 299-310). 'When two connected words are of the same Gender, Number, Person, or Tense, they are said to agree with one another, or to be in Concord.' 'Speaking of a man we have to say he, of a woman she, of a plurality of persons, they.' 'A Verb must agree with its Subject in Number and in Person; and the Subject of the Verb is always in the Nominative Case.' On number in the verb: when a noun is in the plural, 'there is a peculiar inflexion of the verb to correspond with it ('they call', not calls)'. A dedicated section treats the 'Concord of Adjective and of Pronoun with Noun' (p. 309). Corroboration (Mason, English Grammar, 1881, Syntax): 'we still have the rule that a verb must agree with its subject in number' and person. Both halves of the objective — pronoun agreement and verb agreement — stand in the one doctrine.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 2Wg.09 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Bain, A Higher English Grammar (1879); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Wg.09",
+  "covering_objective_text_a3": "Use pronouns in writing, and ensure grammatical agreement of nouns and pronouns with verbs.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Wg.09",
+   "objective_text": "Use pronouns in writing, and ensure grammatical agreement of nouns and pronouns with verbs.",
+   "relation": "CORROBORATION (agreement half) — Serl's Primary Language Lessons drill is/are, was/were and has/have inductively at grades 2–3: the verb form is made to agree with the number of its subject, discovered by the pupil from model sentences. Limit: the pronoun-agreement half of the objective is not carried by these lessons. MARKED documentation_incomplete (footnote 12) for the access basis stated on the carriage.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Wg.09",
+   "objective_text": "Use pronouns in writing, and ensure grammatical agreement of nouns and pronouns with verbs.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), Lesson LV (Singular and Plural Forms of Verbs): 'The form of a verb used with a singular subject is called the singular form. The form of a verb used with a plural subject is called the plural form… A few verbs have special forms for singular and plural subjects; as, — He is here. He was there. They are here. They were there… I am, thou art, he is' — with worked sentences on subjects joined by and and by or ('Agnes and Edith are in the garden'; 'Agnes or Edith has the book'). Lessons XLVI–LI give the pronoun system the agreement operates on: personal pronouns, their gender forms, nominative forms, objective forms, possessive forms, adjective pronouns. Held as Knowledge Bank 199.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage (Bain, Knowledge Bank 177, with Mason, Knowledge Bank 192) is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Wg.09",
+   "objective_text": "Use pronouns in writing, and ensure grammatical agreement of nouns and pronouns with verbs.",
+   "relation": "Alonzo Reed & Brainerd Kellogg, Graded Lessons in English (Revised Edition 1901; Knowledge Bank 202): Lesson 86 (Forms of the Pronoun) — 'Remember that pronouns must agree with their antecedents in number, gender, and person', with the nominative and objective forms fixed as closed lists and error-correction exercises on the agreement itself ('Every boy must read their own sentences'); Lesson 95 (Agreement of the Verb) — 'Remember that the verb must agree with its subject in number and person… When a verb has two or more subjects connected by and, it must agree with them in the plural. A similar rule applies to the agreement of the pronoun', worked in a single correction where both agreements fail together ('the verb oppresses should be oppress to agree with its two subjects connected by and. The pronoun it should be they to agree with its two antecedents, and the verb is should be are to agree with they'). The host record's doctrine (Bain's Concord, Knowledge Bank 177) is here stated as school rules with the two agreements treated as one discipline. Held as Knowledge Bank 202 (the work is also held thinly at Knowledge Bank 034).",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Wg.09",
+   "objective_text": "Use pronouns in writing, and ensure grammatical agreement of nouns and pronouns with verbs.",
+   "relation": "Period corroboration from both grammars. Meiklejohn: 'Concord means agreement. The chief concords in grammar are those of the Verb with its Subject; the Adjective with its Noun; one Noun with another Noun; the Pronoun with the Noun it stands for; the Relative with its Antecedent'; Rule XXI — 'Pronouns, whether personal or relative, must agree in gender, number, and person with the nouns for which they stand'; Rule XXVI — 'A Finite Verb must agree with its subject in Number and Person. Thus we say: \"He calls,\" \"They walk.\"' West: 'By Concord, we mean the agreement of two or more connected words, as regards their gender, number, case, or person'; §148 — 'The Verb agrees with its Subject in Number and Person. Thus we say \"He is,\" \"They are,\" \"Men work,\" not \"He are,\" \"They is,\" \"Men works.\"'",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "pronoun-verb agreement"
+}

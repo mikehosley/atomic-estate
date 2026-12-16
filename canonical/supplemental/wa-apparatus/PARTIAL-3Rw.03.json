@@ -1,0 +1,40 @@
+{
+ "filing_id": "PARTIAL-3Rw.03",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "3Rw.03",
+  "framework_text": "Use effective strategies to read unfamiliar words, including using phonic knowledge, segmenting and contextual information.",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA3ELYA2",
+   "parent_code": "WA3ELYA2",
+   "atom_file": "atoms/year-03/elya/atom--year-03--elya--separable--wa3elya2.md",
+   "crosswalk_objectives": [
+    "3Rw.03",
+    "3Rg.01"
+   ],
+   "crosswalk_gap_elements": [
+    "Self-correction as a named reading behaviour: no 0058 counterpart."
+   ]
+  },
+  {
+   "atom_id": "WA3ELAP1(a)",
+   "parent_code": "WA3ELAP1",
+   "atom_file": "(CARRIED_VERIFIED sibling, read for the segmenting element)",
+   "crosswalk_objectives": [
+    "3Rw.03",
+    "3Ww.05"
+   ],
+   "crosswalk_gap_elements": []
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "WA Year 3 reading work is built on three knowledge sources used together — sound, meaning and grammar. The meaning source is the WA name for exactly what 0058 calls contextual information: using what the text means to work out an unfamiliar word. Segmenting and phonic knowledge are carried by the sibling WA3ELAP1 atoms. Distilled together, WA carriage touches every strategy the objective names.",
+ "what_still_stands": "Not closed. The WA carriage stands as statements of a reading process, not as a canonical lexical record; Phase 1's residue (a source stating contextual cueing as a word-reading strategy, in the form the bank records) is narrowed but not discharged by WA stock, and WA3ELYA2's self-correction element has no 0058 counterpart. The objective stays covered-partial, supplemented."
+}

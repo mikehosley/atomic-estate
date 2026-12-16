@@ -1,0 +1,94 @@
+{
+ "atom_id": "ATOM-ELAP-000068",
+ "cambridge_k6_mapping": {
+  "description": "Read words with split digraphs, e.g. made, like: where one consonant stands between a vowel and a silent final e, the e is silent and the vowel is long — babe, maze; bite, fine; cone, rove; tube, huge",
+  "objective_code": "2Rw.02",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Primary carrying source read 2026-12-16 from the Internet Archive full text (identifier acompletemanual01pollgoog) at https://archive.org/stream/acompletemanual01pollgoog/acompletemanual01pollgoog_djvu.txt — the Rules section (printed pp. 120-125) read in this pass. Supplemental modern source: Lloyd, The Phonics Handbook (1992), verified against bookseller catalogue records (Blackwell's, ISBN 9781870946087, Jolly Learning Ltd, 1 Jan 1992, Sue Lloyd sole author), the publisher's own Phonics Glossary at https://jollylearning.com/resources/jolly-phonics/teachers-guide/glossary , and a complete readable copy of the third edition (1998) of the 1992 work read through a third-party flipbook (see basis).",
+  "basis": "Primary source held as Knowledge Bank 168 (Pollard, 1889, public domain): the pattern is attested whole in period terms as the silent-e-final rule. Supplemental source held as Knowledge Bank 171 (Lloyd, The Phonics Handbook, Jolly Learning, 1992, commercial): drawn on under the standing copyright posture (learn and synthesise, never lift expression) for the modern name and framing only. DOCUMENTATION MARKER (footnote 12, documentation_incomplete): the residue unattested through a front door is the objective's own term — 'split digraph' is modern terminology no period source uses, and Lloyd's full text was read in a third-party copy, not obtained through a front door (no spend authorised); Lloyd is therefore carried supplementally at catalogue- and artefact-verified level, and the pattern itself stands on Pollard. The lane lead's co-credit of Sara Wernham on the Handbook does not stand: the title and copyright pages name Sue Lloyd alone (© Sue Lloyd 1992, text); Wernham is thanked in the Acknowledgements for help and encouragement.",
+  "cited_source": "Rebecca S. Pollard. A Complete Manual: Pollard's Synthetic Method of Reading and Spelling (1889), Rules — with supplemental carriage: Sue Lloyd, The Phonics Handbook (Jolly Learning, 1992), Chapters 1 and 3",
+  "date": "2026-12-16",
+  "evidence": "Pollard's rules quoted in definition_verification.note state the pattern for a, i, o and u with word examples (babe, maze; bite, fine; cone, rove; tube, huge). Lloyd's carrying lines, quoted in the same note, teach the identical pattern as the 'magic e' (late, pipe, home, cube) and the a-e alternative spelling (came); the publisher's own glossary names the pattern 'Split Digraph'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/meɪz/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-A): primary distilled from Pollard (1889), Knowledge Bank 168, carrying objective 2Rw.02 in period terms; the modern name carried supplementally from Lloyd (1992), Knowledge Bank 171, under the documentation_incomplete marker stated in citation_verification.basis. The objective's own examples made and like are not Pollard's examples: she gives maze (the a-e pattern of made) and bite, fine (the i-e pattern of like) — the patterns are identical and are stated by her as general rules for all four long vowels, with the exceptions named (have, give). The spelling twin of this objective, 2Ww.02, already stands at ATOM-ELIEN-000001 ('cape — magic e'); this record is its reading twin. Stated limit on the face: neither source is a Stage-2 syllabus; the stage placement rests on the objective itself.",
+  "public_domain_source_citation": "Rebecca S. Pollard. A Complete Manual: Pollard's Synthetic Method of Reading and Spelling (1889) — public domain; substance distilled in house words. Supplemental: Sue Lloyd, The Phonics Handbook (Jolly Learning, 1992) — commercial; substance distilled in house words under the standing copyright posture.",
+  "verified_definition": "In words like made and like, two vowel letters make one long vowel sound, but they do not stand together: a single consonant stands between the vowel and a final e. The final e says nothing itself. Its presence is the signal to read the first vowel long — the vowel says its name. Pollard's rule, stated for each vowel in turn: when any single consonant separates silent e final from a preceding vowel, mark the e silent and the vowel long — a in babe and maze, i in bite and fine, o in cone and rove, u in tube and huge. The modern name for the pattern is the split digraph; Lloyd teaches the same fact to children as the 'magic e' that hops over the consonant and changes the first vowel from short to long, as in late, pipe, home, cube. A reader who knows the pattern reads the whole family at sight of the final e."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000001",
+    "reinforcement_atom_id": "ATOM-ELAP-000068",
+    "remedial_atom_id": "ATOM-ELAP-000049"
+   },
+   "semantic_transformation_rules": [
+    "read_vowel_long_when_one_consonant_separates_it_from_silent_final_e",
+    "treat_final_e_as_silent_signal_not_sound"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000051"
+   ],
+   "trigger_patterns": [
+    "\\bsplit digraph",
+    "\\bmagic e\\b",
+    "\\bsilent e\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Primary: Internet Archive full text at https://archive.org/stream/acompletemanual01pollgoog/acompletemanual01pollgoog_djvu.txt ; supplemental: publisher's glossary at https://jollylearning.com/resources/jolly-phonics/teachers-guide/glossary and the third-edition copy read at https://fliphtml5.com/hwarz/sfue/Jolly-Phonics-Handbook/ (third-party copy; see citation_verification.basis).",
+  "cited_source": "Rebecca S. Pollard (1889), Rules; Sue Lloyd, The Phonics Handbook (1992), Chapters 1 and 3; Jolly Learning Phonics Glossary",
+  "date": "2026-12-16",
+  "note": "Carrying lines, primary (Pollard, 1889, Rules). a long: 'When any single consonant except r separates silent e final from a preceding vowel in the same accented syllable, the vowel preceding the single consonant must be marked long; as, babe, maze; exception, have.' i long: 'In words where a single consonant separates i from e final, mark the e silent and the i long; as, bite, fine, fire; exception, give.' o long: 'In words where a single consonant separates o from e final, mark the e silent and the o long; as, cone, rove, pore.' u long: u 'is long when separated by a single consonant from final e silent. As, tube, huge, pure.' Carrying lines, supplemental (Lloyd, 1992). Chapter 1: the alternatives ''ay' as in 'day' and 'a-e' as in 'came' are taught' after the first spelling of the sound. Chapter 3: 'The following words have a magic 'e' in them — 'late, pipe, home, cube'. The 'e' on the end of the word does not say a sound itself but 'the magic' hops over the consonant, and changes the first vowel from a short vowel to a long one.' Publisher's glossary: 'Split Digraph (also known as a 'magic e' or 'hop-over e' digraph) — A long vowel digraph where the two vowel letters are not next to each other but are separated by a single consonant... Example words: 'cake', 'eve', 'bike', 'note', 'cute'.' Pattern and modern name are both attested; the documentation residue is stated in citation_verification.basis.",
+  "status": "VERIFIED"
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 2Rw.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources: Pollard (1889) primary, Lloyd (1992) supplemental; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Rw.02",
+  "covering_objective_text_a3": "Read words with split digraphs, e.g. made, like.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Rw.02",
+   "objective_text": "Read words with split digraphs, e.g. made, like.",
+   "relation": "PARTIAL CORROBORATION — Dale corroborates the silent-letter component of the pattern (silent letters as a named, visually marked, drilled class in a phonetic method) and does not attest the final-e rule, which she reserves to Book I in Further Notes on the Teaching of Reading. Filed as the honest answer to the residue's open question; the host's attestation continues to rest on Pollard alone for the rule itself.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  }
+ ],
+ "target_lexical_unit": "maze — a-e read long because a silent final e follows a single consonant"
+}

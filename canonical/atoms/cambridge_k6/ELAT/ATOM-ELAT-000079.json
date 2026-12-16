@@ -1,0 +1,83 @@
+{
+ "atom_id": "ATOM-ELAT-000079",
+ "cambridge_k6_mapping": {
+  "description": "Choose and use words carefully to convey feeling and mood: the anger family graded by strength, duration and cause — resentment, anger, wrath, ire, indignation (Crabb)",
+  "objective_code": "5Wv.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 126 (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited articles were read at the carrying places. OCR artefacts in the held text silently regularised in quotation.",
+  "basis": "Cited source held as Knowledge Bank 126 (Crabb, English Synonymes Explained, 1816; held text 1881); the ANGER, RESENTMENT, WRATH, IRE, INDIGNATION article was checked as carrying the record's material.",
+  "cited_source": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+  "date": "2026-12-16",
+  "evidence": "Crabb, article 'ANGER, RESENTMENT, WRATH, IRE, INDIGNATION': 'Resentment is less vivid than anger, and anger than wrath, ire or indignation. Anger is a sudden sentiment of displeasure; resentment is a continued anger; wrath is a heightened sentiment of anger, which is poetically expressed by the word ire.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/ˈæŋɡə/ | /rɪˈzentmənt/ | /rɒθ/ | /aɪə/ | /ˌɪndɪɡˈneɪʃən/",
+   "stress_pattern": "primary",
+   "syllable_count": 12
+  },
+  "pragmatic_notes": "Full Pass Phase 2 record, remainder cluster, 2026-12-16: distilled from Crabb, English Synonymes Explained (1816; held text 1881) (Knowledge Bank 126), carrying objective 5Wv.03, which stood on the true-gap list of 2026-12-16 as not covered with no route named. Written in our own words; period examples in Crabb's article are of their era and are not carried.",
+  "public_domain_source_citation": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+  "verified_definition": "Five words name displeasure at rising heat, and Crabb's article grades them so a writer can pick the exact temperature. Resentment is the coolest and the longest: displeasure kept alive, brooding over a personal injury, aimed at the offender as much as the offence. Anger is sudden — a flash of displeasure — and it can be selfish or can rise at injustice done to someone else. Wrath is anger heightened; ire is that same heightened anger in its poetic dress. Indignation is anger with a moral cause: the strong feeling roused by base conduct or unworthy treatment. The set is a scale, and choosing a point on it sets the mood of the sentence."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000079",
+    "reinforcement_atom_id": "ATOM-ELAT-000079",
+    "remedial_atom_id": "ATOM-ELAT-000079"
+   },
+   "semantic_transformation_rules": [
+    "grade_feeling_word_by_strength",
+    "grade_feeling_word_by_duration_and_cause"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [],
+   "trigger_patterns": [
+    "\\banger\\b",
+    "\\bresentment\\b",
+    "\\bwrath\\b",
+    "\\bindignation\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "WRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 126 (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited articles were read at the carrying places. OCR artefacts in the held text silently regularised in quotation.",
+  "cited_source": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+  "date": "2026-12-16",
+  "evidence": "Crabb, 'ANGER, RESENTMENT, WRATH, IRE, INDIGNATION': 'An impatient agitation against any one who acts contrary to our inclinations or opinions is the characteristic of all these terms... Anger may be either a selfish or a disinterested passion; it may be provoked by injuries done to ourselves, or injustice done to others... Resentment is a brooding sentiment altogether arising from a sense of personal injury; it is associated with a dislike of the offender, as much as the offence.' Indignation is the strong feeling that base conduct or unworthy treatment awakens.",
+  "note": "Clause by clause against 5Wv.03 ('Choose and use words and phrases carefully to convey feeling and mood'): (i) words for feeling — the article is a graded set of five words for one feeling family; (ii) choose carefully — Crabb grades them by strength (resentment below anger below wrath/ire/indignation), by duration (sudden anger against continued, brooding resentment) and by cause (personal injury against injustice to others), which is exactly the information a careful choice needs; (iii) convey mood — the graded set lets a writer set the mood of a passage at the intended heat. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16, where 5Wv.03 stood classed 'not covered'; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Crabb (1816; 1881), article 'ANGER, RESENTMENT, WRATH, IRE, INDIGNATION' (Knowledge Bank 126).",
+  "covering_objective_code": "5Wv.03",
+  "covering_objective_text_a3": "Choose and use words and phrases carefully to convey feeling and mood.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only, as flagged on this record's face where the objective already stands covered elsewhere.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "anger / resentment / wrath / ire / indignation"
+}

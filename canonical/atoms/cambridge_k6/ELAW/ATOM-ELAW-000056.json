@@ -1,0 +1,96 @@
+{
+ "atom_id": "ATOM-ELAW-000056",
+ "target_lexical_unit": "reading aloud one's own writing",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Read own writing aloud and talk about it — voice the piece clearly enough for peers and teacher to hear, and discuss what has been written with the teacher or other pupils, as the DfE Year 1 statutory composition requirements state the two halves in one list",
+  "objective_code": "1Wp.06",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The closing spoken act of early writing: the writer reads his or her own finished piece aloud so that others can hear it, and then talks about the piece — what it says and how it works — with the teacher or with classmates. In house words: the writing comes back through the writer's own voice, and the talk that follows is part of the performance, not an extra. The DfE Year 1 programme states both halves as adjacent statutory requirements in the same composition list: discussing what they have written, and reading their writing aloud clearly enough to be heard.",
+  "public_domain_source_citation": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+  "phonetics": {
+   "ipa": "/ˈriːdɪŋ əˈlaʊd wʌnz əʊn ˈraɪtɪŋ/",
+   "syllable_count": 8,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search phase, 2026-12-16 (worker W6, oracy / spoken-production cluster): distilled from the Department for Education's English programmes of study: key stages 1 and 2 (2013) (Knowledge Bank 138), Year 1 Writing – composition, carrying objective 1Wp.06; carrying lines quoted in definition_verification. Modern-source record: Crown copyright, Open Government Licence v3.0 (verified on the source's face); no expression beyond the short statutory carrying lines is reproduced. FULL carriage: the objective's two acts are stated as two adjacent requirements in one statutory list (see clause check); no partial flag. The DfE Reading Framework (2023) was checked for this objective and does NOT carry it — its read-aloud is the teacher reading to pupils, and a text find for 'own writing' in it returned no match; that failed route is recorded in the W6 report, not on this record. ID NOTE (2026-12-16): this record was first written as ATOM-ELAW-000054 and was renumbered to ATOM-ELAW-000056 by W6 the same day, as a pair with ATOM-ELAW-000055, after the 000053 collision with W3's record was found (see ID-CLAIMS.md collision note)."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000055"
+   ],
+   "valid_preceding_syntactic_types": [
+    "DRAFT_TEXT",
+    "WRITTEN_OUTPUT",
+    "CLASSROOM_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bread aloud .*writing\\b",
+    "\\bdiscuss .*written\\b",
+    "\\btalk about .*writing\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PARTNER_TURN",
+    "PERFORMANCE_TURN"
+   ],
+   "semantic_transformation_rules": [
+    "voice_own_text",
+    "discuss_after_reading",
+    "hear_own_writing_as_a_listener"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000056",
+    "reinforcement_atom_id": "ATOM-ELAW-000055",
+    "advancement_atom_id": "ATOM-ELAW-000056"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+  "date": "2026-12-16",
+  "access": "Read 2026-12-16 at the source's own front door: GOV.UK publication page https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study (published 2013-09-11, last updated 2014-07-16 on the page's face), with the programmes text read in the framework document hosted on the DfE publishing service (assets.publishing.service.gov.uk), Year 1 English, Writing – composition, statutory requirements. Licence on the document's face: © Crown copyright 2013, re-use under the Open Government Licence. Source held as Knowledge Bank 138.",
+  "note": "Carrying lines (DfE, English programmes of study KS1–2 (2013), Key stage 1 – year 1, Writing – composition, Statutory requirements, same list as the sentence-writing requirements): pupils are taught to 'discuss what they have written with the teacher or other pupils' and to 'read aloud their writing clearly enough to be heard by their peers and the teacher'. Clause by clause against 1Wp.06: read own writing aloud — 'read aloud their writing clearly enough to be heard by their peers and the teacher' ('their writing' = the pupil's own writing, in a list of what pupils do with their own sentences); talk about it — 'discuss what they have written with the teacher or other pupils'. Both halves stated, in one statutory list, for the same age band. FULL carriage, no clause left unstated."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Department for Education, English programmes of study: key stages 1 and 2 — National curriculum in England (September 2013)",
+  "date": "2026-12-16",
+  "access": "Read 2026-12-16 at the source's own front door: GOV.UK publication page https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study (published 2013-09-11, last updated 2014-07-16 on the page's face), with the programmes text read in the framework document hosted on the DfE publishing service (assets.publishing.service.gov.uk), Year 1 English, Writing – composition, statutory requirements. Licence on the document's face: © Crown copyright 2013, re-use under the Open Government Licence. Source held as Knowledge Bank 138.",
+  "basis": "Cited source held as Knowledge Bank 138 (DfE, English programmes of study: key stages 1 and 2, 2013); the Year 1 composition passage was read at the GOV.UK-published text in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.note (Year 1, Writing – composition, statutory requirements)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Wp.06",
+  "covering_objective_text_a3": "Read own writing aloud and talk about it.",
+  "date": "2026-12-16",
+  "basis": "Search phase, 2026-12-16: covering objective 1Wp.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. The carrying source addresses the same age band (England Year 1, ages 5–6). Carrying source and lines quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "1Wp.06",
+   "objective_text": "Read own writing aloud and talk about it.",
+   "stage": 1,
+   "relation": "NEAR MATCH (supplemental, not coverage). EEF, Improving Literacy in Key Stage 1, 2nd ed. (2020), Recommendation 5 evidence summary names 'Sharing—instructing pupils to share, read, and edit each other's work', and Box 4 has children, having completed the writing, 'encouraged to share their work with the audience identified at the beginning of the process'. Closest supporting neighbour: reading and sharing work is there, but the reading named is of each other's work and the talk is editing talk, not the writer reading his or her own writing aloud and talking about it. Supplemental only.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing entered in the search-phase NEAR-MATCH-LEDGER (W6 block); NOT coverage; the primary carriage on this record is the DfE source alone.",
+   "date": "2026-12-16"
+  }
+ ]
+}

@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), 'Of Affixes' introduction and Lessons 139–143, carrying objective 5Ww.09; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), 'Of Affixes' introduction and Lessons 139–143 (Knowledge Bank 029), carrying objective 5Ww.09; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -51,7 +51,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, 'Of Affixes' introduction to Lessons 136–153; Lessons 139, 140, 143): 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly. In this, and the following seventeen lessons, the more common affixes are indicated.' Lesson 143: 'Y is sometimes changed into i; as cry, cried.' (lists cried, dried, mar'ried, glo'ried, car'ried). Lesson 139: the doubling rule. Lesson 140: drop-e rule and its retention exception. Clause by clause: (i) using known spellings to work out related words — the affix method itself: the new word is the known word plus a stated affix; (ii) spelling rules — Lessons 139/140/143; (iii) exceptions — Lesson 140's retention statement. The exemplar unhappiness is the framework's own WA example (un- + happy + -ness); its y-to-i step is Lesson 143's rule and its -ness meaning is Lesson 147's ('state or quality'). No clause left unsupported.",
   "mcguffey_1879_evidence": "'Of Affixes': 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly.' Lesson 143: 'Y is sometimes changed into i; as cry, cried.' Lesson 140: drop-e rule and retention exception."
  },
@@ -59,8 +59,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.09 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.09 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, 'Of Affixes' introduction to Lessons 136–153; Lessons 139, 140, 143): 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly. In this, and the following seventeen lessons, the more common af"
  },
  "stage_verification": {

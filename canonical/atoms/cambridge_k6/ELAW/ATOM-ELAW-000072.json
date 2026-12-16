@@ -1,0 +1,111 @@
+{
+ "atom_id": "ATOM-ELAW-000072",
+ "cambridge_k6_mapping": {
+  "description": "Experiment with varying verb forms in texts, including in direct speech.",
+  "objective_code": "4Wg.07",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of Canby et al., English Composition in Theory and Practice, New and Revised Edition 1920 (identifier englishcomposit01wriggoog), Chapter XIII and Appendix III, pp. 438-439. Corroboration read the same day in Mason's English Grammar (1881), section 407 (Knowledge Bank 192).",
+  "basis": "Cited source already held as Knowledge Bank 045; this pass's drawing is filed as Knowledge Bank 179, a supplemental drawing cross-referencing Knowledge Bank 045 and not a silent duplicate. Public domain (copyright 1909/1916; edition of 1920); substance distilled in house words, carrying lines quoted short and attributed. MARKED documentation_incomplete (disclaimer instrument, footnote 12): the residue is stated in core_lexical_properties.pragmatic_notes.",
+  "cited_source": "Henry Seidel Canby et al. English Composition in Theory and Practice (1909; New and Revised Edition 1920), Chapter XIII 'The Story' and Appendix III 'Exercises in the Use of Words'; corroborated by C. P. Mason, English Grammar (1881), section 407 (Knowledge Bank 192)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: the dialogue doctrine of Chapter XIII; Appendix III Exercise 1 (proper forms of bracketed verbs in live sentences) and Exercise 2 ('Give the perfect tense of blow, run, swim, drink, sing...'); Mason section 407 on quotation keeping its own form against the reported clause.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/vɜːb fɔːmz/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C). MARKER BASIS (documentation_incomplete, footnote 12): the held source attests the substance in part. Canby attests the manipulation discipline whole — supplying the proper form of a verb in a live sentence, converting verbs to their perfect tenses across the language's hardest verbs, choosing between near-rivals (lay/lie, shall/will, was/were) — and attests the dialogue doctrine: characters made to talk, with model texts running present-tense direct speech inside past narration; Mason section 407 states the underlying contrast (a quotation keeps its own form; a reported clause changes). RESIDUE NAMED: no period source found states the Stage 4 classroom performance as such — a child trying out varied verb forms, including inside direct speech, in a text of his own; the attestation is the discipline and the doctrine at college pitch, and the experimenting performance is the curriculum's framing of them. The marker is carried for that residue, not for any gap in the verb-form substance.",
+  "public_domain_source_citation": "Canby et al., English Composition in Theory and Practice (New York: Macmillan, 1909; rev. ed. 1920) — public domain; substance distilled in house words.",
+  "verified_definition": "A writer commands verb forms by varying them on purpose. He supplies the form a sentence needs — the right tense, the right one of two near-rivals such as lay and lie, was and were, shall and will — and he converts verbs from one form to another, as when the perfect tense is given for blow, run, swim, drink, sing. In a story he varies the forms again when speech enters: the narration runs in the past while the characters speak in their own present, and the reader knows the characters through what they say and do."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000068",
+    "reinforcement_atom_id": "ATOM-ELAW-000072",
+    "remedial_atom_id": "ATOM-ELALA-000019"
+   },
+   "semantic_transformation_rules": [
+    "supply_the_verb_form_the_sentence_needs",
+    "convert_verbs_across_their_tenses",
+    "shift_verb_forms_as_direct_speech_enters"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE",
+    "TEXT_FEATURE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000012"
+   ],
+   "trigger_patterns": [
+    "\\bverb forms\\b",
+    "\\bdirect speech\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier englishcomposit01wriggoog), Chapter XIII and Appendix III, pp. 438-439; corroboration from Mason's English Grammar (1881), section 407.",
+  "cited_source": "Canby et al., English Composition in Theory and Practice (rev. ed. 1920), Ch. XIII and Appendix III; Mason, English Grammar (1881), section 407",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Canby et al.). Chapter XIII, 'The Story': characters are to be made to act and to talk — 'the reader will comprehend your characters through dialogue and action far more quickly than through labored discussion'; the chapter's model texts (Poe's 'The Cask of Amontillado' among them) run present-tense direct speech inside past-tense narration. Appendix III, 'Exercises in the Use of Words' (pp. 438-439): Exercise 1, blanks to be filled with the proper forms of bracketed verbs (see/know, rise/raise, lay/lie, run, sit/set, were/was, shall/will, should/would); Exercise 2: 'Give the perfect tense of blow, run, swim, drink, sing, lie, lay, set, sit, ride, write, raise, tear, bear, freeze, prove, get, show, swing.' Corroboration (Mason, English Grammar, 1881, section 407): 'A quotation is not a substantive or dependent clause' — 'He said 'I am tired'' set against 'He said that he was tired': direct speech keeps its own verb forms, reported speech changes them. Stated plainly: the work has no doctrine section on tense-shifting as such; the attestation is the exercises and the dialogue doctrine, and the residue is named in pragmatic_notes.",
+  "status": "VERIFIED"
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 4Wg.07 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Canby et al., English Composition in Theory and Practice (1909/1920); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "4Wg.07",
+  "covering_objective_text_a3": "Experiment with varying verb forms in texts, including in direct speech.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.07",
+   "objective_text": "Experiment with varying verb forms in texts, including in direct speech.",
+   "relation": "CORROBORATION — Serl Intermediate, Lessons 103–106, teach divided and indirect quotations: pupils convert direct quotations to indirect (changing the reporting verb's forms), construct divided quotations, and compose with all three forms required. Limit: Serl teaches the quotation forms, not a tense doctrine; the lane's 'tense and verb forms' lesson title for this book is invented (Knowledge Bank 201).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.07",
+   "objective_text": "Experiment with varying verb forms in texts, including in direct speech.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199) works the manipulation discipline of the host record (Canby's college exercises) as grammar-school lessons: Lesson LXVII (Lay and Lie) tabulates the rival forms (lay, laid, laying, laid; lie, lay, lying, lain), distinguishes them by meaning, and sets the pupil to 'change these sentences, making the verbs express past time' and to fill blanks 'with some form of lay or lie' — Canby's own lay/lie exercise pair, at school pitch; Lesson LXVIII (Sit and Set) does the same for that pair; Lesson LXXI (Should and Would) sets the substitution exercise: 'Copy the following sentences, substituting should and would for shall and will. Make such other changes as may be necessary.' Lessons LX–LXIV tabulate the forms of write, blow, do, come, see, break, go, hear, know and set them in the pupil's own sentences. Held as Knowledge Bank 199.",
+   "stage": 4,
+   "treatment": "STRENGTHENING — filed against the residue named on ATOM-ELAW-000072 under the R2-F2 brief: the discipline is now attested at school pitch as well as college pitch. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12) for the experimenting performance as such, as stated in this filing."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.07",
+   "objective_text": "Experiment with varying verb forms in texts, including in direct speech.",
+   "relation": "Period corroboration: West — 'As Inflexions have almost entirely disappeared from English verbs, we have recourse to Auxiliary verbs and Pronouns to express these differences', with voice, mood, tense, number and person worked through the auxiliaries be, have, shall, will, may, do. Meiklejohn — verb inflexions 'are expressed, partly by inflexion, and partly by the use of auxiliary verbs', an auxiliary being a verb whose 'own full and real meaning drops out of sight, and it aids or helps the verb to which it is attached'. Together they attest the period system by which verb forms are varied in text. Neither book treats direct speech as a site for varying verb forms in so many words; that span rests on the host record's own sources and is not claimed here.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "verb forms — varied in text and in direct speech"
+}

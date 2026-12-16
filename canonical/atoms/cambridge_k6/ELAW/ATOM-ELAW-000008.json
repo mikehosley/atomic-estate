@@ -5,6 +5,14 @@
   "objective_code": "3Wg.01",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'exclamation mark' was checked for an entry in that source, and the entry was checked as carrying the record's material. The unit is carried under the Exclamation entry (n. sense 3, Printing), which defines the mark itself; no separate headword is required for the citation to carry the record.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Exclamation mark (see Exclamation) — A mark or sign by which outcry or emphatic utterance is marked;",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -56,14 +64,6 @@
   "webster_1913_entry_evidence": "A mark or sign by which outcry or emphatic utterance is marked; thus [!]; -- called also exclamation point.",
   "webster_1913_headword": "Exclamation mark (see Exclamation)"
  },
- "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'exclamation mark' was checked for an entry in that source, and the entry was checked as carrying the record's material. The unit is carried under the Exclamation entry (n. sense 3, Printing), which defines the mark itself; no separate headword is required for the citation to carry the record.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Exclamation mark (see Exclamation) — A mark or sign by which outcry or emphatic utterance is marked;",
-  "status": "VERIFIED"
- },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use full stops, question marks and exclamation marks correctly; 0058 first names exclamation marks at Stage 3, the record sits at Stage 2 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 2 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 3.",
@@ -81,5 +81,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.01",
+   "objective_text": "Consistently use accurate end-of-sentence punctuation.",
+   "relation": "Fowler & Fowler, The King's English (2nd ed., 1906), Chapter IV 'Punctuation', and The King's English Abridged for School Use (1908), Chapter VI, treat the end of the sentence as a discipline of accuracy: every sentence closed, closed with the mark its kind requires, and closed in the right place relative to quotation marks — 'The Spot-Plague' (every sentence not followed by a conjunction shall have a full stop), 'Under-Stopping' and 'Over-Stopping' as the twin faults. Held as Knowledge Bank 178. The objective's primary coverage stands on ATOM-ELAW-000076 (Mason, Knowledge Bank 192).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the Search Round Two brief; not the primary coverage claim. MARKER — DOCUMENTATION INCOMPLETE for the Fowler attestation taken alone (see the carriage filing CARRIAGE-4Wg.01): Fowler does not state the elementary sentence-kind-to-stop mapping."
+  }
+ ],
  "target_lexical_unit": "exclamation mark"
 }

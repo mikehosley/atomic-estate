@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELAT-000076",
+ "target_lexical_unit": "correct English",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts the conventions of standard English — the usage of people of intelligence and education in writing and conversation, sorted into literary, colloquial and vulgar levels, with local usage (Americanisms and Briticisms) named as variation inside the standard's reach",
+  "objective_code": "5Rg.06",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The convention by which English is judged standard, as Carpenter states it in Rhetoric and English Composition (1906), Chapter II, 'English Usage', §§21–25: words and expressions are called correct when they are widely used in writing and conversation by people of intelligence and education, and incorrect when they are not so used; usage itself stands in three levels — literary, colloquial and vulgar — of which the literary varies least across districts and countries; and local usage (American elevator/luggage against British lift/luggage) is variation to be recognised, not error. In house words: the standard is the settled practice of educated users, it has levels, and it has local forms.",
+  "public_domain_source_citation": "Carpenter, Rhetoric and English Composition (1906)",
+  "phonetics": {
+   "ipa": "/kəˈrekt ˈɪŋɡlɪʃ/",
+   "syllable_count": 4,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Full Pass Phase 2 distillation (RHET-B), 2026-12-16: distilled from Carpenter, Rhetoric and English Composition (1906) (Knowledge Bank 072), Chapter II, §§21–25, carrying objective 5Rg.06 as primary, FLAGGED: Carpenter explores the conventions in specimen sentences and word lists throughout Chapters II–III (exercises sorting recent words into literary/colloquial/vulgar, and disputed uses judged against the standard); the residue is that the framework's phrase 'standard English' is not Carpenter's term — his terms are 'correct English' and 'literary English' — and the exploration is of usage conventions, not of a named standard-English code in texts."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000032"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bcorrect English\\b|\\bliterary\\b.*\\bcolloquial\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "standard_is_educated_usage",
+    "usage_has_levels",
+    "local_variation_is_not_error"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000076",
+    "reinforcement_atom_id": "ATOM-ELAT-000006",
+    "advancement_atom_id": "ATOM-ELAT-000032"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Carpenter, Rhetoric and English Composition (1906)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Carpenter, Rhetoric and English Composition (https://archive.org/download/rhetoricandengl00carpgoog/rhetoricandengl00carpgoog_djvu.txt); Chapters II–III were read at the carrying passages. Source held as Knowledge Bank 072.",
+  "note": "Carrying lines (Carpenter, Rhetoric and English Composition, Ch. II, §23, pp. 20–21): 'We call words or expressions \"correct\" when they are widely used in writing and conversation by people of intelligence and education. We call words or expressions \"incorrect\" when they are not used by such people, and are associated in our minds with ignorance or bad manners.' And §22 (Ch. II table of sections): 'Literary, colloquial, and vulgar usage'; §24: local usage instanced by American elevator, luggage, editorial against British lift, luggage, leader. Clause by clause: conventions of standard English — the correctness test is a convention stated as a rule of the language community, and Chapters II–III work it through new words, misused words, disputed words and incorrect grammar; explore in texts — the chapter's exercises run the test on printed specimen sentences and word lists. RESIDUE (FLAGGED): Carpenter's name for the standard is 'correct/literary English', not the framework's 'standard English'."
+ },
+ "citation_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Carpenter, Rhetoric and English Composition (1906)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Carpenter, Rhetoric and English Composition (https://archive.org/download/rhetoricandengl00carpgoog/rhetoricandengl00carpgoog_djvu.txt); Chapters II–III were read at the carrying passages. Source held as Knowledge Bank 072.",
+  "basis": "Carrying lines (Carpenter, Rhetoric and English Composition, Ch. II, §23, pp. 20–21): 'We call words or expressions \"correct\" when they are widely used in writing and conversation by people of intelligence and education. We call words or expressions \"incorrect\" when they are not used by such people, and are associated in our minds with ignorance or bad manners.' And §22 (Ch. II table of sections): 'Literary, colloquial, and vulgar usage'; §24: local usage instanced by American elevator, luggage, editorial against British lift, luggage, leader. ",
+  "evidence": "Carrying lines quoted in definition_verification.note."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Rg.06",
+  "covering_objective_text_a3": "Explore in texts the conventions of standard English.",
+  "date": "2026-12-16",
+  "basis": "Full Pass Phase 2 distillation (RHET-B cluster), 2026-12-16: covering objective verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6SLr.02",
+   "objective_text": "Begin to explain variations in communication, including register.",
+   "stage": 6,
+   "relation": "NEAR MATCH. Same chapter's three levels of usage (literary / colloquial / vulgar) plus local usage (§24) are a graded account of variation in communication, the ground of register; Carpenter treats the levels as correctness grades for writing, not as register a speaker explains and shifts. Supplemental only.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  }
+ ]
+}

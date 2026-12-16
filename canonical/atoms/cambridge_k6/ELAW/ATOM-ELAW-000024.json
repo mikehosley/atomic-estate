@@ -6,8 +6,8 @@
   "stage": "Stage 5 (Grade 5)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Nesfield, A Manual of English Grammar and Composition (1898)); the carrying line for objective 5Wc.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, A Manual of English Grammar and Composition (1898)); the carrying line for objective 5Wc.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Nesfield, A Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Character').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Nesfield, A Manual of English Grammar and Composition (1898), carrying objective 5Wc.03; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Nesfield, A Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 5Wc.03; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, A Manual of English Grammar and Composition (1898)",
   "verified_definition": "One of the persons of a story or play: to write a new scene for a character, or to rewrite an event from that character's viewpoint, is to make the person talk and act in a manner suited to his character and rank, as the novelists do with the persons they put on the page."
  },
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt), held as Knowledge Bank 033. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
   "cited_source": "Nesfield, A Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "note": "Carrying lines (Nesfield, Manual of English Grammar and Composition, Ch. XXVIII, §398 (1) Imitative, p. 281): “Those novelists who make the imitation of nature the secret of their art, cause their actors to talk in a manner suited to their respective characters and ranks. Thus Scott introduces countrymen, who use homely phrases in the Highland dialect. Dickens puts a pompous style into the mouth of the arrogant Dombey” — new matter written for a story's persons, and events re-seen through a person, are carried by giving that character his own suited voice. Webster 1913 sense check: 'Character' sense 10 is one of the persons of a drama or novel.",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Wc.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, A Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Wc.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, A Manual of English Grammar and Composition (1898) (Knowledge Bank 033); carrying line quoted in definition_verification.",
   "covering_objective_code": "5Wc.03",
   "covering_objective_text_a3": "Write new scenes or characters into a story; rewrite events from the viewpoint of another character.",
   "date": "2026-12-15",

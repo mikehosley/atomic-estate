@@ -42,7 +42,7 @@ Daily practice in this rung's own material. Four rotating activities, one per da
 **Retest:** parallel passage pair (same levels, lengths and structure family, different texts, one newly planted nonsense point) after the practice cycle.
 
 ## State
-BUILT 13 Dec 2026 (probe ✓ · practice element ✓ · routing lines ✓ · dose ✓) — new container for the published WA6ELAP2 reading-fluency and evaluation operation, built under the phonics re-anchor map (`files/phonics-reanchor-map-2026-12-12.md`): the number's previous container taught word-building/spelling (a content mismatch) and was re-anchored the same day as the spelling rung under WA6ELAP1 (file WA6ELAP1-rung-spelling-container-2026-12-13.md). Checker status: to be verified. NOT placed — placement follows the standing gate.
+BUILT 13 Dec 2026 (probe ✓ · practice element ✓ · routing lines ✓ · dose ✓) — new container for the published WA6ELAP2 reading-fluency and evaluation operation, built under the phonics re-anchor map (`files/phonics-reanchor-map-2026-12-12.md`): the number's previous container taught word-building/spelling (a content mismatch) and was re-anchored the same day as the spelling rung under WA6ELAP1 (file WA6ELAP1-rung-spelling-container-2026-12-13.md). Checker status: to be verified. Placed 16 Dec 2026 — in Skills Bank — Remedial Layer — Year 6 Semester 1 and in the estate container WA6ELAP2, under the placement ruling, verified by read-back.
 
 
 ## Fill supplement — Batch 2 (15 Dec 2026)

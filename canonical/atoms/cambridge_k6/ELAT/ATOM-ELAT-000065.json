@@ -1,0 +1,148 @@
+{
+ "atom_id": "ATOM-ELAT-000065",
+ "cambridge_k6_mapping": {
+  "description": "Draw on knowledge of sentence structure — grammar, syntax and punctuation — to read texts with understanding",
+  "objective_code": "3Rg.01",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the UK government publishing service (assets.publishing.service.gov.uk), the Department for Education's own distribution for The Reading Framework (July 2023), at https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf (publication page: https://www.gov.uk/government/publications/the-reading-framework-teaching-the-foundations-of-literacy). Corroborating routine read the same day on fcrr.org (FCRR Empowering Teachers, Fluency Instructional Routine: Reading Text with Appropriate Phrasing and Proper Expression, (c)2007 FCRR). Both are noted in report W10 as sources for the coordinator to number in the Knowledge Bank.",
+  "basis": "Cited source held as Knowledge Bank 136 (DfE, The Reading Framework, July 2023). DfE framework read 2026-12-16 from the official PDF at the access location above; the carrying lines for objective 3Rg.01 (section 6, 'What a skilled reader can do', and Appendix 9, 'Understanding sentences') are quoted on this record's face in definition_verification. Licence: UK government guidance published under the Open Government Licence; the record distils substance in house words under the standing lawful-distillation method.",
+  "cited_source": "Department for Education (UK). The Reading Framework (July 2023), section 6 and Appendix 9",
+  "date": "2026-12-16",
+  "evidence": "Framework lines quoted in definition_verification.note: the skilled-reader list ('draw upon his knowledge of sentence structure, including punctuation') and Appendix 9 ('Understanding the meaning carried by sentence structure, including grammar and syntax ... also affects comprehension'); FCRR routine lines on pausing and voice change at punctuation marks, quoted in the same note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɛntəns ˈstrʌktʃə/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Search Phase record, 2026-12-16 (worker W10): distilled from DfE, The Reading Framework (July 2023), carrying objective 3Rg.01 — grammar AND punctuation knowledge applied inside reading as a skill in its own right, the element Phase 1 found unstated in held stock (Phase 2 WA carriage stated grammar-in-reading but named no punctuation knowledge and no familiar texts). This record completes a PARTIAL objective: the DfE text states both halves together — knowledge of sentence structure including punctuation, drawn on while reading to construct meaning, and the meaning carried by sentence structure, grammar and syntax, as a comprehension matter. The familiar-text framing is carried by the corroborating FCRR routine, whose prepared text contains only words the pupils know. Stated limit on the face: the DfE carriage is a skilled-reader description in national guidance, not a Stage-3 syllabus line; the stage placement rests on the objective itself. NEAR MATCH supplemental stock filed in the search-phase ledger: the FCRR phrasing routine's punctuation-pause instruction, filed on this record's supplemental pages. ID HISTORY: this record was first written as ATOM-ELAT-000038 and was overwritten the same day by a parallel worker's 1Ra.02 record in a double-allocated ID block; it is rewritten here, unchanged in substance, under ATOM-ELAT-000065 (coordinator collision repair, 2026-12-16; see report W10 repair note).",
+  "public_domain_source_citation": "Department for Education (UK). The Reading Framework (July 2023) — Crown copyright material published under the Open Government Licence; substance distilled in house words.",
+  "verified_definition": "A reader understands a text partly through what he knows about how sentences are built. The order of words in a sentence carries meaning — who did what to whom turns on word position — and pronouns and joining words must be resolved against the grammar of the sentence before the sense is secure. Punctuation is part of that same knowledge: the skilled reader draws on his knowledge of sentence structure, including punctuation, as he constructs meaning, and in reading aloud the marks direct the performance — a comma or full stop calls for a pause, a question mark or exclamation mark for a change of voice. Grammar and punctuation knowledge is therefore not only writing knowledge: used inside reading, it is one of the means by which a familiar text is read with understanding."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000008",
+    "reinforcement_atom_id": "ATOM-ELAT-000065",
+    "remedial_atom_id": "ATOM-ELAT-000011"
+   },
+   "semantic_transformation_rules": [
+    "use_word_order_and_joining_words_to_fix_sentence_meaning",
+    "use_punctuation_to_phrase_reading_and_confirm_sense"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE",
+    "TEXT_FEATURE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000011"
+   ],
+   "trigger_patterns": [
+    "\\bsentence structure\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the official DfE PDF at https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf ; corroborating FCRR routine read the same day at https://fcrr.org/sites/g/files/upcbnu2836/files/media/projects/empowering-teachers/routines/pdf/instRoutines_3RTAPPE.pdf",
+  "cited_source": "Department for Education (UK). The Reading Framework (July 2023), section 6 and Appendix 9",
+  "date": "2026-12-16",
+  "note": "Carrying lines (DfE, The Reading Framework, July 2023). Section 6, 'What a skilled reader can do' — under 'His facility in lifting the words off the page frees him to construct meaning. He can:': 'draw upon his knowledge of sentence structure, including punctuation'. Appendix 9, 'Understanding sentences': 'Understanding the meaning carried by sentence structure, including grammar and syntax (the way in which elements of language such as words are organised to convey meaning), also affects comprehension. This includes appreciating how the position of words in a sentence alters meaning ('its mother steadied it' compared to 'it steadied its mother'). It also includes aspects such as resolving pronouns or considering the implications of different conjunctions.' Corroboration, punctuation applied in the act of reading (FCRR, Empowering Teachers fluency routine, (c)2007): 'When we read aloud or talk, we group words together into phrases and emphasize words to better understand the meaning of the text. ... We also pause and change our voice when we see a punctuation mark such as a comma, period, question mark, or an exclamation point.' — taught on a prepared text 'containing words they know', the objective's familiar-text condition. Both elements the objective names — punctuation knowledge and grammar knowledge — are here stated as knowledge used in reading itself, for understanding.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 3Rg.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1), as quoted in the Phase 2 supplemental filing PARTIAL-3Rg.01.json; in 0058 an objective code's leading digit is its stage. Carrying source: DfE, The Reading Framework (July 2023); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Rg.01",
+  "covering_objective_text_a3": "Use knowledge of punctuation and grammar to read familiar texts with understanding.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read familiar texts with understanding.",
+   "relation": "C. P. Mason, English Grammar (1881), Analysis of Sentences, sections 400-406: a complex sentence is one which, 'besides a principal subject and predicate, contains one or more subordinate clauses, which have subjects and predicates of their own' (section 401); the subordinate clauses are of three kinds — substantive, adjective, adverbial — each standing in its sentence as a substantive, an adjective or an adverb stands (sections 401-402), worked through in examples where a clause is substituted for the single word it replaces ('He announced that Caesar had arrived' for 'He announced the arrival of Caesar'). This is the period analysis doctrine behind the host record's claim that sentence structure is knowledge a reader draws on. Held as Knowledge Bank 192.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the owner's Mason ruling of 2026-12-16; the host's coverage is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read unfamiliar texts with understanding.",
+   "relation": "The Stage 4 twin of host objective 3Rg.01: the same knowledge — sentence structure, grammar, syntax and punctuation — drawn on in reading, now applied to texts the reader has not met before. The carrying source (DfE, The Reading Framework, July 2023; Knowledge Bank 136) states the skill of the accomplished reader without restricting it to familiar texts: its skilled reader 'can decode any new word speedily and accurately' and, his facility freeing him to construct meaning, can 'draw upon his knowledge of sentence structure, including punctuation'; Appendix 9 states generally that understanding the meaning carried by sentence structure, including grammar and syntax, affects comprehension. The familiar-text condition on the host record was carried by the host's FCRR corroboration (a prepared text of known words); no equivalent line in held sources performs the same office for unfamiliar texts in so many words — see residue_named. MARKER — DOCUMENTATION INCOMPLETE (see the carriage filing CARRIAGE-4Rg.01).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's rulings of 2026-12-16 (evidence ruling 09:20; form ruling 09:22); not a primary coverage claim. MARKER — DOCUMENTATION INCOMPLETE FOR THE UNFAMILIAR-TEXT APPLICATION (see the carriage filing CARRIAGE-4Rg.01)."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read familiar texts with understanding.",
+   "relation": "SCHOLARLY CORROBORATION — Huey (1908), Ch. VIII, founds the psychology of reading-as-interpretation on which the objective's classroom doctrine rests. Limit: university scholarship; no lessons, no exercises, no school application is claimed for it.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read unfamiliar texts with understanding.",
+   "relation": "STRENGTHENING ATTESTATION — a period grades 3–4 language course whose test form is the application of taught capitals and punctuation to sentences and extracts the children have not studied, with correct reading of the mark ruled part of reading the sentence correctly. Limit: the application is exercised in dictation (writing) and in oral reading aloud, not in silent reading comprehension; and the manual speaks for the pupils' book it directs.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read unfamiliar texts with understanding.",
+   "relation": "STRENGTHENING CORROBORATION — a period grades 4–6 course whose basic unit is the comprehension-questioned study of unstudied literary texts. Limit: Serl's questions work the text's meaning and word choice; she does not frame the exercise as applying punctuation and grammar knowledge — that framing is the Aldine manual's, filed beside this carriage.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read familiar texts with understanding.",
+   "relation": "Alonzo Reed & Brainerd Kellogg, Graded Lessons in English (Revised Edition 1901; Knowledge Bank 202), Preface ('The Use of the Diagram'): in written analysis the diagram enables the pupil 'to present directly and vividly to the eye the exact function of every clause in the sentence, of every phrase in the clause, and of every word in the phrase — to picture the complete analysis of the sentence, with principal and subordinate parts in their proper relations'; it 'drives the pupil to a most searching examination of the sentence, brings him face to face with every difficulty, and compels a decision on every point'; and, its work done, 'when the diagram has served its purpose, it should be dropped'. Lessons 6–7 (Analysis; Analysis and the Diagram) put the instrument to work from the course's first sentences, and Higher Lessons in English (Knowledge Bank 203), Lesson 4, resumes it at advanced pitch. This is the period apparatus behind the host record's claim that sentence structure is knowledge a reader draws on: the diagram is that knowledge externalised, the sentence's grammar made into something the eye can check. Held as Knowledge Bank 202 (Higher Lessons: 203).",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the R2-F2 brief; the host's coverage (DfE Reading Framework, Knowledge Bank 136) is untouched. No documentation marker: the placed matter is fully attested in the sources as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read unfamiliar texts with understanding.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), states the application doctrine of her course in so many words — Part III 'leads the pupil to apply these necessary principles in various useful exercises', and 'a definite fact is presented in each lesson, and the pupil is led to apply that fact before taking up another lesson' (publisher's description of the series bound into the copy read) — and practises it in the recurring Study of Selection lessons (VII, VIII, XXIV, XXXII, LIII, LXV, XC, XCVI, XCVII, CI), where an untaught selection from a named writer is put before the pupil and interrogated with the knowledge taught: on 'Little Bell', 'Why is the apostrophe used in the second line? In the third line?'; Book I (Knowledge Bank 198), Part Second, Lesson XLVI does the same on Longfellow's 'The Children's Hour' ('Between what words does in show a relation?'). The preface common to both books: the pupil's 'study is not confined to detached sentences. Selections from some of the best writers are introduced, that, from the study of these selections, he may learn certain facts about the English language.' Held as Knowledge Bank 199 (Book I: 198).",
+   "stage": 4,
+   "treatment": "STRENGTHENING — filed against the residue named in CARRIAGE-4Rg.01 under the R2-F2 brief: Hyde attests the application of punctuation and grammar knowledge to fresh, untaught texts; the word 'unfamiliar' itself is not Hyde's. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12), residue narrowed as stated in this filing."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read unfamiliar texts with understanding.",
+   "relation": "Strengthening supplemental for 4Rg.01 (carried-supplemental on this host by CARRIAGE-4Rg.01, Knowledge Bank 136). The two period school grammars worked whole in this pass show the period classroom form of this skill: the pupil is set passages he has not been taught in the book and must apply his grammar to them. West closes his grammar with 'PASSAGES FOR ANALYSIS' — sixty-plus proverbs and literary extracts set for analysis and parsing — after stated directions: 'Suppose, then, that a sentence is placed before you, and that you are told to analyse it.' Meiklejohn's Exercises are keyed to every section and his Examination Questions reprint real papers requiring candidates to analyse and parse set passages in the examination room; his Punctuation chapter states the punctuation half of the knowledge (points 'used in sentences to mark off their different parts, and to show the relation of each part to the organic whole'). Neither book states, in so many words, drawing on punctuation-and-grammar knowledge to READ an UNFAMILIAR text WITH UNDERSTANDING: West contains no punctuation treatment at all, and both books frame the application as analysis/parsing and examination performance, not as reading comprehension. The residue named in CARRIAGE-4Rg.01 therefore stands, narrowed but not removed. MARKER — DOCUMENTATION INCOMPLETE (see the carriage filing SUPP-4Rg.01-WM).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "sentence structure, including punctuation — knowledge drawn on to read with understanding"
+}

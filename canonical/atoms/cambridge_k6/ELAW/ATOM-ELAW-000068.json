@@ -1,0 +1,108 @@
+{
+ "atom_id": "ATOM-ELAW-000068",
+ "target_lexical_unit": "quotation marks",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Punctuate direct speech accurately — a sentence of direct discourse is punctuated by one pattern when the explanatory words ('he said') precede the quoted words, by another when they follow, and by another when they interrupt them, the quoted words standing in quotation marks with the capital and end marks each pattern requires",
+  "objective_code": "5Wg.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The punctuation of quoted speech, as Briggs & McKinney state it in A First Book of Composition for High Schools (1913), Chapter II, 'Punctuation of Quotations' (pp. 21–22): sentences containing quoted words in direct discourse are of three types, according as the explanatory words — 'he said', or their equivalent — precede, follow, or interrupt the quoted words; each type has its own placing of quotation marks, capital letter, comma and end mark, set out in the chapter's table (C = capital, l.c. = small letter), and the learner practises the whole system at once in Exercise 14, punctuating and capitalising a passage of unpunctuated dialogue. In house words: find where 'he said' stands; that position fixes the marks.",
+  "public_domain_source_citation": "Briggs & McKinney, A First Book of Composition for High Schools (1913)",
+  "phonetics": {
+   "ipa": "/kwəʊˈteɪʃən mɑːks/",
+   "syllable_count": 4,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Full Pass Phase 2 distillation (RHET-B), 2026-12-16: distilled from Briggs & McKinney, A First Book of Composition for High Schools (1913) (Knowledge Bank 078), Ch. II, pp. 21–22, carrying objective 5Wg.03 as primary, FLAGGED: the three-type rule is stated in prose in so many words and practised in Exercise 14; the residue is that the mark-by-mark detail of each type is carried in the chapter's printed table, whose letterpress the Internet Archive OCR renders imperfectly — the rule and the exercise are legible in full, the table's individual cells only in part."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bquotation\\b|\\bdirect discourse\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ],
+   "semantic_transformation_rules": [
+    "locate_the_explanatory_words",
+    "apply_the_type_pattern",
+    "punctuate_the_whole_exchange"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000068",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "advancement_atom_id": "ATOM-ELAW-000013"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Briggs & McKinney, A First Book of Composition for High Schools (1913)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Briggs & McKinney, A First Book of Composition for High Schools (https://archive.org/download/afirstbookcompo01mckigoog/afirstbookcompo01mckigoog_djvu.txt); Chapter II was read at the carrying passages. Source held as Knowledge Bank 078.",
+  "note": "Carrying lines (Briggs & McKinney, A First Book of Composition, Ch. II, 'Punctuation of Quotations', pp. 21–22): 'Sentences containing quoted words in direct discourse are of three types, according as the explanatory words \"He said,\" or their equivalent, precede, follow, or interrupt the quoted words. The first three groups represent these types; the fourth group is equivalent to group II with other sentences added.' Table note: 'C = capital; l.c. = small letter.' Exercise 14 (p. 22): 'Punctuate and capitalize correctly the following quotations' — a full unpunctuated dialogue passage (a fire scene, four speakers). Clause by clause: punctuate direct speech — the three types exhaust the positions direct speech takes in narrative; accurately — each type's marks are specified in the table and the accuracy is tested in the exercise. RESIDUE (FLAGGED): the table's per-cell marks are partly illegible in the OCR of the held text; the new-line-for-each-speaker convention is not stated in this chapter and is not claimed."
+ },
+ "citation_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Briggs & McKinney, A First Book of Composition for High Schools (1913)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Briggs & McKinney, A First Book of Composition for High Schools (https://archive.org/download/afirstbookcompo01mckigoog/afirstbookcompo01mckigoog_djvu.txt); Chapter II was read at the carrying passages. Source held as Knowledge Bank 078.",
+  "basis": "Carrying lines (Briggs & McKinney, A First Book of Composition, Ch. II, 'Punctuation of Quotations', pp. 21–22): 'Sentences containing quoted words in direct discourse are of three types, according as the explanatory words \"He said,\" or their equivalent, precede, follow, or interrupt the quoted words. The first three groups represent these types; the fourth group is equivalent to group II with other sentences added.' Table note: 'C = capital; l.c. = small letter.' Exercise 14 (p. 22): 'Punctuate and capitalize correctly the following quotations' — a full unpunctuated dialogue passage (a fire scene, four speakers). ",
+  "evidence": "Carrying lines quoted in definition_verification.note."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Wg.03",
+  "covering_objective_text_a3": "Punctuate direct speech accurately.",
+  "date": "2026-12-16",
+  "basis": "Full Pass Phase 2 distillation (RHET-B cluster), 2026-12-16: covering objective verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6Rg.07",
+   "objective_text": "Explore differences between written and spoken English by comparing narrative and dialogue.",
+   "stage": 6,
+   "relation": "NEAR MATCH. Same body, Ch. VI.B, 'Variety through Direct and Indirect Discourse' (pp. 193–195): direct discourse gives the speaker's exact words and makes a statement vivid and important; indirect discourse gives the speaker's thought in modified expression, used when rapidity is wanted, with the verb forms shifted after a past reporting verb — a working comparison of dialogue against narrative report. The framework's frame, written English against spoken English, is not Briggs's frame in so many words. Supplemental only.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "4Wc.05",
+   "objective_text": "Write alternative beginnings and endings for stories.",
+   "stage": 4,
+   "relation": "NEAR MATCH. Same body, Ch. IV.E–F (pp. 115–118): a good beginning secures the reader's attention, goes at once to the characters and situation and hints at events to come (Exercise 101: 'Writing Different Beginnings — write the introductory sentences of two stories'); an ending must stop when the piece is finished, round out the adventure or sum up the points (Exercise 102: criticise and improve the endings of your last three themes). Briggs teaches what beginnings and endings must do and sets the learner to write and improve them, but does not set alternative beginnings and endings for one and the same story. Supplemental only.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "3Rg.04",
+   "objective_text": "Explore in texts, and understand, similarities and differences between the punctuation of narrative and direct speech.",
+   "stage": 3,
+   "relation": "Same passages read from the reading side: the three-type table is a reader's map of how narrative (the explanatory words) and direct speech are punctuated against each other; the reading-side primary record for this objective is staged separately from Sykes (ATOM-ELAT-000075). Supplemental only.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  }
+ ]
+}

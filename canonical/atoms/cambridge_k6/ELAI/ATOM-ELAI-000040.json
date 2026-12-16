@@ -32,8 +32,8 @@
   "stage": "Stage 3 (Grade 3)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'praise' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 3SLr.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'praise' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 3SLr.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Praise').",
@@ -46,7 +46,7 @@
    "stress_pattern": "primary",
    "syllable_count": 1
   },
-  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 3SLr.01; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 3SLr.01; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "verified_definition": "Commendation for worth; approval expressed; honor rendered because of excellence or worth; approbation."
  },
@@ -82,7 +82,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "note": "Carrying lines (Cook, The Play Way, Ch. IV, p. 89): “Anything may be said as criticism, a flat contradiction in a matter of fact, a correction of some inference drawn or an amplification of some important point treated too briefly. Mannerisms of style, such as the too frequent use of one word or a constant repetition of the same form of sentence, are soon picked out”; “But praise is expected as well as blame” — the class evaluating a speaker's talk, what went well named in praise and what could improve named in correction. Webster 1913 sense check: 'Praise' is commendation for worth, the approving half of the evaluative talk Cook's criticism requires.",
@@ -92,7 +92,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 3SLr.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 89); carrying line quoted in definition_verification.",
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 3SLr.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 89) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "3SLr.01",
   "covering_objective_text_a3": "Begin to evaluate own and others' talk, including what went well and what could be improved next time.",
   "date": "2026-12-15",

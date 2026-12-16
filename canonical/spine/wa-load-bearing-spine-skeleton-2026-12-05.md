@@ -1,7 +1,7 @@
 # Load-bearing spine — skeleton (built 5 Dec 2026)
 
 Source: the held K–10 gather files (the 273 syllabus codes with their sentences), parsed by script
-(a desk build script). Verification: per-year counts match the audited counts
+(`~/workspace/tools/build_spine_skeleton.py`). Verification: per-year counts match the audited counts
 (31/30/29/29/26/25/26/25/25/27 = 273); every code appears exactly once.
 
 ## Year 1 — 31 codes

@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELAT-000068",
+ "cambridge_k6_mapping": {
+  "description": "Explore and use words and phrases to convey shades of meaning: Roget's arrangement by idea — start from the shade of meaning intended and find the words filed under it (Class VI, Affections, as the worked slice)",
+  "objective_code": "6Wv.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 127 (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the Synopsis of Categories and Class VI (Affections, sections 820-826 and following) were read at the carrying places. OCR artefacts silently regularised in quotation.",
+  "basis": "Cited source held as Knowledge Bank 127 (Roget, Thesaurus, 1852; held text 1883). Limit on the face of the entry and of this record: the 1883 enlargements are John Lewis Roget's editorial layer; the drawable core used here is Roget's own 1852 classification and arrangement, not the enlarged word stock.",
+  "cited_source": "Roget, Peter Mark. Thesaurus of English Words and Phrases (1852; held text the Longmans edition of 1883, enlarged by John Lewis Roget — drawable core is Roget's own 1852 Preface, Introduction and classification, as flagged in Knowledge Bank 127)",
+  "date": "2026-12-16",
+  "evidence": "Roget's Synopsis of Categories places the vocabulary under six classes — I. Abstract Relations, II. Space, III. Matter, IV. Intellect, V. Volition, VI. Affections — with Class VI divided into sections Generally (sections 820-826), Personal, Sympathetic, Moral and Religious; his stated principle (Preface/Introduction, as summarised on the face of Knowledge Bank 127) is the converse of the dictionary's: the idea is given, and the work finds the word or words by which that idea may be most fitly expressed.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/θɪˈsɔːrəs əˈreɪndʒmənt baɪ aɪˈdɪə/",
+   "stress_pattern": "primary",
+   "syllable_count": 9
+  },
+  "pragmatic_notes": "Full Pass Phase 2 record, remainder cluster, 2026-12-16: distilled from Roget, Thesaurus (1852; held text 1883) (Knowledge Bank 127), carrying objective 6Wv.02, which stood on the true-gap list of 2026-12-16 as not covered with no route named. Drawable core is Roget's own 1852 Preface, Introduction and classification; the 1883 enlargements by John Lewis Roget are flagged and were not drawn, per the limit on the face of Knowledge Bank 127. Written in our own words.",
+  "public_domain_source_citation": "Roget, Peter Mark. Thesaurus of English Words and Phrases (1852; held text the Longmans edition of 1883, enlarged by John Lewis Roget — drawable core is Roget's own 1852 Preface, Introduction and classification, as flagged in Knowledge Bank 127)",
+  "verified_definition": "A dictionary starts from a word and gives its meaning; Roget's thesaurus runs the other way. It starts from the idea the writer wants and gives the words that can express it. The whole vocabulary stands under six classes of ideas — abstract relations, space, matter, intellect, volition and affections — and each class is divided into numbered heads, one head for each shade of the general idea, with the words and phrases for that shade gathered under it and cross-references to the neighbouring and opposed shades. To find the right word for a shade of feeling, a writer goes to the affections class, picks the head whose shade matches the intended meaning, and chooses among its words the one that fits the context. The arrangement itself is the method: shades first, words second."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000068",
+    "reinforcement_atom_id": "ATOM-ELAT-000068",
+    "remedial_atom_id": "ATOM-ELAT-000068"
+   },
+   "semantic_transformation_rules": [
+    "start_from_intended_shade_of_meaning",
+    "find_words_under_the_matching_head",
+    "check_against_neighbouring_and_opposed_heads"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_LIST",
+    "SENTENCE_FRAME"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [],
+   "trigger_patterns": [
+    "\\bthesaurus\\b",
+    "\\bshades of meaning\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "WRITING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text named in Knowledge Bank 127 (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the Synopsis of Categories and Class VI (Affections, sections 820-826 and following) were read at the carrying places. OCR artefacts silently regularised in quotation.",
+  "cited_source": "Roget, Peter Mark. Thesaurus of English Words and Phrases (1852; held text the Longmans edition of 1883, enlarged by John Lewis Roget — drawable core is Roget's own 1852 Preface, Introduction and classification, as flagged in Knowledge Bank 127)",
+  "date": "2026-12-16",
+  "evidence": "Synopsis of Categories (held text): 'VI. AFFECTIONS. Section I. Generally 820-826; II. Personal 827-887; III. Sympathetic 888-921...' — the feeling vocabulary is gathered under numbered heads by shade of idea, each head listing the words and phrases that belong to it, with cross-references to opposed heads. Roget's Introduction states the arrangement is by idea, expressly not in the alphabetical order of a dictionary.",
+  "note": "Clause by clause against 6Wv.02 ('Explore and use words and phrases to convey shades of meaning appropriate to the context'): (i) shades of meaning — Roget's numbered heads divide one general idea into its shades, each head a distinct shade with its own word stock; (ii) explore and use — the thesaurus routine is exploration by idea: start from the shade intended, find the words filed under it, and choose the one appropriate to the context; (iii) appropriate to the context — opposed and neighbouring heads, shown by the classification's cross-references, are the check on appropriateness. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16, where 6Wv.02 stood classed 'not covered'; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Roget (1852; held text 1883), Synopsis of Categories and Class VI (Knowledge Bank 127).",
+  "covering_objective_code": "6Wv.02",
+  "covering_objective_text_a3": "Explore and use words and phrases to convey shades of meaning appropriate to the context.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only, as flagged on this record's face where the objective already stands covered elsewhere.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wv.02",
+   "objective_text": "Explore and use words and phrases to convey shades of meaning appropriate to the context.",
+   "relation": "NEAR MATCH supplemental: Crabb's ANGER article (KB 126; the primary stock of ATOM-ELAT-000079) discriminates one feeling family by strength, duration and cause — the same shades-of-meaning work at article scale rather than classification scale. Filed here as supplemental stock, not primary carriage, because Crabb discriminates group by group and supplies no whole-vocabulary arrangement by idea.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work, labelled NEAR MATCH; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wv.02",
+   "objective_text": "Explore and use words and phrases to convey shades of meaning appropriate to the context.",
+   "relation": "SUPPLEMENTAL apparatus: the balance of Roget's classification (Classes I-V and the balance of Class VI, sections 827-1000 of the held text) stands as the supplemental word-finding apparatus for the whole vocabulary strand; only the Class VI affections slice is distilled into this record. The 1883 editorial additions layer is flagged in Knowledge Bank 127 and was not drawn.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL apparatus / bibliography — filed, not discarded; no primary claim made for it."
+  }
+ ],
+ "target_lexical_unit": "thesaurus arrangement by idea"
+}

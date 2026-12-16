@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification: Nesfield Manual Ch. XIII §192: 'A Simple sentence... is one that has only one Finite verb expressed or understood.' §193: 'A compound sentence is one made up of two or more Co-ordi...",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 6
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 6Wg.04; the carrying line is quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 6Wg.04; the carrying line is quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "verified_definition": "The writer commands three sentence kinds — the simple (one finite verb), the compound (two or more co-ordinate clauses) and the complex (a principal clause with one or more subordinate clauses) — and chooses and orders them for effect: placing qualifying clauses before the principal clause keeps the reader's mind in suspense, so that when the principal clause comes, it comes with the greater force and receives the emphasis that it ought to have."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "nesfield_manual_evidence": "Nesfield Manual Ch. XIII §192: 'A Simple sentence... is one that has only one Finite verb expressed or understood.' §193: 'A compound sentence is one made up of two or more Co-ordinate clauses.' §195: 'A Complex sentence consists of a Principal clause (i.e. the clause containing the main Finite verb of the sentence) with one or more Subordinate clauses.' Ch. XVII §258 (Rule of Priority): 'The principle underlying this rule is that the mind of the reader is by this means kept in suspense... His interest is aroused to know what is coming, and when it does come, it comes with the greater force. The final or principal clause thus receives the emphasis that it ought to have.'",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.04 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898) (Knowledge Bank 033).",
   "covering_objective_code": "6Wg.04",
   "covering_objective_text_a3": "Use a variety of simple, compound and complex sentences chosen for effect.",
   "date": "2026-12-15",

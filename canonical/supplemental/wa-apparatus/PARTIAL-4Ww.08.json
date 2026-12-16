@@ -1,0 +1,44 @@
+{
+ "filing_id": "PARTIAL-4Ww.08",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "4Ww.08",
+  "framework_text": "Use effective strategies, including segmenting, spelling rules, visual memory and mnemonics, to spell a range of unfamiliar regular and exception words correctly.",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA4ELAP2",
+   "parent_code": "WA4ELAP2",
+   "atom_file": "atoms/year-04/elap/atom--year-04--elap--separable--wa4elap2.md",
+   "crosswalk_objectives": [
+    "4Ww.03",
+    "4Ww.04",
+    "4Ww.07",
+    "4Ww.08",
+    "6Rv.02"
+   ],
+   "crosswalk_gap_elements": [
+    "Word origins/derivations sit at Stage 6 in 0058."
+   ]
+  },
+  {
+   "atom_id": "WA4ELAP1(a/b)",
+   "parent_code": "WA4ELAP1",
+   "atom_file": "(CARRIED_VERIFIED siblings, read for the segmenting element)",
+   "crosswalk_objectives": [
+    "4Rw.01",
+    "4Ww.03",
+    "4Ww.08"
+   ],
+   "crosswalk_gap_elements": []
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "WA Year 4 spelling carriage covers the spelling-rules element directly (WA4ELAP2: letter patterns, double letters, rules, word families, prefixes and suffixes) and the segmenting element through the sibling ELAP1 work on harder words.",
+ "what_still_stands": "Not closed. A full search of all 326 WA atom statements returns no mnemonic strategy and no visual-memory strategy (both terms: zero hits). The spelling-strategy residue named by Phase 1 stands on those two elements. Objective stays covered-partial, supplemented."
+}

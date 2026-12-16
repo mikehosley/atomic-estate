@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELIEN-000041",
+ "cambridge_k6_mapping": {
+  "description": "Use effective strategies, including spelling patterns, visual memory, mnemonics and segmenting, to spell unfamiliar words: words are learned in sound-pattern families, a word is rewritten divided into syllables and spelled by syllables, the pupil looks at a hard word then spells it without looking, and a longer known word is used as a memory reminder for a shorter word's ending — authority fixes author in -or",
+  "objective_code": "3Ww.05",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Bryce, Sherman & Kallom text read 2026-12-16 from Project Gutenberg eBook #65441 plain text (http://www.gutenberg.org/files/65441/65441-0.txt), held as Knowledge Bank 140.",
+  "basis": "Cited source held as Knowledge Bank 140 (Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.); the carrying line(s) for objective 3Ww.05 were read in that source at the parts named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines (Bryce, Sherman & Kallom, 1921): 'Mnemonics may help to establish the correct form. Remind the pupil of the spelling and pronunciation of authority and he will remember that author ends in or.' 'Have pupils indicate familiar parts or phonograms in the words.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈɔːθə/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search-phase W1 distillation, 2026-12-16: spelling-strategy atom distilled from Bryce, Sherman & Kallom (1921), 'An Effective Method' steps 4–5, first-year lesson directions, and 'Troublesome Endings' (seventh year), Knowledge Bank 140, carrying objective 3Ww.05 (partial in the register; this record states exactly which elements the source carries and flags the rest). Carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.",
+  "verified_definition": "The strategy set in one manual: spelling patterns — words are grouped in phonogram families and pupils 'indicate familiar parts or phonograms in the words' and 'point out peculiarities, non-phonetic elements, silent letters, double consonants'; segmenting — 'Rewrite the word dividing it into syllables either by a slight break or a line. Call on pupils to spell orally by syllables, as: i-n—d-e—p-e-n-d—e-n-t—independent'; visual memory — 'They may look at the word for a moment, then spell it without looking at the book'; mnemonics — 'Mnemonics may help to establish the correct form. Remind the pupil of the spelling and pronunciation of authority and he will remember that author ends in or.' FLAGGED: (i) the manual's visual element is look-then-spell-without-looking practice and 'seeing the word exactly', not a named visual-memory doctrine (the fuller closed-eyes visualisation routine is carried by Horn & Ashbaugh 1920, KB 156, and Broome 1912, KB 133); (ii) the mnemonics passage is one short passage in the seventh-year suggestions, stated here at its true weight; (iii) no passage in the manual states the strategy set for compound words — the objective's compound-word parenthesis is NOT carried by this source."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000043",
+    "reinforcement_atom_id": "ATOM-ELIEN-000026",
+    "remedial_atom_id": "ATOM-ELIEN-000041"
+   },
+   "semantic_transformation_rules": [
+    "apply_spelling_pattern",
+    "segment_into_syllables",
+    "recall_visual_form",
+    "use_mnemonic_reminder"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000026",
+    "ATOM-ELIEN-000040"
+   ],
+   "trigger_patterns": [
+    "\\bauthor\\b|\\bauthority\\b|\\bindependent\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Bryce, Sherman & Kallom text read 2026-12-16 from Project Gutenberg eBook #65441 plain text (http://www.gutenberg.org/files/65441/65441-0.txt), held as Knowledge Bank 140.",
+  "bryce_1921_evidence": "'Mnemonics may help to establish the correct form. Remind the pupil of the spelling and pronunciation of authority and he will remember that author ends in or.' 'Rewrite the word dividing it into syllables … Call on pupils to spell orally by syllables, as: i-n—d-e—p-e-n-d—e-n-t—independent.'",
+  "cited_source": "Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Bryce, Sherman & Kallom, Learning to Spell, 1921): 'An Effective Method,' step 4: 'Rewrite the word dividing it into syllables either by a slight break or a line. Call on pupils to spell orally by syllables, as: i-n—d-e—p-e-n-d—e-n-t—independent.' Step 5: 'Have pupils indicate familiar parts or phonograms in the words. Have them point out peculiarities, non-phonetic elements, silent letters, double consonants, etc.' First-year directions: 'They may look at the word for a moment, then spell it without looking at the book.' 'Troublesome Endings' (seventh year): 'Mnemonics may help to establish the correct form. Remind the pupil of the spelling and pronunciation of authority and he will remember that author ends in or. Likewise factory, inventory, oratory, similarity, etc., help to show him the correct spelling of the shorter word.' Clause by clause: (i) spelling patterns — phonogram families and familiar-parts analysis, steps 4–5; (ii) segmenting — step 4, syllable division and oral spelling by syllables; (iii) visual memory — FLAGGED, carried as look-then-spell-without-looking; (iv) mnemonics — the Troublesome Endings passage, a related-word reminder device; (v) compound words — NOT carried, flagged on the record's face.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 3Ww.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Bryce, Catherine T., Frank J. Sherman, and Arthur W. Kallom. Learning to Spell: A Manual for Teachers Using the Aldine Speller. Newson & Company, 1921.; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Ww.05",
+  "covering_objective_text_a3": "Use effective strategies, including spelling patterns, visual memory, mnemonics and segmenting, to spell some unfamiliar regular and exception words correctly (including for compound words).",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Ww.06",
+   "objective_text": "Use paper-based and on-screen tools to find the correct spelling of words; keep and use spelling logs of misspelt words, and identify words that need to be learned.",
+   "relation": "The on-screen span of this conjunctive objective is post-1930 subject matter no period source can state. It is carried here supplementally from a licensable modern curriculum: ACARA's Year 3 elaboration prescribes, in one breath with the print tools, 'print and digital dictionaries and spell check' for editing spelling, and its spelling progression carries spellcheckers and dictionary/web sources 'to spell unfamiliar words' (Knowledge Bank 166, CC BY / CC BY-NC). The paper-based and spelling-log spans are carried by period stock on the sibling records (Horn & Ashbaugh 1920, Knowledge Bank 156; this host's Bryce et al. 1921).",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's rulings of 2026-12-16 (evidence ruling 09:20; form ruling 09:22); not a primary coverage claim. MARKER — FUNCTIONALLY OBSOLESCENT FOR THE PERIOD (see the carriage filing CARRIAGE-3Ww.06)."
+  }
+ ],
+ "target_lexical_unit": "author — remembered through authority (mnemonics)"
+}

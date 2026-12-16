@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAP-000059",
+ "cambridge_k6_mapping": {
+  "description": "Explore and use spellings of unstressed vowel phonemes at the end of words: the -er of butter and the -y of city",
+  "objective_code": "5Ww.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/cu31924027389505/cu31924027389505_djvu.txt), held as Knowledge Bank 116 (United States basis only; see register). Dictionary check: entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank stock (dictionary and reference stratum) and read 2026-12-16 from its public-domain full text at the register's access location; the carrying lines for objective 5Ww.01 were read in that source at the places named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922)",
+  "date": "2026-12-16",
+  "evidence": "Jones §§373, 376 and Chapter XIV note, quoted in definition_verification.note; Webster 1913 sense evidence in definition_verification.webster_1913_entry_evidence ('Butter').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈbʌtə ˈsɪti/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Phase 2 total-distillation tranche, 2026-12-16 (dictionary and reference stratum): distilled from Jones, An Outline of English Phonetics (2nd ed. 1922; text of 1918), §§373 and 376 and Chapter XIV (The Mixed Vowels), notes to §§496–497 (Knowledge Bank 116), carrying objective 5Ww.01; carrying lines quoted in definition_verification. Drawn under the United States public-domain basis only, per the standing Jones flag on the register. NEAR MATCH supplemental stock filed in the tranche log (not coverage): Ayres (1915) scale placements of city and interest as empirically graded spelling words.",
+  "public_domain_source_citation": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922)",
+  "verified_definition": "The unstressed vowel phoneme at the end of a word keeps a spelling that must be learned word by word. Butter ends in the mixed vowel /ə/ spelt -er: Jones records bitter, butter and clever pronounced with final /ə/. City ends in the lax /ɪ/ spelt -y: Jones gives city as 'siti, and the same final sound in very, money and really, all spelt with final -y."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000058",
+    "reinforcement_atom_id": "ATOM-ELAP-000006",
+    "remedial_atom_id": "ATOM-ELAP-000059"
+   },
+   "semantic_transformation_rules": [
+    "spell_final_unstressed_vowel_by_word",
+    "distinguish_er_and_y_endings"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "WRITTEN_WORK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006"
+   ],
+   "trigger_patterns": [
+    "\\bbutter\\b",
+    "\\bcity\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "WRITTEN_WORK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/cu31924027389505/cu31924027389505_djvu.txt), held as Knowledge Bank 116 (United States basis only; see register). Dictionary check: entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), Knowledge Bank 038.",
+  "cited_source": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Jones, Outline of English Phonetics): §373: 'The lax ɪ is the short sound of the vowel letters i and y; examples it, rich, city 'siti, system 'sɪstɪm.' §376: 'In English when ɪ is unstressed (e.g. the second ɪ in city 'sɪti, waited 'weɪtɪd, ladies 'leɪdɪz, goodness 'ɡʊdnɪs) it is usually slightly lowered... This is especially the case with final ɪ, as in very 'veri, money 'mʌni, really 'rɪəli.' Chapter XIV, note on weak forms: 'Many English people actually use ə when final, pronouncing bitter, butter, clever as 'bɪtə, 'bʌtə, 'klevə. There is no objection to this pronunciation.' The objective's two named cases — the -er ending of butter and the -y ending of city — are both stated here as spellings of final unstressed vowel phonemes.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "An oily, unctuous substance obtained from cream or milk by churning.",
+  "webster_1913_headword": "Butter"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Phase 2 total-distillation tranche (dictionary and reference stratum), 2026-12-16: covering objective 5Ww.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "5Ww.01",
+  "covering_objective_text_a3": "Explore and use spellings of unstressed vowel phonemes at the end of words, e.g. /з:/ (‘er’) at the end of butter, /i:/ ('ee’) at the end of city.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "butter / city — final unstressed vowels"
+}

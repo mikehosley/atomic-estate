@@ -1,0 +1,97 @@
+{
+ "atom_id": "ATOM-ELIEX-000035",
+ "cambridge_k6_mapping": {
+  "description": "Organise words in alphabetical order by the initial two letters, and locate words in a glossary: same first letter, order by the second letter; same first two letters, order by the third",
+  "objective_code": "3Rv.03",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Google Books digitised full text of Adventures in Reading, Fifth Year (1928) (University of California / UC-NRLF copy; https://books.google.com.kh/books/download/Adventures_in_Reading.pdf?id=IMlEAAAAIAAJ&output=pdf&sig=ACfU3U3f3yue8qYETYb_gQtNyyfOIXvvHg), held as Knowledge Bank 149. The series' Fourth Year volume — where the passage states the explanation was first given — is held at Internet Archive as adventuresinread0000eehr, its text borrow-restricted this pass, so the Fifth Year's own restatement is the text read and quoted. US BASIS ONLY: the source is held on the United States public-domain basis alone (1928 publication); the editors' death years were not verified and no life-plus-70 claim is made for it — that flag stands on this record's face.",
+  "basis": "Cited source held as Knowledge Bank 149 (Adventures in Reading, Fifth Year, 1928; US basis only, flagged); the record's target unit 'second letter' was checked against the source's study exercise on the first selection (p. 4), and that exercise was checked as carrying the record's material.",
+  "cited_source": "Smith, Lowe & Simpson (eds.), Adventures in Reading, Fifth Year (1928) — US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "Exercise 9 on 'No Boy Knows' (p. 4): 'They are arranged in alphabetical order, according to their first letters. Words beginning with the same letter are arranged in the order of their second letters. Words having the first two letters alike are arranged according to their third letters, and so on.' Quoted in full in definition_verification.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsekənd ˈletər/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Routine record built 2026-12-16 in the search-phase tranche (W2, dictionary skills cluster), carrying objective 3Rv.03 jointly with ATOM-ELIEX-000034: this record carries the organising half of the objective (arrangement by the initial two letters, extending to the third letter and beyond) and the glossary half of its locating clause (the stated arrangement governs the book's end glossary, the 'Little Dictionary'); ATOM-ELIEX-000034 carries the dictionary guide-word apparatus. Carrying lines quoted verbatim in definition_verification. US BASIS ONLY — Knowledge Bank 149 is held on the United States public-domain basis alone; no life-plus-70 claim is made for this source. Process atom: the payload is the ordering routine itself (first letter, then second, then third), not any single list ordered by it. PITCH FLAG: the passage stands in a Fifth Year (grade 5) reader and restates an explanation given in the Fourth Year book; the rule is stated without grade restriction, and its Stage 3 form is the first-two-letters step itself.",
+  "public_domain_source_citation": "Smith, Lowe & Simpson (eds.), Adventures in Reading, Fifth Year (1928) — US BASIS ONLY",
+  "verified_definition": "Routine — the second letter: words in a dictionary or glossary stand in alphabetical order by their first letters; where words begin with the same letter, they are arranged in the order of their second letters, so the initial two letters together fix a word's place; where the first two letters are alike, arrangement runs by the third letters, and so on. Adventures in Reading, Fifth Year (1928) states the routine in its first study exercise, directing pupils who meet a difficult word to look it up in the book's Little Dictionary (its end glossary), whose words 'are arranged in alphabetical order, according to their first letters. Words beginning with the same letter are arranged in the order of their second letters. Words having the first two letters alike are arranged according to their third letters, and so on' — closing with the instruction 'Learn to look up words quickly.'"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000035",
+    "reinforcement_atom_id": "ATOM-ELIEX-000034",
+    "remedial_atom_id": "ATOM-ELIEX-000016"
+   },
+   "semantic_transformation_rules": [
+    "order_by_first_then_second_letter",
+    "continue_to_third_letter_when_first_two_agree"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "DICTIONARY_LOOKUP",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000016",
+    "ATOM-ELIEX-000034"
+   ],
+   "trigger_patterns": [
+    "\\bsecond letter\\b",
+    "\\balphabetical order\\b",
+    "\\bglossary\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "REFERENCE_TASK",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Passage read 2026-12-16 from the Google Books digitised full text of Adventures in Reading, Fifth Year (1928), exercise 9 on the first selection, p. 4, held as Knowledge Bank 149. US BASIS ONLY, as flagged in citation_verification.",
+  "adventures_in_reading_1928_entry_evidence": "Words beginning with the same letter are arranged in the order of their second letters. Words having the first two letters alike are arranged according to their third letters, and so on.",
+  "adventures_in_reading_1928_headword": "Second letter (exercise 9 on 'No Boy Knows', p. 4)",
+  "cited_source": "Smith, Lowe & Simpson (eds.), Adventures in Reading, Fifth Year (1928) — US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "'If any of the words in the poem seem difficult to you, look them up in the Little Dictionary at the end of this book. Some of the hard words that you will find throughout the book are listed there as they are used in the selections. They are arranged in alphabetical order, according to their first letters. Words beginning with the same letter are arranged in the order of their second letters. Words having the first two letters alike are arranged according to their third letters, and so on, just as you will remember was explained in the Fourth Year Reader.' And, of the same glossary entry: 'After the pronunciation of each word its meaning is given as it is used the first time in the text. Learn to look up words quickly.' The teacher's preface (p. v) names the series goal behind the exercise: 'Ability to make intelligent and skilful use of the following tools: a. dictionary and glossary or wordlist (finding words, deriving pronunciations, selecting appropriate meanings)'.",
+  "note": "Clause by clause against 3Rv.03 ('Use the initial two letters to organise words in alphabetical order, and to locate words in dictionaries and glossaries'): (i) the organising clause — carried in full and in so many words: first letters, then second letters (the objective's 'initial two letters'), then third letters 'and so on'. This is the clause ATOM-ELIEX-000016 (2Rv.03) expressly recorded as NOT carried by its 1911 source, and the clause the Phase 2 dictionary stratum searched for and did not find in any held preface. (ii) the locating clause — carried for glossaries on this record's face: the stated arrangement is the arrangement of the book's end glossary, and the passage is itself a look-up instruction ('look them up in the Little Dictionary... Learn to look up words quickly'); the preface joins 'dictionary and glossary' as the tools for 'finding words'. Locating in dictionaries proper, by the guide-word apparatus, is carried by ATOM-ELIEX-000034 in the same pass; the two records together carry the objective, and neither alone is entered as its whole carriage. PITCH FLAG (partial carriage, stated honestly): the passage stands in a Fifth Year reader restating a Fourth Year explanation; no source in this pass pitches the two-letter rule at Stage 3 itself, though the rule is stated without grade restriction.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json) and the coverage map of 2026-12-16, where this objective stood classed 'not covered' with no carrying record. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Search-phase tranche (W2, dictionary skills cluster), 2026-12-16. Carrying stock: Smith, Lowe & Simpson (eds.), Adventures in Reading, Fifth Year (1928), exercise 9, p. 4, and teacher's preface, p. v (Knowledge Bank 149; US basis only, flagged on this record's face); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Rv.03",
+  "covering_objective_text_a3": "Use the initial two letters to organise words in alphabetical order, and to locate words in dictionaries and glossaries.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Joint carriage only: this record carries the organising half of 3Rv.03 (initial two letters) and glossary locating; dictionary locating by guide words is carried by ATOM-ELIEX-000034 in the same pass. Supplemental carriage: 4Rv.04 is entered in this record's supplemental_bibliography (the 'and so on' extension to as many letters as necessary); primary coverage remains 3Rv.03 jointly with ATOM-ELIEX-000034.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rv.04",
+   "objective_text": "Use as many initial letters as necessary to organise words in alphabetical order, and to locate words in dictionaries and glossaries.",
+   "relation": "Same ordering routine as this record's covering objective 3Rv.03, extended at Stage 4: the carrying passage itself runs past the second letter — 'Words having the first two letters alike are arranged according to their third letters, and so on' — which is the framework's Stage 4 'as many initial letters as necessary' in the source's own words. The difference is quoted here on the merits: 3Rv.03 stops at the initial two letters as the named skill; the passage's 'and so on' is what 4Rv.04 names.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "second letter"
+}

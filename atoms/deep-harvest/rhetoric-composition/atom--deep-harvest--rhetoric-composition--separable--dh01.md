@@ -24,6 +24,6 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the corrected sentences are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. Harper & Brothers, 1878 (rev. ed. 1895) — Part I, composition in general: grammatical purity named first among the requisites. the company source library (PD verified both bases). Carries this record's doctrine and its ordering.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. Harper & Brothers, 1878 (rev. ed. 1895) — Part I, composition in general: grammatical purity named first among the requisites. Knowledge Bank 042 (PD verified both bases). Carries this record's doctrine and its ordering.
 
 **Address.** DH01 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

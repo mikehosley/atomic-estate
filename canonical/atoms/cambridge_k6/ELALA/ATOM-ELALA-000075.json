@@ -1,0 +1,82 @@
+{
+ "atom_id": "ATOM-ELALA-000075",
+ "cambridge_k6_mapping": {
+  "description": "Ensure grammatical agreement of quantifiers with countable and uncountable nouns — less for what is measured by amount, fewer for what is counted in number",
+  "objective_code": "6Wg.06",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/dictionaryofmode0000hwfo_c0d4/dictionaryofmode0000hwfo_c0d4_djvu.txt), held as Knowledge Bank 117.",
+  "basis": "Cited source held as Knowledge Bank stock (dictionary and reference stratum) and read 2026-12-16 from its public-domain full text at the register's access location; the carrying lines for objective 6Wg.06 were read in that source at the places named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Fowler, H. W. A Dictionary of Modern English Usage (1926; held text fourth impression, January 1927)",
+  "date": "2026-12-16",
+  "evidence": "Fowler, article 'less', §3, quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈfjuːə les/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Phase 2 total-distillation tranche, 2026-12-16 (dictionary and reference stratum): distilled from Fowler, A Dictionary of Modern English Usage (1926; held text fourth impression, January 1927), article 'less', section 3 (Knowledge Bank 117), carrying objective 6Wg.06; carrying lines quoted in definition_verification. Fowler's ruling is one authority's judgement of 1926, drawn as an authority to cite and test against, per the register's limit.",
+  "public_domain_source_citation": "Fowler, H. W. A Dictionary of Modern English Usage (1926; held text fourth impression, January 1927)",
+  "verified_definition": "Quantifier agreement follows the kind of noun measured. Less is the comparative of little and belongs to nouns measured by amount, not by size, quality or number: less butter, less tonnage, less manpower. What is counted takes fewer: fewer opportunities, fewer people, fewer ships, fewer men. Plurals, and singulars with a or an, will naturally not take less."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000075",
+    "reinforcement_atom_id": "ATOM-ELALA-000074",
+    "remedial_atom_id": "ATOM-ELALA-000075"
+   },
+   "semantic_transformation_rules": [
+    "match_quantifier_to_noun_kind",
+    "amount_takes_less_number_takes_fewer"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "NOUN_PHRASE",
+    "WRITTEN_WORK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000074"
+   ],
+   "trigger_patterns": [
+    "\\bfewer\\b",
+    "\\bless\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "NOUN_PHRASE",
+    "WRITTEN_WORK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/dictionaryofmode0000hwfo_c0d4/dictionaryofmode0000hwfo_c0d4_djvu.txt), held as Knowledge Bank 117.",
+  "cited_source": "Fowler, H. W. A Dictionary of Modern English Usage (1926; held text fourth impression, January 1927)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Fowler, Modern English Usage, article 'less', §3): 'The modern tendency is so to restrict less that it means not smaller, but a smaller amount of, is the comparative rather of little than of small, & is consequently applied only to things that are measured by amount & not by size or quality or number, nouns with which much & little, not great & small, nor high & low, nor many & few, are the appropriate contrasted epithets: less butter, courage; but a smaller army, table; a lower price, degree; fewer opportunities, people. Plurals, & singulars with a or an, will naturally not take less; less tonnage, but fewer ships; less manpower, but fewer men.' The count-versus-amount agreement the objective names is stated here as a rule with the objective's own pair (less/fewer) worked through counted and uncounted examples.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Phase 2 total-distillation tranche (dictionary and reference stratum), 2026-12-16: covering objective 6Wg.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fowler, H. W. A Dictionary of Modern English Usage (1926; held text fourth impression, January 1927); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6Wg.06",
+  "covering_objective_text_a3": "Ensure grammatical agreement of quantifiers with countable and uncountable nouns, e.g. less and fewer.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "fewer / less"
+}

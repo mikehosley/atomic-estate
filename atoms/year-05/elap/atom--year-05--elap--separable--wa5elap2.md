@@ -3,22 +3,23 @@ id: "WA5ELAP2"
 parent: "WA5ELAP2"
 level: "Year 5"
 family: "ELAP"
-mode: "written-artefact"
+mode: "voice-carried"
 mode_basis: "DERIVED"
 separation: "SEPARABLE"
-catalogue_source: "rebuild-atom-catalogue-2026-12-13.md"
+catalogue_source: "desk-built 2026-12-16 in the pattern of rebuild-atom-catalogue-2026-12-13.md (not an entry in that catalogue)"
+checker_status: "to be verified"
 ---
 
 # WA5ELAP2
 
 Parent container: WA5ELAP2 · family ELAP · separation flag (step 2): SEPARABLE
 
-**Statement.** Build and spell new words from known words — bases, prefixes, suffixes, origins, letter patterns and spelling rules working together.
+**Statement.** Read Year 5 texts aloud and silently with phrasing and fluency — grouping words into meaningful phrases, using contextual, grammatical and phonic knowledge to work through difficulty — and monitor meaning while reading: noticing when the text stops making sense, stopping, and repairing it (re-reading, reading on, or re-checking a word) without being prompted.
 
-**Characteristics.** Performance class: skill performance (phonics). Mode: text-based. Grain: single performance at the skill kind's floor — the parent container was already an atom. Repertoire: no inventory — the performance is the whole content.
+**Characteristics.** Performance class: skill performance (phonics). Mode: print-receptive (reading). Grain: single performance at the skill kind's floor — the parent container was already an atom. Repertoire: no inventory — the performance is the whole content. Direction: reading.
 
-**Load-bearing.** Carries: WA curriculum code WA5ELAP2, whole — this atom is the code's single performance. Rests on it: the ELAP family's own Year 6 rung builds on it; and ELYA2's reading process at every year (decoding is its phonic constituent) and the spelling demanded inside ELYC1 composing.
+**Load-bearing.** Carries: WA curriculum code WA5ELAP2, whole — this atom is the code's single performance. Rests on it: the ELAP family's own Year 6 rung builds on it; and ELYA2's reading process at every year (monitored fluent reading is its operating performance).
 
 **Separation.** Separated — the structure statement stands clean of its Australian rendering; the rendering (examples, word stock, delivery) belongs to the Australian silo and forms no part of this record.
 
-**Voice: written artefact stands (spelling is the evidence); voice may carry rehearsal and dictation-response only.**
+**Voice: voice carries the capture — the read-aloud performance and its diction are the evidence; no written artefact is owed.**

@@ -1,0 +1,99 @@
+{
+ "atom_id": "ATOM-ELAT-000092",
+ "cambridge_k6_mapping": {
+  "description": "Explore different ways of beginning sentences in texts, including using language of time — recognise that a sentence may open with its subject, with a fronted phrase of time or place, or with a linking expression, and that a story is often opened by telling when and where it happened",
+  "objective_code": "2Rv.05",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "citations": [
+   {
+    "claim": "Brooks & Hubbard teach that a story is introduced by telling when and where it happened, the time being statable by expressions such as 'once' or 'lately'; that variety is gained by beginning sentences in various ways; and that adverbial phrases indicating time or place tie a sentence to the preceding one",
+    "source": "Brooks & Hubbard, Composition-Rhetoric (1905), Part I §6 and Summary point 5, Part II §36; Knowledge Bank 183",
+    "verified": true
+   },
+   {
+    "claim": "Edition and existence: American Book Company, 1905, catalogue-verified in HathiTrust; read at Project Gutenberg #12088 and the Internet Archive",
+    "source": "HathiTrust record; Project Gutenberg eBook #12088; IA compositionrheto0000stra",
+    "verified": true
+   }
+  ],
+  "status": "verified"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɛntəns ˈoʊpənɪŋ/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Integration normalisation, 2026-12-16: this record was authored in search round two (worker R2-D) in a dialect form and held out of the estate at integration; it is carried here into the bank's standard form — linguistic_container_type from its part_of_speech; couplers rebuilt with the record's own routing ids in downstream_routing_pointers, the remedial atom as front-coupler prerequisite, and transformation rules drawn from its definition and grammatical pattern; status_diagnostics in the standard three-flag form (the worker's container_class, coverage and crosswalk_status stood as: container_class='reading — sentence openings', coverage='single', crosswalk_status='new record, search round two R2-D (2026-12-16)'); core_lexical_properties gained verified_definition and public_domain_source_citation from its definition_verification and phonetics from its ipa_us; the worker's lexical fields stand in this note, the atom core holding only the five schema keys (A22). Worker's lexical fields, as filed: antonyms = []; collocations = [\"begin a sentence with a time phrase\", \"open a story by telling when and where\", \"later that day\"]; connotation = \"neutral\"; domain = \"reading / sentence openings\"; examples = [\"'Last summer, John Anderson and I were on a camping trip.' — a sentence beginning with language of time.\", \"'Once upon a time' and 'lately' state the time of a story indirectly.\", \"Sentences in one text begin in different ways: with the doer, with a time phrase, with a place phrase.\"]; frequency_band = \"core\"; grammatical_pattern = \"fronted adverbial phrase of time or place + main clause\"; ipa_us = \"/ˈsɛntəns ˈoʊpənɪŋ/\"; morphology = \"sentence (noun) + opening (noun, from open + -ing)\"; part_of_speech = \"noun phrase (reading term)\"; register = \"school reading\"; semantic_field = \"text structure / cohesion\"; synonyms = [\"sentence beginning\"].",
+  "public_domain_source_citation": "Knowledge Bank 183 (Brooks & Hubbard 1905, §6, Summary point 5, §36)",
+  "verified_definition": "The different ways a sentence in a text can begin — with the subject, with a fronted phrase of time or of place, or with a linking expression — and the recognition that a story is often opened by placing the reader in time and place"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000011",
+    "reinforcement_atom_id": "ATOM-ELAT-000092",
+    "remedial_atom_id": "ATOM-ELYC-000013"
+   },
+   "semantic_transformation_rules": [
+    "begin_sentences_in_varied_ways",
+    "open_a_story_by_telling_when_and_where"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE",
+    "TEXT_FEATURE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000013"
+   ],
+   "trigger_patterns": [
+    "\\bsentence opening\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "basis": "Brooks & Hubbard (1905): the introduction of a story tells when and where the event occurred (§6); variety is gained by 'beginning our sentences in various ways' (Summary, point 5); adverbial phrases indicating time or place indicate a relation in thought between the sentence and a preceding one (§36)",
+  "definition": "The different ways a sentence in a text can begin — with the subject, with a fronted phrase of time (e.g. 'Last summer, …', 'Once, …') or of place, or with a linking expression — and the recognition that a story is often opened by placing the reader in time and place",
+  "method": "period-attestation",
+  "source_citation": "Knowledge Bank 183 (Brooks & Hubbard 1905, §6, Summary point 5, §36)",
+  "verified": true
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Explore different ways of beginning sentences in texts, including using language of time' at Stage 2, Reading vocabulary strand (Rv). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json. The attesting source is a secondary-school rhetoric; the objective is a reading-side exploration and the attested examples are short and concrete, which is the stage reasoning on the face of the record.",
+  "covering_objective_code": "2Rv.05",
+  "covering_objective_text_a3": "Explore different ways of beginning sentences in texts, including using language of time.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "pragmatic_notes": "Brooks & Hubbard is a high-school rhetoric (1905); the substance — openings of time and place, varied beginnings — is period-attested there in full. Stage fit rests on the objective being recognition/exploration in texts, not production of rhetoric.",
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Rv.05",
+   "objective_text": "Explore different ways of beginning sentences in texts, including using language of time.",
+   "relation": "CORROBORATION — Serl Intermediate, Lesson 74, has pupils read the words that tell when in a model sentence, write further groups of words that tell when, and use them in sentences of their own built on the model's form — the fronted time opening identified in a text and reused in writing, at grade 4 pitch.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  }
+ ],
+ "target_lexical_unit": "sentence opening (ways of beginning)"
+}

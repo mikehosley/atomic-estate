@@ -49,7 +49,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038. Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Carrying line (Webster 1913, 'Illustration', n., sense 3): 'A picture designed to decorate a volume or elucidate a literary work.' The visual element's contribution is stated in the sense itself: it elucidates — makes clear — the literary work. Held-stock instance: McGuffey's Fourth Eclectic Reader (1879), Preface — the book 'has been liberally illustrated by the first artists of the country', with brief notices, definitions and 'short explanatory notes… wherever required for a full understanding of the text'. The range read is Nesfield's (Manual, Ch. XXVIII §386 and §392; Ch. XXX §§421–431): fiction distinguished into allegory, romances, novels, idylls and fairy tales; poetry into epic, lyric and dramatic kinds — the playscript being dramatic composition, in which 'the whole of the story… is told in the conversations of the dramatis personae' (§398).",
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'illustration' was checked for an entry in that source, and the entry was checked as carrying the record's material. Range evidence: Nesfield Manual (KB 033), Ch. XXVIII and Ch. XXX.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'illustration' was checked for an entry in that source, and the entry was checked as carrying the record's material. Range evidence: Nesfield Manual (KB 033), Ch. XXVIII and Ch. XXX.",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Illustration — A picture designed to decorate a volume or elucidate a literary work."
  },
  "stage_verification": {

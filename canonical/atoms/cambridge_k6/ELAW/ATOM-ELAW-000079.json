@@ -1,0 +1,89 @@
+{
+ "atom_id": "ATOM-ELAW-000079",
+ "cambridge_k6_mapping": {
+  "description": "Explore and use different verbs for introducing and concluding dialogue, e.g. said, asked — choose the speech verb that fits the speaker's mood (asked, retorted, murmured, cried) and place comment before the speech, after it, or in both places",
+  "objective_code": "3Wv.03",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "citations": [
+   {
+    "claim": "Esenwein teaches that the explanatory verbs after speech should not stay at the conventional 'he saids' but be varied with ingenuity from a long working list — 'acquiesced', 'admitted', 'argued', 'asked', 'assented', 'boasted', 'called', 'cautioned', 'chuckled', 'corrected', 'cried', 'questioned', 'rejoined', 'retorted', 'returned', 'suggested', 'urged', 'volunteered', 'wondered', 'yelled' — 'each precisely suited to the shade of mood to be depicted'; and that comment may be made 'both before and at the end of the speech'",
+    "source": "Esenwein, Writing the Short-Story, Ch. XII 'Dialogue', §4 'Manner' (pp. 255–256 of the edition read); Knowledge Bank 185",
+    "verified": true
+   },
+   {
+    "claim": "Edition: copyright 1908 by J. Berg Esenwein (the lane's '1909' is a later copyright/edition date); edition actually read is the Thirteenth (revised) Edition, Home Correspondence School, Springfield, Mass., title page carrying Copyright 1908 and 1909; read in the Internet Archive full text",
+    "source": "IA full text writingshortsto00esengoog; catalogue record LCCN 09013414 (1909 Hinds, Noble & Eldredge edition); Knowledge Bank 185",
+    "verified": true
+   }
+  ],
+  "status": "verified"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈdaɪəˌlɔɡ vɝb/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Integration normalisation, 2026-12-16: this record was authored in search round two (worker R2-D) in a dialect form and held out of the estate at integration; it is carried here into the bank's standard form — linguistic_container_type from its part_of_speech; couplers rebuilt with the record's own routing ids in downstream_routing_pointers, the remedial atom as front-coupler prerequisite, and transformation rules drawn from its definition and grammatical pattern; status_diagnostics in the standard three-flag form (the worker's container_class, coverage and crosswalk_status stood as: container_class='writing — dialogue verbs', coverage='single', crosswalk_status='new record, search round two R2-D (2026-12-16)'); core_lexical_properties gained verified_definition and public_domain_source_citation from its definition_verification and phonetics from its ipa_us; the worker's lexical fields stand in this note, the atom core holding only the five schema keys (A22). Worker's lexical fields, as filed: antonyms = []; collocations = [\"'she asked'\", \"'he retorted'\", \"'they murmured'\", \"said the girl\"]; connotation = \"expressive — the verb colours the speech it tags\"; domain = \"writing / dialogue\"; examples = [\"'Are you much hurt?' he murmured. — a gentle verb introducing speech.\", \"'At all events I have not sprained my ankle,' said the girl with a faint laugh. — said concluding speech.\", \"'Asked' fits a question; 'retorted' fits a sharp answer back.\"]; frequency_band = \"core\"; grammatical_pattern = \"speech verb + speaker (before, after, or interrupting the quoted speech)\"; ipa_us = \"/ˈdaɪəˌlɔɡ vɝb/\"; morphology = \"dialogue (noun, dia- + logos) + verb (noun)\"; part_of_speech = \"noun phrase (writing term); the unit taught is a verb class\"; register = \"school writing / narrative\"; semantic_field = \"reported speech / narrative writing\"; synonyms = [\"speech verb\", \"reporting verb\", \"explanatory verb (Esenwein's term)\"].",
+  "public_domain_source_citation": "Knowledge Bank 185 (Esenwein, Writing the Short-Story, Ch. XII §4)",
+  "verified_definition": "The verbs placed with quoted speech to show who is speaking and how — said, asked, and the wider set (whispered, cried, retorted, murmured …) — used before the speech to introduce it or after it to conclude it, chosen to match the speaker's mood"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000011",
+    "reinforcement_atom_id": "ATOM-ELAW-000079",
+    "remedial_atom_id": "ATOM-ELIEX-000012"
+   },
+   "semantic_transformation_rules": [
+    "choose_a_dialogue_verb_for_who_speaks_and_how",
+    "place_the_speech_verb_before_or_after_the_quotation"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000012"
+   ],
+   "trigger_patterns": [
+    "\\bdialogue\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "basis": "Esenwein (1908), Ch. XII §4: the writer is told to get away from the conventional 'he saids' and choose explanatory verbs 'each precisely suited to the shade of mood to be depicted', the list including 'asked'; comment may stand before the speech, at its end, or in both places — the introducing and concluding positions the objective names",
+  "definition": "The verbs placed with quoted speech to show who is speaking and how — said, asked, and the wider set (whispered, cried, retorted, murmured …) — used before the speech to introduce it or after it to conclude it, chosen to match the speaker's mood",
+  "method": "period-attestation",
+  "source_citation": "Knowledge Bank 185 (Esenwein, Writing the Short-Story, Ch. XII §4)",
+  "verified": true
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Explore and use different verbs for introducing and concluding dialogue, e.g. said, asked' at Stage 3, Writing vocabulary strand (Wv). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json.",
+  "covering_objective_code": "3Wv.03",
+  "covering_objective_text_a3": "Explore and use different verbs for introducing and concluding dialogue, e.g. said, asked.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "pragmatic_notes": "Esenwein is an adult craft manual; the attested substance (vary the speech verb to the mood; place the tag before, after, or both) is the objective's substance entire, and the Stage 3 examples said/asked are both in his treatment.",
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "dialogue verb"
+}

@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAW-000048",
+ "target_lexical_unit": "recording answers",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Record answers to simple questions about texts, in lists",
+  "objective_code": "1Wp.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Writing down, in your own words, the answer a text gives to a simple question about it, and setting answers down in list form so they can be found and used again. In house words: read with a question in mind, write the answer the text gives — briefly, in your own words — and keep the written answers where the writing that follows can spend them.",
+  "public_domain_source_citation": "Swain, How to Study (1917)",
+  "phonetics": {
+   "ipa": "/rɪˈkɔːdɪŋ ˈɑːnsəz/",
+   "syllable_count": 3,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Process atom: the first recording routine of the Wp strand — answers are written while reading and spent while writing. Distilled 2026-12-16 in the search phase from Swain, How to Study (1917) (Knowledge Bank 139), carrying objective 1Wp.04 FLAGGED — see definition_verification: Swain states the question-and-answer recording routine in full; his audience is the older student and the framework's list form is not named by him, and both residues are stated on the face."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000011"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "SOURCE_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\brecording\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ],
+   "semantic_transformation_rules": [
+    "record_before_drafting",
+    "own_words_not_copying"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000048",
+    "reinforcement_atom_id": "ATOM-ELAW-000011",
+    "advancement_atom_id": "ATOM-ELAW-000011"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Swain, How to Study (1917)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Swain's How to Study (https://archive.org/stream/cu31924013075332/cu31924013075332_djvu.txt; Cornell University Library copy, copyright 1917 on its face, front matter stating no known US copyright restrictions; also Project Gutenberg eBook #30309). Cited sections read at the carrying passages. Source held as Knowledge Bank 139.",
+  "reason": "FLAGGED, honestly, on the residues named here. Carrying lines: §I(c) and §IV(d) — study as question and answer: 'The process of investigating any subject is a process of question and answer. The student must first propound to himself a question, and it must be the proper question... Then he must give to himself the proper answer' (p. 51); and the written-answer discipline: 'When you read, \"From the above it is evident,\" stop, close the book, and see if you can state what is evident. When you have written this down, compare with the result reached by the writer' (p. 51). §V(k) (p. 59): 'Make a List of References as You Proceed. — Summarize what you learn and construct an index.' These carry: answers to questions about a text, recorded in writing, in the student's own words, with listing as a stated recording form. NOT carried, exactly: (1) Swain writes for students 'in the higher classes of our technical schools and universities' (Preface), not Stage 1 pupils answering simple questions — the routine is his, the stage pitch is the framework's; (2) the framework's example 'in lists' is carried only by the list-of-references routine, not by a stated practice of listing answers as such. Both residues are named rather than smoothed; the definition is synthesised in house words and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Swain, How to Study (1917)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Swain's How to Study (https://archive.org/stream/cu31924013075332/cu31924013075332_djvu.txt; Cornell University Library copy, copyright 1917 on its face, front matter stating no known US copyright restrictions; also Project Gutenberg eBook #30309). Cited sections read at the carrying passages. Source held as Knowledge Bank 139.",
+  "basis": "Cited source held as Knowledge Bank 139 (Swain, How to Study, 1917); §§I, III, IV and V were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residues named in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason (§§I(c)/IV(d) p. 51; §V(k) p. 59)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Wp.04",
+  "covering_objective_text_a3": "Record answers to simple questions about texts, e.g. in lists.",
+  "date": "2026-12-16",
+  "basis": "Search phase W7, 2026-12-16: covering objective 1Wp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

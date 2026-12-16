@@ -48,7 +48,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Carrying lines (Webster 1913, 'Story', n., second entry): sense 1 — 'A narration or recital of that which has occurred; a description of past events; a history; a statement; a record.' Sense 2 — 'The relation of an incident or minor event; a short narrative; a tale; especially, a fictitious narrative less elaborate than a novel; a short romance.' The characteristics of a simple story are those two senses together: it narrates what has occurred, as a short narrative or tale of an incident, less elaborate than a novel.",
@@ -60,8 +60,8 @@
   "status": "VERIFIED",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'story' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'story' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Story — A narration or recital of that which has occurred… a short narrative; a tale."
  },
  "stage_verification": {

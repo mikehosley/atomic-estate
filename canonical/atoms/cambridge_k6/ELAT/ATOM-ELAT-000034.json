@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELAT-000034",
+ "target_lexical_unit": "antecedent action",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore and recognise how different effects can be achieved by sequencing in different ways — what happened before the action begins (the antecedent action) placed inside the story's forward movement, glanced back at as the story moves on, or withheld to further suspense",
+  "objective_code": "5Rs.03",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Where a writer puts what happened before the story's present action — its antecedent action — and the different effects each placing achieves, as Baldwin states it in A College Manual of Rhetoric (1902), §171: a summary exposition placed before the action is a failure of sequencing ('That drama or story has failed which needs any sort of preface'); the antecedent action must be inside the story, suggested in the concrete as part of the constant movement forward — 'The story glances back as it moves on' — an incident, a habit, a mere word carrying the twofold suggestion of what has been and what may be; and a past fact may be deliberately withheld where the withholding will 'further suspense without hindering clearness'. In house words: the same earlier matter, placed before, inside, or held back, makes three different effects.",
+  "public_domain_source_citation": "Baldwin, A College Manual of Rhetoric (1902)",
+  "phonetics": {
+   "ipa": "/ˌæntɪˈsiːdənt ˈækʃən/",
+   "syllable_count": 5,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Baldwin, A College Manual of Rhetoric (1902) (Knowledge Bank 092), Chapter V (Narration), §171, carrying objective 5Rs.03; carrying lines quoted in definition_verification. Baldwin's unit of sequencing here is the story's matter (its scenes and revelations) rather than the framework's 'sections and paragraphs' wording; the record carries the sequencing-effects skill at the narrative scale Baldwin treats, and that scale difference is stated on the face, not smoothed over."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000033"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bantecedent action\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "place_earlier_matter_inside",
+    "glance_back_while_moving_on",
+    "withhold_for_suspense"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000034",
+    "reinforcement_atom_id": "ATOM-ELAT-000033",
+    "advancement_atom_id": "ATOM-ELAT-000006"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
+  "note": "Carrying lines (Baldwin, College Manual, §171, 'Coherence: Antecedent Action', pp. 154-155): 'The antecedent action must be inside, not outside. Therefore, like everything else in the story, it must be suggested in the concrete as part of the constant movement forward. Instead of delaying or interrupting the movement, it must fall into step. The story glances back as it moves on. An incident, the betrayal of a habit, an attitude, a mere word, carries the twofold suggestion of what has been and what is or may be.' And: 'Within the first few moments of reading a good story we know what the place is and who the persons, except in so far as the withholding of some past fact will further suspense without hindering clearness.' And the rejected alternative, §171: 'The most obvious solution is to begin with a summary exposition of what has already happened before the curtain rises... This is not to solve the problem, but to give it up.' Clause by clause: different effects by sequencing differently — preface (failure), incidental in-step revelation (illusion preserved), withholding (suspense) are three named effects of three placements of the same material; sections and paragraphs — Baldwin treats the placement at the scale of scenes and story-parts, the narrative form of the framework's section-level wording."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
+  "basis": "Cited source held as Knowledge Bank 092 (Baldwin, A College Manual of Rhetoric, 1902); §§169-172 of the Narration chapter were read in full in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.note (§171, pp. 154-155 of the held copy)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Rs.03",
+  "covering_objective_text_a3": "Explore and recognise how different effects can be achieved by sequencing sections and paragraphs in different ways.",
+  "date": "2026-12-16",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 5Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6Rs.01",
+   "objective_text": "Explore and describe the progression of ideas in a text, including the handling of time (e.g. to manage flashbacks, or events which are presented out of chronological order).",
+   "stage": 6,
+   "relation": "Same passage: the story glancing back as it moves on, and earlier matter conveyed in dialogue inside the forward action (§171, with the Beach of Falesa example), is the handling-of-time device at the centre of 6Rs.01; the primary 6Rs.01 record is ATOM-ELAT-000033 (Genung).",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "5Ri.08",
+   "objective_text": "Recognise and compare the dramatic conventions of playscripts and films, including how they contribute to the development of characters and settings.",
+   "stage": 5,
+   "relation": "NEAR MATCH. Companion passage §170 (same chapter, read in full this pass): the formal parts of a Greek tragedy named — antecedent action, rise, climax, fall, conclusion/catastrophe — and the mode of drama (climax in the middle, fall worked out) compared with the mode of story (climax at the end, fall suppressed). The playscript half only; films are post-1910 subject matter in this comparison and are not carried. Primary dramatic-conventions record: ATOM-ELAT-000036 (Blair).",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000089",
+ "cambridge_k6_mapping": {
+  "description": "Talk about own activities, including why they made particular choices — the same boy's schemes described: not fishing in person at all, but setting his contrivances afloat, devised out of sheer joy in the working of home-made gins, not for the pleasure of the exercise or for profitable return",
+  "objective_code": "2SLr.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'contrivance' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 2SLr.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-16",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Contrivance').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kənˈtraɪvəns/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-16 in the coverage close-out tranche from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 2SLr.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "The act or faculty of contriving, inventing, devising, or planning."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000040",
+    "reinforcement_atom_id": "ATOM-ELAI-000039",
+    "remedial_atom_id": "ATOM-ELAI-000089"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000088"
+   ],
+   "trigger_patterns": [
+    "\\bcontrivance\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Cook, The Play Way, Ch. IV, Littleman Lectures, pp. 104–105): of the boy's lecture on his Ways of Fishing, “The essential point of the schemes he described was that one didn't fish in person at all, but set afloat upon the water some ingenious contrivance of planks and string and balancing things. A baited line dangled in the water, and was attached above to a bell or to the trigger of a pistol”; and the reason for the choice, “This kind of fishing cannot have been indulged in either for the pleasure of the exercise or for profitable return. It must have been devised out of sheer joy in the working of home-made gins” — the boy's talk giving his own way of doing the thing and the why of it. Webster 1913 sense check: a 'Contrivance' belongs to the act or faculty of contriving, inventing, devising — the boy's devised schemes are the choices his talk explains.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The act or faculty of contriving, inventing, devising, or planning.",
+  "webster_1913_headword": "Contrivance"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Coverage close-out tranche, 2026-12-16: covering objective 2SLr.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (pp. 104–105) (Knowledge Bank 122); carrying line quoted in definition_verification.",
+  "covering_objective_code": "2SLr.01",
+  "covering_objective_text_a3": "Talk about own activities, including why they made particular choices.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "contrivance"
+}

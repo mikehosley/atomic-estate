@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 152 was read this pass and checked as carrying the record's -tion/-sion/-ance/-ence material, with Webster's 1913 Condition entry read this pass as the supplementary check.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); Lesson 152 was read this pass and checked as carrying the record's -tion/-sion/-ance/-ence material, with Webster's 1913 (Knowledge Bank 038) Condition entry read this pass as the supplementary check.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Lesson 152: 'Ion and ment denote the state of being, or the act of; ... ance or ence, the act or state of'; lists include con di'tion, di ver'sion, ac cord'ance, in dul'gence.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary (syllable 2)",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Pattern atom: extends the Stage 4 -tion atom (ATOM-ELIEN-000008, action) into the Stage 6 contrast set. The objective's -cian and -ssion members are NOT carried by the lesson stock and are not claimed here. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), Lesson 152, carrying objective 6Ww.02; carrying line: 'Ion and ment denote the state of being, or the act of; ... ance or ence, the act or state of'.",
+  "pragmatic_notes": "Pattern atom: extends the Stage 4 -tion atom (ATOM-ELIEN-000008, action) into the Stage 6 contrast set. The objective's -cian and -ssion members are NOT carried by the lesson stock and are not claimed here. Distilled 2026-12-15 in the coverage-completion tranche from knowledge-bank/029-pd-textbook-mcguffey-eclectic-spelling-book-1879-2026-12-15.md (full text: Project Gutenberg eBook #15456), Lesson 152, carrying objective 6Ww.02; carrying line: 'Ion and ment denote the state of being, or the act of; ... ance or ence, the act or state of'.",
   "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lesson 152); supplementary: Webster's Revised Unabridged Dictionary (1913), entry Condition.",
   "verified_definition": "Endings that sound the same or nearly the same but are spelled differently, each making a noun that names an act or a state: -tion (condition, election), -sion (diversion, dispersion), -ance (accordance, annoyance), -ence (indulgence, occurrence). The ear cannot choose between them; each word's ending is learned with the word."
  },

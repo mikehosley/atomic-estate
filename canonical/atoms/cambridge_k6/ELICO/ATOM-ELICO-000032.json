@@ -49,7 +49,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library. Carrying exercise read 2026-12-15 from the public-domain Project Gutenberg eBook #14766 text of McGuffey's Third Eclectic Reader, Revised Edition (1879), held in the company source library's series companion (First Reader KB 026).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038. Carrying exercise read 2026-12-15 from the public-domain Project Gutenberg eBook #14766 text of McGuffey's Third Eclectic Reader, Revised Edition (1879), held as Knowledge Bank 027's series companion (First Reader KB 026).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Carrying line (Webster 1913, 'Explicit', adj., sense 1): 'Not implied merely, or conveyed by implication; distinctly stated; plain in language; open to the understanding; clear; not obscure or ambiguous; express; unequivocal.' The explicit meaning of a text is the meaning distinctly stated in it, as opposed to what is merely implied. The exploring routine in held stock: McGuffey's Third Eclectic Reader (1879), Preface — 'In the latter half of the book, definitions are introduced… The child should define the word in his own language sufficiently to show that he has a mastery of the word in its use' — the learner works the stated meaning out in his own words.",
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'explicit' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'explicit' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Explicit — Not implied merely, or conveyed by implication; distinctly stated; plain in language; open to the understanding; clear."
  },
  "stage_verification": {

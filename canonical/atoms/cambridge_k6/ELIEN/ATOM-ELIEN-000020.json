@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), carrying objective 1Ww.01; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879) (Knowledge Bank 029), carrying objective 1Ww.01; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, 'Of the Various Sounds', NOTE and Table of Substitutes): “The foregoing forty-four sounds are those most employed in the English language. Some of these sounds are represented by other letters, as shown in the following table.” The Table of Substitutes then pairs sound with letter and word: 'c for k, as in can'; 'ch for k, as in chaos'; 'g for j, as in gem'; 'ph for f, as in phlox'; 'qu for k, as in pique'; 'gh for f, as in laugh'; 's for sh, as in sure'. Clause by clause: (i) a fixed stock of sounds — the NOTE's 'forty-four sounds'; (ii) each sound has its common letter — the Tables of Vocals, Subvocals and Aspirates give each sound 'as in' a key word; (iii) other letters also represent sounds — the Substitutes table, quoted. No clause left unsupported.",
   "mcguffey_1879_evidence": "NOTE to the sound tables: 'The foregoing forty-four sounds are those most employed in the English language. Some of these sounds are represented by other letters, as shown in the following table.' Table of Substitutes: c for k (can); ch for k (chaos); g for j (gem); ph for f (phlox); qu for k (pique); gh for f (laugh)."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 1Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 1Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, 'Of the Various Sounds', NOTE and Table of Substitutes): “The foregoing forty-four sounds are those most employed in the English language. Some of these sounds are represented by other letters, as shown in the following table.” The Table of Substitutes then pairs sound with"
  },
  "stage_verification": {

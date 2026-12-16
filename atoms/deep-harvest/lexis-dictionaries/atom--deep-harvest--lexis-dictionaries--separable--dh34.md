@@ -24,6 +24,6 @@ Parent source: Johnson, A Dictionary of the English Language (KB 095) · family 
 
 **Voice: written artefact stands (the definition, with its quotation proof, is the evidence).**
 
-**Bibliography.** Johnson, Samuel. A Dictionary of the English Language. 1755 — the Preface's method and the entries' practice. the company source library (PD verified both bases). Flank: Richardson, Charles. A New Dictionary of the English Language (1836–37), KB 101. Carries this record's method.
+**Bibliography.** Johnson, Samuel. A Dictionary of the English Language. 1755 — the Preface's method and the entries' practice. Knowledge Bank 095 (PD verified both bases). Flank: Richardson, Charles. A New Dictionary of the English Language (1836–37), KB 101. Carries this record's method.
 
 **Address.** DH34 · Johnson, A Dictionary of the English Language · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

@@ -1,0 +1,95 @@
+{
+ "atom_id": "ATOM-ELAW-000080",
+ "cambridge_k6_mapping": {
+  "description": "Choose and use words and phrases (including noun phrases) to strengthen the impact of writing — prefer the active, the positive and the definite, specific, concrete word; cut needless words so every word tells; place the emphatic words where they carry most weight",
+  "objective_code": "3Wv.05",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "citations": [
+   {
+    "claim": "Strunk's principles of composition teach impact through choice: Rule 10 the active voice 'is usually more direct and vigorous than the passive' and its habitual use 'makes for forcible writing'; Rule 11 statements in positive form; Rule 12 'Prefer the specific to the general, the definite to the vague, the concrete to the abstract', the specific word raising 'a more vivid impression'; Rule 13 'Vigorous writing is concise … make every word tell', with phrase-level compressions ('His brother, a member of the same firm'); Rule 18 the emphatic words placed at the end, the beginning being 'the other prominent position'",
+    "source": "Strunk, The Elements of Style (1918), Ch. III, Rules 10–13, 18; Project Gutenberg #37134; Knowledge Bank 186",
+    "verified": true
+   }
+  ],
+  "status": "verified"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈɪmpækt ʌv ˈraɪtɪŋ/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Integration normalisation, 2026-12-16: this record was authored in search round two (worker R2-D) in a dialect form and held out of the estate at integration; it is carried here into the bank's standard form — linguistic_container_type from its part_of_speech; couplers rebuilt with the record's own routing ids in downstream_routing_pointers, the remedial atom as front-coupler prerequisite, and transformation rules drawn from its definition and grammatical pattern; status_diagnostics in the standard three-flag form (the worker's container_class, coverage and crosswalk_status stood as: container_class='writing — word and phrase choice for impact', coverage='single', crosswalk_status='new record, search round two R2-D (2026-12-16)'); core_lexical_properties gained verified_definition and public_domain_source_citation from its definition_verification and phonetics from its ipa_us; the worker's lexical fields stand in this note, the atom core holding only the five schema keys (A22). Worker's lexical fields, as filed: antonyms = [\"vague wording\", \"needless words\"]; collocations = [\"strengthen the impact\", \"make every word tell\", \"definite, specific, concrete language\", \"emphatic words at the end\"]; connotation = \"positive — vigorous, forcible writing\"; domain = \"writing / word and phrase choice\"; examples = [\"'He distrusted the plan' is stronger than 'He did not have much confidence in the plan.'\", \"'Trafalgar, Nelson's last battle' — a noun phrase in apposition replacing a whole clause.\", \"Putting the most important words at the end of the sentence gives them emphasis.\"]; frequency_band = \"core\"; grammatical_pattern = \"verb choice (active/positive) + specific noun and noun-phrase choice + emphatic placement\"; ipa_us = \"/ˈɪmpækt ʌv ˈraɪtɪŋ/\"; morphology = \"impact (noun) + writing (noun)\"; part_of_speech = \"noun phrase (writing term)\"; register = \"school writing\"; semantic_field = \"style / emphasis\"; synonyms = [\"vigorous writing\", \"forcible writing (Strunk's terms)\"].",
+  "public_domain_source_citation": "Knowledge Bank 186 (Strunk 1918, Ch. III)",
+  "verified_definition": "Deliberately choosing words and phrases — strong verbs, definite and concrete nouns and noun phrases, no needless words — and placing the most important words prominently, so that writing strikes the reader with greater force"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000033",
+    "reinforcement_atom_id": "ATOM-ELAW-000080",
+    "remedial_atom_id": "ATOM-ELIEX-000001"
+   },
+   "semantic_transformation_rules": [
+    "choose_definite_specific_concrete_words",
+    "omit_needless_words_and_place_emphatic_words_prominently"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000001"
+   ],
+   "trigger_patterns": [
+    "\\bimpact\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "basis": "Strunk (1918), Ch. III Rules 10–13 and 18: impact is strengthened by choosing the active voice, the positive form, and definite, specific, concrete language; by omitting needless words so every word tells; and by placing the emphatic word or group of words at the end or beginning of the sentence",
+  "definition": "Deliberately choosing words and phrases — strong verbs, definite and concrete nouns and noun phrases, no needless words — and placing the most important words prominently, so that writing strikes the reader with greater force",
+  "method": "period-attestation",
+  "source_citation": "Knowledge Bank 186 (Strunk 1918, Ch. III)",
+  "verified": true
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Choose and use words and phrases (including noun phrases) to strengthen the impact of writing' at Stage 3, Writing vocabulary strand (Wv). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json.",
+  "covering_objective_code": "3Wv.05",
+  "covering_objective_text_a3": "Choose and use words and phrases (including noun phrases) to strengthen the impact of writing.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "pragmatic_notes": "Strunk is a university style manual; its principles are stated as short rules with paired weak/strong examples, the form in which the substance reaches a Stage 3 writer. Documentation marker basis: Strunk does not use the term 'noun phrase': the objective's noun-phrase span is attested by his worked phrase-level replacements under Rule 13 (a clause compressed into an appositive noun phrase, e.g. 'His brother, a member of the same firm'), not by a named class. The word- and phrase-choice substance is attested entire; the named-class residue is stated here and publication does not wait on it. Named residue: a period passage naming the noun phrase as the chosen unit for strengthening writing",
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Wv.05",
+   "objective_text": "Choose and use words and phrases (including noun phrases) to strengthen the impact of writing.",
+   "relation": "CORROBORATION — Serl Intermediate, Lesson 240 ('Choice of Adjectives'), with Lesson 247, drills the choosing of the adjective for the noun at grades 5–6. Limit: Serl's criterion is the suitable adjective; impact as a criterion is not hers and is not claimed for her.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  }
+ ],
+ "target_lexical_unit": "words and phrases that strengthen impact"
+}

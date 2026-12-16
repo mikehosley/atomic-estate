@@ -1,0 +1,33 @@
+{
+ "filing_id": "SUPP-WA2ELAI2",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "apparatus": "Supplemental apparatus (apparatus 2: extra-credit / supplemental material, per the placement ruling of 6 Dec 2026) — staged Phase 2 filing; not a canonical Skills Bank record; claims no Cambridge coverage.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock",
+ "wa_source": {
+  "atom_id": "WA2ELAI2",
+  "parent_code": "WA2ELAI2",
+  "wa_year": 2,
+  "family": "ELAI",
+  "atom_file": "atoms/year-02/elai/atom--year-02--elai--separable--wa2elai2.md",
+  "crosswalk": "canonical/crosswalk/a11-ts1-crosswalk-2026-12-15.json",
+  "container_file": "containers/year-02/elai/container--year-02--elai--bank--wa2elai2.md"
+ },
+ "cambridge_objectives_named": [
+  {
+   "code": "2Ra.03",
+   "framework_text": "Discuss texts read or heard, including giving reasons for likes and dislikes.",
+   "role": "closest neighbour — partial carriage"
+  }
+ ],
+ "partial_carriage": "The closest approach in this set: WA Year 2 work on the language of valuing a text and backing a preference with reasons stands directly beside 2Ra.03, whose discussion of texts includes giving reasons for likes and dislikes. The WA material — the prefer/enjoy vocabulary and the concessive and causal connectives — is filed as supplemental language support for that discussion objective.",
+ "what_does_not_cross": "The fit is not real as written: the WA skill is metalinguistic exploration of evaluative language forms, in the Language strand; 2Ra.03 is a reading-attitude discussion performance and names no language forms. Building a canonical record would claim a carriage the statements do not make. Filed, not built.",
+ "verification": {
+  "wa_side": "WA record read in full in this pass (atom file and, where a container exists, the container rung statement); WA spine-sentence fidelity stands VERIFIED 273/273 in the crosswalk (evidence: docs/sentence-defect-repair-ledger-2026-12-15.md).",
+  "cambridge_side": "Every Cambridge code named was checked verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json; the fit was tested against the objective as written, not against the nearest code alone.",
+  "yield_rule_applied": "Build only where the distilled WA statement carries the objective as written. This item neighbours or partially carries the named objective(s) only, so it is filed, not built — the house refusal of false carriage, as in the crosswalk dispositions."
+ },
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "placement_ruling": "Owner placement-speed ruling, 16 Dec 2026 08:34: supplemental material is placed on the supplemental pages of the closest near match, labelled NEAR MATCH on its face, and logged in ~/workspace/coverage-closeout/phase2/NEAR-MATCH-LEDGER.md.",
+ "near_match_home": "The supplemental apparatus filing for the WA item itself, naming the closest Cambridge objective(s) listed in cambridge_objectives_named; on integration, this filing rides as a supplemental page attached to the canonical record(s) carrying the named objective(s)."
+}

@@ -1,0 +1,30 @@
+{
+ "filing_id": "PARTIAL-6Rg.08",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "6Rg.08",
+  "framework_text": "Explore and discuss grammatical features in a range of texts, e.g. verb forms, sentence types, use of different word classes.",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA6ELALA2",
+   "parent_code": "WA6ELALA2",
+   "atom_file": "atoms/year-06/elala/atom--year-06--elala--separable--wa6elala2.md",
+   "crosswalk_objectives": [
+    "6Rg.08",
+    "6Wv.04"
+   ],
+   "crosswalk_gap_elements": [
+    "WA 'elaborated tenses / adverb groups' as an expansion device has no single 0058 counterpart; the material is distributed across grammar and vocabulary objectives."
+   ]
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "The WA Year 6 work discusses one grammatical feature family in depth — how verb choices and tense and adverb-group elaboration expand and sharpen ideas in texts. That is genuine feature-discussion carriage for the verb-forms element of the umbrella objective.",
+ "what_still_stands": "Not closed. 6Rg.08 is an umbrella: discussion across a range of texts and feature kinds, sentence types and word classes included. The WA atom carries one family, in WA metalanguage (elaborated tenses, adverb groups) that 0058 distributes elsewhere. Objective stays covered-partial, supplemented."
+}

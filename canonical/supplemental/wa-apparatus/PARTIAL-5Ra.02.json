@@ -1,0 +1,56 @@
+{
+ "filing_id": "PARTIAL-5Ra.02",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "5Ra.02",
+  "framework_text": "Express personal responses to texts, including predictions, opinions and reflections.",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA1ELIEN1",
+   "parent_code": "WA1ELIEN1",
+   "atom_file": "atoms/year-01/elien/atom--year-01--elien--separable--wa1elien1.md",
+   "crosswalk_objectives": [
+    "1Ri.12",
+    "1Ri.13",
+    "5Ra.02"
+   ],
+   "crosswalk_gap_elements": [
+    "Personal-response reading (Ra strand) begins at Stage 5 in 0058."
+   ]
+  },
+  {
+   "atom_id": "WA2ELIEN1",
+   "parent_code": "WA2ELIEN1",
+   "atom_file": "atoms/year-02/elien/atom--year-02--elien--separable--wa2elien1.md",
+   "crosswalk_objectives": [
+    "2Ri.03",
+    "2Ri.08",
+    "5Ra.02"
+   ],
+   "crosswalk_gap_elements": [
+    "Personal preferences with reasons sit in the Ra strand from Stage 5 in 0058."
+   ]
+  },
+  {
+   "atom_id": "WA3ELIEN1",
+   "parent_code": "WA3ELIEN1",
+   "atom_file": "atoms/year-03/elien/atom--year-03--elien--separable--wa3elien1.md",
+   "crosswalk_objectives": [
+    "3Ri.12",
+    "5Ra.02"
+   ],
+   "crosswalk_gap_elements": [
+    "Personal-response reading sits at Stage 5 in 0058."
+   ]
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "The CARRIED_PARTIAL scaffold is a three-year WA run of personal-response work: sharing responses to literary texts, connecting them to the reader's own experience, and giving reasons for personal preferences (Years 1–3). Opinions and reflections have genuine early WA carriage; it is filed here as supplemental scaffold beneath the Stage 5 objective.",
+ "what_still_stands": "Not closed. No WA atom names prediction as part of a personal response (full-statement search: zero hits), and the scaffold sits at WA Years 1–3 against a Stage 5 objective — the staging gap the crosswalk recorded. The Stage 5 WA carriage itself (WA5ELIEN1) is already CARRIED_VERIFIED. Objective stays covered-partial, supplemented."
+}

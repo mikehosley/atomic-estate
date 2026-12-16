@@ -1,0 +1,7 @@
+# AMENDMENT (staged) — INT-IELTS-SPEAK5 · evidence extension from the mock corpus
+
+**State: STAGED AMENDMENT** (Phase 2 mop-up, 16 Dec 2026). The finished record INT-IELTS-SPEAK5.md is not altered; this amendment extends its evidence basis and is filed beside it for the coordinator's merge. Standard-neutral, house words; attribution in `mock-accounting.md` only.
+
+**Basis.** The finished record rested on a single source element — the crash course's two-take diagnostic — the thinnest evidence basis in the SPEAK family. The mock corpus supplies the external-assessor counterpart at scale: in the 16 samples built around feedback, live correction or a worked improvement pass, a recorded or just-given performance is reviewed against the four marking headings, its errors are sorted (occasional vs systematic), and one or two repair targets are set for the next attempt. That is the record's diagnose-then-direct loop with an assessor performing the sort — independent evidence that the loop is the field's working method, not one course's device. The record's own two-take form (self-administered, accuracy take vs fluency take) stands unchanged; the corpus method is filed for classroom use in APP-SUP-SPEAK-FEEDBACK.
+
+**Amendment to the record's Evidence basis line, proposed:** add — "and the 45-sample held performance corpus (mop-up pass, 16 Dec 2026): the same diagnose-and-direct loop performed by assessors in the corpus's 16 feedback-built samples."

@@ -1,0 +1,243 @@
+{
+ "chunk": "y10",
+ "year": 10,
+ "piece_of_work": "JOB 1 \u2014 SCSA Year 10 check (work order WO-A1), 16 Dec 2026; checks follow the y1-y9 chunk field pattern",
+ "codes_checked": 27,
+ "source_records_staged": 11,
+ "records_on_disk": 11,
+ "records_match_index": true,
+ "records_by_separation": {
+  "SEPARABLE": 11
+ },
+ "records_by_family": {
+  "ELALA": 2,
+  "ELAW": 2,
+  "ELICR": 1,
+  "ELIEN": 1,
+  "ELYC": 3,
+  "ELYI": 2
+ },
+ "distinct_parents": 9,
+ "parents_with_container_in_repo": [
+  "WA10ELAW1",
+  "WA10ELYC3",
+  "WA10ELYC4"
+ ],
+ "parents_served_by_stock_held_outside_repo": [
+  "WA10ELALA3",
+  "WA10ELALA5",
+  "WA10ELICR1",
+  "WA10ELIEN3",
+  "WA10ELYC2",
+  "WA10ELYI1"
+ ],
+ "parents_gap_no_serving_stock": [],
+ "named_gap_codes_count": 18,
+ "named_gap_codes_all_named_in_gap_file": true,
+ "covered_plus_gaps_equals_full_list": true,
+ "leftover_unatomised_container_stock_count": 0,
+ "leftover_matches_index": true,
+ "index_complete_stands_alone": true,
+ "cross_chunk_couplers_on_disk": 11,
+ "cross_chunk_coupler_instances": 30,
+ "cross_chunk_by_destination_chunk": {
+  "canonical-spine": 11,
+  "senior-bank-modules": 7,
+  "senior-bank-repair-packages": 2,
+  "wa-catalogue-sentence-components": 6,
+  "wa-containers": 4
+ },
+ "sample_size": 11,
+ "sample_exact": 11,
+ "sample": [
+  {
+   "id": "WA10ELAW1(a)",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELAW1(b)",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELALA3",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELALA5",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELICR1",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELIEN3",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELYC2",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELYC3",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELYC4",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELYI1(a)",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  },
+  {
+   "id": "WA10ELYI1(b)",
+   "exact": true,
+   "checks": {
+    "identity_id": true,
+    "parent": true,
+    "level": true,
+    "family": true,
+    "mode": true,
+    "separation_verdict": true,
+    "code_sentence_verbatim_vs_spine": true,
+    "statement_verbatim_vs_atom": true,
+    "container_coupler": true,
+    "spine_coupler": true,
+    "fused_not_split": true
+   }
+  }
+ ],
+ "failures": 0,
+ "verdict": "PASS"
+}

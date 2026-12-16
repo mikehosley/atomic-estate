@@ -57,8 +57,8 @@
   "status": "VERIFIED"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'happier — y to i' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'happier — y to i' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 144: 'After a consonant y is generally changed into i'; Lesson 143: 'Y is sometimes changed into i; as cry, cried'; Lesson 137: 'Words in which Y final is changed into ies in the Plural', listing...",

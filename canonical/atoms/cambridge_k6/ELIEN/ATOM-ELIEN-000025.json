@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lesson 231, carrying objective 2Ww.09; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lesson 231 (Knowledge Bank 029), carrying objective 2Ww.09; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Lesson 231, headed 'Words of irregular Pronunciation'): 'flam'beau (flam'bo)', 'e nough' (e nuf)', 'right'eous (ri'chus)', 'ser'geant (sar'jent)', 'hic'cough (hik'kup)', 'cham'ois (sham'my)', 'suf fice' (suf fiz)'. Clause by clause: (i) a range of exception words in standard written form — the lesson's list; (ii) their exception status — the heading 'Words of irregular Pronunciation' with bracketed pronunciations departing from the letters. No clause left unsupported.",
   "mcguffey_1879_evidence": "Lesson 231, 'Words of irregular Pronunciation': e nough' (e nuf), ser'geant (sar'jent), right'eous (ri'chus), hic'cough (hik'kup), cham'ois (sham'my), suf fice' (suf fiz)."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 2Ww.09 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 2Ww.09 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Lesson 231, headed 'Words of irregular Pronunciation'): 'flam'beau (flam'bo)', 'e nough' (e nuf)', 'right'eous (ri'chus)', 'ser'geant (sar'jent)', 'hic'cough (hik'kup)', 'cham'ois (sham'my)', 'suf fice' (suf fiz)'. Clause by clause: (i) a range of exception words in standar"
  },
  "stage_verification": {

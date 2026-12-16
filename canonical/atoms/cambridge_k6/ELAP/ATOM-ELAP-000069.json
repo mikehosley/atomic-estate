@@ -1,0 +1,84 @@
+{
+ "atom_id": "ATOM-ELAP-000069",
+ "cambridge_k6_mapping": {
+  "description": "Identify less common ways in which graphemes can be pronounced, e.g. young, could; move, love: ou sounded as short u in young and as short oo in could (its l unsounded); o sounded as long oo in move but as short u in love",
+  "objective_code": "3Rw.01",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier acriticalpronou00conggoog) at https://archive.org/stream/acriticalpronou00conggoog/acriticalpronou00conggoog_djvu.txt — first edition, title page M.DCC.XCI (1791), Robinson and Cadell, London; Principles sections 313-320 and 404, the sound table at section 547, and the entries Could, Love, Move and Young read in this pass.",
+  "basis": "Cited source held as Knowledge Bank 170 (Walker, A Critical Pronouncing Dictionary, first edition 1791). Public domain; substance distilled in house words under the standing lawful-distillation method; carrying lines quoted short and attributed on this record's face. The lane lead's date of 1830 does not stand: the work was first published in 1791 (the edition read and cited here); later editions run through the century and no 1830 edition was found in the catalogue. Corroboration held but not relied on: Pollard (1889), Knowledge Bank 168, classifies the same words (could with oo short; move with oo long; love with the u short family).",
+  "cited_source": "John Walker. A Critical Pronouncing Dictionary and Expositor of the English Language (first edition, 1791), Principles sections 314, 320, 404 and 547, and entries Could, Love, Move, Young",
+  "date": "2026-12-16",
+  "evidence": "Walker lines quoted in definition_verification.note attest each of the objective's four example words by name: young in section 314, could in sections 320 and 404, move and love in the section 547 sound table (sounds 10 and 13) and in their entries.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/jʌŋ/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-A): distilled from Walker (1791), Knowledge Bank 170, carrying objective 3Rw.01 — the step beyond ATOM-ELAP-000051 (2Rw.01), which covers the common double pronunciations (ow in how and low; o in hot and cold). This record covers the less common values: sounds a grapheme takes only in a small, named set of words, which must be identified as exceptions to the common value rather than derived from it. Walker's dictionary is built for exactly this identification — its title page promises that where words are subject to different pronunciations, the reasons are displayed and the preferable pronunciation pointed out. Stated limit on the face: Walker is a pronouncing dictionary, not a Stage-3 syllabus; the stage placement rests on the objective itself. His respellings use figures over the vowels, which the scan's OCR renders imperfectly; the carrying lines are therefore taken from the Principles prose and the section 547 table, which OCR carries cleanly.",
+  "public_domain_source_citation": "John Walker. A Critical Pronouncing Dictionary and Expositor of the English Language (1791) — public domain; substance distilled in house words.",
+  "verified_definition": "The common sound of a grapheme is not its only sound. The letters ou most often sound as in out, but in young they take the short-u sound of bud, and in could they take a rarer sound still — the short oo of bull and foot — while the written l in could is not sounded at all. The letter o most often sounds as in hot or as in no, but in move it takes the long oo sound of shoe, through and food, while in love it takes the short-u sound of tub, double and blood. These are the less common ways in which graphemes can be pronounced: each belongs to a small set of words, is fixed by usage rather than by the common rule, and has to be identified word by word — young and could against the common value of ou; move set against love for the two values of o."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000061",
+    "reinforcement_atom_id": "ATOM-ELAP-000069",
+    "remedial_atom_id": "ATOM-ELAP-000051"
+   },
+   "semantic_transformation_rules": [
+    "identify_the_less_common_sound_of_a_grapheme_in_a_named_word",
+    "set_the_same_graphemes_against_each_other_move_against_love"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000051"
+   ],
+   "trigger_patterns": [
+    "\\byoung\\b",
+    "\\bcould\\b",
+    "\\bmove\\b",
+    "\\blove\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text at https://archive.org/stream/acriticalpronou00conggoog/acriticalpronou00conggoog_djvu.txt",
+  "cited_source": "John Walker. A Critical Pronouncing Dictionary (1791), Principles and entries as cited",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Walker, A Critical Pronouncing Dictionary, first edition, 1791; long s normalised). YOUNG — Principles section 314, on the second sound of ou, 'that of short u in bud': it 'is heard in the following words and their compounds: adjourn, journey, journal, bourgeon, country, cousin, couple, double, trouble, courteous, courtesy, courage, encourage... touch, young, younker, and youngster.' Entry: 'Young, yung (with Walker's short-u figure over the ou). a. Being in the first part of life, not old.' COULD — Principles section 320, on the sixth sound of ou, 'that of short oo, or the u in bully': it 'is heard only in the Auxiliary Verbs would, could, should, rhyming with good, hood, stood &c.' Section 404: 'L ought always to be suppressed in the auxiliary verbs would, could, should.' Sound table (section 547), sound 14: 'Bull, foot, could.' MOVE — Entry: 'To Move, moov (long-oo figures). v. a. (164).' Sound table, sound 10: 'Move, shoe, through, food.' LOVE — Entry: 'Love, luv (short-u figure). s.' Sound table, sound 13: 'Tub, double, blood, love.' All four of the objective's example words are attested by name, each placed by Walker in a sound-class distinct from the grapheme's common value.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 3Rw.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Walker (1791); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Rw.01",
+  "covering_objective_text_a3": "Identify less common ways in which graphemes can be pronounced, e.g. young, could; move, love.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "young — ou pronounced as short u, a less common way"
+}

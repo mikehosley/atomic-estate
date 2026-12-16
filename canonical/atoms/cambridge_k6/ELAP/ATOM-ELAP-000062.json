@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAP-000062",
+ "cambridge_k6_mapping": {
+  "description": "Use context clues — definition, synonym, antonym, example and general clues in the surrounding text — to work out unfamiliar words while reading",
+  "objective_code": "4Rw.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 on the Florida Center for Reading Research's own site (fcrr.org): V.041 Get A Clue!, 4-5 Student Center Activities: Vocabulary, at https://fcrr.org/sites/g/files/upcbnu2836/files/media/PDFs/student_center_activities/45_words_in_context/45_v041_get_a_clue.pdf ; corroborating source Spear-Swerling (2006) read the same day on Reading Rockets and held as Knowledge Bank 142. The FCRR activity is noted in report W10 as a second source for the coordinator to number in the Knowledge Bank.",
+  "basis": "Held as Knowledge Bank 160. FCRR activity read 2026-12-16 from its publisher's PDF at the access location above; the carrying lines for the contextual-information element of objective 4Rw.01 are quoted on this record's face in definition_verification. Copyright line on the activity's face: (c)2005 The Florida Center for Reading Research and Florida Department of Education (Revised, 2022) — organisational instructional material published openly for classroom use; the record distils substance in house words under the standing lawful-distillation method.",
+  "cited_source": "Florida Center for Reading Research. Words in Context V.041: Get A Clue! (4-5 Student Center Activities: Vocabulary, 2005, revised 2022)",
+  "date": "2026-12-16",
+  "evidence": "Activity objective line, activity steps 3-4, and the context-clues bookmark (five clue types with signal words), quoted in definition_verification.note; Spear-Swerling (2006) word-identification lines as quoted on ATOM-ELAP-000061.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkævənz/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Phase record, 2026-12-16 (worker W10): distilled from FCRR V.041 Get A Clue! (grades 4-5 activity, revised 2022), with Spear-Swerling (2006; Knowledge Bank 142) corroborating context cueing as word identification, carrying the CONTEXTUAL-INFORMATION element of objective 4Rw.01 — the element Phase 1 found unstated in held stock. This record completes a PARTIAL objective: it carries contextual information as a strategy for unfamiliar words at Stage 4, stated as a learner performance with a named clue-type apparatus. The objective's other named elements (phonic, morphological and grammatical knowledge, segmenting) are carried elsewhere in the bank and are NOT re-carried here. Nothing in the objective remains uncarried once this element is joined to those carriers. NEAR MATCH supplemental stock filed in the search-phase ledger: FCRR V.040 Context Clues (the sorting form of the same activity).",
+  "public_domain_source_citation": "Florida Center for Reading Research. Words in Context V.041: Get A Clue! (4-5 Student Center Activities: Vocabulary, 2005, revised 2022) — organisational instructional material, openly published by FCRR for classroom use; substance distilled in house words.",
+  "verified_definition": "A reader can work out an unfamiliar word from the text around it. The surrounding sentence often carries a clue of a recognisable kind: the meaning is given outright (a definition clue, signalled by words like is, means, refers to — as in 'Caverns are very large caves'), a word of similar meaning stands nearby (synonym clue), a word of opposite meaning sets the boundary (antonym clue), instances are listed (example clue, signalled by such as, for example, including), or the general sense of the passage points the way (general clue). The reader identifies the unfamiliar word, hunts for the clue and its signal words, settles the meaning the clue gives, and checks it against the sense of the whole text."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000062",
+    "reinforcement_atom_id": "ATOM-ELAP-000061",
+    "remedial_atom_id": "ATOM-ELAP-000061"
+   },
+   "semantic_transformation_rules": [
+    "classify_context_clue_by_type_and_signal_words",
+    "derive_unfamiliar_word_meaning_from_surrounding_text"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000061"
+   ],
+   "trigger_patterns": [
+    "\\bcaverns\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SENTENCE"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the FCRR PDF at https://fcrr.org/sites/g/files/upcbnu2836/files/media/PDFs/student_center_activities/45_words_in_context/45_v041_get_a_clue.pdf ; corroborating source held as Knowledge Bank 142.",
+  "cited_source": "Florida Center for Reading Research. Words in Context V.041: Get A Clue! (4-5 Student Center Activities: Vocabulary, 2005, revised 2022)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (FCRR V.041, Get A Clue!): Objective — 'The student will use strategies to identify the meaning of words in context.' Activity — 'Students determine the meaning of unfamiliar words by using context clues.' Steps: 'Identify unfamiliar words. Attempt to determine meaning by using context clues. Use the bookmark as a reference for the types of context clues and signal words.' and 'Discuss the meaning of the text, any unfamiliar words, and the context clues that are used to determine meaning with partner.' The bookmark names the five clue types with signal words: DEFINITION 'Meaning of the unfamiliar word is given right in the sentence. Signal words: is, are, or, means, refers to (Caverns are very large caves.)'; SYNONYM 'A similar word is given for the unfamiliar word'; ANTONYM 'A word meaning the opposite of the unfamiliar word is given'; EXAMPLE 'Samples, instances or ideas of the unfamiliar word are given. Signal words: for example, like, such as, including'; GENERAL 'General clues are given about the unfamiliar word.' Corroboration that context serves word reading itself, not meaning only: Spear-Swerling (2006) — 'When children use context to aid word identification, they employ pictures or sentence context to read or decode an unknown word.' The objective's missing element — contextual information named among the strategies for unfamiliar words — is stated here as a learner performance with its clue-type apparatus.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 4Rw.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1), as quoted in the Phase 2 supplemental filing PARTIAL-4Rw.01.json; in 0058 an objective code's leading digit is its stage. Carrying source: FCRR V.041 (a grades 4-5 activity, spanning Stages 4-5); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "4Rw.01",
+  "covering_objective_text_a3": "Use effective strategies to read unfamiliar words accurately and confidently, including using phonic, morphological and grammatical knowledge, segmenting and contextual information.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Element coverage only: this record carries the contextual-information element of 4Rw.01; the phonic, morphological, grammatical and segmenting elements stand on other bank records.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "caverns — unfamiliar word worked out from a definition clue in the sentence"
+}

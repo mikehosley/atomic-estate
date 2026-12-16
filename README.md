@@ -19,6 +19,11 @@ mapped against two public standards — **Cambridge Primary English
 teacher working to either standard can find every atom's address in
 their own framework.
 
+This is a working document: a work in progress, but also a solid
+resource — a solid resource that will continue to be improved
+recursively. It is published in that state, and its thin places are
+marked, not smoothed over.
+
 ## Where the bank stands (16 December 2026)
 
 Stated the way we state everything: real, planned, and gap — against
@@ -26,24 +31,30 @@ the standard, without compromise.
 
 | Strand | State | Count |
 |---|---|---|
-| Cambridge Primary (K–6), atomic records | **REAL** | 470 records in 13 families |
-| Cambridge objective codes | **REAL — verified (180), mapped (470)** | The 180 baseline records were checked code by code against the 581 objectives of the Cambridge Primary English 0058 framework, and every code corrected where it failed ([verification report](docs/a3-cambridge-objective-verification-2026-12-15.md)). The bank then grew to 470 records in the overnight distillation tranche, and the [coverage map](docs/cambridge-coverage-map-2026-12-15.md) states the whole bank's position against the 581 objectives exactly: 358 covered-verified · 96 carried-supplemental · 18 covered-partial · 109 not covered |
+| Cambridge Primary (K–6), atomic records | **REAL** | 593 records in 13 families |
+| Cambridge objective codes | **REAL — verified (180), mapped (593)** | The 180 baseline records were checked code by code against the 581 objectives of the Cambridge Primary English 0058 framework, and every code corrected where it failed ([verification report](docs/a3-cambridge-objective-verification-2026-12-15.md)). The bank then grew through the distillation and search tranches to 593 records, and the [rebuilt coverage map](canonical/crosswalk/cambridge-0058-coverage-map-REBUILT-2026-12-16.json) states the whole bank's position against the 581 objectives exactly: 458 covered-verified · 123 carried-supplemental · 0 covered-partial · 0 not covered. Every objective in the framework is carried |
 | Australian spine (SCSA), Years 1–12 | **REAL — skeleton** | 273 curriculum codes standing as the load-bearing spine |
+| Spine coverage, Years 1–10 | **REAL — 253 of 273** | 253 verified · 2 partial (WA5ELAP2 / WA6ELAP2, below) · 18 not covered — all 18 stand in Year 10. The build-out through Year 10 is the next programme (Phase Two) |
 | Senior book, Grades 10–12 | **REAL — decomposed** | 558 lessons resolved into 5,554 atom occurrences, 3,439 distinct atoms |
-| Remedial containers, Years 1–9 | **REAL** | 246 containers in 18 volumes |
-| Senior containers, Year 10 | **GAP — named** | Three draft containers stand in `containers/year-10/`; there is no complete Year 10 container layer yet |
-| Cambridge Years 7–12 | **PLANNED — in progress** | Crosswalk from the Australian spine is the current tranche ([register](docs/scsa-y1-12-atomic-enrichment-register.md)) |
-| WA5ELAP2 / WA6ELAP2 containers | **GAP — named** | A container text for each code stands in `containers/` (Years 5 and 6), held from the bank's local file of record; neither text is placed in the 18 semester volumes, and the containers manifest still carries both as an open gap. Nothing was invented to fill the volumes; the placement is the unfinished step |
-| Pre-primary (WA0) | **GAP — named** | The arc begins at Year 1; no Pre-primary atoms yet |
-| Retrieval proof | **GAP — named** | The bank is mapped at catalogue addresses; a formal retrieval test over the whole stock has not yet been run |
+| Senior lists, Years 11–12 | **REAL — lists verified** | The senior frames stand as verified lists: 714 SCSA items across seven courses (Years 11–12) and 65 Cambridge 7–12 items. The mapping of senior stock to those lists is a named **GAP** — the next programme's first work |
+| Kindergarten (SCSA) | **REAL — begun** | The Kindergarten list is built from the Authority's curriculum guidelines (5 outcomes, 20 parts, 43 focus points); the first 8 Kindergarten records stand among the bank's records |
+| Remedial containers, Years 1–9 | **REAL** | 248 container texts stand in `containers/`; 246 of them are placed in the 18 semester volumes (see the WA5ELAP2 / WA6ELAP2 row for the two that are not) |
+| Senior containers, Year 10 | **GAP — named** | Three draft containers stand in `containers/year-10/` (WA10ELAW1, WA10ELYC3, WA10ELYC4); there is no complete Year 10 container layer yet |
+| Cambridge Years 7–12 | **PLANNED — lists held** | The 7–12 lists stand verified (65 items: IGCSE First Language English, Literature, AS & A Level English). The Lower Secondary framework document is not held — it stands behind the publisher's support site and no third-party copy has been taken; that is a named gap, and the build-out is a later programme |
+| WA5ELAP2 / WA6ELAP2 containers | **GAP — named** | A container text for each code stands in `containers/` (Years 5 and 6), held from the bank's local file of record; neither text is placed in the 18 semester volumes, and the containers manifest now counts both texts in their year bands. Nothing was invented to fill the volumes; the volume placement is the unfinished step |
+| Pre-primary (WA0) | **GAP — named** | No coded Pre-primary list exists; the arc begins at Kindergarten and Year 1 |
+| Retrieval proof | **REAL** | The bank answers queries by objective code, record ID and keyword. On the full-frame sweep over this tree — 581 Cambridge objectives and 273 WA codes, 854 items — the instrument's verdicts were correct 854 of 854 times. 827 items return a covering record (whole-frame retrieval 96.8%); the 27 answered NOT_FOUND are WA Year 10 codes with no catalogue record — the honest gaps, answered honestly |
 
-The bank is filling. It is not finished, and this page will not say
-otherwise.
+The Cambridge K–6 frame stands complete: every objective carried.
+The bank is still filling — the Australian build-out and the senior
+mapping stand ahead of it — and this page will not say otherwise.
 
 ## Finding your way
 
 - `canonical/` — the verified core: Cambridge K–6 atom records,
   the SCSA spine, crosswalks, families and schemas.
+- `canonical/tranche-packages/` — the tranche package manifests for
+  the 13 families, kept as part of the construction record.
 - `atoms/` — atom records by band and family, including the
   deep-harvest tranches distilled from public-domain sources.
 - `containers/` — container texts, with their own manifest.
@@ -88,5 +99,6 @@ notice stands in full in [NOTICE](NOTICE).
 ## Status of this repository
 
 This repository is the system of record for the atomic estate. It
-is published while it fills — the standard stands ahead of its
-completion, and its gaps stand named with it.
+stands public by the owner's ruling while it fills — a work in
+progress and a solid resource, improved recursively — and its gaps
+stand named with it.

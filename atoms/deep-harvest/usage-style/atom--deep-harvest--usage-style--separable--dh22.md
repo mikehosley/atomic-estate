@@ -24,6 +24,6 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the converted sentences are the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the active-voice rule. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the active-voice rule. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH22 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

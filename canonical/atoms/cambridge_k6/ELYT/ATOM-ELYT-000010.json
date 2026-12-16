@@ -49,7 +49,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library. Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held in the company source library.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033. Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "note": "Carrying lines (Nesfield, Manual, Ch. XXVI, §343, p. 230): 'Figure of Speech defined. — A Figure of Speech or Rhetoric is a deviation from the plain and ordinary use of words with a view to increasing or specialising the effect.' And its worked contrast (p. 231): '\"There are six pillars on either side of this colonnade.\" Here the word pillars is used in its ordinary and literal sense… \"This law is one of the pillars of the commonwealth.\" Here pillar is used in a figurative or non-literal sense, and signifies \"main support.\"' Dictionary check (Webster 1913, 'Imagery', n., sense 4): 'Rhetorical decoration in writing or speaking; vivid descriptions presenting or suggesting images of sensible objects; figures in discourse' — the imagery figurative language creates.",
@@ -62,8 +62,8 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying section was read in that source and checked as carrying the record's material. Dictionary check: Webster 1913 (KB 038), 'Imagery'.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying section was read in that source and checked as carrying the record's material. Dictionary check: Webster 1913 (KB 038), 'Imagery'.",
   "evidence": "Nesfield Manual Ch. XXVI §343 read in the construction pass; evidence stands on this record's face in definition_verification."
  },
  "stage_verification": {

@@ -6,8 +6,8 @@
   "stage": "Stage 1 (Grade 1)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'play' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 1SLp.04 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'play' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 1SLp.04 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Play').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 1
   },
-  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 1SLp.04; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 1SLp.04; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "verified_definition": "Amusement; sport; any exercise or series of actions intended for amusement or diversion — in imaginative play, acting a part, as a child plays pirate or king."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "note": "Carrying line (Cook, The Play Way, Ch. I, p. 1): the child “lives on throughout the daylight hours, playing many parts, as pirate, or king-in-a-crown, or beast of prey”. Webster 1913 sense check: 'Play' is amusement and diversion, and as a verb to act on the stage or personate a character — the enacting of simple characters in play that Cook describes.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 1SLp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter I (p. 1); carrying line quoted in definition_verification.",
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 1SLp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter I (p. 1) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "1SLp.04",
   "covering_objective_text_a3": "Engage in imaginative play, enacting simple characters or situations.",
   "date": "2026-12-15",

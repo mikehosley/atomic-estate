@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELAI-000098",
+ "cambridge_k6_mapping": {
+  "description": "Begin to explain variations in communication, including register — register as the change in a speaker's speech when speaking to different speech communities, formal or informal, with word forms, grammar, vocabulary and forms of address shifting with it",
+  "objective_code": "6SLr.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 on the book's own eCampusOntario Pressbooks site (Chapter 10, §§10.2 and 10.4) and on LibreTexts (Essentials of Linguistics Remix 2.0, §7.10 Social Norms, by Sarah Harmon). Sources held as Knowledge Bank 144.",
+  "basis": "Cited sources held as Knowledge Bank 144 (Essentials of Linguistics, 2nd edition, 2022, CC BY-NC-SA 4.0); the carrying lines for objective 6SLr.02 were read in those sources at the sections named in definition_verification and are quoted on this record's face there. PARTIAL CARRIAGE FLAG: the headword 'register' is carried by the LibreTexts remix of the same title (§7.10), not by the 2nd edition's Chapter 10, which states the same substance under 'contextual style' — see definition_verification.note.",
+  "cited_source": "Anderson, Bjorkman, Denis, Doner, Grant, Sanders & Taniguchi, Essentials of Linguistics, 2nd edition (eCampusOntario, 2022), Chapter 10; and Essentials of Linguistics Remix 2.0 (LibreTexts), §7.10",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: Harmon, §7.10, on register and formal/informal speech; Anderson et al., §10.4, on contextual style and the formality continuum.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈrɛdʒɪstə/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-16 in the Search Phase from Essentials of Linguistics, 2nd edition (2022) and its LibreTexts remix (Knowledge Bank 144), carrying objective 6SLr.02. PARTIAL CARRIAGE FLAGGED on the face: the 2nd edition's Chapter 10 carries the whole substance of the objective — communication varying within one speaker with context, audience and formality, on a formal–casual continuum (§10.4) and variation within a single person depending on context (§10.2) — but under the terms 'contextual style' and 'style shifting', not under the word 'register'; the word itself, defined for speech, is carried by the same title's LibreTexts remix, §7.10 (Sarah Harmon). The record therefore closes the register clause on a two-carrier basis, flagged, and the companion record ATOM-ELAI-000099 carries 'style shifting' in full from the textbook itself.",
+  "public_domain_source_citation": "Essentials of Linguistics, 2nd edition (2022), CC BY-NC-SA 4.0, and its LibreTexts remix — openly licensed; substance distilled in house words with attribution.",
+  "verified_definition": "Register is the level and kind of speech a person uses for the people and the occasion in front of them. The same speaker does not talk one way to everyone: speech changes when we speak to different speech communities, and when we go formal or informal in our speech, that change is a change of register (Harmon, Essentials of Linguistics Remix 2.0, §7.10). The change is real language change, not just tone: in many languages formal speech alters word forms, sentence grammar and vocabulary, and forms of address change with it — how a speaker is polite to a parent is not how they are polite to a friend or to a boss. To explain a variation in communication is, in large part, to name the register each side of it sits in and what in the situation put it there."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000099",
+    "reinforcement_atom_id": "ATOM-ELAI-000064",
+    "remedial_atom_id": "ATOM-ELAI-000098"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000064"
+   ],
+   "trigger_patterns": [
+    "\\bregister\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying sources read 2026-12-16 on the book's own eCampusOntario Pressbooks site (Chapter 10, §§10.2 and 10.4) and on LibreTexts (Essentials of Linguistics Remix 2.0, §7.10 Social Norms, by Sarah Harmon). Sources held as Knowledge Bank 144.",
+  "cited_source": "Anderson, Bjorkman, Denis, Doner, Grant, Sanders & Taniguchi, Essentials of Linguistics, 2nd edition (eCampusOntario, 2022), Chapter 10; and Essentials of Linguistics Remix 2.0 (LibreTexts), §7.10",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Harmon, Essentials of Linguistics Remix 2.0, §7.10, Social Norms, LibreTexts): 'Other elements to talk include register, which describes the changes that arise when we speak to different speech communities. If there is a significant difference—a class difference, role difference, along those lines—we measure the difference in register. When we think about going formal or informal in our speech, that's an issue of register. In many languages, you actually change morphology, syntax, semantics, and/or the lexicon when you use formal language; think of different types of inflection, different forms of address, along these lines. Politeness is also factored into register; how you are polite to your mother may not be how you were polite to your sibling or how you reply to your boss.' Corroborating lines (Anderson et al., Essentials of Linguistics, 2nd edition, §10.4): 'Contextual style is intimately connected with the formality of the interactional context. This formality relates to 1) the familiarity of two interlocutors with one another, 2) the social similarity/difference and power relations between them, and 3) the context of the interaction. Conversations between friends who share common experiences and identities are more likely to have a casual style whereas conversations between strangers of unequal social rank and who share little common ground are more likely to be formal. This varies on a continuum.' PARTIAL CARRIAGE FLAG, stated plainly: §10.4 of the 2nd edition was searched for the word 'register' on 2026-12-16 and does not contain it; the textbook carries the substance as contextual style / style shifting (see ATOM-ELAI-000099), and the headword 'register' stands on the same title's LibreTexts remix. Clause by clause: (i) variations in communication — both carriers state speech varying with community, audience and context. (ii) including register — the remix names and defines register for speech, formal against informal. (iii) begin to explain — the textbook's three formality factors (familiarity, social similarity and power, context) are the beginnings of an explanation a Stage 6 learner can give. The register clause is carried, on the flagged two-carrier basis; no other clause is left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 6SLr.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources: Essentials of Linguistics, 2nd edition (2022), Chapter 10, and Essentials of Linguistics Remix 2.0 (LibreTexts), §7.10 (Knowledge Bank 144); carrying lines quoted in definition_verification, with the partial-carriage flag stated there.",
+  "covering_objective_code": "6SLr.02",
+  "covering_objective_text_a3": "Begin to explain variations in communication, including register.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6SLr.02",
+   "objective_text": "Begin to explain variations in communication, including register.",
+   "relation": "NEAR MATCH supplemental: Anderson et al., §10.4's 'contextual style' — the formality of the interactional context, varying on a continuum — is the register substance under another headword, filed here as supplemental stock beside the record's register carriage. It is a near match because the section states the variation and its formality mechanism in full but never names it register.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work, labelled NEAR MATCH in the search-phase NEAR-MATCH-LEDGER; not a separate primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "register"
+}

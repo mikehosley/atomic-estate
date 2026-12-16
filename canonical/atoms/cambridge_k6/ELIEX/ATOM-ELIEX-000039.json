@@ -1,0 +1,88 @@
+{
+ "atom_id": "ATOM-ELIEX-000039",
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEX-000033 (3Wv.06, carried by Worcester 1860) under the Full Pass Phase 2 dictionaries brief, 2026-12-16.",
+ "cambridge_k6_mapping": {
+  "description": "Supplemental stock for: use simple figurative language, including sound effects and simple onomatopoeia — a second dictionary definition of onomatopoeia with its own example words (buzz, hum, pewit, whip-poor-will, ding-dong, bow-wow, quack-quack)",
+  "objective_code": "3Wv.06",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/imperialdictinew03ogiluoft/imperialdictinew03ogiluoft_djvu.txt), held as Knowledge Bank 103. The downloaded text was verified byte-complete against the Archive's own file size (11,120,583 bytes) before searching.",
+  "basis": "Cited source held as Knowledge Bank stock (dictionary and reference stratum, KB 103) and read 2026-12-16 from its public-domain full text at the register's access location; the carrying lines for the supplemental filing were read in that source at the places named in definition_verification.",
+  "cited_source": "Ogilvie, John; revised by Charles Annandale. The Imperial Dictionary of the English Language (1882), Vol. 3",
+  "date": "2026-12-16",
+  "evidence": "Ogilvie–Annandale entry ONOMATOPOEIA, quoted in definition_verification.note; entry ONOMATOPE quoted there too.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌɒnəˌmætəˈpiːə/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "SUPPLEMENTAL record built 2026-12-16 in the Full Pass Phase 2 dictionaries tranche: distilled from Ogilvie–Annandale, The Imperial Dictionary of the English Language (1882), Vol. 3, entries ONOMATOPOEIA and ONOMATOPE (Knowledge Bank 103), as supplemental carriage on ATOM-ELIEX-000033 (objective 3Wv.06, primary carriage Worcester 1860). This record is corroborating definition-and-example stock only; it is NOT a primary coverage claim. Its example set (buzz, hum, pewit, whip-poor-will, ding-dong, bow-wow, quack-quack) is the largest held example set for the headword in the dictionary stratum.",
+  "public_domain_source_citation": "Ogilvie, John; revised by Charles Annandale. The Imperial Dictionary of the English Language (1882)",
+  "verified_definition": "Onomatopoeia is the formation of words by imitation of sounds — buzz and hum among verbs, pewit and whip-poor-will among nouns, and ding-dong, bow-wow and quack-quack among sound-words — and an onomatope is a single word formed to resemble the sound made by the thing it signifies. Words formed this way naturally suggest the objects or actions producing the sound."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000032",
+    "reinforcement_atom_id": "ATOM-ELIEX-000033",
+    "remedial_atom_id": "ATOM-ELIEX-000039"
+   },
+   "semantic_transformation_rules": [
+    "name_words_that_imitate_sounds",
+    "use_sound_effect_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_WORK",
+    "FIGURATIVE_PHRASE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000033"
+   ],
+   "trigger_patterns": [
+    "\\bonomatopoeia\\b",
+    "\\bding-dong\\b",
+    "\\bbow-wow\\b",
+    "\\bquack-quack\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITTEN_WORK",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Entry read 2026-12-16 from the public-domain Internet Archive full text named in citation_verification (Ogilvie–Annandale 1882, Vol. 3), held as Knowledge Bank 103.",
+  "cited_source": "Ogilvie, John; revised by Charles Annandale. The Imperial Dictionary of the English Language (1882), Vol. 3",
+  "date": "2026-12-16",
+  "evidence": "Entry ONOMATOPOEIA: 'Lit. name-making or word-making; the formation of words by imitation of sounds; thus, the verbs buzz, hum, or the nouns pewit, whip-poor-will, &c., are produced by onomatopoeia. Words thus formed naturally suggest the objects or actions producing the sound... such as ding-dong, bow-wow, quack-quack, buzz.' Entry ONOMATOPE: 'A word formed to resemble the sound made by the thing signified.'",
+  "note": "Supplemental filing against 3Wv.06 ('Use simple figurative language, including sound effects and simple onomatopoeia'): the entry defines the figure and stocks it with example words at child-usable level (buzz, hum, ding-dong, bow-wow, quack-quack). Primary carriage of the objective stands on ATOM-ELIEX-000033 (Worcester 1860); this record adds a second, independent dictionary authority and a larger example set. Near match only in the filing sense: a definition of the figure, not a teaching statement of the skill.",
+  "ogilvie_annandale_1882_entry_evidence": "the formation of words by imitation of sounds; thus, the verbs buzz, hum, or the nouns pewit, whip-poor-will, &c., are produced by onomatopoeia",
+  "ogilvie_annandale_1882_headword": "ONOMATOPOEIA (with ONOMATOPE)",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), as carried on the standing record ATOM-ELIEX-000033.",
+  "covering_objective_code": "3Wv.06",
+  "covering_objective_text_a3": "Use simple figurative language, including sound effects and simple onomatopoeia.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "SUPPLEMENTAL ONLY: this record carries no primary coverage. It is filed as supplemental carriage on ATOM-ELIEX-000033, which stands as the primary record for 3Wv.06.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "SUPPLEMENTAL_CARRIAGE_NOT_COVERAGE",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "onomatopoeia"
+}

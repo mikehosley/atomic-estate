@@ -1,0 +1,88 @@
+{
+ "atom_id": "ATOM-ELIEX-000036",
+ "cambridge_k6_mapping": {
+  "description": "Identify possible meanings of unfamiliar words by looking the word up: a dictionary gives all the possible meanings of a word, and the reader selects the definition that fits the passage",
+  "objective_code": "2Rv.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 from their public-domain full texts at Internet Archive: McCall & Houser, The McCall Speller (1925; 1928) (https://archive.org/stream/mccallspeller0000will/mccallspeller0000will_djvu.txt), held as Knowledge Bank 148; Rice, Lessons on the Use of Books and Libraries (1920) (https://ia600800.us.archive.org/6/items/lessonsonuseofbo0000osri/lessonsonuseofbo0000osri.pdf), held as Knowledge Bank 147; Wiswell, How to Use Reference Books (1916) (https://dn710707.ca.archive.org/0/items/howtousereferen00wiswgoog/howtousereferen00wiswgoog_djvu.txt), held as Knowledge Bank 146. US BASIS ONLY for all three: each is held on the United States public-domain basis alone (pre-1930 publication); the authors' death years were not verified and no life-plus-70 claim is made for any of them — that flag stands on this record's face.",
+  "basis": "Cited sources held as Knowledge Bank 148 (McCall & Houser 1925; 1928), 147 (Rice 1920) and 146 (Wiswell 1916), all US basis only, flagged; the meanings routine was checked in each source at the places named in definition_verification, and each was checked as carrying the record's material.",
+  "cited_source": "McCall & Houser, The McCall Speller (1925; 1928) — US BASIS ONLY; with Rice (1920) and Wiswell (1916), US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "McCall, Grade Six (p. 67): 'you will find... all the possible meanings of the word'; set exercise: 'Look up the following words in a large dictionary and find all the meanings for each word.' Rice (pp. 23-25): 'Probably the most valuable single use of the dictionary is for learning the meanings of words that are new to us.' Wiswell (p. 61): the reader must 'select that definition, if any, which applies to its use in the particular passage in mind.' All quoted in full in definition_verification.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈpɒsɪbəl ˈmiːnɪŋz/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Routine record built 2026-12-16 in the search-phase tranche (W2, dictionary skills cluster), carrying objective 2Rv.01. Carrying lines from McCall & Houser (1925; 1928), Rice (1920) and Wiswell (1916) are quoted verbatim in definition_verification. US BASIS ONLY — Knowledge Bank 146, 147 and 148 are each held on the United States public-domain basis alone; no life-plus-70 claim is made for these sources. Process atom: the payload is the identifying routine itself (look the unfamiliar word up, read the meanings the dictionary gives for it, pick the one that fits), not any single meaning found by it. PITCH FLAG (partial carriage, stated honestly): the carrying lessons stand at Grade Six (McCall), grades 6 or 4-5 (Rice) and in a general reference-skills manual (Wiswell); no source in this pass pitches the routine at Stage 2 itself, though each states it as the beginner's dictionary routine without grade restriction.",
+  "public_domain_source_citation": "McCall & Houser, The McCall Speller (1925; 1928) — US BASIS ONLY; Rice, Lessons on the Use of Books and Libraries (1920) — US BASIS ONLY; Wiswell, How to Use Reference Books (1916) — US BASIS ONLY",
+  "verified_definition": "Routine — possible meanings: when a reader meets a word that is new to them, the dictionary is the tool for identifying what it can mean. A large dictionary gives all the possible meanings of the word (McCall & Houser, 1925; 1928); its definitions for one word stand as a numbered series, and the reader identifies the word's meaning in the passage by selecting, among those possible meanings, the definition that fits the word's use there (Rice, 1920; Wiswell, 1916). Rice states the routine's purpose directly: 'Probably the most valuable single use of the dictionary is for learning the meanings of words that are new to us.'"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000007",
+    "reinforcement_atom_id": "ATOM-ELIEX-000036",
+    "remedial_atom_id": "ATOM-ELIEX-000016"
+   },
+   "semantic_transformation_rules": [
+    "look_up_unfamiliar_word",
+    "read_all_given_meanings",
+    "select_meaning_that_fits_passage"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "DICTIONARY_LOOKUP",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000016",
+    "ATOM-ELIEX-000034"
+   ],
+   "trigger_patterns": [
+    "\\bpossible meanings\\b",
+    "\\bunfamiliar word\\b",
+    "\\blook up\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "REFERENCE_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Meanings passages read 2026-12-16 from the public-domain Internet Archive full texts named in citation_verification: McCall & Houser (1925; 1928), Grade Six, Test and Study Exercises, p. 67, held as Knowledge Bank 148; Rice (1920), 'Definitions of Words in the Dictionary', pp. 23-25, held as Knowledge Bank 147; Wiswell (1916), 'Selection from a Series of Definitions', pp. 59-62, held as Knowledge Bank 146. US BASIS ONLY, as flagged in citation_verification.",
+  "cited_source": "McCall & Houser, The McCall Speller (1925; 1928) — US BASIS ONLY; Rice, Lessons on the Use of Books and Libraries (1920) — US BASIS ONLY; Wiswell, How to Use Reference Books (1916) — US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "McCall (Grade Six, p. 67): 'In a large, unabridged dictionary, in addition to the material given in your small dictionary, you will find the foreign word from which the English word has been derived; all the possible meanings of the word; and examples of the use of the word.' Set exercise (11th Week): 'Look up the following words in a large dictionary and find all the meanings for each word: bargain, incline, decline, effect and suspect.' Rice (pp. 23-25): 'Probably the most valuable single use of the dictionary is for learning the meanings of words that are new to us. This lesson is intended to help you learn to do this quickly and correctly.' Worked example on tenor in the sentence 'What was the tenor of his remarks?': the entry's definitions 'are given in five numbered paragraphs. You must select the right definition in one of these paragraphs.' Wiswell (pp. 59-62): 'It is obvious that, in the study of any word having several definitions, care is required to discriminate between the various shades of meaning and to select that definition, if any, which applies to its use in the particular passage in mind.'",
+  "mccall_1925_1928_entry_evidence": "In a large, unabridged dictionary... you will find... all the possible meanings of the word; and examples of the use of the word.",
+  "mccall_1925_1928_headword": "Possible meanings (Grade Six, Aids to Spelling, p. 67)",
+  "note": "Clause by clause against 2Rv.01 ('Identify possible meanings of unfamiliar words encountered in reading'): (i) possible meanings — carried in McCall's exact words: the dictionary gives 'all the possible meanings of the word', and the set exercise is to 'find all the meanings for each word'. (ii) unfamiliar words — carried by Rice: the routine is for 'words that are new to us'. (iii) encountered in reading — carried by the worked forms: Rice's example word is met inside a quoted sentence and his exercise sets words italicised in sentences; Wiswell's selection is of the definition applying 'to its use in the particular passage in mind'. (iv) identify — the routine's act is identification by lookup and selection among the given meanings, stated by all three sources. PITCH FLAG (partial carriage, stated honestly): McCall's statement stands in Grade Six, Rice's definitions lesson is pitched at grade 6 (or also 4 and 5) in his contents, and Wiswell writes a general manual; the Stage 2 form of the routine — look the new word up and read the meanings given for it — is the first step each source states, but no source in this pass pitches the routine at Stage 2 itself.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json) and the coverage map of 2026-12-16, where this objective stood classed 'not covered' with no carrying record. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Search-phase tranche (W2, dictionary skills cluster), 2026-12-16. Carrying stock: McCall & Houser, The McCall Speller (1925; 1928), Grade Six, p. 67 (Knowledge Bank 148; US basis only, flagged on this record's face); Rice, Lessons on the Use of Books and Libraries (1920), 'Definitions of Words in the Dictionary', pp. 23-25 (Knowledge Bank 147; US basis only); Wiswell, How to Use Reference Books (1916), 'Selection from a Series of Definitions', pp. 59-62 (Knowledge Bank 146; US basis only); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Rv.01",
+  "covering_objective_text_a3": "Identify possible meanings of unfamiliar words encountered in reading.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "None recorded: no covering objective for this atom's material at any other stage is entered; the assigned objective above is the sole covering objective of record. The pitch flag in definition_verification.note stands: the carrying lessons are pitched above Stage 2 in their own books.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "possible meanings"
+}

@@ -24,6 +24,6 @@ Parent source: Genung, Handbook of Rhetorical Analysis (KB 086) · family DEEP-H
 
 **Voice: written artefact stands (the marked-up piece, principles named against its parts, is the evidence).**
 
-**Bibliography.** Genung, John Franklin. Handbook of Rhetorical Analysis. 1888. the company source library (PD verified both bases). Carries this record's method.
+**Bibliography.** Genung, John Franklin. Handbook of Rhetorical Analysis. 1888. Knowledge Bank 086 (PD verified both bases). Carries this record's method.
 
 **Address.** DH16 · Genung, Handbook of Rhetorical Analysis · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

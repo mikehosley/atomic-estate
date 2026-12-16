@@ -1,0 +1,7 @@
+# AMENDMENT (staged) — INT-IELTS-SPEAK6 · evidence extension from the mock corpus
+
+**State: STAGED AMENDMENT** (Phase 2 mop-up, 16 Dec 2026). The finished record INT-IELTS-SPEAK6.md is not altered; this amendment extends its evidence basis and is filed beside it for the coordinator's merge. Standard-neutral, house words; attribution in `mock-accounting.md` only.
+
+**Basis.** The finished record rested on the crash course's plain-language criteria teaching and course material. The mock corpus evidences the clarity standard in assessor practice: pronunciation is a standing feedback heading (~187 criterion mentions across the corpus), several samples are titled and built around pronunciation and fluency at the top level, and feedback addresses sounds, word stress and rhythm as intelligibility matters — the corpus's candidates speak in a wide range of home accents, and no feedback segment treats accent itself as the defect; unclear sounds and misplaced stress are. That is the record's "clarity, not nativeness" standard observed in use. (Caption caveat: the transcripts evidence what assessors *say* about pronunciation, never the sounds themselves — the amendment claims the stated standard only.) The statement stands unchanged.
+
+**Amendment to the record's Evidence basis line, proposed:** add — "and the 45-sample held performance corpus (mop-up pass, 16 Dec 2026): assessor feedback applying the intelligibility standard — sounds, stress and rhythm — across a range of home accents, accent itself never treated as the defect."

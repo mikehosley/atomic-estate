@@ -1,0 +1,105 @@
+{
+ "atom_id": "ATOM-ELAT-000095",
+ "cambridge_k6_mapping": {
+  "description": "Recognise explicit and implicit ways in which the theme of a text is conveyed — a theme may be stated openly, or carried implicitly in a story, image or parable that the reader must apprehend for himself",
+  "objective_code": "6Ri.15",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "citations": [
+   {
+    "claim": "Quiller-Couch attests the implicit way: great literature 'teaches by apprehension not by comprehension' (Lecture II) — its meaning is grasped inwardly, not stated and seized as a proposition; and the Gospel parables carry their teaching in story form, told 'with such sweet austerity of art' (Lecture X), with theme named as such of the Book of Job ('as theme, thought and utterance soar up together')",
+    "source": "Quiller-Couch, On the Art of Reading (1920), Lectures II and X; Project Gutenberg #16579; Knowledge Bank 187",
+    "verified": true
+   },
+   {
+    "claim": "Quiller-Couch attests the explicit way by his own practice and statement: a work may present its 'central idea' openly and 'begin and end upon the text' (Preface)",
+    "source": "Quiller-Couch, On the Art of Reading (1920), Preface; Knowledge Bank 187",
+    "verified": true
+   },
+   {
+    "claim": "Edition: first edition Cambridge University Press, 1920; lectures delivered at Cambridge 1916–1917; read at Project Gutenberg #16579 (text of the 1939 reprint recording the 1920 first edition)",
+    "source": "Project Gutenberg #16579 title matter; Knowledge Bank 187",
+    "verified": true
+   }
+  ],
+  "status": "verified"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/θim kənˈveɪd/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Integration normalisation, 2026-12-16: this record was authored in search round two (worker R2-D) in a dialect form and held out of the estate at integration; it is carried here into the bank's standard form — linguistic_container_type from its part_of_speech; couplers rebuilt with the record's own routing ids in downstream_routing_pointers, the remedial atom as front-coupler prerequisite, and transformation rules drawn from its definition and grammatical pattern; status_diagnostics in the standard three-flag form (the worker's container_class, coverage and crosswalk_status stood as: container_class='reading — theme, explicit and implicit', coverage='single', crosswalk_status='new record, search round two R2-D (2026-12-16)'); core_lexical_properties gained verified_definition and public_domain_source_citation from its definition_verification and phonetics from its ipa_us; the worker's lexical fields stand in this note, the atom core holding only the five schema keys (A22). Worker's lexical fields, as filed: antonyms = [\"explicit statement of theme\"]; collocations = [\"the theme is conveyed through the story\", \"an implicit theme\", \"state the theme explicitly\"]; connotation = \"neutral\"; domain = \"reading / theme and meaning\"; examples = [\"A fable that ends 'And so we learn that …' states its theme explicitly.\", \"A parable carries its theme implicitly: the teaching is in the story, and the reader apprehends it.\", \"In 'Job', theme, thought and utterance rise together rather than the theme being announced apart from the telling.\"]; frequency_band = \"core\"; grammatical_pattern = \"theme (noun) + conveyed (passive participle) + explicitly / implicitly (adverb)\"; ipa_us = \"/θim kənˈveɪd/\"; morphology = \"theme (noun) + convey (verb, con- + via) + explicit / implicit (adjectives, Latin)\"; part_of_speech = \"noun phrase (reading term)\"; register = \"school reading / literary\"; semantic_field = \"theme / interpretation\"; synonyms = [\"theme stated or implied\"].",
+  "public_domain_source_citation": "Knowledge Bank 187 (Quiller-Couch 1920, Preface, Lectures II and X)",
+  "verified_definition": "The two ways a text's theme reaches the reader: explicitly, when the theme is stated openly in the text; implicitly, when the theme is carried in the story, its images and events, and must be apprehended by the reader rather than read off a statement"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000025",
+    "reinforcement_atom_id": "ATOM-ELAT-000095",
+    "remedial_atom_id": "ATOM-ELICR-000013"
+   },
+   "semantic_transformation_rules": [
+    "distinguish_theme_stated_from_theme_implied",
+    "apprehend_theme_carried_in_story_and_image"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000013"
+   ],
+   "trigger_patterns": [
+    "\\btheme\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "basis": "Quiller-Couch (1920): literature teaches by apprehension, not comprehension (Lecture II) — the implicit conveyance; a work may present its central idea openly and begin and end upon its text (Preface) — the explicit conveyance; parable as story carrying teaching and theme named of Job (Lecture X)",
+  "definition": "The two ways a text's theme reaches the reader: explicitly, when the theme is stated openly in the text; implicitly, when the theme is carried in the story, its images and events, and must be apprehended by the reader rather than read off a statement",
+  "method": "period-attestation",
+  "source_citation": "Knowledge Bank 187 (Quiller-Couch 1920, Preface, Lectures II and X)",
+  "verified": true
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Recognise explicit and implicit ways in which the theme of a text is conveyed' at Stage 6, Reading comprehension strand (Ri). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json. Stage reasoning faced: the attesting lectures were delivered to university men, but the distinction they draw is a recognition distinction, and Stage 6 is the framework's highest primary stage; the record carries the substance at recognition level, which is what the objective asks.",
+  "covering_objective_code": "6Ri.15",
+  "covering_objective_text_a3": "Recognise explicit and implicit ways in which the theme of a text is conveyed.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "pragmatic_notes": "Partial attestation honestly marked (documentation_incomplete): the explicit/implicit pairing is assembled across three places in the book, not quoted from one taxonomy passage. Documentation marker basis: Quiller-Couch nowhere prints an explicit/implicit taxonomy of theme in a single passage: the pairing is assembled from the Preface (stated central idea / text), Lecture II (apprehension versus comprehension) and Lecture X (parable; theme named of Job). The lectures are also pitched at university readers; the stage reasoning — Stage 6 is the top primary stage and the objective is recognition, the lectures' distinction is stated in plain terms — is faced in stage_verification. Residue named here; publication does not wait on it. Named residue: a period school-level text pairing explicit statement with implicit conveyance of theme as a named two-way distinction",
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Ri.15",
+   "objective_text": "Recognise explicit and implicit ways in which the theme of a text is conveyed.",
+   "relation": "Limited corroboration, limit stated on its face. Meiklejohn's Examination Questions (reprinted real papers) set, on a passage of Pope, the question: 'Write in prose the meaning of this passage, and show how the last four lines illustrate the theme of the first four.' Theme is here named as a property of a text passage which a reader must recognise and show at work — the recognition act the objective names, in its implicit form (the theme is carried in the verse and must be brought out, not read off a statement). Nothing in either grammar attests theme stated explicitly, and neither book pairs the two ways as a distinction; the host record's residue therefore stands unchanged, and this filing is filed as corroboration of the recognition act only, not as an upgrade of the host's attestation.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "theme conveyed explicitly and implicitly"
+}

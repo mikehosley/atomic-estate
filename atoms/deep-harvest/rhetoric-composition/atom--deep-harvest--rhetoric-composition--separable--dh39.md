@@ -24,6 +24,6 @@ Parent source: Scott & Denney, Composition-Rhetoric (KB 059) · family DEEP-HARV
 
 **Voice: written artefact stands (the adapted lesson, with the pupil writing it governs, is the evidence).**
 
-**Bibliography.** Scott, Fred Newton & Denney, Joseph Villiers. Composition-Rhetoric. 1898. the company source library (PD verified both bases). Flank: Herrick & Damon, Composition and Rhetoric for Schools (1902), KB 060 (US basis only, flagged on its face). Carries this record's adaptation doctrine.
+**Bibliography.** Scott, Fred Newton & Denney, Joseph Villiers. Composition-Rhetoric. 1898. Knowledge Bank 059 (PD verified both bases). Flank: Herrick & Damon, Composition and Rhetoric for Schools (1902), KB 060 (US basis only, flagged on its face). Carries this record's adaptation doctrine.
 
 **Address.** DH39 · Scott & Denney, Composition-Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

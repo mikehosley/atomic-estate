@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELAW-000060",
+ "target_lexical_unit": "proper order",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Develop a simple sequence of known actions or events by ordering sentences and then adding to them — determine the proper order of given events and facts, rearrange and group them, then write a connected piece adding further known facts at the proper places",
+  "objective_code": "1Ws.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Building a sequence by ordering given material and then adding to it, as Scott and Denney set it in Elementary English Composition (1900), Narration assignments (pp. 136-138): the pupil is handed facts out of order — first the facts of a ball game ('In what order should the following facts about a base-ball game be arranged? Should any be omitted? Should any be united?', assignment g), then twenty-seven facts about Longfellow, each stated as a full sentence ('Determine the proper order of events and facts in the following. Should any be united?', assignment h) — and then writes the piece out: 'Having rearranged and grouped the facts about Longfellow, write a connected biography, adding at the proper places other facts that you know about him or his poems' (assignment i). In house words: put the given sentences in the order the events happened, join or drop as the order requires, then write the connected sequence and add what else you know where it belongs.",
+  "public_domain_source_citation": "Scott & Denney, Elementary English Composition (1900)",
+  "phonetics": {
+   "ipa": "/ˈprɒpə ˈɔːdə/",
+   "syllable_count": 4,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search Phase W8 (writing-side composition cluster), 2026-12-16: distilled from Scott & Denney, Elementary English Composition (1900) (Knowledge Bank 150), Narration — Oral and Written, assignments (g)-(i), pp. 136-138, carrying objective 1Ws.01; carrying lines quoted in definition_verification. The given material in assignment (h) is twenty-seven numbered items, each a complete sentence; the book calls them 'facts', and the record's claim is the act the assignments state — ordering that sentence-stated material and then adding to it in connected writing."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bproper order\\b",
+    "\\border of events\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ],
+   "semantic_transformation_rules": [
+    "order_the_given_sentences",
+    "group_and_unite",
+    "add_facts_at_proper_places"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000060",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "advancement_atom_id": "ATOM-ELAW-000013"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Scott & Denney, Elementary English Composition (1900)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Scott & Denney's Elementary English Composition (https://archive.org/download/elementaryengli03denngoog/elementaryengli03denngoog_djvu.txt); the Narration chapter assignments were read at the carrying passages. Source held as Knowledge Bank 150.",
+  "note": "Carrying lines (Scott & Denney, Elementary English Composition, Narration — Oral and Written, pp. 136-138): assignment (g): 'In what order should the following facts about a base-ball game be arranged? Should any be omitted? Should any be united?' assignment (h): 'Determine the proper order of events and facts in the following. Should any be united?' — followed by twenty-seven numbered facts about Longfellow, each stated as a complete sentence (e.g. '(1) Henry Wadsworth Longfellow expected to become a lawyer, but on graduation from college was appointed to a professorship.'). assignment (i): 'Having rearranged and grouped the facts about Longfellow, write a connected biography, adding at the proper places other facts that you know about him or his poems.' Clause by clause: a simple sequence of known actions or events — the facts are known material about a game and a life, and the sequence is the order of the events; by ordering sentences — the material is ordered, and in (h) it is given as sentences; and then adding to them — the connected writing adds further known facts at the proper places. The definition text is synthesised in house words for this record."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Scott & Denney, Elementary English Composition (1900)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Scott & Denney's Elementary English Composition (https://archive.org/download/elementaryengli03denngoog/elementaryengli03denngoog_djvu.txt); the cited assignments were read at the carrying passages. Source held as Knowledge Bank 150.",
+  "basis": "Cited source held as Knowledge Bank 150 (Scott & Denney, Elementary English Composition, 1900); the Narration chapter assignments (g)-(i) were read in full in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.note (assignments g, h, i, pp. 136-138)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ws.01",
+  "covering_objective_text_a3": "Develop a simple sequence of known actions or events, e.g. by ordering sentences and then adding to them.",
+  "date": "2026-12-16",
+  "basis": "Search Phase W8 (writing-side composition cluster), 2026-12-16: covering objective 1Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "3Ws.01",
+   "objective_text": "Write a logical sequence of events or ideas, e.g. to develop the plot of a story.",
+   "stage": 3,
+   "relation": "Same ordering doctrine at Stage 3's level: events and facts placed in their proper order is the logical-sequence act; the Stage 3 primary carriage is ATOM-ELAW-000047 (Bain). Supplemental only.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  }
+ ]
+}

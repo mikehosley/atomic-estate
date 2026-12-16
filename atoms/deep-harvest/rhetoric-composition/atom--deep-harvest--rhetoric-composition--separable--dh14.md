@@ -24,6 +24,6 @@ Parent source: Harvard English C sequence (KB 039) · family DEEP-HARVEST · kin
 
 **Voice: the delivered forensic is the evidence; the written text stands behind it, and voice ingestion is its native capture.**
 
-**Bibliography.** Harvard University Catalogue 1894–95 — English C sequence (briefs, then forensics). the company source library (PD verified). Carries this record's form and its capstone place.
+**Bibliography.** Harvard University Catalogue 1894–95 — English C sequence (briefs, then forensics). Knowledge Bank 039 (PD verified). Carries this record's form and its capstone place.
 
 **Address.** DH14 · Harvard English C sequence · Senior · DEEP-HARVEST · voice-carried · SEPARABLE

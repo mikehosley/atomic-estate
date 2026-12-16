@@ -1,0 +1,52 @@
+{
+ "filing_id": "PARTIAL-5Wp.03",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "5Wp.03",
+  "framework_text": "Begin to choose appropriate ways to lay out and present texts to suit the purpose and audience (handwritten, printed and onscreen).",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA3ELAT3",
+   "parent_code": "WA3ELAT3",
+   "atom_file": "atoms/year-03/elat/atom--year-03--elat--separable--wa3elat3.md",
+   "crosswalk_objectives": [
+    "3Rs.03",
+    "5Wp.03"
+   ],
+   "crosswalk_gap_elements": [
+    "Layout-for-purpose sits at Stage 5 in 0058, on the production side.",
+    "Digital navigation symbols/features: no 0058 counterpart."
+   ]
+  },
+  {
+   "atom_id": "WA4ELAT3",
+   "parent_code": "WA4ELAT3",
+   "atom_file": "atoms/year-04/elat/atom--year-04--elat--separable--wa4elat3.md",
+   "crosswalk_objectives": [
+    "4Rs.03",
+    "5Wp.03"
+   ],
+   "crosswalk_gap_elements": [
+    "Text navigation features for readability (including digital menus and links): no 0058 counterpart."
+   ]
+  },
+  {
+   "atom_id": "WA5ELYC4",
+   "parent_code": "WA5ELYC4",
+   "atom_file": "atoms/year-05/elyc/atom--year-05--elyc--separable--wa5elyc4.md",
+   "crosswalk_objectives": [],
+   "crosswalk_gap_elements": [
+    "Digital-tool creation: no 0058 counterpart. (NOT_CARRIED atom; filed separately as SUPP-WA5ELYC4.)"
+   ]
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "WA carries layout-for-purpose from the reading side (Years 3–4: what layout and navigation features are for, and how they help a reader) and digital production for a named purpose and audience at Year 5 (WA5ELYC4). Together they supplement the objective's purpose-and-audience core.",
+ "what_still_stands": "Not closed. The objective is a production-side CHOICE among handwritten, printed and onscreen presentation; WA's layout carriage is identification-side, its digital carriage is creation (not layout choice), and the handwritten/printed modes are not WA material here. Phase 1 also records this objective inside the on-screen evidence-class question; a supplemental WA filing does not lift that position. Objective stays covered-partial, supplemented."
+}

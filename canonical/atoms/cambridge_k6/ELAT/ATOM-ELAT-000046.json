@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAT-000046",
+ "target_lexical_unit": "blurb",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Make choices about books to read for pleasure, including based on blurbs and reviews — blurb: the short summary printed on a book's back cover or inside flap, read before choosing, so the choice is made on the book's own promise and on other readers' verdicts",
+  "objective_code": "3Ra.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "In house words, from Reading Rockets (2026) and the DfE Reading Framework (2023): a reader tasting books samples each one by checking the cover, reading the summary on the back or inside flap, and trying a page or two before deciding what to take; and choices in a reading classroom are also steered by other readers' reviews — short pupil reviews displayed in and on the books, and notes of what pupils who read a book also enjoyed. Choosing on blurbs and reviews is choosing on the summary's promise plus the verdicts of readers who went before.",
+  "public_domain_source_citation": "Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber) ; Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "phonetics": {
+   "ipa": "/blɝb/",
+   "syllable_count": 1,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from Reading Rockets' 101 Activities (Knowledge Bank 158), no. 1 (Book tasting), with the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8, carrying choice and peer reviews. FLAGGED on the wording residue named in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000045"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bblurb\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000046",
+    "reinforcement_atom_id": "ATOM-ELAT-000045",
+    "advancement_atom_id": "ATOM-ELAT-000047"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber) ; Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number). Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "reason": "Carrying lines: (Reading Rockets, 101 Activities, no. 1, Book tasting): 'Build a stack of books by collecting a variety of titles from different sections of the library, then sample each one by checking the cover, reading the summary on the back or inside flap, and trying a page or two. Check out all the titles you are ready to devour!' (DfE, Section 8, 'Peer influencers'): 'Advertise what others have enjoyed through classroom displays, signs and sticky notes in the books themselves: Pupils who read this book also enjoyed…' and 'Ask pupils to provide a two- or three-word book review'. (DfE, Section 8, 'Choice and motivation'): 'Being able to choose is a powerful motivator.' FLAGGED on this residue: neither source uses the word 'blurb' — the Framework was searched and the word does not occur in it at all; Reading Rockets carries the blurb in substance, as 'the summary on the back or inside flap', sampled as the basis of a choice. The definition names that substance by the objective's own word, in house words, and stands flagged on the wording only."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber) ; Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number). Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Ra.04",
+  "covering_objective_text_a3": "Make choices about books to read for pleasure, including based on blurbs and reviews.",
+  "date": "2026-12-16",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 3Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": []
+}

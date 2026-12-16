@@ -6,8 +6,8 @@
   "stage": "Stage 5 (Grade 5)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'answer' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLg.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'answer' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLg.03 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Answer').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 5SLg.03; carrying line quoted in definition_verification. Unit note: 'answer' is also the target unit of ATOM-ELAI-000002 under objective 1SLm.02 on a dictionary route; this record carries the word under 5SLg.03 on Cook's distinct discussion line, the two records holding different stock.",
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 5SLg.03; carrying line quoted in definition_verification. Unit note: 'answer' is also the target unit of ATOM-ELAI-000002 under objective 1SLm.02 on a dictionary route; this record carries the word under 5SLg.03 on Cook's distinct discussion line, the two records holding different stock.",
   "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "verified_definition": "To speak or write in return to, as in return to a call or question, or to a speech, declaration, argument, or the like; to reply to (a question, remark, etc.); to respond to."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "note": "Carrying lines (Cook, The Play Way, Ch. III, p. 67): “Questions are asked in such a way that (theoretically) every one is anxious to answer at once. A matter is expounded in such a way that, even while the master is speaking, half the class is bursting with questions, and the other half bursting to tell the master what he apparently doesn't know or has chanced to overlook” — asking and answering as one movement, the answers and questions together refining what was expounded. Webster 1913 sense check: to 'answer' is to speak in return to a question or speech — the answering half of the exchange Cook describes.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLg.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter III, Self-Government (p. 67); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLg.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter III, Self-Government (p. 67) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "5SLg.03",
   "covering_objective_text_a3": "Extend a discussion by asking and answering questions to refine ideas.",
   "date": "2026-12-15",

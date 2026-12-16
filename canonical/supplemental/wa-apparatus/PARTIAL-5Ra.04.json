@@ -1,0 +1,53 @@
+{
+ "filing_id": "PARTIAL-5Ra.04",
+ "filing_type": "SUPPLEMENTAL_PLACEMENT",
+ "placement_label": "NEAR MATCH — supplemental filing under the placement-speed ruling of 16 Dec 2026 08:34. This filing is NOT coverage of any Cambridge objective; coverage classes move only on real carriage under the yield rule.",
+ "date": "2026-12-16",
+ "phase": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA stock, 17 covered-partial objectives assessment",
+ "cambridge_objective": {
+  "code": "5Ra.04",
+  "framework_text": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.",
+  "verified_against": "canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json"
+ },
+ "before_class": "covered-partial (Phase 1 named-gap register, 2026-12-16)",
+ "phase2_disposition": "SUPPLEMENTED — the objective is not closed by WA carriage; the residue named below stands.",
+ "wa_scaffold_read": [
+  {
+   "atom_id": "WA4ELYT1",
+   "parent_code": "WA4ELYT1",
+   "atom_file": "atoms/year-04/elyt/atom--year-04--elyt--separable--wa4elyt1.md",
+   "crosswalk_objectives": [
+    "4Ri.16",
+    "5Ra.04"
+   ],
+   "crosswalk_gap_elements": [
+    "The when/where dimension of texts sits at Stage 5 in 0058, framed as reader response."
+   ]
+  },
+  {
+   "atom_id": "WA5ELICO1",
+   "parent_code": "WA5ELICO1",
+   "atom_file": "atoms/year-05/elico/atom--year-05--elico--separable--wa5elico1.md",
+   "crosswalk_objectives": [
+    "5Ri.16",
+    "5Ra.04"
+   ],
+   "crosswalk_gap_elements": [
+    "Author-corpus specification and context-representation analysis: no direct 0058 counterpart."
+   ]
+  },
+  {
+   "atom_id": "WA5ELYT1",
+   "parent_code": "WA5ELYT1",
+   "atom_file": "atoms/year-05/elyt/atom--year-05--elyt--separable--wa5elyt1.md",
+   "crosswalk_objectives": [
+    "5Ra.04"
+   ],
+   "crosswalk_gap_elements": [
+    "Text-as-product-of-its-context analysis: no direct 0058 counterpart; 0058 carries the when/where dimension only as reader response."
+   ]
+  }
+ ],
+ "wa_carriage_now_fully_distilled": "WA carriage works the when-and-where dimension thoroughly from the text side: comparing depictions across eras, and describing how a text bears the marks of the time and place it was made. Filed as supplemental context material for the objective.",
+ "what_still_stands": "Not closed — the direction differs. 0058 asks about the READER's when and where changing the reaction; WA analyses the TEXT's when and where of creation. The WA5ELICO1 container also carries the Australian author-corpus specification (literature by Aboriginal and Torres Strait Islander, Australian and world authors), which is corpus-fused WA content and stays on the WA side; the atom had already separated it out. Objective stays covered-partial, supplemented."
+}

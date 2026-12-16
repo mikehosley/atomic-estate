@@ -1,0 +1,93 @@
+{
+ "atom_id": "ATOM-ELAT-000083",
+ "cambridge_k6_mapping": {
+  "description": "Show understanding of punctuation, including speech marks, and simple grammar when re-reading text",
+  "objective_code": "2Rg.01",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text of The Mother Tongue, Book I (1900), at https://archive.org/stream/mothertonguebook00arno_0/mothertonguebook00arno_0_djvu.txt — preface, sections 129-140 (quotation marks), section 137 (re-punctuation from memory), section 140 (finding quotation marks in the pupil's own Reader) and sections 354-355 (Part II grammar: conjunctions) read at the carrying passages.",
+  "basis": "Cited source held as Knowledge Bank 155 (Arnold & Kittredge, The Mother Tongue, Book I, 1900). RECORDED PLAINLY: the Knowledge Bank 155 entry as filed drew only the book's story-retelling/sequence substance; it did NOT draw the punctuation and speech-marks lessons this objective needs. Those lessons stand in the artefact itself, verified in this pass at the sections quoted in definition_verification; the coordinator files any addendum to Knowledge Bank 155 — this worker does not edit that entry and files no duplicate. Source is a pre-1930 United States publication, public domain; substance distilled in house words under the standing lawful-distillation method.",
+  "cited_source": "Arnold & Kittredge, The Mother Tongue, Book I: Lessons in Speaking, Reading and Writing English (Ginn & Company, 1900), preface and sections 129-140, 354-355",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: section 129's opening ('We have learned the use of the period, the interrogation point, and the apostrophe in making clear the sense of what we read'), the quotation-marks rule of sections 129 and 135, section 137's close-the-book re-punctuation exercise, section 140's direction to find quotation marks in the pupil's Reader and explain their use, and the preface's statement that punctuation uses are explained in the book's first half.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kwoʊˈteɪʃən mɑːrks/",
+   "stress_pattern": "primary-medial",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-B): distilled from Arnold & Kittredge, The Mother Tongue, Book I (1900), carrying objective 2Rg.01 — the Stage 2 step beyond 1Rg.01 (capital letters and full stops on re-reading, ATOM-ELALA-000013): the mark set now includes speech marks, and the understanding is shown in the act of re-reading — finding the marks in a text already read, saying what they enclose and why they are there, and restoring them to an unpunctuated copy from memory of the sense. The book teaches the marks expressly as aids to reading ('in making clear the sense of what we read'), not as writing decoration, which is the objective's exact framing. The 'simple grammar' element is carried by the same book's Part II elementary grammar (e.g. sections 354-355, conjunctions), taken up in the same re-reading posture.",
+  "public_domain_source_citation": "Arnold, S. L. & Kittredge, G. L. The Mother Tongue, Book I (Ginn & Company, 1900) — public-domain text; substance distilled in house words.",
+  "verified_definition": "When a text is read again, its punctuation is part of what the reader now understands and can show. The period, the interrogation point and the apostrophe have already been learned as marks that make clear the sense of what is read. Speech marks — quotation marks — do the same work for spoken words inside a text: they enclose the exact words of a speaker as a direct quotation, so the reader can tell which part is the moon's and which part is the child's in a dialogue poem, and in a fable who says what to whom. A quotation begins with a capital letter and is separated from the rest of the sentence by a mark of punctuation. Understanding is shown when the reader, re-reading, can find the marks, tell what they enclose, explain their use in a new piece from his own Reader, and put the marks back into a copy from which they have been removed — together with the simple grammar of the sentences re-read, such as the joining work of conjunctions."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000065",
+    "reinforcement_atom_id": "ATOM-ELAT-000083",
+    "remedial_atom_id": "ATOM-ELALA-000013"
+   },
+   "semantic_transformation_rules": [
+    "find_speech_marks_and_say_what_they_enclose",
+    "restore_punctuation_to_an_unpunctuated_rereading"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "PUNCTUATION",
+    "SENTENCE",
+    "TEXT_FEATURE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000013"
+   ],
+   "trigger_patterns": [
+    "\\bquotation marks\\b",
+    "\\bspeech marks\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text at https://archive.org/stream/mothertonguebook00arno_0/mothertonguebook00arno_0_djvu.txt ; sections 129-140 at pages 104-112 of the book, preface at pages iii-v, sections 354-355 at pages 245-246.",
+  "cited_source": "Arnold & Kittredge, The Mother Tongue, Book I (1900), preface; sections 129-140; sections 354-355",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Arnold & Kittredge, The Mother Tongue, Book I, 1900). Preface: 'The uses of punctuation marks and capital letters are explained and exemplified in the first half of the book, and ample opportunity is afforded for applying the rules as fast as they are learned.' Section 129 (Quotation Marks): 'We have learned the use of the period, the interrogation point, and the apostrophe in making clear the sense of what we read. In this lesson we shall study other marks of punctuation, called quotation marks.' — on the dialogue poem: 'If the quotation marks were omitted, we should find it hard to tell what part is the moon's and what part is the child's.' — 'Whenever, in writing, the exact words of a person are used (or quoted), these words are enclosed in quotation marks. The quoted words are called a direct quotation.' Section 135, on re-studying the fable of section 134: 'First, every quotation in the Fable begins with a capital letter. Second, every quotation is included in quotation marks. Third, every quotation is separated from the rest of the sentence by some mark of punctuation.' Section 137: 'Copy the story of The Ant and the Grasshopper, omitting all marks of punctuation. Then close your book and see if you can insert the necessary punctuation marks in their proper places.' Section 140: 'Find in your Reader some piece of poetry that contains quotation marks. Explain the use of capitals and quotation marks in it.' Simple grammar in the same re-reading posture: Part II, sections 354-355 (Conjunctions) — 'And is called a conjunction because it joins or connects words', with find-the-conjunction exercises on text sentences. Every element the objective names — punctuation including speech marks, simple grammar, shown when re-reading text — is here stated and exercised as reading work.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 2Rg.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Arnold & Kittredge, The Mother Tongue, Book I (1900), Knowledge Bank 155; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Rg.01",
+  "covering_objective_text_a3": "Show understanding of punctuation, including speech marks, and simple grammar when re-reading text.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Rg.01",
+   "objective_text": "Show understanding of punctuation, including speech marks, and simple grammar when re-reading text.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book I (1887; Knowledge Bank 198), Part First, Lessons XLVI–XLVII (Quotation Marks; Quotations): a four-sentence dialogue is put before the pupil — '“Come and see the morning-glories,” said Henry. “Do they blossom every morning?” asked Ida' — and re-read under questions: whose words are repeated, what the exact words are, what the marks are called and why they stand where they stand. 'When the exact words of a person are repeated by another, they are said to be quoted. The words repeated are called quotations.' 'The little marks [“ ”] that enclose the exact words used by another are called quotation marks.' 'A quoted sentence that gives the exact words of another should begin with a capital letter.' The written exercise then has the pupil place quotation marks in unmarked dialogue sentences. Held as Knowledge Bank 198.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the R2-F2 brief; the host's coverage (the Mother Tongue, Knowledge Bank 155) is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  }
+ ],
+ "target_lexical_unit": "quotation marks (speech marks) — punctuation understood and shown in re-reading"
+}

@@ -1,0 +1,90 @@
+{
+ "atom_id": "ATOM-ELAT-000042",
+ "target_lexical_unit": "silently",
+ "linguistic_container_type": "STANDARD_POS_ADVERB",
+ "cambridge_k6_mapping": {
+  "description": "Begin to read texts silently as well as aloud — silently: reading without voicing the words, hearing the text inwardly, set beside the reading aloud the pupil already does",
+  "objective_code": "2Ra.02",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "In house words, from the DfE Reading Framework (2023): decoding itself can run aloud or silently, and the skilled reader reads silently, sometimes drawing on the text's rhythm and stress to hear the voice of the narrator and the characters inwardly. Beginning silent reading is the pupil's first reading in which the voice comes off the page without sound, alongside the aloud reading he continues.",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "phonetics": {
+   "ipa": "/ˈsaɪləntli/",
+   "syllable_count": 3,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 1 and 6. FLAGGED on the stage distance named in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000041"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bsilently\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000042",
+    "reinforcement_atom_id": "ATOM-ELAT-000041",
+    "advancement_atom_id": "ATOM-ELAT-000043"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "reason": "Carrying lines (DfE, The Reading Framework, July 2023): (Section 1, Simple View of Reading, decoding): reading unfamiliar words by blending sounds 'together, either aloud or silently', and 'reading familiar words accurately and silently at a glance'. (Section 6, 'What a skilled reader can do'): the skilled reader can 'read silently, sometimes drawing on prosodic information to hear the voice of the narrator and characters.' FLAGGED on this residue: the Framework's silent-reading exemplar is a skilled nine-year-old, and its silent decoding is stated inside the decoding model, not as a Stage 2 classroom milestone; the Stage 2 'begin to' act is the same act at its beginning, and the definition states it at that grade in house words. The stage claim rests on the framework base, not on the Framework guidance, which is stage-loose here."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "covering_objective_code": "2Ra.02",
+  "covering_objective_text_a3": "Begin to read texts silently as well as aloud.",
+  "date": "2026-12-16",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 2Ra.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Ra.05",
+   "objective_text": "Recognise that stories may be from different times and places.",
+   "stage": 2,
+   "relation": "NEAR MATCH. The Framework carries exposure to stories of other times and places, not the pupil's recognition of the fact: (Section 2, core read-aloud stories): 'Consider a range of stories set in the UK and around the world, both traditional and modern, as well as non-fiction.' (Section 7, literature): 'Older pupils can also benefit from listening to, studying and reading books from the past which still resonate today – texts from our literary heritage.' No passage in the Framework, the OU choices report or the Reading Rockets activities states a pupil recognising that stories may come from different times and places. Supplemental only; gap 2Ra.05 marked ADVANCED, not closed.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  }
+ ]
+}

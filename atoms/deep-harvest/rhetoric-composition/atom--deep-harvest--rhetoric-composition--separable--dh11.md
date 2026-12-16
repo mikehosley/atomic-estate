@@ -24,6 +24,6 @@ Parent source: Whately, Elements of Rhetoric (KB 087) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the ordered proof, with objections answered, is the evidence).**
 
-**Bibliography.** Whately, Richard. Elements of Rhetoric. 1828 — argumentation and the fallacies. the company source library (PD verified both bases). Flank: Laycock & Scales, Argumentation and Debate (1904), KB 093 (US basis only, flagged on its face). Carries this record's doctrine.
+**Bibliography.** Whately, Richard. Elements of Rhetoric. 1828 — argumentation and the fallacies. Knowledge Bank 087 (PD verified both bases). Flank: Laycock & Scales, Argumentation and Debate (1904), KB 093 (US basis only, flagged on its face). Carries this record's doctrine.
 
 **Address.** DH11 · Whately, Elements of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

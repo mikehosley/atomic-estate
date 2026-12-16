@@ -24,6 +24,6 @@ Parent source: Fowler, A Dictionary of Modern English Usage (KB 117) · family D
 
 **Voice: written artefact stands (the usage call, with its idiom evidence, is the evidence).**
 
-**Bibliography.** Fowler, H. W. A Dictionary of Modern English Usage. 1926 (fourth impression, January 1927 — the pre-correction text). the company source library (closures gather, PD verified both bases). Carries this record's doctrine.
+**Bibliography.** Fowler, H. W. A Dictionary of Modern English Usage. 1926 (fourth impression, January 1927 — the pre-correction text). Knowledge Bank 117 (closures gather, PD verified both bases). Carries this record's doctrine.
 
 **Address.** DH27 · Fowler, A Dictionary of Modern English Usage · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELAT-000075",
+ "target_lexical_unit": "direct quotation",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts the similarities and differences between the punctuation of narrative and direct speech — a direct quotation, giving a speaker's exact words, begins with a capital letter and stands inside quotation marks, while the same matter told indirectly, as narrative report, takes neither the capital nor the marks",
+  "objective_code": "3Rg.04",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The contrast between quoted speech and narrative report, as Sykes states it in Elementary English Composition (1905), Narration, Lesson II (p. 6): a direct quotation gives the words of a speaker or writer exactly as spoken or written, and must be begun with a capital letter and enclosed in quotation marks; if the words are changed, the result is an indirect quotation — the narrative form — and neither the capital letter nor the marks of quotation may be used. In house words: the page shows who is speaking by capital and marks; when the narrator tells it instead, both signs come off.",
+  "public_domain_source_citation": "Sykes, Elementary English Composition (1905)",
+  "phonetics": {
+   "ipa": "/daɪˈrekt kwəʊˈteɪʃən/",
+   "syllable_count": 5,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Full Pass Phase 2 distillation (RHET-B), 2026-12-16: distilled from Sykes, Elementary English Composition (1905) (Knowledge Bank 077), Narration, Lesson II, Rule 4 (p. 6), carrying objective 3Rg.04 as primary, FLAGGED: Sykes states the capital-and-marks contrast between direct quotation and indirect (narrative) report in so many words; the residue is that the comma introducing a quotation and the new line for a new speaker are not stated in this rule — the comma is carried in Briggs & McKinney (KB 078, ATOM-ELAW-000068) and the new-line convention is carried nowhere in this cluster, and is not claimed."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000032"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bdirect quotation\\b|\\bquotation marks\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "speech_shown_by_capital_and_marks",
+    "report_drops_capital_and_marks",
+    "contrast_direct_and_indirect"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000075",
+    "reinforcement_atom_id": "ATOM-ELAT-000006",
+    "advancement_atom_id": "ATOM-ELAT-000032"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Sykes, Elementary English Composition (1905)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Sykes, Elementary English Composition (https://archive.org/download/elementaryengli00sykegoog/elementaryengli00sykegoog_djvu.txt); the carrying passage was read in full. Source held as Knowledge Bank 077.",
+  "note": "Carrying lines (Sykes, Elementary English Composition, Narration, Lesson II, Rule 4, p. 6): 'Notice that direct quotations must be begun with a capital letter: — The wolf called out, \"Pull the string and the latch will go up.\" … By direct quotation we mean quoting the words of the speaker or writer exactly as he spoke or wrote them. If we change these words we have an indirect quotation and we must not use the capital letter or the marks of quotation.' Clause by clause: similarities and differences between the punctuation of narrative and direct speech — the rule is exactly that comparison, run on the same spoken matter in both forms: direct speech carries capital + quotation marks, the indirect (narrative) form carries neither; explore in texts — the rule is taught on the narrative lessons' own story texts (fables and household tales) and practised in a rewrite exercise converting direct to indirect quotation and back (exercise items 10–11). RESIDUE (FLAGGED): the introductory comma and end punctuation inside the closing mark are not stated in this rule; no new-speaker new line is stated."
+ },
+ "citation_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Sykes, Elementary English Composition (1905)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Sykes, Elementary English Composition (https://archive.org/download/elementaryengli00sykegoog/elementaryengli00sykegoog_djvu.txt); the carrying passage was read in full. Source held as Knowledge Bank 077.",
+  "basis": "Carrying lines (Sykes, Elementary English Composition, Narration, Lesson II, Rule 4, p. 6): 'Notice that direct quotations must be begun with a capital letter: — The wolf called out, \"Pull the string and the latch will go up.\" … By direct quotation we mean quoting the words of the speaker or writer exactly as he spoke or wrote them. If we change these words we have an indirect quotation and we must not use the capital letter or the marks of quotation.' ",
+  "evidence": "Carrying lines quoted in definition_verification.note."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Rg.04",
+  "covering_objective_text_a3": "Explore in texts, and understand, similarities and differences between the punctuation of narrative and direct speech.",
+  "date": "2026-12-16",
+  "basis": "Full Pass Phase 2 distillation (RHET-B cluster), 2026-12-16: covering objective verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "2Wg.03",
+   "objective_text": "Begin to include direct speech in writing, using a new line for each speaker.",
+   "stage": 2,
+   "relation": "NEAR MATCH. Same rule read from the writing side: Sykes's capital-and-marks rule is the entry act of including direct speech in writing; the framework's new-line-for-each-speaker convention is not stated by Sykes and is not claimed.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "3Rg.04",
+   "objective_text": "Explore in texts, and understand, similarities and differences between the punctuation of narrative and direct speech.",
+   "stage": 3,
+   "relation": "SUPPLEMENTAL evidence note: the RHET-A bodies supply the general quotation practice only — Hill, The Foundations of Rhetoric (KB 043), §XVII Marks of Quotation; Herrick & Damon (KB 060), §49 Quotation Marks; Gardiner, Kittredge & Arnold, Manual of Composition and Rhetoric (KB 046), Appendix rules of punctuation — quotation-mark rules stated for quoted matter generally. No body in that cluster contrasts the punctuation of narrative with the punctuation of direct speech ('direct discourse' / 'indirect discourse' occur 0 times in its 11 textbook bodies; RHET-A log §N-3). Filed from the RHET-A log §S-2 (Full Pass Phase 2, 16 Dec 2026).",
+   "treatment": "SUPPLEMENTAL — evidence note carried in this record's bibliography; corroboration only, not carriage of 3Rg.04.",
+   "date": "2026-12-16"
+  }
+ ]
+}

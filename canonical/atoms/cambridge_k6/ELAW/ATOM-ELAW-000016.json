@@ -6,8 +6,8 @@
   "stage": "Stage 2 (Grade 2)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 2Wc.05 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 034 and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 034 (Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)); the carrying line for objective 2Wc.05 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Addition').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), carrying objective 2Wc.05; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896) (Knowledge Bank 034), carrying objective 2Wc.05; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
   "verified_definition": "Anything added to a piece of writing: after the general subject and each paragraph's heading are found, sentences are worked into a composition with such additions as are suggested, so the added information develops the ideas already there."
  },
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #7010; https://www.gutenberg.org/cache/epub/7010/pg7010.txt), held as Knowledge Bank 034. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
   "cited_source": "Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896)",
   "date": "2026-12-15",
   "note": "Carrying lines (Reed & Kellogg, Graded Lessons in English, Revised Edition 1896, 'Review — Composition'): “Then, after finding the general subject and the heading for each paragraph, the pupils may arrange these sentences and work them into a composition, making such additions as may be suggested” — additional information added in the working-up of a composition, developing the ideas the headings name. Webster 1913 sense check: 'Addition' sense 2 is anything added; increase; augmentation.",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Wc.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Wc.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896) (Knowledge Bank 034); carrying line quoted in definition_verification.",
   "covering_objective_code": "2Wc.05",
   "covering_objective_text_a3": "Include additional information to develop some ideas when writing non-fiction texts.",
   "date": "2026-12-15",

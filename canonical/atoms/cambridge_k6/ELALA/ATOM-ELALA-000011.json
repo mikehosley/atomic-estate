@@ -5,6 +5,14 @@
   "objective_code": "1Rg.07",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'the' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-16",
+  "evidence": "Entry re-read in this pass at the per-word GCIDE edition (websters1913.timcieplowski.com/word/the/) and the quoted line confirmed, cross-referencing this record's definition_verification: The, definite article — A word placed before nouns to limit or individualize their meaning.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

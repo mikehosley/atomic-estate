@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Strunk, The Elements of Style (1918), IV. A Few Matters of Form, carrying objective 1Ws.02; carrying line quoted in definition_verification. Primary at Stage 1, the set's lowest stage: Strunk's heading rule best matches the Stage 1–2 text, whose named examples are subheadings and labelled diagrams; the Stage 3–6 codes, whose examples are bulleted and numbered lists, are carried supplementally."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Strunk, The Elements of Style (1918) (Knowledge Bank 035), IV. A Few Matters of Form, carrying objective 1Ws.02; carrying line quoted in definition_verification. Primary at Stage 1, the set's lowest stage: Strunk's heading rule best matches the Stage 1–2 text, whose named examples are subheadings and labelled diagrams; the Stage 3–6 codes, whose examples are bulleted and numbered lists, are carried supplementally."
  },
  "couplers": {
   "front_coupler": {
@@ -52,7 +52,7 @@
   "status": "VERIFIED",
   "cited_source": "Strunk, The Elements of Style (1918)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Project Gutenberg eBook #37134 text of Strunk's The Elements of Style (https://www.gutenberg.org/ebooks/37134); section IV was read at the carrying part. Source held in the company source library (1918 text only; the later Strunk & White revisions are not drawn on).",
+  "access": "Full text read 2026-12-15 from the Project Gutenberg eBook #37134 text of Strunk's The Elements of Style (https://www.gutenberg.org/ebooks/37134); section IV was read at the carrying part. Source held as Knowledge Bank 035 (1918 text only; the later Strunk & White revisions are not drawn on).",
   "note": "Carrying line (Strunk, The Elements of Style (1918), IV. A Few Matters of Form, 'Headings'): “Leave a blank line, or its equivalent in space, after the title or heading of a manuscript.” Clause by clause: (i) organisational features — the heading is a feature of the manuscript's organisation, not of its sentences, and Strunk's section is the book's form section, where such features are ruled. (ii) appropriate to the text type — the rule is given for a manuscript as such, the Stage 1 writer's text type; a subheading is the same feature repeated at a part boundary. (iii) simple — one blank line is the whole of the act at this stage. The framework's second Stage 1 example, labelled diagrams, is not in Strunk and is not claimed on this record's face beyond the heading feature carried.",
   "strunk_1918_entry_evidence": "IV. A Few Matters of Form — Headings: 'Leave a blank line, or its equivalent in space, after the title or heading of a manuscript.'",
   "strunk_1918_headword": "IV. A Few Matters of Form: Headings"
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "Strunk, The Elements of Style (1918)",
   "date": "2026-12-15",
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain Project Gutenberg eBook #37134 text (https://www.gutenberg.org/ebooks/37134).",
-  "basis": "Cited source held in the company source library (Strunk, The Elements of Style, 1918); the carrying line for objective 1Ws.02 was read in section IV of that source and is quoted on this record's face in definition_verification.",
+  "access": "Cited source held as Knowledge Bank 035 and read 2026-12-15 from its public-domain Project Gutenberg eBook #37134 text (https://www.gutenberg.org/ebooks/37134).",
+  "basis": "Cited source held as Knowledge Bank 035 (Strunk, The Elements of Style, 1918); the carrying line for objective 1Ws.02 was read in section IV of that source and is quoted on this record's face in definition_verification.",
   "evidence": "Carrying line quoted in definition_verification.note; form-section evidence in definition_verification.strunk_1918_entry_evidence."
  },
  "stage_verification": {
@@ -73,7 +73,7 @@
   "covering_objective_code": "1Ws.02",
   "covering_objective_text_a3": "Use simple organisational features appropriate to the text type, e.g. subheadings, labelled diagrams.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918), IV. A Few Matters of Form; carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ws.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918), IV. A Few Matters of Form (Knowledge Bank 035); carrying line quoted in definition_verification.",
   "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ws.03, 3Ws.04, 4Ws.04, 5Ws.03, 6Ws.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ws.02 alone."
  },
  "status_diagnostics": {

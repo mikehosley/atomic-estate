@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its Tables of Subvocals and Aspirates were read this pass and checked as carrying the record's three digraph pairs as single sounds.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its Tables of Subvocals and Aspirates were read this pass and checked as carrying the record's three digraph pairs as single sounds.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Table of Aspirates: 'sh — she', 'ch — chat', 'th — thick'; Table of Subvocals: 'th — this'; the tables' note counts these among 'the foregoing forty-four sounds'. The carrying bank container (WA1ELAP3) is held stock in this repository at the path named in pragmatic_notes.",

@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §§386–387, carrying objective 1Wc.04; carrying lines quoted in definition_verification. Primary at Stage 1, the set's lowest stage: the §386 instruct/entertain distinction is the first, basic form of the purpose distinction the Stage 3–6 set (ATOM-ELAW-000039) develops across the full scheme."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §§386–387, carrying objective 1Wc.04; carrying lines quoted in definition_verification. Primary at Stage 1, the set's lowest stage: the §386 instruct/entertain distinction is the first, basic form of the purpose distinction the Stage 3–6 set (ATOM-ELAW-000039) develops across the full scheme."
  },
  "couplers": {
   "front_coupler": {
@@ -52,7 +52,7 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §386): “Technical composition deals with those branches of study that concern the specialist… Its one aim is to instruct”; “Non-Technical composition, like the preceding, may have an instructional aim. But even when it has, it never stops there. If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit.” And §387: “This, as its name implies, cannot dispense with the use of technical terms; and this is one of the causes that place it outside the range of general literature.” Clause by clause: (i) for a purpose — the beginner's two first purposes are stated as the aims that define the two great divisions: to instruct, and to entertain. (ii) basic language and features appropriate for the text type — §387 states the type-feature in its simplest form: the technical kind cannot dispense with its technical terms, and that feature is what marks the kind. The Stage 1 piece takes the basic form of this: words belonging to its kind, chosen because the kind requires them. No clause left unsupported.",
   "nesfield_manual_evidence": "§386: 'Its one aim is to instruct'; 'If it seeks to instruct, it also seeks to entertain — to combine pleasure with profit.' §387: technical composition 'cannot dispense with the use of technical terms.'",
   "nesfield_manual_headword": "Ch. XXVIII §§386–387"
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence."
  },
  "stage_verification": {
@@ -73,7 +73,7 @@
   "covering_objective_code": "1Wc.04",
   "covering_objective_text_a3": "Begin to write for a purpose using basic language and features appropriate for the text type.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §§386–387; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wc.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §§386–387 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
   "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wc.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wc.04 alone."
  },
  "status_diagnostics": {

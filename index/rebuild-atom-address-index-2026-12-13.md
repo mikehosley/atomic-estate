@@ -1,6 +1,6 @@
 # Skills Bank — Atom Address Index (Phase 1 completion)
 
-**Assembled:** 13 Dec 2026 — builder pass (a separate checker follows). Built by a desk build script (rules stated in its header; re-running it regenerates both outputs).
+**Assembled:** 13 Dec 2026 — builder pass (a separate checker follows). Built by script: `hidden_files/tools/atom_address_index_build.py` (rules stated in its header; re-running it regenerates both outputs).
 
 ## Purpose
 

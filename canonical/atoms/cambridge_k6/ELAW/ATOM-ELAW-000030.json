@@ -6,8 +6,8 @@
   "stage": "Stage 2 (Grade 2)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Consistent — Having agreement with itself or with something else; having harmony among its parts;",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 8
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 2Wp.01; carrying lines quoted in definition_verification. Process atom: consistency of formation is the Stage 2 discipline laid over the letter formation of ATOM-ELAW-000029, before letters are joined (ATOM-ELAW-000031).",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 2Wp.01; carrying lines quoted in definition_verification. Process atom: consistency of formation is the Stage 2 discipline laid over the letter formation of ATOM-ELAW-000029, before letters are joined (ATOM-ELAW-000031).",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "To ensure consistency in handwriting: to keep every letter in harmony with the others — the same formation, and size adjusted in a suitable proportion, one letter to another and to the whole word — and to keep the spacing of words even, each word at an equal distance from the next."
  },
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Consistent', 'Proportion' and 'Space'; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 2Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Consistent', 'Proportion' and 'Space' (Knowledge Bank 038); carrying lines quoted in definition_verification.",
   "covering_objective_code": "2Wp.01",
   "covering_objective_text_a3": "Ensure consistency in formation, size and proportion of letters and the spacing of words.",
   "date": "2026-12-15",

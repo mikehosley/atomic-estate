@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, J. C. Manual of English Grammar and Composition (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification: Nesfield Manual, Examples in Direct and Indirect Narration, IV: 'A speech is said to be in Direct Narration, when the very words used by the speaker are repeated without any change...",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 6Wg.02; the carrying line is quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 6Wg.02; the carrying line is quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "verified_definition": "A speech is in direct narration when the very words used by the speaker are repeated without any change, punctuated with inverted commas indicating the beginning and end of the actual words used by the speaker; it is in indirect (reported) narration when the words are given with some change of construction, the verbs of the reported speech bound by the rules for the sequence of tenses."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "nesfield_manual_evidence": "Nesfield Manual, Examples in Direct and Indirect Narration, IV: 'A speech is said to be in Direct Narration, when the very words used by the speaker are repeated without any change; in Indirect, when the words are given with some change of construction. In Indirect Narration the verbs are bound by the same rules as those given in §191 for the Sequence of Tenses.' Ch. XIV §220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker.'",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898).",
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.02 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898) (Knowledge Bank 033).",
   "covering_objective_code": "6Wg.02",
   "covering_objective_text_a3": "Punctuate direct and reported speech accurately.",
   "date": "2026-12-15",

@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's English Grammar Past and Present (archive.org/stream/englishgrammarpa00nesfuoft/englishgrammarpa00nesfuoft_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Nesfield, J. C. English Grammar Past and Present (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's English Grammar Past and Present (archive.org/stream/englishgrammarpa00nesfuoft/englishgrammarpa00nesfuoft_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 032 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 032 (Nesfield, J. C. English Grammar Past and Present (1898)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. English Grammar Past and Present (1898)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification: Nesfield, English Grammar Past and Present, §120: 'A Relative Pronoun not only refers to some noun going before (as a Demonstrative pronoun does), but it also joins two sentences t...",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 5
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. English Grammar Past and Present (1898), carrying objective 6Wg.07; the carrying line is quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. English Grammar Past and Present (1898) (Knowledge Bank 032), carrying objective 6Wg.07; the carrying line is quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. English Grammar Past and Present (1898)",
   "verified_definition": "A relative pronoun (who, whose, whom for persons; which for things) not only refers to some noun going before, but also joins two sentences together: 'This is a good house; I live in it' becomes, by the relative pronoun, 'The house in which I live is a good one' — the joined clause introducing additional detail about the noun."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's English Grammar Past and Present (archive.org/stream/englishgrammarpa00nesfuoft/englishgrammarpa00nesfuoft_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's English Grammar Past and Present (archive.org/stream/englishgrammarpa00nesfuoft/englishgrammarpa00nesfuoft_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 032 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. English Grammar Past and Present (1898)",
   "date": "2026-12-15",
   "nesfield_past_present_evidence": "Nesfield, English Grammar Past and Present, §120: 'A Relative Pronoun not only refers to some noun going before (as a Demonstrative pronoun does), but it also joins two sentences together (which a Demonstrative pronoun does not do). It would therefore be more fitly called a Conjunctive pronoun... The house in which I live is a good one. {Relative Pronoun.}' §121: 'Who, which. — These are declined as follows for Singular and Plural alike: — Nom. Who... which. Poss. Whose... Obj. Whom... which. The forms who, whose, whom are used for persons only. The form which is now used for things without life...'",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. English Grammar Past and Present (1898).",
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 6Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Nesfield, J. C. English Grammar Past and Present (1898) (Knowledge Bank 032).",
   "covering_objective_code": "6Wg.07",
   "covering_objective_text_a3": "Use relative pronouns to introduce additional detail.",
   "date": "2026-12-15",
@@ -80,5 +80,23 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wg.07",
+   "objective_text": "Use relative pronouns to introduce additional detail",
+   "relation": "C. P. Mason, English Grammar (1881), section 412, draws the distinction this record's unit turns on: an adjective clause 'has usually a definitive or restrictive force', but a relative clause may be 'continuative rather than definitive' — 'I wrote to your brother, who replied that you had not arrived', where the sense is the same if 'and he' is substituted for 'who'. Section 606.2 carries the distinction into punctuation: the continuative relative clause is fenced with a comma ('We are studying the reign of William Rufus, who succeeded his father'), the restrictive clause is not ('The man who told me this stands here'). Held as Knowledge Bank 192.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the owner's Mason ruling of 2026-12-16; the host's coverage is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wg.07",
+   "objective_text": "Use relative pronouns to introduce additional detail",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), Lesson LXXXV (Relative Pronouns) builds the definition from worked sentences — 'Here is the man who delivered the message. The children that passed us will join the party. It was a large brick house, which stood near the church' — asking of each: what word connects the clause, and to what does it refer? 'A word that refers to a preceding noun or pronoun and connects it with a clause is called a relative pronoun. The word to which the relative pronoun refers or relates is called its antecedent. The relative pronouns are who, which, and that. Who should be used in speaking of persons. Which may be used in speaking of inferior animals or of things. That may be used in speaking of persons, animals, or things.' Lesson LXXXVI continues with the forms of who. Held as Knowledge Bank 199.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the R2-F2 brief; the host's coverage is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  }
+ ],
  "target_lexical_unit": "relative pronouns"
 }

@@ -1,0 +1,98 @@
+{
+ "atom_id": "ATOM-ELAT-000045",
+ "target_lexical_unit": "review",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Share a review of a text, summarising what it is about and expressing opinions about it — review: a shared account of a text that says briefly what it is about and gives the reviewer's own judgement of it, for other readers",
+  "objective_code": "3Ra.03",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "In house words, from the DfE Reading Framework (2023) and Reading Rockets (2026): a pupil can be asked for a very short review of a book he has enjoyed, in evaluative words the class is given ('page-turner', 'fascinating', 'heart-wrenching', 'scary and sad'), and such reactions steer classmates to the book; and a reader sharing his latest read gives a quick summary of it or shares a favourite character or fact, or records a podcast reviewing the book. A Stage 3 review joins the two: a brief summary of what the text is about, with the reviewer's opinions, shared with others.",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+  "phonetics": {
+   "ipa": "/rɪˈvjuː/",
+   "syllable_count": 2,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8 (peer influencers), and Reading Rockets' 101 Activities (Knowledge Bank 158), nos. 91 and 95. FLAGGED on the join named in definition_verification."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000044"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\breview\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000045",
+    "reinforcement_atom_id": "ATOM-ELAT-000044",
+    "advancement_atom_id": "ATOM-ELAT-000046"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number).",
+  "reason": "Carrying lines: (DfE, Section 8, 'Peer influencers'): 'Jordan might be asked for a three-word review for a book he has enjoyed. His positive reaction is likely to encourage other pupils to read the same one.' 'Ask pupils to provide a two- or three-word book review and offer them vocabulary suggestions: page-turner, fascinating, engrossing, intriguing, hilarious, ridiculous, heart-wrenching, excellent characters, scary and sad, made me angry, tedious.' (Reading Rockets, 101 Activities, no. 91, Reader spotlight): 'Share your latest read with others by giving a quick summary or sharing details about a favorite character or a fascinating fact.' (No. 95, Podcast): 'Record a podcast where you discuss a character's choices, interview a character, or review the book.' FLAGGED, honestly, on this residue: no single passage states one review act containing both a summary and opinions — the Framework's review is opinion in miniature (two or three words) with no summary, and the summary is carried by Reading Rockets' reader-spotlight sharing, a neighbouring act; the definition joins them as the objective joins them, synthesised in house words across the two banked sources, and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number).",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "covering_objective_code": "3Ra.03",
+  "covering_objective_text_a3": "Share a review of a text, summarising what it is about and expressing opinions about it.",
+  "date": "2026-12-16",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 3Ra.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "3Ra.05",
+   "objective_text": "Compare different retellings of the same story, including the influence of when and where they were written (e.g. myths and legends).",
+   "stage": 3,
+   "relation": "NEAR MATCH. The closest carried comparison of versions of one story is across media, not across written retellings: (Reading Rockets, 101 Activities, no. 25, Media frenzy): 'Compare and contrast different media versions of the same story: book, audiobook, and video adaptation noting what you liked or disliked about each.' And (no. 22, Venn diagram): compare two books, characters, settings or topics, same in the overlap, different outside it. Neither source, nor the Framework (searched: 'retell' occurs only for a child retelling a heard story, never for comparing retellings), states comparing different retellings of the same story, and nothing in any of the three sources states the influence of when and where a version was written. Supplemental only; gap 3Ra.05 marked ADVANCED, not closed.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "4Ra.04",
+   "objective_text": "Comment on how fiction reflects the time or context in which it is set.",
+   "stage": 4,
+   "relation": "NEAR MATCH. The closest carried material works on a story's real setting as background, from the pupil's side as research and from the teacher's side as explanation: (Reading Rockets, 101 Activities, no. 82, Journey scrapbook): 'If the story is set in a real time or place, research it and add what you learn.' (No. 86, Oral history): 'If you are reading a book about history or set in the past, interview someone who remembers that time period.' (DfE, Section 10): the teacher reading aloud pauses to 'share a key piece of knowledge, for example briefly explaining the historical context to an event'. No passage states the pupil commenting on how the fiction itself reflects the time or context in which it is set — reflection-of-setting as a property of the fiction, commented on by the pupil, is absent from all three sources. Supplemental only; gap 4Ra.04 marked ADVANCED, not closed.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  }
+ ]
+}

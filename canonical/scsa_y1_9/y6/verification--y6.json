@@ -1,14 +1,14 @@
 {
  "chunk": "y6",
  "year": 6,
- "source_atoms": 27,
+ "source_atoms": 28,
  "source_by_separation": {
-  "SEPARABLE": 27
+  "SEPARABLE": 28
  },
  "source_by_family": {
   "ELAI": 3,
   "ELALA": 5,
-  "ELAP": 3,
+  "ELAP": 4,
   "ELAT": 2,
   "ELICO": 1,
   "ELICR": 1,
@@ -19,22 +19,20 @@
   "ELYI": 1,
   "ELYT": 1
  },
- "records_on_disk": 27,
+ "records_on_disk": 28,
  "records_by_separation": {
-  "SEPARABLE": 27
+  "SEPARABLE": 28
  },
  "distinct_parents": 25,
- "parents_with_container_in_repo": 24,
- "parents_gap_no_container": [
-  "WA6ELAP2"
- ],
- "leftover_unatomised_container_stock_count": 1,
+ "parents_with_container_in_repo": 25,
+ "parents_gap_no_container": [],
+ "leftover_unatomised_container_stock_count": 0,
  "leftover_matches_manifest": true,
  "index_complete_stands_alone": true,
- "cross_chunk_couplers_on_disk": 53,
+ "cross_chunk_couplers_on_disk": 56,
  "cross_chunk_by_destination_chunk": {
-  "canonical-spine": 27,
-  "wa-containers": 26
+  "canonical-spine": 28,
+  "wa-containers": 28
  },
  "sample_size": 4,
  "sample_exact": 4,

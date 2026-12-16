@@ -24,6 +24,6 @@ Parent source: McGuffey's Readers (KB 026–028) · family DEEP-HARVEST · kind 
 
 **Voice: written artefact stands (the climbed lessons, in their order, are the evidence).**
 
-**Bibliography.** McGuffey, William Holmes. McGuffey's First Reader (1879), Fourth Reader and Sixth Reader (Eclectic series). the company source library, 027, 028 (PD verified both bases; the McGuffey colophon is a third-party trademark — text and form drawn, brand not used, as the entries record). Carries this record's form.
+**Bibliography.** McGuffey, William Holmes. McGuffey's First Reader (1879), Fourth Reader and Sixth Reader (Eclectic series). Knowledge Bank 026, 027, 028 (PD verified both bases; the McGuffey colophon is a third-party trademark — text and form drawn, brand not used, as the entries record). Carries this record's form.
 
 **Address.** DH37 · McGuffey's Readers · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

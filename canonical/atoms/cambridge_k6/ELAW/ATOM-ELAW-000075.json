@@ -1,0 +1,111 @@
+{
+ "atom_id": "ATOM-ELAW-000075",
+ "cambridge_k6_mapping": {
+  "description": "Use the conventions of standard English appropriately in writing, including for different types of texts, e.g. verb forms, sentence structure, use of different word classes.",
+  "objective_code": "6Wg.08",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of Murray's English Grammar, Philadelphia: Edwin T. Scott, 1824 edition (identifier englishgrammar01murr): title page, definition and four-part division, and the Appendix contents (Part I, Chapters 1-3; Part II). The work was first published in 1795, its introduction signed at Holdgate, near York, 1795.",
+  "basis": "Cited source held as Knowledge Bank 182 (Lindley Murray, English Grammar, 1795; edition read Philadelphia, 1824). The lane's lead of an 1824 edition is correct for the copy read. Public domain; substance distilled in house words, carrying lines quoted short and attributed. MARKED documentation_incomplete (disclaimer instrument, footnote 12): the residue is stated in core_lexical_properties.pragmatic_notes.",
+  "cited_source": "Lindley Murray. English Grammar, adapted to the different classes of learners (1795; Philadelphia: Edwin T. Scott, 1824 edition read), Introduction and Appendix",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: the definition of English grammar as 'the art of speaking and writing the English language with propriety' and its four parts; etymology as 'the different sorts of words, their various modifications'; syntax as 'the union and right order of words in the formation of a sentence'; the title page's 'adapted to the different classes of learners'; the Appendix's chapters on Purity, Propriety and Precision and on the clearness, unity and strength of a sentence.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈstændəd ˈɪŋɡlɪʃ/",
+   "stress_pattern": "primary-initial",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C). MARKER BASIS (documentation_incomplete, footnote 12): Murray attests the objective's named spans one by one — word classes and their modifications under etymology, verb forms within those modifications, sentence structure under syntax, and the whole held together as the art of writing with propriety, with the Appendix carrying propriety into choice of words (Purity, Propriety, Precision) and construction of sentences (clearness, unity, strength). RESIDUE NAMED: differentiation by type of text is attested only in general terms — propriety as fitness of choice, and a grammar 'adapted to the different classes of learners' — not as a modern taxonomy of text types with conventions assigned to each. The marker is carried for that residue.",
+  "public_domain_source_citation": "Lindley Murray, English Grammar (1795; 1824 edition) — public domain; substance distilled in house words.",
+  "verified_definition": "Standard English in writing is the language used with propriety: the right words of the right classes, in their right forms, joined in the right order. Grammar divides the art into its parts — the sorts of words and their modifications, among them the forms of verbs; the union and right order of words in the sentence; and over the whole, propriety: choosing words with purity, propriety and precision, and building sentences with clearness, unity and strength, fitted to the matter and the reader in hand."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000073",
+    "reinforcement_atom_id": "ATOM-ELAW-000075",
+    "remedial_atom_id": "ATOM-ELALA-000068"
+   },
+   "semantic_transformation_rules": [
+    "fit_word_class_and_verb_form_to_the_sentence",
+    "build_sentences_with_clearness_unity_and_strength",
+    "choose_words_with_propriety_for_the_matter_in_hand"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "SENTENCE",
+    "TEXT_FEATURE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000068"
+   ],
+   "trigger_patterns": [
+    "\\bstandard English\\b",
+    "\\bconventions of standard English\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier englishgrammar01murr), 1824 Philadelphia edition: title page, Introduction and Appendix.",
+  "cited_source": "Lindley Murray, English Grammar (1795; 1824 edition read)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Murray, English Grammar). Definition: 'ENGLISH GRAMMAR is the art of speaking and writing the English language with propriety. It is divided into four parts, viz. ORTHOGRAPHY, ETYMOLOGY, SYNTAX, and PROSODY.' Etymology treats 'the different sorts of words, their various modifications, and their derivation'; syntax treats 'the union and right order of words in the formation of a sentence'. Title page: the grammar is 'adapted to the different classes of learners', with an Appendix 'for assisting the more advanced students to write with Perspicuity and Accuracy'. Appendix, Part I: Chapter 1, Purity; Chapter 2, Propriety (p. 251: 'Propriety of language is the selection of such words as...'); Chapter 3, Precision. Appendix, Part II: the construction of sentences — clearness, unity and strength of a sentence, and the figures. The objective's examples — verb forms, sentence structure, use of different word classes — each stand in the division; text-type differentiation stands in general terms only, as the marker states.",
+  "status": "VERIFIED"
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 6Wg.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Murray, English Grammar (1795; 1824 edition read); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6Wg.08",
+  "covering_objective_text_a3": "Use the conventions of standard English appropriately in writing, including for different types of texts, e.g. verb forms, sentence structure, use of different word classes.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wg.08",
+   "objective_text": "Use the conventions of standard English appropriately in writing, including for different types of texts, e.g. verb forms, sentence structure, use of different word classes.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), Part Fourth (Lessons I–XXIII) is a course in written English differentiated by kind: the parts of a letter (heading, salutation, conclusion, address, body, superscription), a business letter, letters ordering periodicals and books, a change of address, miscellaneous orders and applications, bills, receipts, advertisements for articles lost and for articles found, advertisements for help and for situations, notices of public meetings, telegraphic despatches, invitations — each kind taken up in its own lesson, with its own form stated, a model shown, and the pupil set to write that kind in its form (e.g. the advertisement lessons close: 'Write an advertisement asking for a woman or a girl to take care of young children… Write a letter in answer to the second advertisement above… Do not forget the proper form for the heading, the address, and the other parts'). The grammar the kinds draw on — verb forms, sentence structure, word classes — is the work of the book's Part Third. Held as Knowledge Bank 199.",
+   "stage": 6,
+   "treatment": "STRENGTHENING — filed against the residue named on ATOM-ELAW-000075 under the R2-F2 brief: text-type differentiation is now attested in enumerated period forms, not general terms only. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12) for the modern taxonomy as such, as stated in this filing."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wg.08",
+   "objective_text": "Use the conventions of standard English appropriately in writing, including for different types of texts, e.g. verb forms, sentence structure, use of different word classes.",
+   "relation": "Alonzo Reed & Brainerd Kellogg, Higher Lessons in English (Revised Edition 1896; Knowledge Bank 203) is organised on the doctrine of its subtitle — grammar and composition 'in which the Science of the Language is made tributary to the Art of Expression': the objective's three named spans are the course's own contents — word classes and their construction (Lessons 85–128), verb forms entire, potential mode included (Lessons 129–145), sentence structure in analysis, arrangement, contraction and expansion (Lessons 1–84) — gathered into a printed Summary of Rules for Capital Letters and Punctuation (Lessons 146–149) and then required again as composition, differentiated by kind: the theme, analysed before it is written ('Analysis of the Subject of the Theme', Lessons 161–164; 'How to Write a Theme', Lesson 165), and the letter, in its parts and kinds (Lessons 166–168; the closing direction: continue 'until the pupils have mastered all the details, and are able easily and quickly to write any ordinary letter'). Held as Knowledge Bank 203.",
+   "stage": 6,
+   "treatment": "STRENGTHENING — filed against the residue named on ATOM-ELAW-000075 under the R2-F2 brief. MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12) for the modern taxonomy as such, as stated in this filing."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wg.08",
+   "objective_text": "Use the conventions of standard English appropriately in writing, including for different types of texts, e.g. verb forms, sentence structure, use of different word classes.",
+   "relation": "General corroboration at the level of the whole books: West's syntax 'deals with the combination of words in sentences, their government, agreement, and order' (§128), over a complete parts-of-speech system with word-building; Meiklejohn sets his syntax 'forth in the form of Rules… for young learners, who require firm and clear dogmatic statements' (Preface), over the same complete system with derivation. The verb-form and agreement spans drawn from both books are placed in detail on the sibling carriages SUPP-4Wg.07-WM, SUPP-4Wg.08-WM, SUPP-5Wg.05-WM and SUPP-2Wg.09-WM; this filing carries the whole-book frame — two period school grammars standing as complete statements of standard English conventions for the school writer.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "standard English conventions in writing"
+}

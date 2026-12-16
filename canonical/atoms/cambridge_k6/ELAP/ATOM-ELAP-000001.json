@@ -5,6 +5,16 @@
   "objective_code": "1Rw.02",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source checked 2026-12-16 against Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR), held as Knowledge Bank 037; edition confirmed from the text itself (title page: SECOND EDITION, Cambridge, at the University Press, 1914). McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879, read from Project Gutenberg eBook #15456 plain text, held as Knowledge Bank 029.",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). The record's present citation was re-cited in the 2026-12-15 passes from the as-written citation preserved in this block as prior_citation; this pass checked the re-cited source on its own terms at the locators named in evidence.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I; McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-16",
+  "evidence": "Checked in the texts in this pass. Jones §106 heads the sound 'i:. Close front tense unrounded. Example meet, mi:t.' — symbol i:, carrying the record's articulatory core 'close front unrounded vowel' (Jones adds 'tense', which the record omits — an omission, not a contradiction, as the record's definition_verification clause analysis, VERIFIED on the same evidence, records). The grapheme clause (ee, ea, e, ie, ey), which Jones does not carry, is carried by the supplementary McGuffey authority, confirmed in the Project Gutenberg eBook #15456 text in this pass: the Table of Vocals, Long Sounds, gives e as in 'eve'; Lesson 4, 'Long Sound of E', lists me, we, she (e) and heed, weed, feed, deed, deep, keep, peep, seek, beef (ee); Lesson 40, 'Regular Long Sound of E, as in eve', lists wean (ea), these (e) and priest (ie) among feel, keel, deem, cheer (ee); Lesson 73 pairs 'key, a fastener' with 'quay (ke), a wharf'; Lesson 138 lists alleys, valleys, moneys, chimneys among the words ending in ey. Every clause is carried at the locators named; the record's definition_verification stands VERIFIED on the same evidence.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

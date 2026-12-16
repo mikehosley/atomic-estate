@@ -24,6 +24,6 @@ Parent source: Skeat, An Etymological Dictionary (KB 106) · family DEEP-HARVEST
 
 **Voice: written artefact stands (the traced word, root to present senses, is the evidence).**
 
-**Bibliography.** Skeat, Walter W. An Etymological Dictionary of the English Language. First edition 1879–82 (with the 1884 supplement). the company source library (PD verified both bases; the 1910 reset is excluded on the entry's face). Carries this record's method.
+**Bibliography.** Skeat, Walter W. An Etymological Dictionary of the English Language. First edition 1879–82 (with the 1884 supplement). Knowledge Bank 106 (PD verified both bases; the 1910 reset is excluded on the entry's face). Carries this record's method.
 
 **Address.** DH35 · Skeat, An Etymological Dictionary · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

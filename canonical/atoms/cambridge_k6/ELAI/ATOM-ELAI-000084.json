@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELAI-000084",
+ "cambridge_k6_mapping": {
+  "description": "Speak precisely either with concision or at length, as appropriate to context — the boy lecturer's rules: say 'about two feet six inches long', conclude at once when you have no more to say, never spin out a speech, and sum up in a clear and concise form",
+  "objective_code": "5SLm.01",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'concise' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 5SLm.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-16",
+  "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Concise').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/kənˈsaɪs/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Performance atom: distilled 2026-12-16 in the coverage close-out tranche from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 5SLm.01; carrying line quoted in definition_verification.",
+  "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "verified_definition": "Expressing much in a few words; condensed; brief and compacted; -- used of style in writing or speaking."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAI-000085",
+    "reinforcement_atom_id": "ATOM-ELAI-000016",
+    "remedial_atom_id": "ATOM-ELAI-000084"
+   },
+   "semantic_transformation_rules": [
+    "perform_before_analyse",
+    "respond_to_actual_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "PERFORMANCE_TURN",
+    "PARTNER_TURN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000083"
+   ],
+   "trigger_patterns": [
+    "\\bconcise\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT",
+    "PARTNER_TURN"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Cook, The Play Way, Ch. IV, the Written Lecture 'How to Make a Speech or Lecture', pp. 138–139): for precision, “It is best not to talk with your hands, for if you say 'about as big as this' and stretch out your hands, the class will not remember half as well as if you said 'about two feet six inches long,' or something like that”; for concision fitted to the occasion, “When you feel you have no more to say conclude at once. Never repeat anything, and never spin out your speech. Spun-out speeches annoy the audience, and selfishly steal time from the next speaker”; and “Sometimes briefly sum up your points and place them in a clear and concise form before the class” — the speaker measuring his words exactly, and his length by what the audience and the next speaker are owed. Webster 1913 sense check: 'Concise' is expressing much in a few words, used of style in speaking — the boy lecturer's summing-up rule in the dictionary's terms.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "Expressing much in a few words; condensed; brief and compacted; -- used of style in writing or speaking.",
+  "webster_1913_headword": "Concise"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Coverage close-out tranche, 2026-12-16: covering objective 5SLm.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures, the Written Lecture (pp. 137–140) (Knowledge Bank 122); carrying line quoted in definition_verification.",
+  "covering_objective_code": "5SLm.01",
+  "covering_objective_text_a3": "Speak precisely either with concision or at length, as appropriate to context.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "concise"
+}

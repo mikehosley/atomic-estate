@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), carrying objective 1Ww.05; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879) (Knowledge Bank 029), carrying objective 1Ww.05; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Table of Vocals and the diphthong list; Lessons 1 and 4 as read for ATOM-ELIEN-000001): the Table of Vocals sets the long sound of a 'as in ate' against the short sound 'as in am'; the book's diphthong list gives 'ai, ay, ea, ei' among the vowel groups 'in common use, viz.: oi, oy, ou, ow, ae, ai, au, aw, ay, ea, ei, eo, eu, ew, ey, ia, ie, oa, oe, ua, ue, ui; as in toil, boy, round, plow, seal, coal, head, sail, say, aught, yeoman'; Lesson 1 drills the short-a words (cap, cat) and Lesson 4 the long-a final-e words (date, came, cage, late). Clause by clause: (i) sounds have known spellings to choose from — the tables and list; (ii) the choice writes the word — the graded lessons are built word by word on exactly these choices. The book carries the choice-stock as tables and graded lists, not as a prose instruction to the pupil; every clause of the record's statement is present in that form. No clause left unsupported.",
   "mcguffey_1879_evidence": "Diphthongs in common use: 'oi, oy, ou, ow, ae, ai, au, aw, ay, ea, ei, eo, eu, ew, ey, ia, ie, oa, oe, ua, ue, ui; as in toil, boy, round, plow, seal, coal, head, sail, say, aught, yeoman.' Table of Vocals: long a as in 'ate', short a as in 'am'."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 1Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 1Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Table of Vocals and the diphthong list; Lessons 1 and 4 as read for ATOM-ELIEN-000001): the Table of Vocals sets the long sound of a 'as in ate' against the short sound 'as in am'; the book's diphthong list gives 'ai, ay, ea, ei' among the vowel groups 'in common use, viz.:"
  },
  "stage_verification": {

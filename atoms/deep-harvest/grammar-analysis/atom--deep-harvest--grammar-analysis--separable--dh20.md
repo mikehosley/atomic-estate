@@ -24,6 +24,6 @@ Parent source: Sweet, A New English Grammar (KB 118) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the word classed by its work in three sentences is the evidence).**
 
-**Bibliography.** Sweet, Henry. A New English Grammar, Logical and Historical. Part I 1892, Part II 1898. the company source library (closures gather, PD verified both bases). Carries this record's doctrine.
+**Bibliography.** Sweet, Henry. A New English Grammar, Logical and Historical. Part I 1892, Part II 1898. Knowledge Bank 118 (closures gather, PD verified both bases). Carries this record's doctrine.
 
 **Address.** DH20 · Sweet, A New English Grammar · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

@@ -2,7 +2,7 @@
  "index": "Skills Bank — Atom Address Index (Phase 1 completion)",
  "assembled": "2026-12-13",
  "purpose": "Programmatic address index: every catalogued atom mechanically addressable by level (rung), family and mode, so module selection is a lookup, not a search.",
- "builder_script": "desk build script",
+ "builder_script": "hidden_files/tools/atom_address_index_build.py",
  "expected_total": 326,
  "counts": {
   "total": 326,

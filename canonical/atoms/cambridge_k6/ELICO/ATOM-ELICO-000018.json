@@ -6,8 +6,8 @@
   "stage": "Stage 1 (Grade 1)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'anticipate' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'anticipate' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Anticipate — To foretaste or foresee; to have a previous view or impression of; as, to anticipate the pleasures of a visit; to anticipate the evils of life. (v.t. 4); To foresee (a wish, command, etc.) and do beforehand that which will be desired. (v.t. 3)",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.10; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 1Ri.10; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "To foretaste or foresee; to have a previous view or impression of. In reading a story, to anticipate what happens next is to say, before the page is turned, what the events so far lead you to expect will happen."
  },
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.10 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913), entry 'Anticipate'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 1Ri.10 verbatim as quoted here. Carrying source: Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), entry 'Anticipate'; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "1Ri.10",
   "covering_objective_text_a3": "Anticipate what happens next in a story.",
   "date": "2026-12-15",

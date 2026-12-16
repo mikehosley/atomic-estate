@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Bias \u2014 A leaning of the mind; propensity or prepossession toward an object or view, not leaving the mind indifferent.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), with the impartiality standard instanced from Nesfield, Manual of English Grammar and Composition (1898), carrying objective 6Ri.16; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), with the impartiality standard instanced from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 6Ri.16; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "A leaning of the mind; propensity or prepossession toward an object or view, not leaving the mind indifferent; bent; inclination. A text expresses its viewpoint through such a leaning, and the reader comments on it by naming the leaning and its direction. Nesfield supplies the contrary standard and the instance: 'Impartiality is as great a merit in a biographer as in an historian', yet a life may be 'written from the point of view of an admirer, nay, of a disciple' \u2014 the bias visible in the telling. As a verb, to bias is 'to incline to one side; to give a particular direction to; to influence; to prejudice; to prepossess'."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Carrying lines: Webster 1913 'Bias' n. 2 states the leaning that expresses a viewpoint, and the verb states its action on a telling. Nesfield Manual \u00a7389 gives the impartiality standard and the admired-disciple instance, and \u00a7391 (see ATOM-ELICR-000021) gives the balanced counter-case. The WA scaffold for 6Ri.16 (WA6ELAI2: objective and subjective language, identify bias) names bias as the concept; the framework text itself does not use the word, and this record's claim is the viewpoint-expression performance the objective states.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.16 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Bias; Nesfield Manual \u00a7389; carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.16 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Bias (Knowledge Bank 038); Nesfield Manual \u00a7389 (Knowledge Bank 033); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ri.16",
   "covering_objective_text_a3": "Comment on how different viewpoints are expressed in fiction and non-fiction texts.",
   "date": "2026-12-15",

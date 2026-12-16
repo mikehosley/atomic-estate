@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 136–143, carrying objective 6Ww.05; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 136–143 (Knowledge Bank 029), carrying objective 6Ww.05; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Lessons 136–140, 143): the 'Of Affixes' sequence heads its plural lessons 'Plurals formed by adding s to the Singular' and 'Plurals formed by adding es to the Singular'; Lesson 137: 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives' and 'Words in which Y final is changed into ies in the Plural'; Lesson 138: 'Words ending in Y which form the Plural by adding a' [s] (toys, val'leys, mon'keys) and 'Words in which the Plurals are formed irregularly. As the Plural only is given, the teacher might require the pupil to ascertain the Singular, and to spell it.' (lists mice, chil'dren, geese, stra'ta, syn op'ses). Lessons 139–140 give the doubling and drop-e rules with the retention exception; Lesson 143 the y-to-i change. Clause by clause: (i) a range of rules — the plural and suffix lessons quoted; (ii) exceptions standing inside the range — the irregular-plural lesson and Lesson 140's exception, both on the book's face. No clause left unsupported.",
   "mcguffey_1879_evidence": "Lesson 137: 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives.' Lesson 138: 'Words in which the Plurals are formed irregularly' (mice, chil'dren, geese). Lessons 139–140: doubling rule; drop-e rule and retention exception."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 6Ww.05 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Lessons 136–140, 143): the 'Of Affixes' sequence heads its plural lessons 'Plurals formed by adding s to the Singular' and 'Plurals formed by adding es to the Singular'; Lesson 137: 'Words in which f and fe are changed into ves in the Plural: as, leaf, leaves; wife, wives' "
  },
  "stage_verification": {

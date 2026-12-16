@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELAT-000077",
+ "target_lexical_unit": "sentence length",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Begin to show awareness of the impact of a writer's choices of sentence length and structure — a short sentence set before a long one prepares the reader to understand it, the periodic sentence holds its sense incomplete to the end and so produces unity of impression, and full stops in place of semicolons give Macaulay his short-sentence effect",
+  "objective_code": "6Rg.03",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "The felt effect of sentence length and build, as Genung states it in Outlines of Rhetoric (1893), Part II, Chapter IV, 'The Sentence' (pp. 211–215): a young writer does better in moderately short sentences, keeping the construction clear and pointed; a long sentence is helped when short sentences before it suggest the thought it is to carry out in detail; the periodic sentence keeps the sense incomplete until the end is reached, and the good effect of this is unity of impression, all its parts closely related; and where one writer sets semicolons between clauses another sets periods, and to that choice much of a short-sentence effect is due. The chapter's exercises set the learner to break long sentences into shorter and to note the differences in effect produced. In house words: length and structure are choices, and each choice lands on the reader as an effect that can be felt and named.",
+  "public_domain_source_citation": "Genung, Outlines of Rhetoric (1893)",
+  "phonetics": {
+   "ipa": "/ˈsentəns leŋθ/",
+   "syllable_count": 3,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Full Pass Phase 2 distillation (RHET-B), 2026-12-16: distilled from Genung, Outlines of Rhetoric (1893) (Knowledge Bank 076; duplicate entry KB 085 is the same work and the same Internet Archive text), Part II, Ch. IV, pp. 211–215, carrying objective 6Rg.03 as primary, FLAGGED: the residue is that Genung's awareness is built in guided rewriting exercises and model notes rather than stated as a learner's discussion act; the framework's 'begin to show awareness' is the exercise's own demand ('note the differences in effect produced')."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000033"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bsentence length\\b|\\bperiodic sentence\\b|\\bshort sentence\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "length_is_a_choice",
+    "structure_produces_effect",
+    "note_the_difference_in_effect"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000077",
+    "reinforcement_atom_id": "ATOM-ELAT-000033",
+    "advancement_atom_id": "ATOM-ELAT-000032"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Genung, Outlines of Rhetoric (1893)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Genung, Outlines of Rhetoric (https://archive.org/download/outlinesrhetori03genugoog/outlinesrhetori03genugoog_djvu.txt); Chapter IV was read at the carrying passages and the Special Objects chapter (Force, Emphasis, Rapidity, Life, Smoothness) read in the contents and at its exercises. Source held as Knowledge Bank 076 (duplicate KB 085).",
+  "note": "Carrying lines (Genung, Outlines of Rhetoric, Part II, Ch. IV, pp. 211–212): 'As a rule, the young writer will do better to work in moderately short sentences, keeping the construction clear and pointed. It is a help in understanding long sentences to suggest, in short sentences preceding, the thought that the long sentence is to carry out in detail.' And: 'The periodic sentence keeps the sense incomplete until the end is reached. The good effect of this is that the sentence, being made up with one idea kept in mind, produces unity of impression, and all its parts are closely related together.' And (p. 212, note on Macaulay): 'Macaulay, for instance, trying to make everything emphatic, punctuated with periods many assertions that others would have set off with semicolons; and it is to this fact that much of his short sentence effect is due.' Exercises (p. 215): 'In changing the following sentences as directed note the differences in effect produced.' Clause by clause: impact of a writer's choices — each rule names a choice (length, periodic build, period against semicolon) and its effect on the reader; sentence length and structure — both are the chapter's matter in terms; begin to show awareness — the exercises require the learner to note the differences in effect. RESIDUE (FLAGGED): awareness is exercised in set rewriting, not in free discussion of texts."
+ },
+ "citation_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Genung, Outlines of Rhetoric (1893)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Genung, Outlines of Rhetoric (https://archive.org/download/outlinesrhetori03genugoog/outlinesrhetori03genugoog_djvu.txt); Chapter IV was read at the carrying passages and the Special Objects chapter (Force, Emphasis, Rapidity, Life, Smoothness) read in the contents and at its exercises. Source held as Knowledge Bank 076 (duplicate KB 085).",
+  "basis": "Carrying lines (Genung, Outlines of Rhetoric, Part II, Ch. IV, pp. 211–212): 'As a rule, the young writer will do better to work in moderately short sentences, keeping the construction clear and pointed. It is a help in understanding long sentences to suggest, in short sentences preceding, the thought that the long sentence is to carry out in detail.' And: 'The periodic sentence keeps the sense incomplete until the end is reached. The good effect of this is that the sentence, being made up with one idea kept in mind, produces unity of impression, and all its parts are closely related together.' And (p. 212, note on Macaulay): 'Macaulay, for instance, trying to make everything emphatic, punctuated with periods many assertions that others would have set off with semicolons; and it is to this fact that much of his short sentence effect is due.' Exercises (p. 215): 'In changing the following sentences as directed note the differences in effect produced.' ",
+  "evidence": "Carrying lines quoted in definition_verification.note."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "covering_objective_code": "6Rg.03",
+  "covering_objective_text_a3": "Begin to show awareness of the impact of a writer’s choices of sentence length and structure.",
+  "date": "2026-12-16",
+  "basis": "Full Pass Phase 2 distillation (RHET-B cluster), 2026-12-16: covering objective verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Rg.03",
+   "objective_text": "Begin to show awareness of the impact of a writer's choices of sentence length and structure.",
+   "relation": "SUPPLEMENTAL corroboration: Scott & Denney, Composition-Rhetoric (1898), KB 059, Ch. IV Lessons 21-22 — 'Observe in the following paragraphs how sharply the attention is arrested by the short sentences... It is because short sentences attract attention that the topic-sentence of a paragraph is often found expressed in a short sentence'; Lesson 22: details 'best grouped in long sentences', grouping that 'shows plainly the different stages of the calamity in the order of time'. Corroborated by Hill, The Principles of Rhetoric (KB 042), Arrangement: 'The truth is that a short sentence is better for some purposes, a long sentence for others... in a narrative, when rapidity is required, they are often effective. In a description... long sentences are of use in grouping details... A skilful writer alternates long with short, using the former, for the most part, to unfold his thought, the latter to enforce it'; and by Herrick & Damon, Composition and Rhetoric for Schools (KB 060), §135 Long and Short Sentences, within Ch. XIX, Force in Sentences. Filed from the RHET-A log §S-1 (Full Pass Phase 2, 16 Dec 2026).",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — corroborating carriage carried in this record's bibliography; not a competing primary and not a separate primary coverage claim."
+  }
+ ]
+}

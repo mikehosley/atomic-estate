@@ -24,6 +24,6 @@ Parent source: Harvard English C sequence (KB 039) · family DEEP-HARVEST · kin
 
 **Voice: written artefact stands (the brief itself is the evidence; its delivery is DH14's).**
 
-**Bibliography.** Harvard University Catalogue 1894–95 — English C (junior year: briefs, then forensics), from the catalogue's own English section. the company source library (PD verified). Flank: Raymond, George Lansing. The Writer (rev. ed. 1911 of the 1893 work), KB 115 (US basis). Carries this record's form and sequence.
+**Bibliography.** Harvard University Catalogue 1894–95 — English C (junior year: briefs, then forensics), from the catalogue's own English section. Knowledge Bank 039 (PD verified). Flank: Raymond, George Lansing. The Writer (rev. ed. 1911 of the 1893 work), KB 115 (US basis). Carries this record's form and sequence.
 
 **Address.** DH13 · Harvard English C sequence · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

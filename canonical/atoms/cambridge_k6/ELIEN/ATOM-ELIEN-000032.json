@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 147–149 and 156–158, carrying objective 5Ww.04; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lessons 147–149 and 156–158 (Knowledge Bank 029), carrying objective 5Ww.04; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Lesson 156, 'Of Prefixes'; Lesson 157; Lesson 158; Lessons 147–149): Lesson 156: 'When a syllable or word is placed before another word, it is called a prefix. The prefix re generally gives the idea of repetition or return; as, recall, to call back.' 'The prefix un generally gives a negative meaning; as, unapt, not apt.' Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' (lists improper, impolite, illegal, illusive, irregular, ignoble). Lesson 158: 'Dis is a Latin particle, and has the force of a negative or privative; as, disagree, not to agree, disarm, to deprive of arms.' Suffix meanings: Lesson 147 'Ness ... means state or quality'; Lesson 148 'The termination less gives a negative meaning to the derivative; as graceless, without grace'; Lesson 149 'Able and ible signify that may be, capable of being'. Clause by clause: (i) wide range of prefixes and suffixes with their meanings — Lessons 136–167 state them lesson by lesson; (ii) opposites with un- and im- — Lessons 156–157 verbatim. No clause left unsupported.",
   "mcguffey_1879_evidence": "Lesson 156: 'The prefix un generally gives a negative meaning; as, unapt, not apt.' Lesson 157: 'In, also, has a negative meaning; it often becomes im, il, ir, or ig, for the sake of sound.' Lesson 158: 'Dis ... has the force of a negative or privative; as, disagree, not to agree.'"
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.04 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.04 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Lesson 156, 'Of Prefixes'; Lesson 157; Lesson 158; Lessons 147–149): Lesson 156: 'When a syllable or word is placed before another word, it is called a prefix. The prefix re generally gives the idea of repetition or return; as, recall, to call back.' 'The prefix un generall"
  },
  "stage_verification": {

@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'inference' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 6SLs.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt); the target unit 'inference' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying line for objective 6SLs.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Inference').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919), carrying objective 6SLs.01; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Cook, The Play Way (1917; held text 2nd ed. 1919) (Knowledge Bank 122), carrying objective 6SLs.01; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "verified_definition": "That which is inferred; a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt), held as Knowledge Bank 122. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "note": "Carrying line (Cook, The Play Way, Ch. IV, p. 89): “Anything may be said as criticism, a flat contradiction in a matter of fact, a correction of some inference drawn or an amplification of some important point treated too briefly” — the listener's reasoned response fastening on one specific point the speaker made, here an inference he drew, and correcting it. Webster 1913 sense check: an 'inference' is a proposition drawn from another — the specific, answerable point in a speaker's talk. Unit note: ATOM-ELAI-000040 quotes this same criticism sentence for its praise-and-blame clauses under 3SLr.01; this record takes the sentence's inference clause alone, for the specific-point requirement of 6SLs.01.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6SLs.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 89); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6SLs.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 89) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "6SLs.01",
   "covering_objective_text_a3": "Listen, reflect on what is heard and give a reasoned response with reference to at least one specific point made by the speaker.",
   "date": "2026-12-15",

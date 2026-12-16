@@ -1,0 +1,99 @@
+{
+ "atom_id": "ATOM-ELICR-000030",
+ "target_lexical_unit": "foreshadowing",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Use a range of types of clues in stories to predict what might happen next — the story's hints: incidents and progress that foreshadow and prepare the issue while they pique curiosity, so the reader's conjecture grows clearer as the story proceeds",
+  "objective_code": "5Ri.10",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "How a reader predicts a story's course from its clues, stated from the writer's side in Baldwin, A College Manual of Rhetoric (1902), §169 (Narration, Coherence): the progress of the action 'gives hints enough, not to forestall, but to foreshadow and prepare while they pique curiosity; and all these together fall short of the final fulness of revelation'; the reader is carried 'through the increasing clearness of his conjecture to an issue doubly satisfying in that it has been previously divined enough to be approved, but, till the end, not enough to relax his interest'; and the close must at last 'seem inevitable'. The clue types Baldwin's chapter works with are the progress of incidents (§169), consistency of character — a surprise from inconsistency of character is 'cheap, sometimes exasperating' (§169, with §159) — and the graded indications of character (§159). In house words: a story plants hints — in what happens and in what its people are like — and the reader predicts by following them.",
+  "public_domain_source_citation": "Baldwin, A College Manual of Rhetoric (1902)",
+  "phonetics": {
+   "ipa": "/fɔːˈʃædəʊɪŋ/",
+   "syllable_count": 3,
+   "stress_pattern": "primary on second syllable"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Baldwin, A College Manual of Rhetoric (1902) (Knowledge Bank 092), §§159 and 169, carrying objective 5Ri.10; carrying lines quoted in definition_verification. Baldwin states the clue-system from the maker's side; the reader's predicting act is stated in the same passage as the reader's growing conjecture and divining of the issue, which is the objective's act seen from the other end of the same transaction."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000006"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ],
+   "trigger_patterns": [
+    "\\bforeshadow\\w*\\b|\\bhints?\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "ANSWER_SPAN"
+   ],
+   "semantic_transformation_rules": [
+    "follow_the_hints",
+    "predict_from_character_and_incident"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELICR-000030",
+    "reinforcement_atom_id": "ATOM-ELICO-000006",
+    "advancement_atom_id": "ATOM-ELICR-000002"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
+  "note": "Carrying lines (Baldwin, College Manual, §169, pp. 151-152): 'The progress of the action, interesting from its liveliness, gives hints enough, not to forestall, but to foreshadow and prepare while they pique curiosity; and all these together fall short of the final fulness of revelation... the progress of events gathers momentum enough to carry a reader on through the increasing clearness of his conjecture to an issue doubly satisfying in that it has been previously divined enough to be approved, but, till the end, not enough to relax his interest. That the last scene should seem inevitable... and that on the other hand it should not be forecast, is the twofold task of coherence in plot.' Clue types: incidents (the progress of the action, §169) and character (§169: 'the surprise that comes from inconsistency, from violation of coherence in character, is cheap'; §159: character 'unfolded gradually and consistently', its indications 'nicely graded'). Clause by clause: a range of types of clues — incidents and character both named; predict what might happen next — the reader's conjecture, divining the issue before it arrives, is the passage's own subject."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Baldwin, A College Manual of Rhetoric (1902)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Baldwin's A College Manual of Rhetoric (https://archive.org/stream/acollegemanualr01baldgoog/acollegemanualr01baldgoog_djvu.txt); the cited sections were read at the carrying passages. Source held as Knowledge Bank 092.",
+  "basis": "Cited source held as Knowledge Bank 092 (Baldwin, A College Manual of Rhetoric, 1902); §§159-171 of the Narration chapter were read in full in this pass and the carrying lines are quoted on this record's face in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.note (§§159, 169)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "covering_objective_code": "5Ri.10",
+  "covering_objective_text_a3": "Use a range of types of clues in stories (e.g. personality of characters) to predict what might happen next.",
+  "date": "2026-12-16",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 5Ri.10 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "6Ri.09",
+   "objective_text": "Use evidence from more than one point in a story to support predictions about what might happen later in the story.",
+   "stage": 6,
+   "relation": "Same passage: the hints are plural and cumulative — 'all these together' carry the reader's conjecture, which clears progressively; prediction resting on evidence gathered at more than one point is the passage's mechanism at Stage 6's wording. Supplemental only; the primary record is this 5Ri.10 record.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "3Ri.11",
+   "objective_text": "Predict story endings based on knowledge of other stories.",
+   "stage": 3,
+   "relation": "NEAR MATCH. Partial and named as such: Baldwin §170 (read in full this pass) states the typical patterns of story and drama (climax at the end vs climax in the middle) — knowledge of how stories of a kind usually end, which is one basis for predicting an ending. The framework's 'knowledge of other stories' as a reader's stock is not stated as a reading act by Baldwin; supplemental only, residue named.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  }
+ ]
+}

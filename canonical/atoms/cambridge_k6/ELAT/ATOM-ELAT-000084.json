@@ -1,0 +1,92 @@
+{
+ "atom_id": "ATOM-ELAT-000084",
+ "cambridge_k6_mapping": {
+  "description": "Explore in texts, and understand, the grammar of commands/instructions and questions",
+  "objective_code": "2Rg.04",
+  "stage": "Stage 2 (Grade 2)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text of Lennie, The Principles of English Grammar, Eightieth Edition (1879), at https://dn790003.ca.archive.org/0/items/princenggrammar00lennie/princenggrammar00lennie_djvu.txt — title page, 'Of the Moods of Verbs' (p. 22), the grammatical-terms list (p. 80) and the Punctuation section (p. 165) read at the carrying passages. Corroborating primary-grade exercise forms read the same day in Dunton & Kelley, Inductive Course in English — First Book (1900), contents: Lessons VII, XV (questions) and XXVII-XXX (commands), Knowledge Bank 172.",
+  "basis": "Cited source held as Knowledge Bank 173 (Lennie, The Principles of English Grammar, Eightieth Edition, Oliver and Boyd, 1879 — the edition read, from its own title page). EDITION NOTE: the search lane cited '1860'; the work ran through dozens of editions (Twenty-third Edinburgh Edition printings are dated 1844-1855; Seventy-first Edition 1872), no 1860 edition was verified, and the edition cited here is the one actually read. Source is a pre-1930 publication, public domain; substance distilled in house words under the standing lawful-distillation method, carrying lines quoted short for verification.",
+  "cited_source": "William Lennie, The Principles of English Grammar (Eightieth Edition, 1879), Etymology: Of the Moods of Verbs; Grammatical Terms; Punctuation",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: the Indicative 'asks a question; as, Lovest thou me?'; the Imperative 'commands, exhorts, entreats, or permits; as, Do this; remember thy Creator'; the terms list ('Imperative, commanding', 'Interrogative, asking'); Punctuation, 'Interrogation (?) is used when a question is asked'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ɪmˈpɛrətɪv/",
+   "stress_pattern": "primary-second",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-B): distilled from Lennie (1879), carrying objective 2Rg.04 — the Stage 2 exploration of the two sentence kinds the Stage 3 typology (3Rg.05, ATOM-ELALA-000042) later names as a full set. Lennie states the grammar as mood facts anchored in example sentences, and his book's parsing and sentence-analysis exercises make the pupil prove the identification on sentences in texts, which is the period form of 'explore in texts'. The primary-grade exercise posture for the same two kinds — questions and commands copied, studied and invented from texts and pictures — stands in Dunton & Kelley, First Book (1900), Lessons VII and XV (questions) and XXVII-XXX (commands, 'Imperative Sentences — Requests or Commands'), Knowledge Bank 172, cited here as corroboration of form, not as the grammar's source.",
+  "public_domain_source_citation": "Lennie, W. The Principles of English Grammar (Eightieth Edition, Oliver and Boyd, 1879) — public-domain text; substance distilled in house words.",
+  "verified_definition": "Two kinds of sentence do their work by their grammar, and a reader can learn to spot each kind in any text and say how it is built. A command or instruction is the imperative form: the verb stands bare at the head of the sentence, the person addressed is understood rather than named, and the sentence does not state a fact but directs an act — 'Do this', 'Remember thy Creator', 'Go thy way'. The imperative commands, exhorts, entreats or permits; in the terms list it is simply 'commanding'. A question is the asking form: the verb is turned to ask rather than to declare — the indicative that 'simply declares a thing' is the same mood that 'asks a question', as 'Lovest thou me?' — and in print the kind is sealed by its mark, the interrogation point, which 'is used when a question is asked'; 'interrogative' is simply 'asking'. To explore the grammar of commands and questions in texts is to find sentences of each kind, show the verb form and the mark that make them what they are, and distinguish both from the plain statement."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000042",
+    "reinforcement_atom_id": "ATOM-ELAT-000084",
+    "remedial_atom_id": "ATOM-ELALA-000001"
+   },
+   "semantic_transformation_rules": [
+    "identify_command_by_bare_imperative_verb_and_understood_subject",
+    "identify_question_by_asking_form_and_interrogation_mark"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE",
+    "PUNCTUATION"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001"
+   ],
+   "trigger_patterns": [
+    "\\bimperative\\b",
+    "\\binterrogative\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text at https://dn790003.ca.archive.org/0/items/princenggrammar00lennie/princenggrammar00lennie_djvu.txt (Eightieth Edition, 1879, title page read on the copy's face).",
+  "cited_source": "Lennie, The Principles of English Grammar (Eightieth Edition, 1879): Of the Moods of Verbs (p. 22); Explanation of Grammatical Terms (p. 80); Punctuation (p. 165)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Lennie, Eightieth Edition, 1879). Of the Moods of Verbs: 'Verbs have five moods; the Indicative, the Potential, the Subjunctive, the Imperative, and the Infinitive.' — 'The Indicative mood simply declares a thing; as, He loves; he is loved; or it asks a question; as, Lovest thou me?' — 'The Imperative mood commands, exhorts, entreats, or permits; as, Do this; remember thy Creator; hear, O my people; go thy way.' Grammatical Terms: 'Imperative, commanding.' — 'Interrogative, asking.' Punctuation: 'Interrogation (?) is used when a question is asked.' Both halves of the objective are stated as findable grammar: the command/instruction by its imperative form and office, the question by its asking form and its mark; the book's parsing exercises and its appendix on the Analysis of Sentences supply the explore-in-texts working form, and Dunton & Kelley's First Book (Knowledge Bank 172) supplies the same two kinds as primary-grade text lessons (questions, Lessons VII and XV; commands, Lessons XXVII-XXX).",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 2Rg.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Lennie, The Principles of English Grammar (Eightieth Edition, 1879), Knowledge Bank 173; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "2Rg.04",
+  "covering_objective_text_a3": "Explore in texts, and understand, the grammar of commands/instructions and questions.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "2Rg.04",
+   "objective_text": "Explore in texts, and understand, the grammar of commands/instructions and questions.",
+   "relation": "PARTIAL CORROBORATION — Serl's Primary Language Lessons, Lesson 132 ('Sentence — Statement — Question'), with Lesson 118 (Exclamation Point), attest statements and questions as taught sentence kinds at grades 2–3. Limit stated: commands/instructions are not taught as a class in this book. MARKED documentation_incomplete (footnote 12) for the access basis stated on the carriage.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  }
+ ],
+ "target_lexical_unit": "the imperative mood and the interrogative form — commands/instructions and questions in texts"
+}

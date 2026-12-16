@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #37134; https://www.gutenberg.org/ebooks/37134); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Strunk, The Elements of Style (1918)); the carrying line for objective 6Wc.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 035 and read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #37134; https://www.gutenberg.org/ebooks/37134); the target unit was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 035 (Strunk, The Elements of Style (1918)); the carrying line for objective 6Wc.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Strunk, The Elements of Style (1918)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Chapter').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Strunk, The Elements of Style (1918), carrying objective 6Wc.02; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled in the Overnight distillation tranche, 2026-12-15, from Strunk, The Elements of Style (1918) (Knowledge Bank 035), carrying objective 6Wc.02; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Strunk, The Elements of Style (1918)",
   "verified_definition": "A division of a book or treatise: planning an extended piece of writing subdivides it into its large parts — the extent of subdivision varies with the length of the composition — and a long work is planned under heads, as a novel is discussed under setting, plot, characters and purpose, its largest divisions standing as chapters."
  },
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #37134; https://www.gutenberg.org/ebooks/37134), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Project Gutenberg (eBook #37134; https://www.gutenberg.org/ebooks/37134), held as Knowledge Bank 035. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (Project Gutenberg eBook #29765; the same text as the per-word edition at websters1913.timcieplowski.com).",
   "cited_source": "Strunk, The Elements of Style (1918)",
   "date": "2026-12-15",
   "note": "Carrying lines (Strunk, The Elements of Style, III, Rule 8): “The extent of subdivision will vary with the length of the composition”; and of a book-length subject: “A novel might be discussed under the heads: A. Setting. B. Plot. C. Characters. D. Purpose”; “In treating either of these last two subjects, the writer would probably find it necessary to subdivide one or more of the topics here given” — the plan of an extended work, whose largest subdivisions are its chapters. Webster 1913 sense check: 'Chapter' sense 1 is a division of a book or treatise.",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Wc.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Wc.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); in 0058 an objective code's leading digit is its stage. Carrying source: Strunk, The Elements of Style (1918) (Knowledge Bank 035); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Wc.02",
   "covering_objective_text_a3": "Use effective planning to inform the content and structure of extended writing, e.g. chapters.",
   "date": "2026-12-15",

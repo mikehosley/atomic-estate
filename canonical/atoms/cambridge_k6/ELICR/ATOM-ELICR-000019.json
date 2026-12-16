@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Information n. 2, Relevant a. 2, Scan v.t. 4.",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 6
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 5Ri.14; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 5Ri.14; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "Knowledge derived from reading, observation, or instruction, that bears upon the case in hand. Webster defines information as knowledge 'derived from reading, observation, or instruction', and relevant as 'bearing upon, or properly applying to, the case in hand; pertinent; applicable'. The reader locates it by examining the text quickly, from point to point, in search of the specific thing required, and uses what bears on the question \u2014 drawn from a single text or from different texts."
  },
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.14 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Relevant and Scan; carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.14 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Relevant and Scan (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "5Ri.14",
   "covering_objective_text_a3": "Locate and use relevant information from a single text or different texts.",
   "date": "2026-12-15",

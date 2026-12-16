@@ -49,7 +49,7 @@
   }
  },
  "definition_verification": {
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held in the company source library.",
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held as Knowledge Bank 027.",
   "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
   "date": "2026-12-15",
   "note": "Carrying lines (McGuffey's Fourth Eclectic Reader, Lesson I, 'Perseverance', Exercises): 'EXERCISES--What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this? What should be our motto if we expect to be successful?' The exercises are questions about the text just read; the 'Why' and 'What may we learn' questions cannot be answered from the text's words alone — they require the reader's thinking about the text, which is the explanation the objective asks for. The same Exercises apparatus follows the lessons throughout the Reader (e.g. Lesson II).",
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
   "date": "2026-12-15",
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey's Fourth Eclectic Reader, 1879; Project Gutenberg #14880); the record's target routine was checked against that source's Exercises apparatus, and the apparatus was checked as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held as Knowledge Bank 027.",
+  "basis": "Cited source held as Knowledge Bank 027 (McGuffey's Fourth Eclectic Reader, 1879; Project Gutenberg #14880); the record's target routine was checked against that source's Exercises apparatus, and the apparatus was checked as carrying the record's material.",
   "evidence": "Lesson I Exercises read in the construction pass; evidence stands on this record's face in definition_verification."
  },
  "stage_verification": {

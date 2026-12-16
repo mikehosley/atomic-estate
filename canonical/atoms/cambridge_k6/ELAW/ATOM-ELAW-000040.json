@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §§386–387 and §394, carrying objective 3Wc.06; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §§386–387 and §394, carrying objective 3Wc.06; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -52,7 +52,7 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §394): “The typical form of this kind of composition is that of a speech or sermon addressed to an audience”; “For the arrangement of facts and arguments no absolute rules can be laid down. Much depends upon the occasion, and upon the character of the audience”; “he will avoid subtle arguments that cannot be grasped as soon as they are heard, reflections that are above the ordinary level of intelligence, and points of view with which the bulk of the audience are less familiar than himself.” And §386: “Technical composition deals with those branches of study that concern the specialist, but do not interest the general reader.” Clause by clause: (i) specified audience — the composition is 'addressed to an audience' whose character is taken into account before arrangement begins; technical writing's audience is specified the other way, 'the specialist' against 'the general reader'. (ii) appropriate content — selection and arrangement of facts are governed by that audience (what it can grasp at a hearing, what is familiar to it). (iii) appropriate language — the avoided matter is defined in language terms: subtlety and level of intelligence are properties of the words chosen. (iv) a range of text types — §394's forms run from speech and sermon to pamphlets, magazine articles, books and the official letter. No clause left unsupported.",
   "nesfield_manual_evidence": "§394: 'Much depends upon the occasion, and upon the character of the audience.' §386: 'Technical composition deals with those branches of study that concern the specialist, but do not interest the general reader.'",
   "nesfield_manual_headword": "Ch. XXVIII §394 (Persuasion); §386"
@@ -61,8 +61,8 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence."
  },
  "stage_verification": {
@@ -73,7 +73,7 @@
   "covering_objective_code": "3Wc.06",
   "covering_objective_text_a3": "Develop writing of a range of text types for a specified audience, using appropriate content and language.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §394, with §386; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §394, with §386 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
   "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.09, 5Wc.07, 6Wc.07 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.06 alone."
  },
  "status_diagnostics": {

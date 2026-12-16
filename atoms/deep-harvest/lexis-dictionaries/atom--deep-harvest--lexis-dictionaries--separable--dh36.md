@@ -24,6 +24,6 @@ Parent source: Richardson, A New Dictionary (KB 101) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the quotation chain, senses read off it, is the evidence).**
 
-**Bibliography.** Richardson, Charles. A New Dictionary of the English Language. 1836–37. the company source library (PD verified both bases). Carries this record's method.
+**Bibliography.** Richardson, Charles. A New Dictionary of the English Language. 1836–37. Knowledge Bank 101 (PD verified both bases). Carries this record's method.
 
 **Address.** DH36 · Richardson, A New Dictionary · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

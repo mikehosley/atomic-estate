@@ -48,7 +48,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §386, pp. 266–269): the scheme of prose kinds is stated by aim — 'A. Technical composition (non-literary): aim — to instruct'; 'I. History: aim — to instruct and also to please'; 'V. Fiction: aim — to please the imagination' by contrast; and of technical composition, 'Its one aim is to instruct — to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need.' The features follow the purposes in the same section: History's subject is 'the events that mark the life of nations', Biography's 'the private life and personal character of individuals', Description's 'natural scenery, objects and places of interest, travels, etc.' Different non-fiction types have different purposes, and their features are known from them.",
@@ -59,8 +59,8 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
   "evidence": "Nesfield Manual Ch. XXVIII §386 read in the construction pass; evidence stands on this record's face in definition_verification."
  },
  "stage_verification": {

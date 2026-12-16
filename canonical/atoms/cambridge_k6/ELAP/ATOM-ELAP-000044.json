@@ -5,6 +5,16 @@
   "objective_code": "1Rw.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source checked 2026-12-16 against Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR), held as Knowledge Bank 037; edition confirmed from the text itself (title page: SECOND EDITION, Cambridge, at the University Press, 1914).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). The record's present citation was re-cited in the 2026-12-15 passes from the as-written citation preserved in this block as prior_citation; this pass checked the re-cited source on its own terms at the locators named in evidence.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "date": "2026-12-16",
+  "evidence": "Jones 1914 Part I §98: 'Voiced palatal fricative. Example young. The tongue-position is very similar to that which produces the vowel i, but the tongue is slightly higher' (the OCR renders Jones's symbol j as 'J') — Jones's symbol j matches the record's /j/, and the palatal heading with the near-i tongue position carries the record's 'voiced palatal approximant: the front of the tongue rises toward the hard palate and glides into the following vowel'. §105 classes j among the fricatives pronounced with much less friction than the rest, classed as semi-vowels, carrying the record's approximant manner in Jones's terminology; 'young' is Jones's own initial-j example, as 'yes' is the record's.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

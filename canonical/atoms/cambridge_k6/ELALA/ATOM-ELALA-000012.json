@@ -5,6 +5,14 @@
   "objective_code": "3Wg.06",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'played — past tense -ed' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 141: 'Ed, as a suffix, generally signifies did. In words like the following the e in ed is silent, and the words, though of two and three syllables, are pronounced in one and two', listing blazed,... Spot-check in this pass: Lesson 141 was re-read in the local McGuffey text (/tmp/gaptranche/mcguffey_spelling.txt) — 'Ed, as a suffix, generally signifies did' confirmed.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -54,14 +62,6 @@
   "mcguffey_1879_evidence": "Lesson 141: 'Ed, as a suffix, generally signifies did. In words like the following the e in ed is silent, and the words, though of two and three syllables, are pronounced in one and two', listing blazed, drained, called, hauled, bowed, saved, feared, flowed, en joyed'; Lesson 142: 'In words like the following, ed is pronounced as t', listing graced, fixed, cracked, at tacked', op pressed', and 'If the word ends in any other consonant than d or t, the e in ed becomes silent', listing jut'ted, fit'ted, o mit'ted; Lesson 143 lists act'ed, rest'ed, land'ed, ex pand'ed; Lesson 11 lists play.",
   "note": "Clause by clause: (i) 'regular verbs form the past tense with -ed (play becomes played, walk becomes walked)' — carried by Lesson 141's statement that the suffix -ed 'generally signifies did' and by the three lessons of -ed forms that follow it; played and walked are not themselves listed (play stands as a base word at Lesson 11). (ii) 'The ending is spelled one way and sounded three ways — /d/ in played, /t/ in walked, /ɪd/ in wanted' — the book partitions -ed into exactly three sets: Lesson 141's silent-e set (blazed, called, saved — the /d/ set), Lesson 142's set where 'ed is pronounced as t' (graced, fixed, cracked), and the syllabic set after d or t (Lesson 142's condition that the e becomes silent only when the word ends 'in any other consonant than d or t', with jut'ted, fit'ted, and Lesson 143's act'ed, rest'ed). The record's phonetic values are the modern statement of that three-way partition: the book names the /t/ value and the d/t condition in prose, and carries the /d/ and /ɪd/ values by its partitioned lists, not by prose sound-names. (iii) 'the sound is chosen by the verb's last sound' — that is the partition's own organising principle, stated for the d/t boundary in Lesson 142's prose. Form of support named honestly: one prose suffix statement, one prose pronunciation rule and one prose condition, with the three sets carried as graded lists across Lessons 141-143; no clause left unsupported.",
   "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "status": "VERIFIED"
- },
- "citation_verification": {
-  "access": "Cited source held in the company source library and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'played — past tense -ed' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 141: 'Ed, as a suffix, generally signifies did. In words like the following the e in ed is silent, and the words, though of two and three syllables, are pronounced in one and two', listing blazed,... Spot-check in this pass: Lesson 141 was re-read in the local McGuffey text (/tmp/gaptranche/mcguffey_spelling.txt) — 'Ed, as a suffix, generally signifies did' confirmed.",
   "status": "VERIFIED"
  },
  "family_strand_disposition": {
@@ -166,6 +166,16 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Wg.06",
+   "objective_text": "Form and pronounce the regular past tense with -ed",
+   "relation": "C. P. Mason, English Grammar (1881), section 222, states this record's formation as a rule: 'The preterite of verbs of the Weak Conjugation is formed by adding -ed or -t to the stem', '-ed is pronounced as a separate syllable only after a dental mute, as in needed, patted, mended', and 'The vowel y after a consonant is changed into i before it, as pity, pitied.' Sections 225-226 set the regular formation in its system: the strong conjugation lists (blow/blew/blown and their classes) against the weak, regular and irregular (keep/kept, leave/left, teach/taught). Held as Knowledge Bank 192.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL PLACEMENT — bibliography on the host record under the owner's Mason ruling of 2026-12-16; the host's coverage is untouched. No documentation marker: the placed matter is fully attested in the source as read."
+  }
+ ],
  "supplementary_spelling_authority": {
   "authority": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book, Revised Edition, 1879.",
   "drawn": "2026-12-15",

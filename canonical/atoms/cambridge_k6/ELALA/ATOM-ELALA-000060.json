@@ -6,8 +6,8 @@
   "stage": "Stage 2 (Grade 2)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held as Knowledge Bank 034 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 034 (Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification: Reed & Kellogg, Graded Lessons, Lesson 74 (Classes of Verbs): 'When I say, I crush the worm, I express an action that is going on now, or in present time. I crushed the worm, expre...",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896), carrying objective 2Wg.07; the carrying line is quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896) (Knowledge Bank 034), carrying objective 2Wg.07; the carrying line is quoted in definition_verification.",
   "public_domain_source_citation": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
   "verified_definition": "Verb forms are built with suffixes: -ed added to the present tense forms the past tense and the past participle of regular verbs; -ing forms the participle that assumes an action as belonging to something (Peter turning); and a verb ending in -s is the present form agreeing with a third-person singular subject (he sings), the -s dropping with a plural subject."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 from Project Gutenberg eBook #7010, Reed & Kellogg, Graded Lessons in English (https://www.gutenberg.org/cache/epub/7010/pg7010.txt); the cited lessons were read at the carrying part. Source held as Knowledge Bank 034 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896)",
   "date": "2026-12-15",
   "note": "Suffix by suffix: the -ed rule and the present/past contrast are Reed & Kellogg Lesson 74 verbatim; the -ing participle is Lesson 48's 'Peter turning'; the present -s is the book's agreement statement, the verb ending in s agreeing with a third-person subject and dropping the s in the plural.",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
  "stage_verification": {
-  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896).",
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Reed, Alonzo, and Brainerd Kellogg. Graded Lessons in English, Revised Edition (1896) (Knowledge Bank 034).",
   "covering_objective_code": "2Wg.07",
   "covering_objective_text_a3": "Begin to use suffixes -s, -ing and -ed appropriately for present and past verb forms in sentences.",
   "date": "2026-12-15",

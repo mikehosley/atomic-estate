@@ -5,6 +5,16 @@
   "objective_code": "2Ww.02",
   "stage": "Stage 2 (Grade 2)"
  },
+ "citation_verification": {
+  "access": "Cited source checked 2026-12-16 against McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879, read from Project Gutenberg eBook #15456 plain text, held as Knowledge Bank 029; edition confirmed from the text itself (title page and copyright line: Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). The record's present citation was re-cited in the 2026-12-15 passes from the as-written citation preserved in this block as prior_citation; this pass checked the re-cited source on its own terms at the locators named in evidence.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-16",
+  "evidence": "Text re-read in this pass from Project Gutenberg eBook #15456 and each locator named in this record's definition_verification (mcguffey_1879_evidence) confirmed: Lesson 24 is headed 'Words in which the final e is silent.'; Lesson 1, 'Short Sound of A', lists cap among am, cat, gap, ban; Lesson 4, 'Long Sound of A', lists date, jade, came, cage, bane; late, fade, dame, page, lace; mate, rate, same, sage, wake; Lesson 11 lists cape among the long-A words; the Table of Vocals gives the long sound of a as in 'ate' against the short sound of a as in 'am'; and the Preface states the book's cancelled-letter notation for silent letters.",
+  "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

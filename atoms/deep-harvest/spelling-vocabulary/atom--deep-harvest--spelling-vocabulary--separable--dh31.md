@@ -24,6 +24,6 @@ Parent source: McGuffey, Eclectic Spelling Book (KB 029) · family DEEP-HARVEST 
 
 **Voice: written artefact stands (the worked table, words sorted and sounded, is the evidence).**
 
-**Bibliography.** McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 — the tables of the sounds of the vowels and the cancelled-silent-letter notation. the company source library (PD verified both bases; Gutenberg #15456). Founding flank: Webster, Noah. The American Spelling Book (1824 text), KB 030. Carries this record's method.
+**Bibliography.** McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 — the tables of the sounds of the vowels and the cancelled-silent-letter notation. Knowledge Bank 029 (PD verified both bases; Gutenberg #15456). Founding flank: Webster, Noah. The American Spelling Book (1824 text), KB 030. Carries this record's method.
 
 **Address.** DH31 · McGuffey, Eclectic Spelling Book · Primary–Senior (foundation) · DEEP-HARVEST · written-artefact · SEPARABLE

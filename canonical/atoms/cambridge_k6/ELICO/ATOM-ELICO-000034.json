@@ -48,7 +48,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §392, p. 275): 'Fiction. — Imaginative composition differs from all that have been described hitherto, since it deals with fiction, not with fact. Its aim is not to instruct the mind of the reader, but to please his imagination.' And §386 (p. 268): 'In works of History, Biography, Description, or Reflection, the writer is limited to facts.' The classification by which books are located is the same chapter's scheme (§385): prose is classified 'according to Matter' — Technical and Literary, the literary under History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour (§386).",
@@ -59,8 +59,8 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
   "evidence": "Nesfield Manual Ch. XXVIII §§385–386 and §392 read in the construction pass; evidence stands on this record's face in definition_verification."
  },
  "stage_verification": {

@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Handwriting — The cast or form of writing peculiar to each hand or person; chirography.",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 7
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Wp.01; carrying lines quoted in definition_verification. Process atom: the Stage 6 close of the handwriting chain that runs ATOM-ELAW-000029 (formation) through 000030, 000031, 000034, 000035 and 000036; the personal style is developed inside the chain's legibility discipline, never outside it.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 6Wp.01; carrying lines quoted in definition_verification. Process atom: the Stage 6 close of the handwriting chain that runs ATOM-ELAW-000029 (formation) through 000030, 000031, 000034, 000035 and 000036; the personal style is developed inside the chain's legibility discipline, never outside it.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "To develop a personal handwriting style: to make one's handwriting one's own — handwriting is 'the cast or form of writing peculiar to each hand or person', and penmanship is 'the art of writing; style or manner of writing' — a settled personal manner that still writes legibly (capable of being read, distinct to the eye, plain), fluently (flowing and easy), and at the speed the purpose requires, no faster and no slower."
  },
@@ -67,7 +67,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Handwriting', 'Penmanship', 'Legible' and 'Speed'; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Handwriting', 'Penmanship', 'Legible' and 'Speed' (Knowledge Bank 038); carrying lines quoted in definition_verification.",
   "covering_objective_code": "6Wp.01",
   "covering_objective_text_a3": "Develop a personal handwriting style to write legibly, fluently and with appropriate speed.",
   "date": "2026-12-15",

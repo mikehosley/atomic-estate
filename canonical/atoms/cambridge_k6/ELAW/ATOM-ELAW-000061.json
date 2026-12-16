@@ -1,0 +1,109 @@
+{
+ "atom_id": "ATOM-ELAW-000061",
+ "target_lexical_unit": "train of events",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Develop a simple sequence of known actions or events by building a story as a train of events with a beginning, a middle and an end — the beginning telling what the reader needs to understand what follows, the middle the events that lead up to the end, the end the events that finish the story",
+  "objective_code": "1Ws.01",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "Sequence-building as story shape, as Hooper and Hosic state it for elementary pupils in Composition for Elementary Schools (1916), §223: 'For a story, you know, is a train of events that has a beginning, a middle, and an end. In the beginning you should tell all about the persons and places that the reader would have to know in order to understand what is to follow. In the middle you should tell all the events that lead up to the end. In the end you must tell the events that finish the story; they must be interesting, and, if possible, unexpected events.' The book's self-criticism (§186) then asks the class: 'have we learned how to arrange a series of events so that they will have a beginning, a middle, and an end?' In house words: choose the events, arrange them as a train — set-up first, then the events in their lead-up order, then the finishing events.",
+  "public_domain_source_citation": "Hooper & Hosic, Composition for Elementary Schools (1916)",
+  "phonetics": {
+   "ipa": "/treɪn əv ɪˈvents/",
+   "syllable_count": 4,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search Phase W8 (writing-side composition cluster), 2026-12-16: distilled from Hooper & Hosic, Composition for Elementary Schools (1916) (Knowledge Bank 151), §223 (Discussion of a Picture) and §186 (review questions), carrying objective 1Ws.01 FLAGGED — see definition_verification: Hooper & Hosic state the sequence act in its story-shape form (arranging a series of events into beginning, middle and end); the framework's named example form, ordering sentences and then adding to them, is carried by ATOM-ELAW-000060 (Scott & Denney) and is not Hooper's form."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ],
+   "trigger_patterns": [
+    "\\btrain of events\\b",
+    "\\bbeginning, a middle, and an end\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ],
+   "semantic_transformation_rules": [
+    "arrange_series_of_events",
+    "stock_the_beginning",
+    "lead_up_to_the_end"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAW-000061",
+    "reinforcement_atom_id": "ATOM-ELAW-000003",
+    "advancement_atom_id": "ATOM-ELAW-000013"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Hooper & Hosic, Composition for Elementary Schools (1916)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Hooper & Hosic's Composition for Elementary Schools (https://archive.org/download/compositionfore00hosigoog/compositionfore00hosigoog_djvu.txt); §§161, 186-187, 223-224 were read at the carrying passages. Source held as Knowledge Bank 151.",
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: §223 (pp. 233-234): 'For a story, you know, is a train of events that has a beginning, a middle, and an end. In the beginning you should tell all about the persons and places that the reader would have to know in order to understand what is to follow. In the middle you should tell all the events that lead up to the end. In the end you must tell the events that finish the story; they must be interesting, and, if possible, unexpected events.' Review (§186, p. 192): 'Have we learned to give the story or the play an interesting end?... have we learned how to arrange a series of events so that they will have a beginning, a middle, and an end?' These carry: developing a simple sequence of known actions or events as a production act, in an elementary-school book, with the pupil arranging the series. NOT carried, exactly: the framework's example form — ordering sentences and then adding to them. Hooper's unit of arrangement is the event within the story shape, not the given sentence; that form is carried by ATOM-ELAW-000060 (Scott & Denney, assignments g-i). The definition text is synthesised in house words for this record and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Hooper & Hosic, Composition for Elementary Schools (1916)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Hooper & Hosic's Composition for Elementary Schools (https://archive.org/download/compositionfore00hosigoog/compositionfore00hosigoog_djvu.txt); §§161, 186-187, 223-224 were read at the carrying passages. Source held as Knowledge Bank 151.",
+  "basis": "Cited source held as Knowledge Bank 151 (Hooper & Hosic, Composition for Elementary Schools, 1916); §§223-224 and the §186 review questions were read at the carrying passages in this pass, and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (the sentence-ordering example form).",
+  "evidence": "Carrying lines quoted in definition_verification.reason (§223; §186 review)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ws.01",
+  "covering_objective_text_a3": "Develop a simple sequence of known actions or events, e.g. by ordering sentences and then adding to them.",
+  "date": "2026-12-16",
+  "basis": "Search Phase W8 (writing-side composition cluster), 2026-12-16: covering objective 1Ws.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "objective_code": "3Ws.01",
+   "objective_text": "Write a logical sequence of events or ideas, e.g. to develop the plot of a story.",
+   "stage": 3,
+   "relation": "Same train-of-events doctrine read at Stage 3's level: beginning stocked for what follows, middle as lead-up, end as finish is the logical sequence that develops a story's plot. Supplemental only; Stage 3 primary carriage is ATOM-ELAW-000047 (Bain).",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "6Ws.01",
+   "objective_text": "Manage the development of an idea across an extended piece of writing, e.g. by linking the end to the beginning.",
+   "stage": 6,
+   "relation": "NEAR MATCH. Partial and named as such: Hooper's §223 stocks the beginning with what the reader needs for what follows and runs the middle as events leading up to the end, and §161 asks whether the play has 'an interesting point at the end to which the whole story tends' and whether the writer 'has said enough to make the point very clear and forcible' — development managed across the whole piece toward its end; the end linked back to the beginning as a named device is not stated (it is carried by ATOM-ELAW-000064, Gardiner §168). Supplemental only, residue named.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
+   "date": "2026-12-16"
+  },
+  {
+   "objective_code": "1Ws.01",
+   "objective_text": "Develop a simple sequence of known actions or events, e.g. by ordering sentences and then adding to them.",
+   "stage": 1,
+   "relation": "Corroborating stock from the series' first book: Arnold & Kittredge, The Mother Tongue, Book I (1900) (Knowledge Bank 155), Statements exercise (p. 29 in the 1900 copy; §32, p. 33 in the revised edition): 'Read the story on page 28. After reading, close your book and tell the story to the class. Try to tell everything in its proper order, and so well that all your hearers will be interested.' The youngest pupils' oral form of the same sequence act. Supplemental only.",
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
+   "date": "2026-12-16"
+  }
+ ]
+}

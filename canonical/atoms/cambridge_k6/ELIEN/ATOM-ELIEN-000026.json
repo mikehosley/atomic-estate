@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Table of Substitutes, carrying objective 3Ww.01; carrying lines quoted in definition_verification. The framework's examples jar/giraffe and cat/kitten/brick are covered in substance by the table's g-for-j and c/ch/qu-for-k rows; the -dge spelling of bridge is not separately listed in the held table and is not claimed on this record's face."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Table of Substitutes (Knowledge Bank 029), carrying objective 3Ww.01; carrying lines quoted in definition_verification. The framework's examples jar/giraffe and cat/kitten/brick are covered in substance by the table's g-for-j and c/ch/qu-for-k rows; the -dge spelling of bridge is not separately listed in the held table and is not claimed on this record's face."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Table of Substitutes): 'g for j, as in gem'; 'c for k, as in can'; 'ch for k, as in chaos'; 'qu for k, as in pique' (with the footnote 'The u is canceled in this book when qu is sounded like k'); 'ph for f, as in phlox'; 'gh for f, as in laugh'; 's for sh, as in sure'; 'ch for sh, as in chaise'. Clause by clause: (i) /dʒ/ by g — the gem row (giraffe is the same representation); (ii) /k/ by c, ch, qu — the can, chaos and pique rows; (iii) further consonant sounds with multiple representations — the f and sh rows. The framework's bridge (-dge) spelling is not in the held table and is not claimed. No clause beyond the table's rows is asserted.",
   "mcguffey_1879_evidence": "Table of Substitutes: g for j (gem); c for k (can); ch for k (chaos); qu for k (pique); ph for f (phlox); gh for f (laugh); s for sh (sure); ch for sh (chaise)."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 3Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 3Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Table of Substitutes): 'g for j, as in gem'; 'c for k, as in can'; 'ch for k, as in chaos'; 'qu for k, as in pique' (with the footnote 'The u is canceled in this book when qu is sounded like k'); 'ph for f, as in phlox'; 'gh for f, as in laugh'; 's for sh, as in sure'; 'ch "
  },
  "stage_verification": {

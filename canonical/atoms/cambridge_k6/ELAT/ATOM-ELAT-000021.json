@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'section' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'section' was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in this construction pass; evidence stands on this record's face in definition_verification: Section — A distinct part or portion of a book or writing; a subdivision of a chapter.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913), carrying objective 4Rs.03; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Text atom: distilled 2026-12-15 in the overnight distillation tranche from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 4Rs.03; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "A distinct part or portion of a book or writing; a subdivision of a chapter. Ideas are organised in a text at two scales: sentences are grouped into paragraphs, each developing one point, and paragraphs are grouped into sections, the distinct parts by which the whole subject is divided."
  },
@@ -59,14 +59,14 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Webster sense 2(a) states the record definition's core: a section is a distinct part of a book or writing. The paragraph half of the objective is stated in Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896), 'Sentences and Paragraphs': “A paragraph is a sentence or a group of related sentences developing one point or one division of a general subject”; the paragraph as a record stands at ATOM-ELAT-000003.",
+  "note": "Webster sense 2(a) states the record definition's core: a section is a distinct part of a book or writing. The paragraph half of the objective is stated in Reed & Kellogg, Graded Lessons in English (Revised Edition, 1896) (Knowledge Bank 034), 'Sentences and Paragraphs': “A paragraph is a sentence or a group of related sentences developing one point or one division of a general subject”; the paragraph as a record stands at ATOM-ELAT-000003.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "A distinct part or portion of a book or writing; a subdivision of a chapter; the division of a law or other writing; a paragraph; an article.",
   "webster_1913_headword": "Section"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Rs.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "4Rs.03",
   "covering_objective_text_a3": "Explore and recognise how ideas are organised in paragraphs and sections.",
   "date": "2026-12-15",

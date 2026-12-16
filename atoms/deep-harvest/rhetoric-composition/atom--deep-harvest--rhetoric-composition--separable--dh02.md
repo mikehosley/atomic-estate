@@ -24,6 +24,6 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the judged expressions, with the test applied, are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I: good use defined by its three conditions (reputable, national, present). the company source library (PD verified both bases). Carries this record's test in full.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I: good use defined by its three conditions (reputable, national, present). Knowledge Bank 042 (PD verified both bases). Carries this record's test in full.
 
 **Address.** DH02 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

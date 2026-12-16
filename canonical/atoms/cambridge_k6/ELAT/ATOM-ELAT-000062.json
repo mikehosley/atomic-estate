@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELAT-000062",
+ "cambridge_k6_mapping": {
+  "description": "Explore and discuss grammatical features in a range of texts — learners look at how a writer has used a feature (a verb form, a sentence type, a word class and its phrases) in a real text, and talk, in pairs and as a class, about what that choice does for the reader",
+  "objective_code": "6Rg.08",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Same front-door reading as definition_verification: exeter.ac.uk resource pages and the Pearson guide PDF on Pearson's own schools site, read 2026-12-16. Sources held as Knowledge Bank 145.",
+  "basis": "Cited sources held as Knowledge Bank 145 (Myhill / University of Exeter, Grammar for Writing, findings published 2012, openly published on the owners' own sites); the carrying passages were read in this pass and the carrying lines are quoted or closely paraphrased on this record's face in definition_verification, within short-quotation limits for a copyrighted openly published source. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands VERIFIED with the age residue named in definition_verification.",
+  "cited_source": "Myhill / University of Exeter, Grammar for Writing / Grammar as Choice pedagogy (2012; resource pages read 2026-12-16); Pearson Education Ltd guide (T444)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (Exeter, The Grammar as Choice Pedagogy page; Pearson guide, Principle 3), with the remaining elements (range of texts, the three feature kinds and their tasks) evidenced there by named texts, features and tasks from the same two sources.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈɡræmə dɪˈskʌʃən/",
+   "stress_pattern": "primary-secondary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Search Phase, 2026-12-16, worker W12: distilled from Myhill / University of Exeter, Grammar for Writing (Knowledge Bank 145), carrying objective 6Rg.08 VERIFIED — see definition_verification: the source states the umbrella skill itself (explore + discuss + grammatical features + a range of texts) as a learner performance, with worked tasks for each of the objective's three named feature kinds. This record closes the residue left by the WA scaffold PARTIAL-6Rg.08 (WA6ELALA2), which carried deep discussion of one feature family only (verb forms / elaborated tenses); the umbrella span across feature kinds and text range is carried here.",
+  "public_domain_source_citation": "Myhill and the University of Exeter Centre for Research in Writing, Grammar for Writing / Grammar as Choice pedagogy (findings published 2012; Exeter teacher-resource pages read 2026-12-16), with the Pearson Education Ltd guide to the same pedagogy (T444) — openly published organisational sources on their owners' own sites, held as Knowledge Bank 145; NOT public domain (copyright retained by the University of Exeter / Pearson Education Ltd; substance distilled in house words under the openly-published-source method)",
+  "verified_definition": "Talking about grammar as it works in texts, in the Grammar for Writing (Grammar as Choice) pedagogy of Debra Myhill and the University of Exeter research team (findings published 2012; teacher resources held as Knowledge Bank 145): learners explore a grammatical feature where a real writer has used it — in an extract from a published text — and discuss, in pairs and as a class, what the writer's choice does and what effect it creates for the reader. The features range across the umbrella's own kinds: verb forms (modal verbs in speeches, tense choices in narrative), sentence types (the compound opening of a novel, the shortest sentences in a narrative extract, imperative sentences in campaign texts), and different word classes and their phrases (noun phrases, prepositional phrases, pronouns, adverbials). Discussion is a named principle of the pedagogy, not an incidental: talk is the mechanism through which the exploring is done, and the same feature is shown working across a range of texts and contexts — fiction and non-fiction, novels, plays, speeches, campaign and information texts. In house words: find the feature in a real text, talk about what it is doing there, and let the talk, not a rule, carry the learning."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000062",
+    "reinforcement_atom_id": "ATOM-ELAT-000008",
+    "remedial_atom_id": "ATOM-ELAT-000062"
+   },
+   "semantic_transformation_rules": [
+    "feature_seen_in_text",
+    "talk_carries_the_learning",
+    "same_feature_across_texts"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000008"
+   ],
+   "trigger_patterns": [
+    "\\bgrammar discussion\\b|\\bdiscuss\\w*\\b.{0,40}\\b(verb|sentence|noun phrase|pronoun|tense)\\w*\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Front-door reading 2026-12-16: University of Exeter pages on exeter.ac.uk (The Grammar as Choice Pedagogy; Learning objectives and text examples; Grammar subject knowledge) and the Pearson guide PDF on pearsonschoolsandfecolleges.co.uk (T444-Pedagogy-Guide-Scotland.pdf), both read in full at the carrying passages. Sources held as Knowledge Bank 145.",
+  "cited_source": "Myhill / University of Exeter, Grammar for Writing / Grammar as Choice pedagogy (2012; resource pages read 2026-12-16); Pearson Education Ltd guide to the same pedagogy (T444)",
+  "date": "2026-12-16",
+  "reason": "VERIFIED on all four elements of the umbrella, each stated as a learner performance. (1) DISCUSSION as the stated act — Pearson guide, Principle 3: the approach incorporates 'regular opportunities for students to discuss the grammar points being introduced, to explore the possibilities of language and discuss interpretations and effects'; Exeter, Grammar subject knowledge page, in paraphrase: explicit teaching involving discussion, exploration and experimentation leads students to deeper understanding of how language works. (2) EXPLORATION of features IN TEXTS — Exeter, The Grammar as Choice Pedagogy page: 'These PowerPoint resources use short extracts from published texts to show how grammatical features create meaning and achieve effects in writing', with 'classroom discussion of the links between grammar and meaning' supported by detailed slide notes; Exeter, Learning objectives page, in paraphrase: grammar features are explored in specific textual contexts, and the same feature is shown working in a range of contexts. (3) A RANGE OF TEXTS — the pedagogy page's model-text list runs across published fiction (novels by Dahl, Morpurgo, Reeve, Steinbeck, Almond, Dickens, White; Shakespeare's Macbeth) and non-fiction (speeches by Thunberg and Yousafzai, campaign texts, information texts), each model paired with its grammar focus. (4) THE OBJECTIVE'S THREE FEATURE KINDS, each with a worked discussion task in the Pearson guide — verb forms: students explore the use of modal verbs in famous speeches, and discuss in pairs how tense and pronouns in an extract from The Hunger Games position the reader; sentence types: students read the opening sentence of Orwell's 1984, are given a resource identifying key sentence types, and discuss what type it is (compound) and what effect the equal weighting achieves, and in pairs locate the three shortest sentences in an extract from Benchley's Jaws and discuss why the writer made them so short; word classes: the guide's first principle instances a fiction writer's extended noun phrases and speech writers' modal verbs, and the Exeter model list pairs noun phrases, prepositional phrases, pronouns and adverbials in named texts with their effects. NOT a stretch on any element: this is not grammar knowledge (the guide states expressly that the purpose is not to produce students who can identify and label parts of a sentence) and not grammar exercises in isolation — the discussion of features in texts is the pedagogy's stated core. Residue named honestly: the trial population in the Pearson guide is 12-13-year-olds and some worked tasks are secondary-level; the Exeter resources are addressed to children and primary classrooms as well (the pedagogy page's own framing is children's writing, and its subject-knowledge page instances Year 4 material), and the objective is a pedagogy-shaped umbrella, not an age-bound content item — the Stage 6 placement rests on the framework code, not on the trial's age. No content element of 6Rg.08 is left uncarried.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 6Rg.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "covering_objective_code": "6Rg.08",
+  "covering_objective_text_a3": "Explore and discuss grammatical features in a range of texts, e.g. verb forms, sentence types, use of different word classes.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only on this record's face; the WA scaffold filing PARTIAL-6Rg.08 (WA6ELALA2, verb-form family) stands as the earlier supplemental filing and is not re-claimed here.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Rg.08",
+   "objective_text": "Explore and discuss grammatical features in a range of texts, e.g. verb forms, sentence types, use of different word classes.",
+   "relation": "Earlier supplemental scaffold, now superseded as the closest filing by this record's primary carriage: the WA Year 6 atom WA6ELALA2 discusses one grammatical feature family in depth (verb choices, tense and adverb-group elaboration in texts) — genuine feature-discussion carriage for the verb-forms element only, filed as PARTIAL-6Rg.08 in Phase 2. The umbrella span (sentence types and word classes, across a range of texts) is carried by this record's source, not by the WA atom.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — the WA filing stands on its own face as a PARTIAL / near-match filing from Phase 2; this record's primary claim rests on Knowledge Bank 145 alone."
+  },
+  {
+   "objective_code": "6Rg.08",
+   "objective_text": "Explore and discuss grammatical features in a range of texts, e.g. verb forms, sentence types, use of different word classes.",
+   "stage": 6,
+   "relation": "NEAR MATCH filings from this pass, entered in the Search Phase NEAR-MATCH-LEDGER (W12 block): Abbott, How to Parse (1875) — parsing in connected narrative and the author's discussion of difficulties in prose and poetry, learner act is parsing not discussion; Nesfield, Manual (1898, KB 033) — parsing and analysis of sentence types and word classes, no discussion-across-texts task; Bain, Higher English Grammar (1863) and Companion (1874) — scholarly discussion of contested rules, no learner exercises; the held period stratum (KB 031, 032, 034, 118) — grammar knowledge and exercise forms only; UCL Englicious — lessons stating identify / analyse / apply on features in genre texts, discussion not its stated core. Each is supplemental stock beside this record, none is claimed as carriage.",
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filings on the closest home under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; this record's primary coverage rests on Knowledge Bank 145 alone.",
+   "date": "2026-12-16"
+  }
+ ],
+ "target_lexical_unit": "grammar discussion"
+}

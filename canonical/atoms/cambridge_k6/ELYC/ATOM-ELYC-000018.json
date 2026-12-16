@@ -6,8 +6,8 @@
   "stage": "Stage 1 (Grade 1)"
  },
  "citation_verification": {
-  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Roget's Thesaurus of English Words and Phrases (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the cited source is held in the company source library. The passage drawn is P. M. Roget's own Preface to the First Edition, dated 18 Upper Bedford Place, London, April 29th, 1852, printed in the held 1883 edition; the son's editorial layer is not drawn.",
-  "basis": "Cited source held in the company source library (Roget, Thesaurus of English Words and Phrases, 1852; held text 1883 edition, 1852 Preface drawn); the record's target unit 'word list' was checked against that source's Preface to the First Edition, and the Preface was checked as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Roget's Thesaurus of English Words and Phrases (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the cited source is held as Knowledge Bank 127. The passage drawn is P. M. Roget's own Preface to the First Edition, dated 18 Upper Bedford Place, London, April 29th, 1852, printed in the held 1883 edition; the son's editorial layer is not drawn.",
+  "basis": "Cited source held as Knowledge Bank 127 (Roget, Thesaurus of English Words and Phrases, 1852; held text 1883 edition, 1852 Preface drawn); the record's target unit 'word list' was checked against that source's Preface to the First Edition, and the Preface was checked as carrying the record's material.",
   "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
   "date": "2026-12-15",
   "evidence": "Preface to the First Edition read in the construction pass; evidence stands on this record's face in definition_verification: 'I had, in the year 1805, completed a classed catalogue of words on a small scale... found this little collection... of much use to me in literary composition.'",
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "Preface to the First Edition read 2026-12-15 from the public-domain Internet Archive full text of Roget's Thesaurus (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt), held in the company source library (work 1852; held text the 1883 Longmans edition; the passage quoted is Roget's own 1852 Preface, signed and dated 29 April 1852 in the held text).",
+  "access": "Preface to the First Edition read 2026-12-15 from the public-domain Internet Archive full text of Roget's Thesaurus (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt), held as Knowledge Bank 127 (work 1852; held text the 1883 Longmans edition; the passage quoted is Roget's own 1852 Preface, signed and dated 29 April 1852 in the held text).",
   "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
   "date": "2026-12-15",
   "evidence": "Preface to the First Edition: 'It is now nearly fifty years since I first projected a system of verbal classification similar to that on which the present Work is founded. Conceiving that such a compilation might help to supply my own deficiencies, I had, in the year 1805, completed a classed catalogue of words on a small scale, but on the same principle, and nearly in the same form, as the Thesaurus now published. I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition, and often contemplated its extension and improvement.'",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Preface to the First Edition; carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Preface to the First Edition (Knowledge Bank 127); carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "1Wv.03",
   "covering_objective_text_a3": "Use own lists of interesting and significant words to extend the range of vocabulary used in written work.",
   "date": "2026-12-15",

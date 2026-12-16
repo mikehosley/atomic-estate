@@ -6,8 +6,8 @@
   "stage": "Stage 3 (Grade 3)"
  },
  "citation_verification": {
-  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited source is held in the company source library. The work is cited as 1816 (first publication); the held text is the Harper & Brothers, New York, 1881 'New Edition with Additions and Corrections' of that work, and that limit stands on this record's face.",
-  "basis": "Cited source held in the company source library (Crabb, English Synonymes Explained, 1816; held text 1881 edition); the record's target unit 'recording synonyms' was checked against that source's title, Preface and first article, and those parts were checked as carrying the record's material.",
+  "access": "Source reached 2026-12-15 as the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt); the cited source is held as Knowledge Bank 126. The work is cited as 1816 (first publication); the held text is the Harper & Brothers, New York, 1881 'New Edition with Additions and Corrections' of that work, and that limit stands on this record's face.",
+  "basis": "Cited source held as Knowledge Bank 126 (Crabb, English Synonymes Explained, 1816; held text 1881 edition); the record's target unit 'recording synonyms' was checked against that source's title, Preface and first article, and those parts were checked as carrying the record's material.",
   "cited_source": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
   "date": "2026-12-15",
   "evidence": "Title, Preface and first article read in the construction pass; evidence stands on this record's face in definition_verification: title 'English Synonymes Explained, in Alphabetical Order'; Preface, the writer's business 'to mark the nice shades of distinction between words closely allied'; first article 'To Abandon, Desert, Forsake, Relinquish'.",
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Title page, Preface and first article read 2026-12-15 from the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt), held in the company source library (work 1816; held text the 1881 Harper & Brothers edition, flagged in citation_verification).",
+  "access": "Title page, Preface and first article read 2026-12-15 from the public-domain Internet Archive full text of Crabb's English Synonymes Explained (https://archive.org/stream/englishsynonyme06crabgoog/englishsynonyme06crabgoog_djvu.txt), held as Knowledge Bank 126 (work 1816; held text the 1881 Harper & Brothers edition, flagged in citation_verification).",
   "cited_source": "Crabb, English Synonymes Explained (1816; held text 1881 edition)",
   "date": "2026-12-15",
   "evidence": "Title: 'English Synonymes Explained, in Alphabetical Order, with Copious Illustrations and Examples drawn from the Best Writers.' Preface: 'a writer whose business it was to mark the nice shades of distinction between words closely allied could not do justice to his subject without entering into all the relations of society'; and, of the arrangement within articles, 'I laid down to myself the plan of arranging the words according to the extent or universality of their acceptation, placing those first which had the most general sense and application, and the rest in order.' First article: 'To Abandon, Desert, Forsake, Relinquish. The idea of leaving or separating one's self from an object is common to these terms, which vary in the circumstances of the action.'",
@@ -67,7 +67,7 @@
  },
  "linguistic_container_type": "VERTICAL_SYNONYM_ANTONYM",
  "stage_verification": {
-  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Crabb, English Synonymes Explained (1816; held text 1881 edition), title, Preface and first article; carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
+  "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Crabb, English Synonymes Explained (1816; held text 1881 edition), title, Preface and first article (Knowledge Bank 126); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "3Rv.02",
   "covering_objective_text_a3": "Identify and record interesting and significant words, and synonyms, from texts to inform own writing.",
   "date": "2026-12-15",

@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELIEX-000034",
+ "cambridge_k6_mapping": {
+  "description": "Locate words in dictionaries by guide words: the two words at the top of a page are its first and last words, and the words on the page are those that come alphabetically between them",
+  "objective_code": "3Rv.03",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 from their public-domain full texts at Internet Archive: Rice, Lessons on the Use of Books and Libraries (1920) (https://ia600800.us.archive.org/6/items/lessonsonuseofbo0000osri/lessonsonuseofbo0000osri.pdf), held as Knowledge Bank 147; Wiswell, How to Use Reference Books (1916) (https://dn710707.ca.archive.org/0/items/howtousereferen00wiswgoog/howtousereferen00wiswgoog_djvu.txt), held as Knowledge Bank 146; McCall & Houser, The McCall Speller (1925; 1928) (https://archive.org/stream/mccallspeller0000will/mccallspeller0000will_djvu.txt), held as Knowledge Bank 148. US BASIS ONLY for all three: each is held on the United States public-domain basis alone (pre-1930 publication); the authors' death years were not verified and no life-plus-70 claim is made for any of them — that flag stands on this record's face.",
+  "basis": "Cited sources held as Knowledge Bank 147 (Rice 1920), 146 (Wiswell 1916) and 148 (McCall & Houser 1925; 1928), all US basis only, flagged; the guide-word apparatus was checked in each source at the places named in definition_verification, and each was checked as carrying the record's material.",
+  "cited_source": "Rice, O. S. Lessons on the Use of Books and Libraries (1920) — US BASIS ONLY; with Wiswell (1916) and McCall & Houser (1925; 1928), US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "Rice, 'How to Find Words Quickly' (p. 17): 'We find on any page of the dictionary the words that come alphabetically between the two guide words printed at the top of the page.' Wiswell, 'Finding Words' (pp. 29-30): the top guide words 'show respectively the first and the last words treated on the page and so serve as guides to the words listed on it.' McCall, Grade Four (p. 29): 'The words egg and electrician at the top of the page are called guide words. They are the first and last words defined on that page.' All quoted in full in definition_verification.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈɡaɪd wɜːdz/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Routine record built 2026-12-16 in the search-phase tranche (W2, dictionary skills cluster), carrying objective 3Rv.03 jointly with ATOM-ELIEX-000035: this record carries the locating half of the objective (the guide-word apparatus of the dictionary page); ATOM-ELIEX-000035 carries the organising half (arrangement by the initial two letters). Carrying lines from Rice (1920), Wiswell (1916) and McCall & Houser (1925; 1928) are quoted verbatim in definition_verification. US BASIS ONLY — Knowledge Bank 146, 147 and 148 are each held on the United States public-domain basis alone; no life-plus-70 claim is made for these sources. Process atom: the payload is the locating routine itself (read the page's guide words, test the sought word against them), not any single word found by it. PITCH FLAG: Rice pitches this lesson at grade 6 (or 4 and 5) and McCall's at Grade Four; the routine is stated in both without grade restriction, and its Stage 3 form is the same routine worked from the page's two guide words.",
+  "public_domain_source_citation": "Rice, Lessons on the Use of Books and Libraries (1920) — US BASIS ONLY; Wiswell, How to Use Reference Books (1916) — US BASIS ONLY; McCall & Houser, The McCall Speller (1925; 1928) — US BASIS ONLY",
+  "verified_definition": "Routine — guide words: the two words printed at the top of a dictionary page, the first being the first word treated on the page and the second the last word treated on it. A sought word is on that page if it comes alphabetically between the two guide words. Rice (1920) states the routine as three steps, all done alphabetically: open the dictionary at the part where words begin with the sought word's first letter; by means of the guide words find the page on which the word is located; then locate the word on that page. Wiswell (1916) states the same apparatus: the top guide words 'serve as guides to the words listed on' the page, and from them 'it is easy to determine whether the given word is to be found on the page.'"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000035",
+    "reinforcement_atom_id": "ATOM-ELIEX-000034",
+    "remedial_atom_id": "ATOM-ELIEX-000016"
+   },
+   "semantic_transformation_rules": [
+    "use_guide_words_to_find_page",
+    "test_word_against_guide_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "DICTIONARY_LOOKUP",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000016",
+    "ATOM-ELIEX-000019"
+   ],
+   "trigger_patterns": [
+    "\\bguide words\\b",
+    "\\bdictionary\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "REFERENCE_TASK",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Guide-word passages read 2026-12-16 from the public-domain Internet Archive full texts named in citation_verification: Rice (1920), 'The Dictionary: First Series', pp. 16-18, held as Knowledge Bank 147; Wiswell (1916), 'Finding Words', pp. 29-30, held as Knowledge Bank 146; McCall & Houser (1925; 1928), Grade Four, Test and Study Exercises, p. 29, held as Knowledge Bank 148. US BASIS ONLY, as flagged in citation_verification.",
+  "cited_source": "Rice, Lessons on the Use of Books and Libraries (1920) — US BASIS ONLY; Wiswell, How to Use Reference Books (1916) — US BASIS ONLY; McCall & Houser, The McCall Speller (1925; 1928) — US BASIS ONLY",
+  "date": "2026-12-16",
+  "evidence": "Rice (p. 17): 'Guide words. The thumb index helps us to locate the pages where the words beginning with a certain letter are to be found; but we also need some help in finding the particular word we are looking for, after we have found the part of the dictionary in which it is to be sought. For this purpose there are guide words at the tops of the pages.' And: 'We find on any page of the dictionary the words that come alphabetically between the two guide words printed at the top of the page.' And: 'There are three steps in finding words in the dictionary quickly: (1) By means of the thumb index, open the dictionary to the part where the words begin with the first letter of the word you are looking for; (2) by means of the guide words find the page on which the word you are looking for is located; (3) locate on that page the word you are looking for. All this is to be done alphabetically.' Wiswell (pp. 29-30): 'For the user's assistance there are two devices, the thumb index and the top guide words.' And: 'The next step in the search for a word is to observe the two words plainly printed at the top of each page, one on the left, the other on the right. They show respectively the first and the last words treated on the page and so serve as guides to the words listed on it. From these it is easy to determine whether the given word is to be found on the page.' McCall (Grade Four, p. 29): 'On page 144 of this book you will find a page from a dictionary. The words egg and electrician at the top of the page are called guide words. They are the first and last words defined on that page. Discuss with your teacher the purpose of the guide words.'",
+  "note": "Clause by clause against 3Rv.03 ('Use the initial two letters to organise words in alphabetical order, and to locate words in dictionaries and glossaries'): (i) the locating act — carried in full by all three sources: the guide words bound each page's alphabetical span, and testing a sought word against them is the dictionary-locating step the objective names. (ii) the organising-by-two-letters clause — NOT carried by this record's sources: none of the three states arrangement by the second letter. That clause is carried by ATOM-ELIEX-000035 (Adventures in Reading, Fifth Year, 1928), built in the same pass; the two records together carry the objective, and neither alone is entered as its whole carriage. (iii) glossaries — the three sources speak of dictionaries; the glossary half of the locating clause is carried on ATOM-ELIEX-000035, whose stated arrangement governs a book's end glossary. PITCH FLAG (partial carriage, stated honestly): Rice's contents pitch the finding-words lesson at grade 6 (or 4 and 5) and McCall's guide-word exercise stands in Grade Four; the sources state the routine without grade restriction, but no source in this pass pitches the guide-word routine at Stage 3 itself.",
+  "rice_1920_entry_evidence": "We find on any page of the dictionary the words that come alphabetically between the two guide words printed at the top of the page.",
+  "rice_1920_headword": "Guide words (The Dictionary: First Series, pp. 16-18)",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json) and the coverage map of 2026-12-16, where this objective stood classed 'not covered' with no carrying record. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Search-phase tranche (W2, dictionary skills cluster), 2026-12-16. Carrying stock: Rice, Lessons on the Use of Books and Libraries (1920), 'How to Find Words Quickly', pp. 16-18 (Knowledge Bank 147; US basis only, flagged on this record's face); Wiswell, How to Use Reference Books (1916), 'Finding Words', pp. 29-30 (Knowledge Bank 146; US basis only); McCall & Houser, The McCall Speller (1925; 1928), Grade Four, p. 29 (Knowledge Bank 148; US basis only); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Rv.03",
+  "covering_objective_text_a3": "Use the initial two letters to organise words in alphabetical order, and to locate words in dictionaries and glossaries.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Joint carriage only: this record carries the locating half of 3Rv.03 (guide words in dictionaries); the organising half (initial two letters) and the glossary locating are carried by ATOM-ELIEX-000035 in the same pass. No other-stage coverage is claimed on this record.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "guide words"
+}

@@ -48,7 +48,7 @@
   }
  },
  "definition_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
   "note": "Carrying lines (Cook, The Play Way, Ch. II, General Method of the Play Way, pp. 31–32): a class that has worked through a play on the play-method could 'go through the first reading of \"Julius Caesar\" or \"Macbeth\" without a master being present at any one of the lessons' — independent reading; and the first of the plan's advantages: the boys would be doing 'First of all to read the play straight through from beginning to end for the sake of sheer enjoyment in the story, passing over all difficulties'; 'They would be sure to make the study an enjoyable one… and would thus discover for themselves the pleasant side of learning.' Shared reading is the same first reading carried on by the class together under a mister's direction.",
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
   "date": "2026-12-15",
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
-  "basis": "Cited source held in the company source library (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying lines for objective 3Ra.01 were read in that source at the chapter named in definition_verification and are quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 122 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/playwayessayined00cook/playwayessayined00cook_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 122 (Cook, The Play Way (1917; held text 2nd ed. 1919)); the carrying lines for objective 3Ra.01 were read in that source at the chapter named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines quoted in definition_verification.note (Cook, Ch. II, pp. 31–32)."
  },
  "stage_verification": {

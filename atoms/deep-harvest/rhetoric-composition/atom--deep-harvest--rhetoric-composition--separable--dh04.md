@@ -24,6 +24,6 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the classified pieces, with the kind named for each, are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part II, the kinds of composition. the company source library (PD verified both bases). Older stratum: Blair, Lectures on Rhetoric and Belles Lettres (1783), KB 088; Campbell, The Philosophy of Rhetoric (1776), KB 089. Carries this record's taxonomy.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part II, the kinds of composition. Knowledge Bank 042 (PD verified both bases). Older stratum: Blair, Lectures on Rhetoric and Belles Lettres (1783), KB 088; Campbell, The Philosophy of Rhetoric (1776), KB 089. Carries this record's taxonomy.
 
 **Address.** DH04 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

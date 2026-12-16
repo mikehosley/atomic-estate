@@ -24,6 +24,6 @@ Parent source: Nesfield, Manual of Grammar and Composition (KB 033) · family DE
 
 **Voice: written artefact stands (the clause, its office and mode named, is the evidence).**
 
-**Bibliography.** Nesfield, J. C. Manual of English Grammar and Composition. 1898 — Part I, the modes of dependence (§169 and its table). the company source library (PD verified both bases). Carries this record's classification; it is also the carrying source on S07's filled bibliography.
+**Bibliography.** Nesfield, J. C. Manual of English Grammar and Composition. 1898 — Part I, the modes of dependence (§169 and its table). Knowledge Bank 033 (PD verified both bases). Carries this record's classification; it is also the carrying source on S07's filled bibliography.
 
 **Address.** DH19 · Nesfield, Manual of Grammar and Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

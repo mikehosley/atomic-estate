@@ -1,0 +1,100 @@
+{
+ "atom_id": "ATOM-ELAP-000067",
+ "cambridge_k6_mapping": {
+  "description": "Use phonic knowledge to sound out some elements of unfamiliar words: take the sounds of the letters as the starting point and find a new word out by marking and sounding it, element by element, with no guessing",
+  "objective_code": "1Rw.06",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier acompletemanual01pollgoog) at https://archive.org/stream/acompletemanual01pollgoog/acompletemanual01pollgoog_djvu.txt — Preface and Supplement read in this pass. Existence and attribution verified against the artefact's own title and copyright pages (American Book Company; copyright 1889, Western Publishing House) and the University of Pennsylvania Online Books Page catalogue entries for the 1889 editions.",
+  "basis": "Cited source held as Knowledge Bank 168 (Pollard, A Complete Manual: Pollard's Synthetic Method of Reading and Spelling, 1889). Public domain; substance distilled in house words under the standing lawful-distillation method; carrying lines quoted short and attributed on this record's face.",
+  "cited_source": "Rebecca S. Pollard. A Complete Manual: Pollard's Synthetic Method of Reading and Spelling (1889), Preface and Supplement",
+  "date": "2026-12-16",
+  "evidence": "Preface lines quoted in definition_verification.note: the method takes 'the sounds of the letters for our starting point', forbids guesswork, and has the child 'find it out' by marking and sounding; the Supplement's statement that the pupil should be 'learning independence in making out his words'.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/saʊnd aʊt/",
+   "stress_pattern": "primary-final",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-A): distilled from Pollard (1889), Knowledge Bank 168, carrying objective 1Rw.06 — the partial, independent use of phonic knowledge on a word not yet known, the element the neighbouring records do not state: ATOM-ELAP-000049 (1Rw.05) covers reading decodable words whole by the phonic method, and ATOM-ELAP-000054 (2Rw.05) covers decoding unfamiliar words at Stage 2. Pollard's method is built on exactly this Stage 1 act: the word is never presented as a whole to be memorised; the child marks the letters for their sounds and sounds the word out, finding it out for himself, so that even part-knowledge of a word's elements is usable knowledge. Stated limit on the face: Pollard writes for the teacher, in the language of method ('mark and sound'), not in the framework's language of learner outcomes; the stage placement rests on the objective itself and on the manual's first-grade setting.",
+  "public_domain_source_citation": "Rebecca S. Pollard. A Complete Manual: Pollard's Synthetic Method of Reading and Spelling (1889) — public domain; substance distilled in house words.",
+  "verified_definition": "An unfamiliar word is not a wall. The reader who knows what sounds the letters stand for can attack a word he has never been told: he takes the sounds of the letters for his starting point, marks the word for those sounds, and sounds it out — element by element, the pencil moving along the word — until the sounds blend and the word falls from his own lips. He does not guess, and he does not wait for a picture or for the teacher to tell him: even sounding out some of a word's elements is phonic knowledge at work, and it is what makes him independent in making out new words as his vocabulary enlarges."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000054",
+    "reinforcement_atom_id": "ATOM-ELAP-000067",
+    "remedial_atom_id": "ATOM-ELAP-000049"
+   },
+   "semantic_transformation_rules": [
+    "sound_out_elements_of_an_unfamiliar_word_from_letter_sounds",
+    "find_a_word_out_by_marking_and_sounding_without_guessing"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000049"
+   ],
+   "trigger_patterns": [
+    "\\bsound out\\b",
+    "\\bunfamiliar word"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text at https://archive.org/stream/acompletemanual01pollgoog/acompletemanual01pollgoog_djvu.txt",
+  "cited_source": "Rebecca S. Pollard. A Complete Manual: Pollard's Synthetic Method of Reading and Spelling (1889), Preface and Supplement",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Pollard, 1889). Preface: 'Instead of teaching the word as a whole and afterward subjecting it to phonic analysis, is it not infinitely better to take the sounds of the letters for our starting point.' 'There must be no guess work; no reference to pictures.' 'Teach pupils to recognize a word \"as a whole\" and there will be no incentive to \"find it out\" by marking and sounding.' 'Without a thought of what the word may be, they \"mark and sound,\" as the pencil glides from right to left; then, lifting it, all the sounds are quickly blended, and lo! from their own lips a familiar word falls upon the ear.' Supplement: the pupil under the word method 'learns to think he can do nothing with a new word without the help of the teacher in some way. While he should be learning independence in making out his words, he has learned dependence.' And: 'New words must be presented as the child's vocabulary enlarges, and these words should be introduced in a methodical way.' The objective's act — phonic knowledge applied to some elements of a word not yet known, by the reader himself — is the method's stated core.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 1Rw.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Pollard (1889); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "1Rw.06",
+  "covering_objective_text_a3": "Use phonic knowledge to sound out some elements of unfamiliar words.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Rw.06",
+   "objective_text": "Use phonic knowledge to sound out some elements of unfamiliar words.",
+   "relation": "CORROBORATION — a second period phonics method (colour-coded phonic system, word building on the Tabulating Frame) attesting sounding-out by elements as the beginner's route to unfamiliar words, with memorised reading named as the failure the method guards against.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "1Rw.06",
+   "objective_text": "Use phonic knowledge to sound out some elements of unfamiliar words.",
+   "relation": "SCHOLARLY CORROBORATION — the founding experimental scholarship of reading (Huey, 1908) judges the phonic method by the very power the objective names: the child who can reproduce the sounds of the letters 'can learn for himself to pronounce new words as they appear'. Limit: scholarship addressed to teachers and psychologists; it prescribes no classroom method and carries nothing.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  }
+ ],
+ "target_lexical_unit": "sound out — an unfamiliar word attacked through the sounds of its letters, element by element"
+}

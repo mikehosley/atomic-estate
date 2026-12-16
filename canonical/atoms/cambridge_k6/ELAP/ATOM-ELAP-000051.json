@@ -6,8 +6,8 @@
   "stage": "Stage 2 (Grade 2)"
  },
  "citation_verification": {
-  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt); the cited source is held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its front-matter sound tables and diphthong paragraph were read this pass and checked as carrying the record's several-sounds material.",
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt); the cited source is held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its front-matter sound tables and diphthong paragraph were read this pass and checked as carrying the record's several-sounds material.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "'Of the Various Sounds': 'All the vowels, and some of the consonants, have several sounds'; diphthong paragraph on ou/ow proper and improper (slow); Table of Vocals long/short o (ode/odd) — all quoted in definition_verification.note.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 1
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Eclectic Spelling Book, Revised Edition (1879), carrying objective 2Rw.01; carrying lines quoted in definition_verification. Pattern atom: low is the framework's own example word; its ow carries the slow sound, against the plow/how sound of the same two letters.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Eclectic Spelling Book, Revised Edition (1879) (Knowledge Bank 029), carrying objective 2Rw.01; carrying lines quoted in definition_verification. Pattern atom: low is the framework's own example word; its ow carries the slow sound, against the plow/how sound of the same two letters.",
   "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Of the Various Sounds; Table of Vocals; diphthong paragraph)",
   "verified_definition": "The same letters do not always carry the same sound: all the vowels, and some of the consonants, have several sounds. The grapheme ow is a proper diphthong in plow — the how sound — but improper in slow, where w is silent and the sound is the one in low; the letter o is long in ode, the sound it carries in cold, and short in odd, the sound it carries in hot. Which sound a grapheme carries is settled by the word it stands in."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. Source held in the company source library. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. Source held as Knowledge Bank 029. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held as Knowledge Bank 038.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "note": "Clause by clause: (i) the general rule — front matter, 'Of the Various Sounds': 'All the vowels, and some of the consonants, have several sounds; in this book these sounds are indicated by diacritical marks.' (ii) ow two ways — the diphthong paragraph: oi, oy, ou and ow 'are generally proper diphthongs; though sometimes ou and ow are improper, as in famous, where o is silent, and in slow, where w is silent'; the Table of Vocals' diphthong line gives the proper value, 'ou, ow, as in out, owl' — the how sound — against slow, where the pair collapses to the single long-o sound of low. The First Reader's teacher note states the same contrast as a classroom rule (Suggestions §II: in ou/ow, if one letter is marked the other is silent; if neither is marked, the two letters represent a diphthong). (iii) o two ways — Table of Vocals: long sound 'o — ode', short sound 'o — odd': hot carries the odd sound, cold the ode sound; the book's graded lessons 'Various Sounds of O' (Lesson sequence at pp. 'Various Sounds of O') drill exactly this alternation. No clause left unsupported.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Eclectic Spelling Book, Revised Edition (1879), front matter; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Eclectic Spelling Book, Revised Edition (1879), front matter (Knowledge Bank 029); carrying lines quoted in definition_verification.",
   "covering_objective_code": "2Rw.01",
   "covering_objective_text_a3": "Identify common ways in which graphemes can be pronounced differently, e.g. how and low; hot and cold.",
   "date": "2026-12-15",

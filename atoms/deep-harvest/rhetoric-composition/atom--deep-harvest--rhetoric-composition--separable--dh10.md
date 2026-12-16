@@ -24,6 +24,6 @@ Parent source: Genung, Practical Elements of Rhetoric (KB 112) · family DEEP-HA
 
 **Voice: written artefact stands (the collected matter, sorted under the standing questions, is the evidence).**
 
-**Bibliography.** Genung, John Franklin. The Practical Elements of Rhetoric. 1885 — invention and the topics. the company source library (closures gather, PD verified both bases); further holdings KB 057, KB 084. Flank: Whately, Richard. Elements of Rhetoric (1828), KB 087. Carries this record's performance.
+**Bibliography.** Genung, John Franklin. The Practical Elements of Rhetoric. 1885 — invention and the topics. Knowledge Bank 112 (closures gather, PD verified both bases); further holdings KB 057, KB 084. Flank: Whately, Richard. Elements of Rhetoric (1828), KB 087. Carries this record's performance.
 
 **Address.** DH10 · Genung, Practical Elements of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

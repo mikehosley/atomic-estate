@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAT-000039",
+ "target_lexical_unit": "read aloud",
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "cambridge_k6_mapping": {
+  "description": "Read aloud simple texts independently — read aloud: the pupil voices a simple text himself, without the teacher carrying the reading, on texts made familiar through shared reading and repetition",
+  "objective_code": "1Ra.03",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "In house words, from the DfE Reading Framework (2023): the beginner who has heard a story re-read, joined in with its words and explored its language and characters can come to read that story for himself; fluency practice then has pupils prepare a short text or poem, with a partner, to read aloud or perform to the class, their intonation improving as re-reading makes more words automatic. Reading aloud independently is the pupil voicing a simple text on his own account.",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "phonetics": {
+   "ipa": "/riːd əˈlaʊd/",
+   "syllable_count": 3,
+   "stress_pattern": "primary"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 2, 4 and 6. FLAGGED on the join named in definition_verification: the source states reading-for-oneself and prepared reading-aloud in neighbouring passages rather than in one sentence."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000038"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bread\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ],
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000039",
+    "reinforcement_atom_id": "ATOM-ELAT-000038",
+    "advancement_atom_id": "ATOM-ELAT-000040"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "reason": "Carrying lines (DfE, The Reading Framework, July 2023): (Section 6, 'What a skilled reader can do'): 'By the end of Year 1 Jamal could read these stories for himself' — of stories first heard, re-read and joined in with. (Section 4, 'Continuing to develop fluency'): teachers might 'help pupils to practise doing the same, by asking them to work with a partner to prepare a short text, poem, or part of a text to read aloud or to perform to the class. As pupils re-read the text, the number of words they read automatically and accurately increases; their intonation reflects their improving understanding.' And: 'On other days pupils might choose to read and reread joke books, silly poems aloud to each other.' FLAGGED, honestly, on this residue: no single passage joins 'aloud' and 'independently' of the same simple text in one statement — the independence is carried by the reading-for-himself passage and the aloud by the fluency-practice passages; the definition synthesises them in house words and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "evidence": "Carrying lines quoted in definition_verification.reason."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Ra.03",
+  "covering_objective_text_a3": "Read aloud simple texts independently.",
+  "date": "2026-12-16",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": []
+}

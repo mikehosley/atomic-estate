@@ -1,0 +1,99 @@
+{
+ "atom_id": "ATOM-ELIEN-000044",
+ "cambridge_k6_mapping": {
+  "description": "Use effective strategies to spell a wide range of words correctly: pronounce the word syllable by syllable while looking closely at each syllable, with closed eyes try to see the word syllable by syllable and say the letters, check against the book and repeat until the word can be spelled with closed eyes, then write it from memory, compare, and write it three times covering each attempt",
+  "objective_code": "6Ww.06",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Horn-Ashbaugh text read 2026-12-16 from Project Gutenberg eBook #33826 plain text (https://www.gutenberg.org/files/33826/33826.txt), held as Knowledge Bank 156.",
+  "basis": "Cited source held as Knowledge Bank 156 (Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.); the carrying line(s) for objective 6Ww.06 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines (Horn & Ashbaugh, 1920, Directions to Pupils): 'With closed eyes try to see the word in your book, syllable by syllable, as you pronounce it in a whisper.' 'Keep trying until you can spell each syllable correctly with closed eyes.'",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": false,
+  "phonetics": {
+   "ipa": "/aɪz/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search-phase W1 distillation, 2026-12-16: umbrella strategy atom distilled from Horn & Ashbaugh (1920), Directions to Pupils, 'How to Learn to Spell a Word' steps 1–9, Knowledge Bank 156, carrying objective 6Ww.06 (partial in the register). Carrying lines quoted in definition_verification. FLAGGED as stated in verified_definition.",
+  "public_domain_source_citation": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+  "verified_definition": "The effective strategy stated as a pupil performance, in nine numbered directions: '1. … pronounce it correctly. Pronounce the word, saying each syllable very distinctly, and looking closely at each syllable as you say it. 2. With closed eyes try to see the word in your book, syllable by syllable, as you pronounce it in a whisper. … After saying the word, keep trying to recall how the word looked in your book, and at the same time say the letters. Spell by syllables. 3. Open your eyes, and look at the word to see whether or not you had it right. … 7. When you feel sure that you have learned the word, write it without looking at your book, and then compare your attempt with the book to see whether or not you wrote it correctly. 8. Now write the word three times, covering each trial with your hand before you write the word the next time, so that you cannot copy.' The range is the book's own graded field: a minimum list of 3,998 words for grades one to eight, chosen from the words most frequently used in writing. FLAGGED: 6Ww.06 is an umbrella objective ('effective strategies', no named set); this record carries it by the one fully-stated strategy routine in the source, used with the pupil's spelling notebook (ATOM-ELIEN-000039/000040) — it does not claim every strategy a Stage 6 writer might use."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEN-000044",
+    "reinforcement_atom_id": "ATOM-ELIEN-000038",
+    "remedial_atom_id": "ATOM-ELIEN-000044"
+   },
+   "semantic_transformation_rules": [
+    "visualize_word_by_syllables",
+    "write_from_memory_and_check"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000043",
+    "ATOM-ELIEN-000038"
+   ],
+   "trigger_patterns": [
+    "\\bclosed eyes\\b|\\bspell by syllables\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Horn-Ashbaugh text read 2026-12-16 from Project Gutenberg eBook #33826 plain text (https://www.gutenberg.org/files/33826/33826.txt), held as Knowledge Bank 156.",
+  "cited_source": "Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.",
+  "date": "2026-12-16",
+  "horn_ashbaugh_1920_evidence": "'With closed eyes try to see the word in your book, syllable by syllable, as you pronounce it in a whisper. … Spell by syllables.' 'When you feel sure that you have learned the word, write it without looking at your book, and then compare your attempt with the book.'",
+  "note": "Carrying lines (Horn & Ashbaugh, Directions to Pupils, 'How to Learn to Spell a Word'): step 1: 'Pronounce the word, saying each syllable very distinctly, and looking closely at each syllable as you say it.' Step 2: 'With closed eyes try to see the word in your book, syllable by syllable, as you pronounce it in a whisper. In pronouncing the words, be sure to say each syllable distinctly. After saying the word, keep trying to recall how the word looked in your book, and at the same time say the letters. Spell by syllables.' Step 6: 'Look again at your book to see if you had the word right. Keep trying until you can spell each syllable correctly with closed eyes.' Step 7: 'When you feel sure that you have learned the word, write it without looking at your book, and then compare your attempt with the book to see whether or not you wrote it correctly.' Step 8: 'Now write the word three times, covering each trial with your hand before you write the word the next time, so that you cannot copy.' Range line (General Directions): 'These lessons contain a minimum list of 3998 words found to be used most frequently.' Clause by clause: (i) effective strategies — the nine-step visual-recall routine, stated as the pupil's own performance; (ii) wide range of words — the graded 3,998-word writing vocabulary the routine is applied to; (iii) FLAGGED — umbrella objective carried by this routine plus the notebook system, as stated in verified_definition.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search-phase W1 distillation, 2026-12-16: covering objective 6Ww.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Horn, Ernest, and Ernest J. Ashbaugh. Lippincott's Horn-Ashbaugh Speller, for Grades One to Eight. J. B. Lippincott Company, 1920.; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "6Ww.06",
+  "covering_objective_text_a3": "Use effective strategies to spell a wide range of words correctly.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "5Ww.10",
+   "objective_text": "Use paper-based and on-screen tools to find the correct spelling of words; keep and use spelling logs of misspelt words, and identify words that need to be learned.",
+   "relation": "The on-screen span of this conjunctive objective is post-1930 subject matter no period source can state. It is carried here supplementally from a licensable modern source: ACARA's spelling progression carries the spell check function and on-screen authoritative sources used 'to spell unfamiliar words' across the primary years (Knowledge Bank 166, CC BY-NC). Documented Grade 5 pupils reaching correct spellings through a spellchecker's suggested list stand in the same holding as substance corroboration (LD OnLine/WETA — restrictive licence, substance only, no wording taken). The paper-based and spelling-log spans are carried by period stock on the sibling records (Horn & Ashbaugh 1920, Knowledge Bank 156).",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's rulings of 2026-12-16 (evidence ruling 09:20; form ruling 09:22); not a primary coverage claim. MARKER — FUNCTIONALLY OBSOLESCENT FOR THE PERIOD (see the carriage filing CARRIAGE-5Ww.10)."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Ww.07",
+   "objective_text": "Use paper-based and on-screen tools to find the correct spelling of words; keep and use spelling logs of misspelt words, and identify words that need to be learned.",
+   "relation": "The on-screen span of this conjunctive objective is post-1930 subject matter no period source can state. It is carried here supplementally from a licensable modern source: ACARA's spelling progression tops out at explaining 'the limitations of spell check features in digital communication' (SpG13) over the spell check function and on-screen sources used 'to spell unfamiliar words' (SpG9) (Knowledge Bank 166, CC BY-NC). Documented Grade 6 pupils reaching correct spellings through a spellchecker's suggested list stand in the same holding as substance corroboration (LD OnLine/WETA — restrictive licence, substance only). The paper-based and spelling-log spans are carried by period stock on the sibling records (Horn & Ashbaugh 1920, Knowledge Bank 156).",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's rulings of 2026-12-16 (evidence ruling 09:20; form ruling 09:22); not a primary coverage claim. MARKER — FUNCTIONALLY OBSOLESCENT FOR THE PERIOD (see the carriage filing CARRIAGE-6Ww.07)."
+  }
+ ],
+ "target_lexical_unit": "closed eyes — see the word (the visual recall method)"
+}

@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Inference \u2014 The act or process of inferring by deduction or induction; a truth or proposition drawn from another which is admitted or supposed to be true.",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 6Ri.10; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 6Ri.10; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "The act or process of inferring by deduction or induction; and that which is inferred, 'a truth or proposition drawn from another which is admitted or supposed to be true; a conclusion; a deduction'. Webster's usage note grades the strength: 'An inference is literally that which is brought in; and hence, a deduction or induction from premises, \u2014 something which follows as certainly or probably true... We infer what is particular or probable; we conclude what is certain.' A plausible inference is one the text's admitted facts make probable, and the reader holds it at that strength."
  },
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.10 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Inference; carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.10 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Inference (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ri.10",
   "covering_objective_text_a3": "Make a range of plausible inferences from texts.",
   "date": "2026-12-15",

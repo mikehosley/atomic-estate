@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
-  "basis": "Cited source held in the company source library (Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 031 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "basis": "Cited source held as Knowledge Bank 031 (Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification: Harvey §101 (Tense): 'Tense denotes the time of an action or event. There are three divisions of time: Past, Present, and Future... The Absolute Tenses are the Present, the Past, a...",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878), carrying objective 4Wg.06; the carrying line is quoted in definition_verification.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878) (Knowledge Bank 031), carrying objective 4Wg.06; the carrying line is quoted in definition_verification.",
   "public_domain_source_citation": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
   "verified_definition": "Tense denotes the time of an action or event, and there are three divisions of time: past, present, and future. The present tense denotes present time (I walk); the past tense expresses what took place in time wholly past (I wrote); the future tense expresses what will take place in future time (I shall return soon)."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library (docs/public-domain-deep-harvest-register-2026-12-15.md).",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Harvey's English Grammar (archive.org/stream/practicalgrammar0000thos/practicalgrammar0000thos_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 031 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878)",
   "date": "2026-12-15",
   "harvey_evidence": "Harvey §101 (Tense): 'Tense denotes the time of an action or event. There are three divisions of time: Past, Present, and Future... The Absolute Tenses are the Present, the Past, and the Future.' §102: 'The Present Tense denotes present time; as, \"I walk;\" \"The army is marching.\"' §104: 'The Past Tense expresses what took place in time wholly past; as, \"I wrote;\" \"I was sailing.\"' §106: 'The Future Tense expresses what will take place in future time; as, \"I shall return soon;\"'",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
  "stage_verification": {
-  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Wg.06 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878).",
+  "basis": "Overnight distillation tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 4Wg.06 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying source: Harvey, Thomas W. Harvey's English Grammar (A Practical Grammar of the English Language), Revised Edition (1878) (Knowledge Bank 031).",
   "covering_objective_code": "4Wg.06",
   "covering_objective_text_a3": "Use past, present and future verb forms accurately.",
   "date": "2026-12-15",

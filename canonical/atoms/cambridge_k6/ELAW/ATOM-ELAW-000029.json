@@ -6,8 +6,8 @@
   "stage": "Stage 1 (Grade 1)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Writing — The act or art of forming letters and characters on paper;",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Wp.02; carrying lines quoted in definition_verification. Process atom: letter formation is the first handwriting act, before joining (ATOM-ELAW-000031) and before consistency of size and spacing (ATOM-ELAW-000030).",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 1Wp.02; carrying lines quoted in definition_verification. Process atom: letter formation is the first handwriting act, before joining (ATOM-ELAW-000031) and before consistency of size and spacing (ATOM-ELAW-000030).",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "To form letters correctly: to make, by hand, the marks or characters that represent sounds and stand as the first elements of written language — each letter in its proper shape, in both its kinds, the capital (upper-case) letters and the small (lower-case) letters."
  },
@@ -61,14 +61,14 @@
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "harvey_1878_evidence": "Harvey's English Grammar (1878), Orthography §10, 'Forms of the Letters', point 3: 'Letters are used either as capital letters or as small letters.' (Remark: printers call small letters lower case.)",
-  "note": "Clause by clause: (i) form letters — Webster 'Writing' sense 1 names writing itself 'the act or art of forming letters and characters', and 'Letter' sense 1 states what is formed: 'a mark or character used as the representative of a sound... a first element of written language'. (ii) lower-case and upper-case — Harvey, Orthography §10 ('Forms of the Letters'), point 3: 'Letters are used either as capital letters or as small letters', his remark adding that printers call the small letters lower case; the two kinds the objective names are Harvey's two. (iii) correctly — the formed character must be the letter's own mark, the representative of its sound; a mis-shaped character is not that letter. Harvey read 2026-12-15 from the Internet Archive full text of Harvey's English Grammar, Revised Edition (1878) (https://archive.org/download/practicalgrammar0000thos/practicalgrammar0000thos.pdf), held in the company source library; the Harvey line is quoted in this record's harvey_1878_evidence.",
+  "note": "Clause by clause: (i) form letters — Webster 'Writing' sense 1 names writing itself 'the act or art of forming letters and characters', and 'Letter' sense 1 states what is formed: 'a mark or character used as the representative of a sound... a first element of written language'. (ii) lower-case and upper-case — Harvey, Orthography §10 ('Forms of the Letters'), point 3: 'Letters are used either as capital letters or as small letters', his remark adding that printers call the small letters lower case; the two kinds the objective names are Harvey's two. (iii) correctly — the formed character must be the letter's own mark, the representative of its sound; a mis-shaped character is not that letter. Harvey read 2026-12-15 from the Internet Archive full text of Harvey's English Grammar, Revised Edition (1878) (https://archive.org/download/practicalgrammar0000thos/practicalgrammar0000thos.pdf), held as Knowledge Bank 031; the Harvey line is quoted in this record's harvey_1878_evidence.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Writing, sense 1: 'The act or art of forming letters and characters on paper, wood, stone, or other material, for the purpose of recording the ideas which characters and words express, or of communicating them to others by visible signs.' Letter, sense 1: 'A mark or character used as the representative of a sound, or of an articulation of the human organs of speech; a first element of written language.'",
   "webster_1913_headword": "Writing"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Writing' and 'Letter', with Harvey's English Grammar (1878), Orthography §10, 'Forms of the Letters'; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Writing' and 'Letter' (Knowledge Bank 038), with Harvey's English Grammar (1878), Orthography §10, 'Forms of the Letters' (Knowledge Bank 031); carrying lines quoted in definition_verification.",
   "covering_objective_code": "1Wp.02",
   "covering_objective_text_a3": "Form lower-case and upper-case letters correctly.",
   "date": "2026-12-15",

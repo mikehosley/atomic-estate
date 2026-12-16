@@ -1,0 +1,469 @@
+{
+ "chunk": "y10",
+ "year": 10,
+ "tree": "parallel-estates/scsa/year10-check/y10 (staging; the repo chunk canonical/scsa_y1_9/y10 does not exist)",
+ "piece_of_work": "JOB 1 \u2014 SCSA Year 10 check (work order WO-A1), 16 Dec 2026; T-S2 pattern as executed for Years 1-9",
+ "self_contained": true,
+ "generated_by": "Year 10 check worker, by hand following the y1-y9 chunk pattern; no estate code executed",
+ "sources": [
+  "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+  "canonical/crosswalk/a11-ts1-crosswalk-2026-12-15.json",
+  "atoms/year-10/",
+  "atoms/grade-10/",
+  "atoms/grade-10-and-senior/",
+  "containers/year-10/",
+  "canonical/scsa_g10_12/g10/index--g10-chunk.json",
+  "files/skills-bank-components/WA-code-index-DRAFT-2026-12-05.md (teaching goal files)",
+  "files/skills-bank-components/components/ (teaching goal files)",
+  "files/skills-bank-components/repair-2026-12-04/ (teaching goal files)"
+ ],
+ "codes_checked": 27,
+ "codes_covered_by_held_stock": 9,
+ "codes_closed_as_named_true_gaps": 18,
+ "records_produced": 11,
+ "records_by_separation": {
+  "SEPARABLE": 11
+ },
+ "records_by_family": {
+  "ELALA": 2,
+  "ELAW": 2,
+  "ELICR": 1,
+  "ELIEN": 1,
+  "ELYC": 3,
+  "ELYI": 2
+ },
+ "distinct_parents": 9,
+ "parents_with_container_in_repo": [
+  "WA10ELAW1",
+  "WA10ELYC3",
+  "WA10ELYC4"
+ ],
+ "parents_served_by_stock_held_outside_repo": [
+  "WA10ELALA3",
+  "WA10ELALA5",
+  "WA10ELICR1",
+  "WA10ELIEN3",
+  "WA10ELYC2",
+  "WA10ELYI1"
+ ],
+ "parents_gap_no_serving_stock": [],
+ "named_gap_codes": [
+  "WA10ELAI1",
+  "WA10ELAI2",
+  "WA10ELAT1",
+  "WA10ELAT2",
+  "WA10ELALA1",
+  "WA10ELALA2",
+  "WA10ELALA4",
+  "WA10ELICO1",
+  "WA10ELIEN1",
+  "WA10ELIEN2",
+  "WA10ELIEX1",
+  "WA10ELIEX2",
+  "WA10ELIEX3",
+  "WA10ELYT1",
+  "WA10ELYA1",
+  "WA10ELYA2",
+  "WA10ELYA3",
+  "WA10ELYC1"
+ ],
+ "named_gap_file": "GAPS--y10.md",
+ "leftover_unatomised_container_stock": {
+  "container": "leftovers/leftover--y10--unatomised-container-stock.md",
+  "count": 0,
+  "ids": []
+ },
+ "cross_chunk_couplers": {
+  "total_instances": 30,
+  "by_destination_chunk": {
+   "canonical-spine": 11,
+   "senior-bank-modules": 7,
+   "senior-bank-repair-packages": 2,
+   "wa-catalogue-sentence-components": 6,
+   "wa-containers": 4
+  },
+  "distinct_targets": 24
+ },
+ "not_yet_supported_fields": [
+  "bibliography (per-atom: no bibliography field or section in the source atom record) \u2014 WA10ELAW1(a), WA10ELAW1(b), WA10ELALA5, WA10ELICR1, WA10ELYC2, WA10ELYI1(a), WA10ELYI1(b)",
+  "dependency couplers beyond explicit WA-code references (the Load-bearing prose also names generic family/rung dependencies that are not code-addressable)",
+  "v2.0-schema JSON record form (records are markdown catalogue form, matching the senior chunks and the source catalogue records)"
+ ],
+ "records": [
+  {
+   "id": "WA10ELAW1(a)",
+   "parent": "WA10ELAW1",
+   "family": "ELAW",
+   "separation": "SEPARABLE",
+   "mode": "text-based (written spelling production)",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/year-10/elaw/atom--year-10--elaw--separable--wa10elaw1-a.md",
+   "record_path": "records/elaw/atom--year-10--elaw--separable--wa10elaw1-a.md",
+   "container_path": "containers/year-10/elaw/container--year-10--elaw--draft--wa10elaw1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA10ELAW1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-10/elaw/container--year-10--elaw--draft--wa10elaw1.md",
+     "relation": "parent container text (Year 10 completion layer stock) for this atom"
+    },
+    {
+     "target": "WA10ELAW1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA10ELAW1(b)"
+    ]
+   }
+  },
+  {
+   "id": "WA10ELAW1(b)",
+   "parent": "WA10ELAW1",
+   "family": "ELAW",
+   "separation": "SEPARABLE",
+   "mode": "text-based (reading judgement and written production)",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/year-10/elaw/atom--year-10--elaw--separable--wa10elaw1-b.md",
+   "record_path": "records/elaw/atom--year-10--elaw--separable--wa10elaw1-b.md",
+   "container_path": "containers/year-10/elaw/container--year-10--elaw--draft--wa10elaw1.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA10ELAW1",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-10/elaw/container--year-10--elaw--draft--wa10elaw1.md",
+     "relation": "parent container text (Year 10 completion layer stock) for this atom"
+    },
+    {
+     "target": "WA10ELAW1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA10ELAW1(a)"
+    ]
+   }
+  },
+  {
+   "id": "WA10ELALA3",
+   "parent": "WA10ELALA3",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s09.md",
+   "record_path": "records/elala/atom--year-10--elala--separable--wa10elala3.md",
+   "container_path": "files/skills-bank-components/components/S09-visual-multimodal-deconstruction.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "S09",
+     "destination_chunk": "wa-catalogue-sentence-components",
+     "destination": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s09.md",
+     "relation": "source atom record carrying this code's content"
+    },
+    {
+     "target": "S.9",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S09-visual-multimodal-deconstruction.md (teaching goal files)",
+     "relation": "serving module text for this code"
+    },
+    {
+     "target": "WA10ELALA3",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELALA5",
+   "parent": "WA10ELALA5",
+   "family": "ELALA",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s04.md",
+   "record_path": "records/elala/atom--year-10--elala--separable--wa10elala5.md",
+   "container_path": "files/skills-bank-components/components/S04-punctuation-rhythm-register-calibration.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "S04",
+     "destination_chunk": "wa-catalogue-sentence-components",
+     "destination": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s04.md",
+     "relation": "source atom record carrying this code's content"
+    },
+    {
+     "target": "S.4",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S04-punctuation-rhythm-register-calibration.md (teaching goal files)",
+     "relation": "serving module text for this code"
+    },
+    {
+     "target": "WA10ELALA5",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELICR1",
+   "parent": "WA10ELICR1",
+   "family": "ELICR",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s11.md",
+   "record_path": "records/elicr/atom--year-10--elicr--separable--wa10elicr1.md",
+   "container_path": "files/skills-bank-components/components/S11-creative-persona-voice-control.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "S11",
+     "destination_chunk": "wa-catalogue-sentence-components",
+     "destination": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s11.md",
+     "relation": "source atom record carrying this code's content"
+    },
+    {
+     "target": "S.11",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S11-creative-persona-voice-control.md (teaching goal files)",
+     "relation": "serving module text for this code"
+    },
+    {
+     "target": "WA10ELICR1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELIEN3",
+   "parent": "WA10ELIEN3",
+   "family": "ELIEN",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s13.md",
+   "record_path": "records/elien/atom--year-10--elien--separable--wa10elien3.md",
+   "container_path": "files/skills-bank-components/components/S13-impermanence-and-death.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "S13",
+     "destination_chunk": "wa-catalogue-sentence-components",
+     "destination": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s13.md",
+     "relation": "source atom record carrying this code's content"
+    },
+    {
+     "target": "S.13",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S13-impermanence-and-death.md (teaching goal files)",
+     "relation": "serving module text for this code"
+    },
+    {
+     "target": "thin2 sets 13.1-13.6",
+     "destination_chunk": "senior-bank-repair-packages",
+     "destination": "files/skills-bank-components/repair-2026-12-04/thin2-s13-s14-practice-package.md (teaching goal files)",
+     "relation": "separable practice sets for this code's operation"
+    },
+    {
+     "target": "WA10ELIEN3",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELYC2",
+   "parent": "WA10ELYC2",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "voice-carried",
+   "mode_basis": "DERIVED",
+   "level": "Year 10",
+   "source_atom": "files/skills-bank-components/repair-2026-12-04/thin4-speaking-listening-package.md (teaching goal files, held desk stock)",
+   "record_path": "records/elyc/atom--year-10--elyc--separable--wa10elyc2.md",
+   "container_path": "files/skills-bank-components/repair-2026-12-04/thin4-speaking-listening-package.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "thin4 sequence",
+     "destination_chunk": "senior-bank-repair-packages",
+     "destination": "files/skills-bank-components/repair-2026-12-04/thin4-speaking-listening-package.md (teaching goal files)",
+     "relation": "serving package text for this code (sequence containers SL-DIAG-1, SL-PRAC-1 to 7, SL-REH-1, SL-END-1)"
+    },
+    {
+     "target": "S.17 / S.12",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S17-speech-writing.md and files/skills-bank-components/components/S12-oral-defence-active-listening-cornell-synthesis.md (teaching goal files)",
+     "relation": "supporting module texts named by the WA-code index for this code"
+    },
+    {
+     "target": "WA10ELYC2",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELYC3",
+   "parent": "WA10ELYC3",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 10",
+   "source_atom": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc3.md",
+   "record_path": "records/elyc/atom--year-10--elyc--separable--wa10elyc3.md",
+   "container_path": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc3.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA10ELYC3",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc3.md",
+     "relation": "parent container text (Year 10 completion layer stock) for this atom"
+    },
+    {
+     "target": "WA10ELYC3",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELYC4",
+   "parent": "WA10ELYC4",
+   "family": "ELYC",
+   "separation": "SEPARABLE",
+   "mode": "multimodal-artefact",
+   "mode_basis": "DERIVED",
+   "level": "Year 10",
+   "source_atom": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc4.md",
+   "record_path": "records/elyc/atom--year-10--elyc--separable--wa10elyc4.md",
+   "container_path": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc4.md",
+   "cross_chunk_couplers": [
+    {
+     "target": "WA10ELYC4",
+     "destination_chunk": "wa-containers",
+     "destination": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc4.md",
+     "relation": "parent container text (Year 10 completion layer stock) for this atom"
+    },
+    {
+     "target": "WA10ELYC4",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": []
+   }
+  },
+  {
+   "id": "WA10ELYI1(a)",
+   "parent": "WA10ELYI1",
+   "family": "ELYI",
+   "separation": "SEPARABLE",
+   "mode": "written-artefact",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/grade-10-and-senior/sentence-components/atom--grade-10-and-senior--sentence-components--separable--s16.md",
+   "record_path": "records/elyi/atom--year-10--elyi--separable--wa10elyi1-a.md",
+   "container_path": "files/skills-bank-components/components/S16-listening-comprehension.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "S16",
+     "destination_chunk": "wa-catalogue-sentence-components",
+     "destination": "atoms/grade-10-and-senior/sentence-components/atom--grade-10-and-senior--sentence-components--separable--s16.md",
+     "relation": "source atom record carrying this part of the code's content"
+    },
+    {
+     "target": "S.16",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S16-listening-comprehension.md (teaching goal files)",
+     "relation": "serving module text for this part of the code"
+    },
+    {
+     "target": "WA10ELYI1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA10ELYI1(b)"
+    ]
+   }
+  },
+  {
+   "id": "WA10ELYI1(b)",
+   "parent": "WA10ELYI1",
+   "family": "ELYI",
+   "separation": "SEPARABLE",
+   "mode": "voice-carried",
+   "mode_basis": "RECORDED",
+   "level": "Year 10",
+   "source_atom": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s12.md",
+   "record_path": "records/elyi/atom--year-10--elyi--separable--wa10elyi1-b.md",
+   "container_path": "files/skills-bank-components/components/S12-oral-defence-active-listening-cornell-synthesis.md (teaching goal files, held desk stock)",
+   "cross_chunk_couplers": [
+    {
+     "target": "S12",
+     "destination_chunk": "wa-catalogue-sentence-components",
+     "destination": "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s12.md",
+     "relation": "source atom record carrying this part of the code's content"
+    },
+    {
+     "target": "S.12",
+     "destination_chunk": "senior-bank-modules",
+     "destination": "files/skills-bank-components/components/S12-oral-defence-active-listening-cornell-synthesis.md (teaching goal files)",
+     "relation": "serving module text for this part of the code"
+    },
+    {
+     "target": "WA10ELYI1",
+     "destination_chunk": "canonical-spine",
+     "destination": "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json",
+     "relation": "parent WA curriculum code carried by the WA load-bearing spine skeleton"
+    }
+   ],
+   "internal_couplers": {
+    "siblings": [
+     "WA10ELYI1(a)"
+    ]
+   }
+  }
+ ]
+}

@@ -356,7 +356,7 @@
    "canonical/scsa_g10_12/ (SCSA freeze guard)"
   ],
   "never_in_repo": [
-   "Knowledge Bank material (company secret)",
+   "Knowledge Bank material (not published)",
    "student records",
    "voice clips and voice-engine material"
   ],
@@ -411,7 +411,7 @@
   "ingestion": "Student voice enters anonymously: clip and diction grading live in the student's own file only; only metadata crosses to the Knowledge Bank, hashed back to the student ID. Student voice never enters the engine or any repository.",
   "pace_note": "150 wpm is the owner's ruling of 15 Dec 2026, superseding the 158 wpm measured Amodei reference profile (a delivery yardstick only, never cloned).",
   "pace_target_words_per_minute": 150,
-  "process_secrecy": "The injection process (clone build, engine, settings, reference selection, production pipeline) is an internal company secret; its outputs are the public product.",
+  "process_secrecy": "The injection process (clone build, engine, settings, reference selection, production pipeline) is internal to the house; its outputs are the public product.",
   "teacher_voice": "The owner's own voice clone — a company asset under his grant, for narration and video only. The Master Schema draft's generic voice models (executive_neutral_midwest, muse-voice-standard) are STRUCK by the owner's ruling of 15 Dec 2026 and must not be used."
  }
 }

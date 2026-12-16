@@ -5,6 +5,16 @@
   "objective_code": "1Rw.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source checked 2026-12-16 against Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR), held as Knowledge Bank 037; edition confirmed from the text itself (title page: SECOND EDITION, Cambridge, at the University Press, 1914).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). The record's present citation was re-cited in the 2026-12-15 passes from the as-written citation preserved in this block as prior_citation; this pass checked the re-cited source on its own terms at the locators named in evidence.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "date": "2026-12-16",
+  "evidence": "Checked 2026-12-16 in the Jones 1914 full text: §83 heads the sound 'Breathed labio-dental fricative. Example foot, fut' (symbol f, identical to the record's /f/), with the labio-dental articulation — lower lip against the upper teeth — spelled out at §§16(1) and 28. This carries the record's definition in full ('voiceless labiodental fricative: the upper teeth rest on the lower lip and breath hisses through the gap without voice'), as set out clause by clause in definition_verification (status VERIFIED, 2026-12-15).",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

@@ -6,8 +6,8 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/cu31924026402481/cu31924026402481_djvu.txt); the target unit 'subordinate' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Curry, Spoken English (1913)); the carrying line for objective 6SLm.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 124 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/cu31924026402481/cu31924026402481_djvu.txt); the target unit 'subordinate' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 124 (Curry, Spoken English (1913)); the carrying line for objective 6SLm.02 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Curry, Spoken English (1913)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Subordinate').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Curry, Spoken English (1913), carrying objective 6SLm.02; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the overnight distillation tranche from Curry, Spoken English (1913) (Knowledge Bank 124), carrying objective 6SLm.02; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Curry, Spoken English (1913)",
   "verified_definition": "Placed in a lower order, class, or rank; holding a lower or inferior position; inferior in order, nature, dignity, power, importance, or the like."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/cu31924026402481/cu31924026402481_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/cu31924026402481/cu31924026402481_djvu.txt), held as Knowledge Bank 124. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Curry, Spoken English (1913)",
   "date": "2026-12-15",
   "note": "Carrying lines (Curry, Spoken English, Ch. XXII, pp. 137–138): “We give long inflexions to convey our central ideas”; “In all cases the short subordinate inflexion follows the emphatic one” — the speaker structures what he says so the main point carries the emphasis and subsidiary points take their subordinate place after it, and the listener hears which is which. Webster 1913 sense check: 'subordinate' is placed in a lower order, inferior in importance — the standing of the subsidiary points in Curry's delivery.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6SLm.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Curry, Spoken English (1913), Chapter XXII, Strong Ideas and Long Inflexions (pp. 137–138); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6SLm.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Curry, Spoken English (1913), Chapter XXII, Strong Ideas and Long Inflexions (pp. 137–138) (Knowledge Bank 124); carrying line quoted in definition_verification.",
   "covering_objective_code": "6SLm.02",
   "covering_objective_text_a3": "Structure information to aid the listener’s understanding of the main and subsidiary points.",
   "date": "2026-12-15",

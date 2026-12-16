@@ -49,7 +49,7 @@
   }
  },
  "definition_verification": {
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
   "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §392, p. 275): 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' Their typical characteristics are distinguished in the same section: allegory, parable and fable carry a double sense and a moral — 'To every allegory, parable, or fable there is a moral'; '(2) Romances. — A romance is a tale that turns chiefly on adventure. The interest of the story lies, not in the delineation of character, but in the striking nature of the incidents'; '(3) Novels. — A novel is a tale that turns chiefly on manners and character'; '(4) Idylls. — An idyll is a tale… describing the simple scenes and pursuits of country life.' Comparison is the section's own work: romance is set against novel on adventure versus character.",
@@ -60,8 +60,8 @@
   "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held in the company source library.",
-  "basis": "Cited source held in the company source library (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
   "evidence": "Nesfield Manual Ch. XXVIII §392 read in the construction pass; evidence stands on this record's face in definition_verification."
  },
  "stage_verification": {

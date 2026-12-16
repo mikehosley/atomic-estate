@@ -1,0 +1,99 @@
+{
+ "atom_id": "ATOM-ELAW-000052",
+ "cambridge_k6_mapping": {
+  "description": "Begin to decide when it is helpful to take notes and how to record them",
+  "objective_code": "6Wp.02",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Swain's How to Study (https://archive.org/stream/cu31924013075332/cu31924013075332_djvu.txt; Cornell University Library copy, copyright 1917 on its face, front matter stating no known US copyright restrictions; also Project Gutenberg eBook #30309). Cited sections read at the carrying passages. Source held as Knowledge Bank 139. Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
+  "basis": "Cited sources: Swain held as Knowledge Bank 139; OpenLearn Week 5 read in full in this pass with its CC BY-NC-SA 4.0 licence verified on its own Acknowledgements (second source, noted to the coordinator for numbering). The carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
+  "cited_source": "Swain, How to Study (1917); Open University, OpenLearn: Succeed with learning, Week 5",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (OpenLearn Week 5 §1.1; OU Help Centre note-taking guidance; Swain §V(e) p. 56).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/dɪˈsaɪdɪŋ tə teɪk nəʊts/",
+   "stress_pattern": "secondary-primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Process atom: the judgement member of the Wp recording family — the decision the earlier recording routines presuppose. Distilled 2026-12-16 in the search phase from Swain, How to Study (1917) (Knowledge Bank 139) with the Open University's OpenLearn unit Succeed with learning, Week 5, carrying objective 6Wp.02 FLAGGED — see definition_verification: both sources state judging the purpose of reading and choosing a recording method; neither states 'when it is helpful to take notes' as a named decision, and that residue is stated on the face.",
+  "public_domain_source_citation": "Swain, How to Study (1917) — with Open University, OpenLearn: Succeed with learning, Week 5 (CC BY-NC-SA 4.0)",
+  "verified_definition": "Judging, before and while you read, whether a note will help — what you are reading for, and what you mean to do with the information — and choosing how to record it: the form that suits you and the material, briefly, in your own words, with nothing copied that a note cannot spend. In house words: a note is taken because it will be used, and recorded in the way that use requires."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000011",
+    "reinforcement_atom_id": "ATOM-ELAW-000011",
+    "remedial_atom_id": "ATOM-ELAW-000052"
+   },
+   "semantic_transformation_rules": [
+    "record_before_drafting",
+    "own_words_not_copying"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000011"
+   ],
+   "trigger_patterns": [
+    "\\bdeciding\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "SOURCE_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Swain's How to Study (https://archive.org/stream/cu31924013075332/cu31924013075332_djvu.txt; Cornell University Library copy, copyright 1917 on its face, front matter stating no known US copyright restrictions; also Project Gutenberg eBook #30309). Cited sections read at the carrying passages. Source held as Knowledge Bank 139. Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
+  "cited_source": "Swain, How to Study (1917); Open University, OpenLearn: Succeed with learning, Week 5",
+  "date": "2026-12-16",
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines: OpenLearn, Succeed with learning, Week 5, §1.1: 'Have a think why you are reading something, and what you intend to do with the information you are noting down', with the companion discipline 'notes need to be concise. There is no point just copying most of the material you are reading'; and the Open University Help Centre note-taking guidance in the same OpenLearn family: 'Taking notes is a skill that you develop with practice. There is no right or wrong way. You just need to find a method that suits you, such as using bullet points, mind maps and diagrams.' Swain, §V(e) (p. 56): 'Cultivate the Power of Judicious Skipping... It is not necessary to read every word in the book' — the reader judging, passage by passage, what merits his labour. These carry: deciding how to record (a method chosen to suit the learner and the material, from named forms) and the purpose-judgement that governs whether material is worth recording at all. NOT carried, exactly: the decision stated as the framework states it — when it is helpful to take notes, as a judgement about note-taking itself; the sources state the purpose-judgement and the method-choice, from which the note-or-not decision follows, but do not name that decision. The residue is named rather than smoothed; the definition is synthesised in house words and stands flagged.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search phase W7, 2026-12-16: covering objective 6Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "covering_objective_code": "6Wp.02",
+  "covering_objective_text_a3": "Begin to decide when it is helpful to take notes and how to record them.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wp.02",
+   "objective_text": "Make short notes to record information from a text and use them to inform writing.",
+   "relation": "NEAR MATCH. The Stage 4 sibling of this record's judgement: OpenLearn §1.1's four stages of reading and note-taking and its concision discipline state making short notes from a text to be spent in writing; that objective already holds a primary record (ATOM-ELAW-000011), so this filing is supplemental context only.",
+   "stage": 4,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Wp.03",
+   "objective_text": "Begin to choose appropriate ways to lay out and present texts to suit the purpose and audience (handwritten, printed and onscreen).",
+   "relation": "The onscreen span of this objective — choosing how a text is laid out and presented on screen, for its purpose and audience — is post-1930 subject matter the period stock cannot state. The span is carried here supplementally from a licensable modern curriculum: at Year 6 ACARA pairs choosing text structures, images and digital resources 'appropriate to purpose and audience' (ACELY1714) with using word-processing software to 'select, edit and place visual, print and audio elements' (ACELY1717) in the same strand (Knowledge Bank 166, CC BY). Age-exact classroom corroboration — Year 6 pupils drawing a web page layout that suits their purpose and building the page in publishing software — stands at Knowledge Bank 167 (NCCE, OGL v3). The handwritten and printed spans are carried by held stock on the sibling Wp records.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's rulings of 2026-12-16 (evidence ruling 09:20; form ruling 09:22); not a primary coverage claim. MARKER — FUNCTIONALLY OBSOLESCENT FOR THE PERIOD (see the carriage filing CARRIAGE-6Wp.03)."
+  }
+ ],
+ "target_lexical_unit": "deciding to take notes"
+}

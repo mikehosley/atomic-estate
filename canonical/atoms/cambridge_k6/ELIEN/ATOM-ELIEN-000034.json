@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lesson 231, carrying objective 5Ww.07; carrying lines quoted in definition_verification. The framework's pour/hour and piece/pie pairs are not listed with pronunciations in the held lessons read; the lesson's French-string set carries the same skill and is what this record claims."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Lesson 231 (Knowledge Bank 029), carrying objective 5Ww.07; carrying lines quoted in definition_verification. The framework's pour/hour and piece/pie pairs are not listed with pronunciations in the held lessons read; the lesson's French-string set carries the same skill and is what this record claims."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Lesson 231, headed 'Words of irregular Pronunciation'): 'pa tois' (pat wa')', 'bou quet' (boo ka')', 'bu'reau (bu'ro)', 'flam'beau (flam'bo)', 'haut'boy (ho'boy)', 'ron deau' (ron do')', 'bou'doir (boo'dwor)'. Clause by clause: (i) less common letter strings — the -eau, -et, -ois strings of the list are the book's closing, hardest spelling stock; (ii) pronounced differently from their letters, and differently across words — the bracketed pronunciations ((bu'ro) against (boo ka') against (ron do')) show the same -eau/-ou material taking different sounds. The framework's example pairs pour/hour and piece/pie are not given with pronunciations in the held lessons read and are not claimed. No clause beyond the lesson is asserted.",
   "mcguffey_1879_evidence": "Lesson 231, 'Words of irregular Pronunciation': bu'reau (bu'ro), bou quet' (boo ka'), flam'beau (flam'bo), ron deau' (ron do'), pa tois' (pat wa'), haut'boy (ho'boy)."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.07 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 5Ww.07 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Lesson 231, headed 'Words of irregular Pronunciation'): 'pa tois' (pat wa')', 'bou quet' (boo ka')', 'bu'reau (bu'ro)', 'flam'beau (flam'bo)', 'haut'boy (ho'boy)', 'ron deau' (ron do')', 'bou'doir (boo'dwor)'. Clause by clause: (i) less common letter strings — the -eau, -et"
  },
  "stage_verification": {

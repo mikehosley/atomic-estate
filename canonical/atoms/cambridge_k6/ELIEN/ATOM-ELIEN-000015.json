@@ -7,7 +7,7 @@
  },
  "citation_verification": {
   "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (cache/epub/15456/pg15456.txt; the files/15456/15456-0.txt URL returned the Gutenberg 404 page and was not used). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. The passages cited per record were read in full this pass.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its closing punctuation section was read this pass and checked as carrying the record's apostrophe-of-omission rule.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its closing punctuation section was read this pass and checked as carrying the record's apostrophe-of-omission rule.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Punctuation section: 'An Apostrophe ['] indicates the omission of one or more letters; or denotes the possessive case.'",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 1
   },
-  "pragmatic_notes": "Pattern atom: the apostrophe is a place-holder for missing letters, not a sound; the same mark's possessive use is a different job and is not this record's. Distilled 2026-12-15 in the coverage-completion tranche from a held source (full text: Project Gutenberg eBook #15456), closing punctuation section, carrying objective 3Rw.02; carrying line: 'An Apostrophe ['] indicates the omission of one or more letters; or denotes the possessive case.'",
+  "pragmatic_notes": "Pattern atom: the apostrophe is a place-holder for missing letters, not a sound; the same mark's possessive use is a different job and is not this record's. Distilled 2026-12-15 in the coverage-completion tranche from knowledge-bank/029-pd-textbook-mcguffey-eclectic-spelling-book-1879-2026-12-15.md (full text: Project Gutenberg eBook #15456), closing punctuation section, carrying objective 3Rw.02; carrying line: 'An Apostrophe ['] indicates the omission of one or more letters; or denotes the possessive case.'",
   "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (punctuation section, 'Of the Marks Used in Writing').",
   "verified_definition": "can't is cannot written as one word: the apostrophe stands in the place of the letters left out — can't drops the n and o of not (can + n't), and don't drops the o of not (do + n't). The mark shows that letters are missing; it adds no sound of its own."
  },

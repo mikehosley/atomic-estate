@@ -6,8 +6,8 @@
   "stage": "Stage 5 (Grade 5)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked against that source's entry, read this pass, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Entries read in this construction pass; evidence stands on this record's face in definition_verification: Implement — an instrument, tool, or utensil, as supplying a requisite to an end;",
@@ -20,7 +20,7 @@
    "stress_pattern": "content-word stress",
    "syllable_count": 5
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 5Wp.01; carrying lines quoted in definition_verification. Process atom: Stage 5 turns the established legible, fluent, speedy hand (ATOM-ELAW-000035) outward to purposes, the new element being the deliberate choice of implement.",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 5Wp.01; carrying lines quoted in definition_verification. Process atom: Stage 5 turns the established legible, fluent, speedy hand (ATOM-ELAW-000035) outward to purposes, the new element being the deliberate choice of implement.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "To write legibly and fluently for different purposes, choosing the writing implement best suited to the task: an implement is 'an instrument, tool, or utensil, as supplying a requisite to an end' — for writing, the pen, 'an instrument used for writing with ink', or the pencil, the graphite rod in its wooden case 'used for drawing or writing'. The writer matches the implement to the purpose, and keeps the writing legible and fluent in whichever hand and tool the task requires."
  },
@@ -67,7 +67,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Implement', 'Pen', 'Pencil' and 'Legible'; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Wp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913), entries 'Implement', 'Pen', 'Pencil' and 'Legible' (Knowledge Bank 038); carrying lines quoted in definition_verification.",
   "covering_objective_code": "5Wp.01",
   "covering_objective_text_a3": "Write legibly and fluently for different purposes, including choosing the writing implement that is best suited for a task.",
   "date": "2026-12-15",

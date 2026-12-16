@@ -16,7 +16,7 @@
    "stress_pattern": "primary"
   },
   "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Preface, Lesson 32 and Lesson 221, carrying objective 4Ww.01; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: pattern atom distilled from McGuffey's Eclectic Spelling Book (1879), Preface, Lesson 32 and Lesson 221 (Knowledge Bank 029), carrying objective 4Ww.01; carrying lines quoted in definition_verification."
  },
  "couplers": {
   "front_coupler": {
@@ -50,7 +50,7 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
   "note": "Carrying lines (McGuffey, Preface; Lesson 32, headed 'Silent Letters'; Lesson 221, headed 'Silent Letters'): Preface: 'Instead of indicating silent letters by italics, as has hitherto been done, a new type has been made in which such letters are canceled, thus enabling the pupil to discover their status at a glance.' Lesson 32: 'B is silent after m and before t, and p is silent before s. The silent letters are canceled in this lesson, as they are throughout the book.' (lists lamb, numb, comb, bomb, tomb, crumb, dumb, thumb; debt, doubt; psalm, subtle). Lesson 221 lists knife, knock, knob among its silent-letter words. Clause by clause: (i) silent letters as a named class — both lesson headings and the Preface notation; (ii) the framework's examples — lamb in Lesson 32's list, knife in Lesson 221's list. The objective's vowel-phoneme examples after w (want, war) are not separately carried in the held lessons read and are not claimed on this record's face. No clause beyond the sources is asserted.",
   "mcguffey_1879_evidence": "Lesson 32: 'B is silent after m and before t, and p is silent before s.' Lists: lamb, comb, debt, psalm. Lesson 221 list includes knife, knock, knob. Preface: silent letters 'are canceled, thus enabling the pupil to discover their status at a glance'."
  },
@@ -58,8 +58,8 @@
   "status": "VERIFIED",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
-  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 4Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
+  "access": "McGuffey text read 2026-12-15 from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt), held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.); the carrying line(s) for objective 4Ww.01 were read in that source at the part named in definition_verification and are quoted on this record's face there.",
   "evidence": "Carrying lines (McGuffey, Preface; Lesson 32, headed 'Silent Letters'; Lesson 221, headed 'Silent Letters'): Preface: 'Instead of indicating silent letters by italics, as has hitherto been done, a new type has been made in which such letters are canceled, thus enabling the pupil to discover their st"
  },
  "stage_verification": {

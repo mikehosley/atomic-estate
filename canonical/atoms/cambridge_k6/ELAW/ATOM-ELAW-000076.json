@@ -1,0 +1,121 @@
+{
+ "atom_id": "ATOM-ELAW-000076",
+ "cambridge_k6_mapping": {
+  "description": "Consistently use accurate end-of-sentence punctuation.",
+  "objective_code": "4Wg.01",
+  "stage": "Stage 4 (Grade 4)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 in the Internet Archive full text of Mason's English Grammar, Twenty-fifth Edition (Bell & Sons, 1881) (identifier englishgrammar00masogoog), sections 601-611 (the Punctuation sections of the Analysis of Sentences part). The source was obtained through the Internet Archive's front door under the owner's ruling of 16 Dec 2026, 10:07, and is held as Knowledge Bank 192.",
+  "basis": "Cited source held as Knowledge Bank 192 (C. P. Mason, English Grammar including Grammatical Analysis, 25th edition, 1881). Public domain; substance distilled in house words, carrying lines quoted short and attributed. MARKED documentation_incomplete (disclaimer instrument, footnote 12): the residue is stated in core_lexical_properties.pragmatic_notes. Fowler's King's English (Knowledge Bank 178) is carried supplementally for this objective on the host record ATOM-ELAW-000008 (CARRIAGE-4Wg.01); it attests the discipline of the stop but not the elementary mapping this record rests on.",
+  "cited_source": "C. P. Mason. English Grammar, including Grammatical Analysis (Bell & Sons, Twenty-fifth Edition, 1881), sections 601-611",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.note: section 601's definition of punctuation and its list of stops; section 602, 'The Full Stop is used at the end of a complete and independent sentence'; section 608, the note of interrogation 'at the end of all direct questions, but not after indirect questions'; section 609, the note of exclamation; section 611, inverted commas for quotations.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌɛnd əv ˈsɛntəns ˌpʌŋktʃuˈeɪʃən/",
+   "stress_pattern": "primary on punctuation",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Search Round Two record, 2026-12-16 (worker R2-C), built under the owner's Mason ruling of 16 Dec 2026, 10:07. Mason's sections 601-611 are the one place in the period stock read in this round where the whole elementary system of end marks is stated as rules for the writer: the full stop closes the complete independent sentence, the question mark closes the direct question (and is withheld from the indirect question), the exclamation mark closes the exclamation, and quotation marks fence off quoted speech. MARKER BASIS (documentation_incomplete, footnote 12): RESIDUE NAMED — the objective's 'consistently' is a performance condition, the mark of a Stage 4 writer doing this across his own writing every time; the period source states the rules whole and exactly, but states them as rules, not as a learner's consistent performance. The marker is carried for that framing residue, not for any gap in the rules. Fowler (Knowledge Bank 178) corroborates the discipline at usage pitch and is carried supplementally on the host record; it does not state this mapping and is not the primary basis.",
+  "public_domain_source_citation": "C. P. Mason, English Grammar, including Grammatical Analysis (London: Bell & Sons, 1881) — public domain; substance distilled in house words.",
+  "verified_definition": "Every sentence ends, and it ends with the mark its kind requires. A complete statement closes with the full stop. A direct question closes with the question mark — and an indirect question, reported inside another sentence, takes no question mark of its own. An exclamation closes with the exclamation mark. Quoted speech is fenced with inverted commas, so the reader can see where the writer's words end and the speaker's begin. Accurate end-of-sentence punctuation is this system kept whole: no sentence left open, no mark given to the wrong kind."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELALA-000068",
+    "reinforcement_atom_id": "ATOM-ELAW-000076",
+    "remedial_atom_id": "ATOM-ELAW-000007"
+   },
+   "semantic_transformation_rules": [
+    "close_every_sentence_with_the_mark_its_kind_requires",
+    "withhold_the_question_mark_from_indirect_questions",
+    "fence_quotations_with_inverted_commas"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000005",
+    "ATOM-ELAW-000007",
+    "ATOM-ELAW-000008"
+   ],
+   "trigger_patterns": [
+    "\\bend-of-sentence punctuation\\b",
+    "\\bend of sentence\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from the Internet Archive full text (identifier englishgrammar00masogoog), sections 601-611.",
+  "cited_source": "C. P. Mason, English Grammar (1881), sections 601-611",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Mason, English Grammar, 1881). Section 601: in writing, the pauses of speech 'are represented by marks called stops or points. Punctuation ... means 'the right mode of putting in points or stops.'' The stops are the comma, the semicolon, the colon and 'The Full Stop or Period'. Section 602: 'The Full Stop is used at the end of a complete and independent sentence.' Section 608: 'A note of interrogation (?) must be placed at the end of all direct questions, but not after indirect questions.' Section 609: the note of exclamation is placed after interjections and exclamations. Section 611: inverted commas 'are used to mark quotations.' Sections 603-607 give the colon, semicolon and comma between and within sentences. The end-mark mapping the objective needs — statement, question, exclamation, quotation — is stated whole, as rules for the writer.",
+  "status": "VERIFIED"
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search Round Two, 2026-12-16: covering objective 4Wg.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Mason, English Grammar (1881), sections 601-611; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "4Wg.01",
+  "covering_objective_text_a3": "Consistently use accurate end-of-sentence punctuation.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.01",
+   "objective_text": "Consistently use accurate end-of-sentence punctuation.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book I (1887; Knowledge Bank 198): Part First, Lesson II states the period rule ('A period should be placed after every complete statement'); the Part First review summary gathers the whole elementary set in one breath — 'A period should be placed after every complete statement and after every command. An interrogation point should be placed after a question. A period should be placed after an abbreviation' — with the quotation rule following it ('When the exact words of a person are repeated…', Lessons XLVI–XLVII); Part Second, Lesson XLIX adds the exclamation. The mapping the host record rests on (Mason, Knowledge Bank 192) is here stated whole at primary pitch. Held as Knowledge Bank 198.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage is untouched. No documentation marker is carried by this filing: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.01",
+   "objective_text": "Consistently use accurate end-of-sentence punctuation.",
+   "relation": "Mary F. Hyde, Practical Lessons in the Use of English, Book II (1888; Knowledge Bank 199), Lesson I (Kinds of Sentences) closes with the mapping as a summary for the writer: 'Every sentence should begin with a capital letter. A period should be placed at the close of a declarative or of an imperative sentence. An interrogation point should be placed at the close of an interrogative sentence. An exclamation point should be placed at the close of an exclamatory sentence.' The book's own closing summary, Rules for Marks of Punctuation (pp. 181–183), restates it as numbered rules: I, a complete sentence not interrogative or exclamatory followed by a period; IV, the interrogative sentence followed by the interrogation point; V, the exclamatory word, phrase or sentence followed by the exclamation point; XII, every direct quotation enclosed by quotation marks. The elementary sentence-kind-to-stop mapping the host record rests on (Mason, Knowledge Bank 192) is here stated whole, at grammar-school pitch, in a course book rather than a reference grammar. Held as Knowledge Bank 199.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage is untouched. No documentation marker is carried by this filing: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.01",
+   "objective_text": "Consistently use accurate end-of-sentence punctuation.",
+   "relation": "Alonzo Reed & Brainerd Kellogg, Higher Lessons in English (Revised Edition 1896; Knowledge Bank 203): Lesson 5 states the opening rules of the course — 'The first word of every sentence must begin with a capital letter. A period must be placed after every sentence that simply affirms, denies, or commands' — and Lesson 146, Summary of Rules for Capital Letters and Punctuation, gathers the system at the course's end: 'Period. — Place a period after (1) a declarative or an imperative sentence, (2) an abbreviation…' and the interrogation point after every direct interrogative sentence or clause, with Lessons 147–149 continuing the summary and examining it ('give the reasons'). Lesson 74 adds the quotation rule: quotation marks 'inclose a copied word or passage'. Held as Knowledge Bank 203.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL PLACEMENT — corroboration bibliography on the host record under the R2-F2 brief; the host's coverage (Mason, Knowledge Bank 192) is untouched. No documentation marker is carried by this filing: the placed matter is fully attested in the source as read."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Wg.01",
+   "objective_text": "Consistently use accurate end-of-sentence punctuation.",
+   "relation": "Period corroboration: Meiklejohn's Punctuation chapter gives the complete end-of-sentence set in a school grammar: 'The full stop (.) or period marks the close of a sentence'; 'The point of interrogation (?) is placed at the end of a question'; 'The point of admiration (!) is employed to mark a statement which calls for surprise or wonder' — with the points defined as signs that 'mark off their different parts, and to show the relation of each part to the organic whole'. West is not cited: no punctuation treatment stands in his book (Knowledge Bank 190).",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "end-of-sentence punctuation"
+}

@@ -1,0 +1,85 @@
+{
+ "atom_id": "ATOM-ELIEX-000033",
+ "cambridge_k6_mapping": {
+  "description": "Use simple figurative language, including sound effects and simple onomatopoeia — words whose sound imitates the sound of the thing named",
+  "objective_code": "3Wv.06",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/cu31924027443393/cu31924027443393_djvu.txt), held as Knowledge Bank 100. Dictionary check: entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank stock (dictionary and reference stratum) and read 2026-12-16 from its public-domain full text at the register's access location; the carrying lines for objective 3Wv.06 were read in that source at the places named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Worcester, Joseph E. A Dictionary of the English Language (1860)",
+  "date": "2026-12-16",
+  "evidence": "Worcester entries ONOMATOPOEIA and ONOMATOPOETIC, quoted in definition_verification.note; Webster 1913 sense evidence in definition_verification.webster_1913_entry_evidence ('Onomatopoeia').",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌɒnəˌmætəˈpiːə/",
+   "stress_pattern": "primary",
+   "syllable_count": 6
+  },
+  "pragmatic_notes": "Phase 2 total-distillation tranche, 2026-12-16 (dictionary and reference stratum): distilled from Worcester, A Dictionary of the English Language (1860), entries ONOMATOPOEIA and ONOMATOPOETIC (Knowledge Bank 100), carrying objective 3Wv.06; carrying lines quoted in definition_verification. NEAR MATCH supplemental stock filed on this record in the tranche log (not coverage): Chambers (1867) and Webster's International (1890) definitions of the same headword, Worcester's PIT-A-PAT entry ('An onomatopoeia formed from pat'), and Skeat's note of a word 'of onomatopoetic origin'.",
+  "public_domain_source_citation": "Worcester, Joseph E. A Dictionary of the English Language (1860)",
+  "verified_definition": "Onomatopoeia is the use of a word or phrase whose sound corresponds with or resembles the thing it signifies — ding-dong for a bell's ringing — and an onomatopoeic word is itself an imitative word, formed to resemble the sound of the thing signified, as pit-a-pat for a quick, gentle sound or movement."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELIEX-000032",
+    "reinforcement_atom_id": "ATOM-ELIEX-000001",
+    "remedial_atom_id": "ATOM-ELIEX-000033"
+   },
+   "semantic_transformation_rules": [
+    "name_words_that_imitate_sounds",
+    "use_sound_effect_words"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_WORK",
+    "FIGURATIVE_PHRASE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000001"
+   ],
+   "trigger_patterns": [
+    "\\bonomatopoeia\\b",
+    "\\bding-dong\\b",
+    "\\bpit-a-pat\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITTEN_WORK",
+    "WORD_LIST"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 from its public-domain full text at Internet Archive (https://archive.org/download/cu31924027443393/cu31924027443393_djvu.txt), held as Knowledge Bank 100. Dictionary check: entry read 2026-12-16 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), Knowledge Bank 038.",
+  "cited_source": "Worcester, Joseph E. A Dictionary of the English Language (1860)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Worcester, Dictionary, 1860, entry ONOMATOPOEIA): '1. (Rhet.) The use of a word or phrase, the sound of which corresponds with or resembles the thing signified, as in the following example: Sea-nymphs hourly ring his knell; Hark! now I hear them, ding-dong-bell. Shak. 2. An imitative word.' Entry ONOMATOPOETIC: 'Formed to resemble the sound of the thing signified.' The objective's sound-effect word class is defined here with a worked sound-effect example (ding-dong). Webster 1913 sense check: onomatopoeia is the formation of words in imitation of sounds.",
+  "status": "VERIFIED",
+  "webster_1913_entry_evidence": "The formation of words in imitation of sounds; a figure of speech in which the sound of a word is imitative of the sound of the thing named.",
+  "webster_1913_headword": "Onomatopoeia"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Phase 2 total-distillation tranche (dictionary and reference stratum), 2026-12-16: covering objective 3Wv.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Worcester, Joseph E. A Dictionary of the English Language (1860); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Wv.06",
+  "covering_objective_text_a3": "Use simple figurative language, including sound effects and simple onomatopoeia.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "onomatopoeia"
+}

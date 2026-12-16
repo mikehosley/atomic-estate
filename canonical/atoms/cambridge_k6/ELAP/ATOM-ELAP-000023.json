@@ -5,6 +5,16 @@
   "objective_code": "1Rw.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source checked 2026-12-16 against Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I, read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR), held as Knowledge Bank 037; edition confirmed from the text itself (title page: SECOND EDITION, Cambridge, at the University Press, 1914).",
+  "basis": "Block added 2026-12-16 in the citation-block verification pass: this record previously carried no citation_verification block (GAP recorded in the remedial-rebuild audit register, 2026-12-15). The record's present citation was re-cited in the 2026-12-15 passes from the as-written citation preserved in this block as prior_citation; this pass checked the re-cited source on its own terms at the locators named in evidence.",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I.",
+  "date": "2026-12-16",
+  "evidence": "Checked in the Jones text in this pass: §33 reads 't. Breathed dental plosive. Articulated in StP by the tip of the tongue against the upper gums. Example touch, tʌtʃ.' — symbol t, identical to the record's /t/. The upper gums are the ridge behind the upper teeth, so Jones's articulation carries 'the tongue tip seals against the ridge behind the upper teeth and releases'; the release is the plosive mechanism of §17(1) (complete closure, sudden removal, explosive sound), and §16(2) classes dental sounds as 'articulated by the tip or blade of the tongue against the upper teeth or gums' (examples t, etc.) — the terminology mapping the record names (Jones's 'dental' = the record's modern 'alveolar' for this gums articulation). Voicing: 'breathed' = the record's 'voiceless' (§9: sounds containing breath are called breathed; §14: breathed/voiced correspondence). The record's examples 'top' (initial) and the -ed of 'walked' (final) are this sound in Jones's system (cf. his touch). This confirms the record's definition_verification clause analysis, which stands VERIFIED on the same evidence (§33; §16(2); §17(1); §§9, 14).",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {

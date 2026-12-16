@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAP-000061",
+ "cambridge_k6_mapping": {
+  "description": "Use contextual information — picture and sentence meaning, with the word's opening letters — as a strategy to read an unfamiliar word",
+  "objective_code": "3Rw.03",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Carrying source read 2026-12-16 on the publisher's own site, Reading Rockets (WETA), at https://www.readingrockets.org/topics/comprehension/articles/use-context-cues-reading ; held as Knowledge Bank 142. Authorship and year verified 2026-12-16 against the author's LD OnLine author page and two independent university syllabi citing the article as Spear-Swerling (2006).",
+  "basis": "Cited source held as Knowledge Bank 142 (Search Phase filing, 2026-12-16); the carrying lines for the contextual-information element of objective 3Rw.03 were read in that source at the places named in definition_verification and are quoted on this record's face there. Licence: the page's reprint notice permits non-commercial reprint with credit and reserves commercial use; the record distils substance in house words under the standing lawful-distillation method.",
+  "cited_source": "Spear-Swerling, Louise. The Use of Context Cues in Reading (Reading Rockets, WETA, 2006)",
+  "date": "2026-12-16",
+  "evidence": "Article lines quoted in definition_verification.note: the opening definition of context cues, the 'Using context in word identification' statement, and the worked pale example.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/peɪl/",
+   "stress_pattern": "primary",
+   "syllable_count": 1
+  },
+  "pragmatic_notes": "Search Phase record, 2026-12-16 (worker W10): distilled from Spear-Swerling, The Use of Context Cues in Reading (2006; Knowledge Bank 142), carrying the CONTEXTUAL-INFORMATION element of objective 3Rw.03 — the element Phase 1 found unstated in held stock (period methods teach sounding out only). This record completes a PARTIAL objective: it carries contextual information as a word-reading strategy, stated as a reader performance. The objective's other named elements (phonic knowledge, segmenting) are carried by the sibling ELAP records (e.g. ATOM-ELAP-000054, ATOM-ELAP-000055) and are NOT re-carried here. Nothing in the objective remains uncarried once this element is joined to those siblings. The carrying source's own caution is part of the carriage and stands on this record's face: context cueing supports, and never replaces, close attention to the word's letters.",
+  "public_domain_source_citation": "Spear-Swerling, Louise. The Use of Context Cues in Reading (Reading Rockets, WETA, 2006) — not public domain; publisher's reprint terms verified on the page (see citation_verification); substance distilled in house words.",
+  "verified_definition": "When a reader meets a word he cannot yet read, the words and pictures around it can help him read it: he thinks about what the sentence means and looks at the picture, and uses that together with the first letter or two of the word to arrive at the word itself. In the source's worked example the last word of the sentence is pale: the picture shows white powder on the character's face, the sentence says she put baby powder on her face to look pale, and the opening letters p- / pa- narrow the choice to pale. The reader then checks his answer against the sense of the sentence, and corrects himself if the word he tried does not fit the context."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000062",
+    "reinforcement_atom_id": "ATOM-ELAP-000055",
+    "remedial_atom_id": "ATOM-ELAP-000061"
+   },
+   "semantic_transformation_rules": [
+    "use_sentence_meaning_and_picture_with_opening_letters_to_read_word",
+    "check_read_word_against_context_and_self_correct"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SENTENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000054"
+   ],
+   "trigger_patterns": [
+    "\\bpale\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "SENTENCE"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying source read 2026-12-16 on Reading Rockets (WETA) at https://www.readingrockets.org/topics/comprehension/articles/use-context-cues-reading ; held as Knowledge Bank 142.",
+  "cited_source": "Spear-Swerling, Louise. The Use of Context Cues in Reading (Reading Rockets, WETA, 2006)",
+  "date": "2026-12-16",
+  "note": "Carrying lines (Spear-Swerling, The Use of Context Cues in Reading): 'When children encounter an unfamiliar word in reading, they may make use of context cues, that is, information from pictures or from sentences surrounding the unknown word.' Under the heading 'Using context in word identification': 'When children use context to aid word identification, they employ pictures or sentence context to read or decode an unknown word.' Worked example: 'Suppose a child is unable to read the last word of the sentence; he might look at the picture or think about the meaning of the sentence, perhaps in conjunction with the first letter or two of the word (p- or pa-), to come up with the correct word, pale.' The checking behaviour: monitoring 'may be evidenced by certain behaviors during oral reading of passages, as, for instance, when a youngster attempts to self-correct after substituting a contextually inappropriate word'. The source's stated limit, carried with the strategy: 'any instructional strategy that, implicitly or explicitly, discourages careful attention to the entire sequence of letters in a word will be maladaptive'. The objective's missing element — contextual information named as a strategy for reading unfamiliar words — is stated here as a reader performance.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "stage_verification": {
+  "basis": "Search Phase, 2026-12-16: covering objective 3Rw.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1), as quoted in the Phase 2 supplemental filing PARTIAL-3Rw.03.json; in 0058 an objective code's leading digit is its stage. Carrying source: Spear-Swerling (2006), Knowledge Bank 142; carrying lines quoted in definition_verification.",
+  "covering_objective_code": "3Rw.03",
+  "covering_objective_text_a3": "Use effective strategies to read unfamiliar words, including using phonic knowledge, segmenting and contextual information.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Element coverage only: this record carries the contextual-information element of 3Rw.03; the phonic-knowledge and segmenting elements stand on sibling ELAP records.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "pale — unfamiliar word read by context cues (picture + sentence meaning + opening letters)"
+}

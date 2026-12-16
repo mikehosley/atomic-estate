@@ -1,0 +1,82 @@
+{
+ "atom_id": "ATOM-ELAP-000060",
+ "cambridge_k6_mapping": {
+  "description": "Explore and use 'silent' vowels and syllables in polysyllabic words: the dropped middle syllable of interest and library",
+  "objective_code": "5Ww.02",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Carrying sources read 2026-12-16 from their public-domain full texts at Internet Archive: Jones (https://archive.org/download/cu31924027389505/cu31924027389505_djvu.txt), held as Knowledge Bank 116 (United States basis only); Walker (https://archive.org/download/acriticalpronou00conggoog/acriticalpronou00conggoog_djvu.txt), held as Knowledge Bank 109.",
+  "basis": "Cited source held as Knowledge Bank stock (dictionary and reference stratum) and read 2026-12-16 from its public-domain full text at the register's access location; the carrying lines for objective 5Ww.02 were read in that source at the places named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); Walker, John. A Critical Pronouncing Dictionary (1791)",
+  "date": "2026-12-16",
+  "evidence": "Jones Ch. XIX §§609–610 example line and Walker entry LIBRARY, quoted/described in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈɪntrɪst ˈlaɪbri/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Phase 2 total-distillation tranche, 2026-12-16 (dictionary and reference stratum): distilled from Jones, An Outline of English Phonetics (2nd ed. 1922), Chapter XIX (Stress), §§609–610 (Knowledge Bank 116), with Walker's Critical Pronouncing Dictionary (1791), entry LIBRARY (Knowledge Bank 109), carrying objective 5Ww.02; carrying lines quoted in definition_verification. Jones drawn under the United States public-domain basis only, per the standing Jones flag. NEAR MATCH supplemental stock filed in the tranche log (not coverage): Fowler's note that boatswain's nautical pronunciation (bō'sn) 'has become so general that to avoid it is more affected than to use it', and Ayres's scale placement of interest.",
+  "public_domain_source_citation": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); Walker, John. A Critical Pronouncing Dictionary (1791)",
+  "verified_definition": "In polysyllabic words an unstressed vowel, and with it a whole syllable, may fall silent in ordinary pronunciation while the spelling keeps it. Interest is commonly said in two syllables, 'intrist, beside the fuller 'intarestid forms Jones lists for interested; Walker respells library with its accent thrown on the first syllable and the middle syllable compressed, though the written word keeps all its letters."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAP-000058",
+    "reinforcement_atom_id": "ATOM-ELAP-000006",
+    "remedial_atom_id": "ATOM-ELAP-000060"
+   },
+   "semantic_transformation_rules": [
+    "keep_the_silent_syllable_in_spelling",
+    "compress_unstressed_syllables_in_speech"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "WRITTEN_WORK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006"
+   ],
+   "trigger_patterns": [
+    "\\binterest\\b",
+    "\\blibrary\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WORD_BOUNDARY",
+    "WRITTEN_WORK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Carrying sources read 2026-12-16 from their public-domain full texts at Internet Archive: Jones (https://archive.org/download/cu31924027389505/cu31924027389505_djvu.txt), held as Knowledge Bank 116 (United States basis only); Walker (https://archive.org/download/acriticalpronou00conggoog/acriticalpronou00conggoog_djvu.txt), held as Knowledge Bank 109.",
+  "cited_source": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); Walker, John. A Critical Pronouncing Dictionary (1791)",
+  "date": "2026-12-16",
+  "note": "Carrying lines: Jones, Outline, Ch. XIX, §§609–610, listing the word among the stress-rule examples in its three current forms: 'interested 'intristid or 'intrastid or 'intarestid' — the same written word carried in four, three and two sounded syllables, the unstressed middle vowel and syllable present or silent by the speaker's pace. Walker, Critical Pronouncing Dictionary (1791), entry LIBRARY, respells the word with the accent on its first syllable and the second syllable shown in its obscure, compressed form, and defines it: 'A large collection of books; the place where a collection of books is kept.' The objective's two named words are both shown here with a written syllable gone silent in speech.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Phase 2 total-distillation tranche (dictionary and reference stratum), 2026-12-16: covering objective 5Ww.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); Walker, John. A Critical Pronouncing Dictionary (1791); carrying lines quoted in definition_verification.",
+  "covering_objective_code": "5Ww.02",
+  "covering_objective_text_a3": "Explore and use ‘silent’ vowels and syllables in polysyllabic words, e.g. library, interest.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "interest / library — compressed syllables"
+}

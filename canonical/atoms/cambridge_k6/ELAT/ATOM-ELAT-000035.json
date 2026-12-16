@@ -1,0 +1,81 @@
+{
+ "atom_id": "ATOM-ELAT-000035",
+ "target_lexical_unit": "dialogue paragraphs",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "cambridge_k6_mapping": {
+  "description": "Explore and recognise how texts for different purposes look different — a dialogue or conversation looks different on the page from ordinary prose: each separate speech is given the form of a separate paragraph",
+  "objective_code": "1Rs.04",
+  "stage": "Stage 1 (Grade 1)"
+ },
+ "core_lexical_properties": {
+  "verified_definition": "How one kind of text looks different from another on the page, in the one form the rhetoric stratum states as a rule of appearance: Newcomer, Elements of Rhetoric (1898), 'Length of Paragraphs' — in a dialogue or conversation, the alternate speeches are naturally given the form of separate paragraphs, even where a speech is a single word, while mere scraps of conversation are often run in with the paragraphs they belong to. A page of dialogue therefore looks broken into many short paragraphs; a page of continuous prose does not. In house words: the look of the page changes with the kind of text, and dialogue's look is its speech-by-speech paragraphing.",
+  "public_domain_source_citation": "Newcomer, Elements of Rhetoric (1898)",
+  "phonetics": {
+   "ipa": "/ˈdaɪəlɒɡ ˈpærəɡrɑːfs/",
+   "syllable_count": 5,
+   "stress_pattern": "content-word stress"
+  },
+  "literal_compositional": true,
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Newcomer, Elements of Rhetoric (1898) (Knowledge Bank 091), carrying objective 1Rs.04 FLAGGED — see definition_verification: the carrying line states appearance-by-kind for dialogue's paragraph form; the framework's named example, different uses of pictures, is stated in no body opened in this pass (searched: Blair, Campbell-class treatises in this tranche — 'picture/illustrat*' hits are figurative or ornamental, none treats illustration by text kind) and is not claimed."
+ },
+ "couplers": {
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000001"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ],
+   "trigger_patterns": [
+    "\\bdialogue\\b|\\bconversation\\b"
+   ]
+  },
+  "back_coupler": {
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "TEXT_FEATURE"
+   ],
+   "semantic_transformation_rules": [
+    "form_follows_kind",
+    "speech_per_paragraph"
+   ],
+   "downstream_routing_pointers": {
+    "remedial_atom_id": "ATOM-ELAT-000035",
+    "reinforcement_atom_id": "ATOM-ELAT-000031",
+    "advancement_atom_id": "ATOM-ELAT-000001"
+   }
+  }
+ },
+ "definition_verification": {
+  "status": "FLAGGED",
+  "cited_source": "Newcomer, Elements of Rhetoric (1898)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Newcomer's Elements of Rhetoric (https://archive.org/stream/elementsrhetori02newcgoog/elementsrhetori02newcgoog_djvu.txt); the cited part was read at the carrying passage. Source held as Knowledge Bank 091.",
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying line (Newcomer, Elements of Rhetoric, 'Length of Paragraphs', p. 69): 'In a dialogue or conversation the alternate speeches are naturally given the form of separate paragraphs, even though a speech consists of but a single word, as \"Yes\" or \"No.\" Mere scraps of conversation are often run in with the paragraphs to which they properly belong.' This carries: texts for different purposes/kinds look different — dialogue's page-appearance (speech-per-paragraph) is stated as a form rule distinguishing it from continuous prose. NOT carried, exactly: (i) the framework's example, different uses of pictures — no body opened in this pass (Blair 088, Campbell 089 by class, Pearson 090, Newcomer 091, Baldwin 092, Coppee 094 by class, Bain 111, Genung 112, McElroy 113 by class, Carpenter 114 by class, Raymond 115) states how pictures are used differently across text kinds; 'picture' hits in Blair (80) and Genung (60) are figurative ('picture' as vivid description) or frontispiece matter. (ii) Any wider appearance-by-purpose scheme (layout, type, illustration) across kinds. Route to full closure: a reader preface / teacher apparatus treating illustration by text kind, as the Phase 1 register already names. The definition text is synthesised in house words for this record and stands flagged."
+ },
+ "citation_verification": {
+  "status": "VERIFIED",
+  "cited_source": "Newcomer, Elements of Rhetoric (1898)",
+  "date": "2026-12-16",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Newcomer's Elements of Rhetoric (https://archive.org/stream/elementsrhetori02newcgoog/elementsrhetori02newcgoog_djvu.txt); the cited part was read at the carrying passage. Source held as Knowledge Bank 091.",
+  "basis": "Cited source held as Knowledge Bank 091 (Newcomer, Elements of Rhetoric, 1898; held printing 1904); the paragraph chapter was read at the carrying passage in this pass and the carrying line is quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the line exists in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification (pictures, and any wider appearance scheme).",
+  "evidence": "Carrying line quoted in definition_verification.reason (p. 69 of the held printing)."
+ },
+ "stage_verification": {
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "covering_objective_code": "1Rs.04",
+  "covering_objective_text_a3": "Explore and recognise how texts for different purposes look different, e.g. different uses of pictures.",
+  "date": "2026-12-16",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 1Rs.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ }
+}

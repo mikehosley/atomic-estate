@@ -1,0 +1,109 @@
+{
+ "atom_id": "ATOM-ELAT-000093",
+ "cambridge_k6_mapping": {
+  "description": "Explore how different sentence openings are used for different purposes, including time, place and manner — a fronted phrase of time or place links the sentence to what came before and sets the scene; a fronted group of manner or state words throws emphasis on how the action is done",
+  "objective_code": "3Rv.06",
+  "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "citations": [
+   {
+    "claim": "Brooks & Hubbard classify subordinate clauses by the thought expressed — time, place, cause, concession (§84); teach that adverbial phrases indicating time or place indicate a sentence's relation to a preceding one (§36); that moving a phrase to the front changes the emphasis and clears the relation of the parts (§97, e.g. 'After many hard-fought campaigns, the victorious general … was approaching his native city'); and that weak beginnings are rewritten by fronting the circumstance ('To the average boy, a fire in the city is an exciting event') and by climax order ('Hungry, dazed, broken-hearted, the poor mother resumed her daily tasks') (§98)",
+    "source": "Brooks & Hubbard, Composition-Rhetoric (1905), §36, §84, §97, §98; Knowledge Bank 183",
+    "verified": true
+   },
+   {
+    "claim": "The lane lead — G. M. Wilson, 'Sentence Improvement: A Practice Book in English Composition' (1919), IA — does not exist: no such title by G. M. Wilson appears in the Internet Archive, HathiTrust, WorldCat-derived records or the Library of Congress catalogue searched 2026-12-16; the nearest real books are Stebbins, 'Sentence Improvement' (1910) and Foerster & Steadman, 'Sentences and Thinking' (1919). The lead is reported FALSE in report R2-D; this record rests on the verified substitute source, Brooks & Hubbard",
+    "source": "Catalogue searches 2026-12-16 (IA advancedsearch, HathiTrust, Open Library, LOC); Knowledge Bank 183",
+    "verified": true
+   }
+  ],
+  "status": "verified"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈsɛntəns ˈoʊpənɪŋ fər ˈpɝpəs/",
+   "stress_pattern": "content-word stress",
+   "syllable_count": 8
+  },
+  "pragmatic_notes": "Integration normalisation, 2026-12-16: this record was authored in search round two (worker R2-D) in a dialect form and held out of the estate at integration; it is carried here into the bank's standard form — linguistic_container_type from its part_of_speech; couplers rebuilt with the record's own routing ids in downstream_routing_pointers, the remedial atom as front-coupler prerequisite, and transformation rules drawn from its definition and grammatical pattern; status_diagnostics in the standard three-flag form (the worker's container_class, coverage and crosswalk_status stood as: container_class='reading — sentence openings for purpose', coverage='single', crosswalk_status='new record, search round two R2-D (2026-12-16)'); core_lexical_properties gained verified_definition and public_domain_source_citation from its definition_verification and phonetics from its ipa_us; the worker's lexical fields stand in this note, the atom core holding only the five schema keys (A22). Worker's lexical fields, as filed: antonyms = []; collocations = [\"later that day\", \"in the distance\", \"slowly and carefully\", \"fronted phrase of time, place or manner\"]; connotation = \"neutral\"; domain = \"reading / sentence openings and their purposes\"; examples = [\"'Later that day, …' — an opening of time, linking the sentence to what went before.\", \"'In the distance, …' — an opening of place, setting the scene before the action.\", \"'Slowly and carefully, …' — an opening of manner, emphasising how the action is done.\"]; frequency_band = \"core\"; grammatical_pattern = \"fronted adverbial phrase/clause of time, place or manner + main clause\"; ipa_us = \"/ˈsɛntəns ˈoʊpənɪŋ fər ˈpɝpəs/\"; morphology = \"sentence (noun) + opening (noun) + purpose (noun)\"; part_of_speech = \"noun phrase (reading term)\"; register = \"school reading\"; semantic_field = \"text structure / emphasis\"; synonyms = [\"sentence beginning for effect\"].",
+  "public_domain_source_citation": "Knowledge Bank 183 (Brooks & Hubbard 1905, §36, §84, §97, §98)",
+  "verified_definition": "The use of a sentence opening for a purpose: an opening of time ('Later that day, …') orients the reader in sequence and links back; an opening of place ('In the distance, …') sets the scene; an opening of manner ('Slowly and carefully, …') throws the emphasis on how the action is performed"
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000062",
+    "reinforcement_atom_id": "ATOM-ELAT-000093",
+    "remedial_atom_id": "ATOM-ELYC-000014"
+   },
+   "semantic_transformation_rules": [
+    "choose_a_sentence_opening_for_its_purpose",
+    "front_phrases_of_time_place_or_manner_for_effect"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SENTENCE",
+    "TEXT_FEATURE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000014"
+   ],
+   "trigger_patterns": [
+    "\\bsentence opening\\b",
+    "\\blater that day\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "SENTENCE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "basis": "Brooks & Hubbard (1905): openings of time and place carry the sentence's relation to the preceding sentence (§36); clauses are classed by thought as time, place, cause (§84); fronting a phrase changes the thought expressed and secures emphasis (§97–§98), with manner/state openings modelled by example",
+  "definition": "The use of a sentence opening for a purpose: an opening of time ('Later that day, …') orients the reader in sequence and links back; an opening of place ('In the distance, …') sets the scene; an opening of manner ('Slowly and carefully, …') throws the emphasis on how the action is performed",
+  "method": "period-attestation",
+  "source_citation": "Knowledge Bank 183 (Brooks & Hubbard 1905, §36, §84, §97, §98)",
+  "verified": true
+ },
+ "documentation_marker": "documentation_incomplete",
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Explore how different sentence openings are used for different purposes, including time, place and manner' at Stage 3, Reading vocabulary strand (Rv). Objective text and its three examples verified verbatim in cambridge-0058-framework-base-2026-12-15.json.",
+  "covering_objective_code": "3Rv.06",
+  "covering_objective_text_a3": "Explore how different sentence openings are used for different purposes, including time, place and manner, e.g. Later that day, …; In the distance, …; Slowly and carefully, …",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "pragmatic_notes": "Built on the verified substitute source (Brooks & Hubbard, KB 183) after the lane's Wilson lead failed catalogue verification; the substitution and the defect are stated on the face of this record and in report R2-D. Documentation marker basis: Brooks & Hubbard nowhere print a single three-way time/place/manner taxonomy of openings in one statement: time and place openings are named and their linking purpose stated (§36, §84); manner openings and the purpose of emphasis are attested by worked example (§97 fronted phrases; §98 climax and weak-beginning rewrites). The objective's manner span therefore rests on attested example rather than a named class — residue named here, publication does not wait on it. Named residue: a period passage naming manner openings as a class beside time and place in one taxonomy statement",
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Rv.06",
+   "objective_text": "Explore how different sentence openings are used for different purposes, including time, place and manner.",
+   "relation": "PARTIAL STRENGTHENING — Serl Intermediate names and drills the fronted opening as transposed order (Lesson 205) and the time opening as 'words that tell when' (Lesson 74), at grades 4–6 pitch. Limit stated on the carriage: the time/place/manner classification is not Serl's; manner openings are exemplified, not classed.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL_BIBLIOGRAPHY"
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Rv.06",
+   "objective_text": "Explore how different sentence openings are used for different purposes, including time, place and manner, e.g. Later that day, …; In the distance, …; Slowly and carefully, …",
+   "relation": "Naming supplemental for the host record's named residue. Meiklejohn names the adverb classes in so many words: 'Adverbs — so far as their meaning is concerned — are of several kinds. There are Adverbs: (i) of Time, (ii) of Place, (iii) of Number, (iv) of Manner, (v) of Degree, (vi) of Assertion, and (vii) of Reasoning' — manner stands named as a class beside time and place. In analysis the same book treats adverbial additions as Extensions of the Predicate ('Mr Smith spoke with great effect'), and in composition it teaches that 'emphatic words may be thrown to the beginning or to the end of the sentence. This is the device of Inversion.' West carries the fronting in a beginners' grammar: 'Adverbs may often be moved about in a sentence without destroying its grammatical structure. Thus, in the sentence, \"Meanwhile the mob continued shouting,\" we may shift the adverb meanwhile…' and his first adverb passage shows the three kinds by example ('He played cricket yesterday… here… well'). Stated limit: Meiklejohn names classes of ADVERBS, not a taxonomy of sentence OPENINGS; the step from named adverb classes plus attested fronting (inversion; movable adverb) to openings of time/place/manner is a short, stated step, and the host record's marker is narrowed, not removed, by this filing.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "sentence opening for purpose"
+}

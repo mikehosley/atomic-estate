@@ -25,7 +25,7 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the corrected sentences are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. Harper & Brothers, 1878 (rev. ed. 1895) — Part I, composition in general: grammatical purity named first among the requisites. the company source library (PD verified both bases). Carries this record's doctrine and its ordering.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. Harper & Brothers, 1878 (rev. ed. 1895) — Part I, composition in general: grammatical purity named first among the requisites. Knowledge Bank 042 (PD verified both bases). Carries this record's doctrine and its ordering.
 
 **Address.** DH01 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -42,7 +42,7 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the judged expressions, with the test applied, are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I: good use defined by its three conditions (reputable, national, present). the company source library (PD verified both bases). Carries this record's test in full.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I: good use defined by its three conditions (reputable, national, present). Knowledge Bank 042 (PD verified both bases). Carries this record's test in full.
 
 **Address.** DH02 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -59,7 +59,7 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the chosen and rejected words, side by side, are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I, choice of words. the company source library (PD verified both bases). Flank: Trench, Richard Chenevix. On the Study of Words (held ed. 1868) — word history as a guide to present force. Carries this record's doctrine.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I, choice of words. Knowledge Bank 042 (PD verified both bases). Flank: Trench, Richard Chenevix. On the Study of Words (held ed. 1868), Knowledge Bank 061 — word history as a guide to present force. Carries this record's doctrine.
 
 **Address.** DH03 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -76,7 +76,7 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the classified pieces, with the kind named for each, are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part II, the kinds of composition. the company source library (PD verified both bases). Older stratum: Blair, Lectures on Rhetoric and Belles Lettres (1783), KB 088; Campbell, The Philosophy of Rhetoric (1776), KB 089. Carries this record's taxonomy.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part II, the kinds of composition. Knowledge Bank 042 (PD verified both bases). Older stratum: Blair, Lectures on Rhetoric and Belles Lettres (1783), KB 088; Campbell, The Philosophy of Rhetoric (1776), KB 089. Carries this record's taxonomy.
 
 **Address.** DH04 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -93,7 +93,7 @@ Parent source: Wendell, English Composition (KB 044) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the unified piece, with the struck wanderings shown, is the evidence).**
 
-**Bibliography.** Wendell, Barrett. English Composition. Charles Scribner's Sons, 1891 — the lectures on the principles of composition: unity. the company source library (PD verified both bases; forms limited — the drawable form is the worked analysis). Carries this record's principle.
+**Bibliography.** Wendell, Barrett. English Composition. Charles Scribner's Sons, 1891 — the lectures on the principles of composition: unity. Knowledge Bank 044 (PD verified both bases; forms limited — the drawable form is the worked analysis). Carries this record's principle.
 
 **Address.** DH05 · Wendell, English Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -110,7 +110,7 @@ Parent source: Wendell, English Composition (KB 044) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the blocked outline, with emphasis marked, is the evidence).**
 
-**Bibliography.** Wendell, Barrett. English Composition. 1891 — the principle of mass. the company source library (PD verified both bases; forms limited). Carries this record's principle.
+**Bibliography.** Wendell, Barrett. English Composition. 1891 — the principle of mass. Knowledge Bank 044 (PD verified both bases; forms limited). Carries this record's principle.
 
 **Address.** DH06 · Wendell, English Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -127,7 +127,7 @@ Parent source: Wendell, English Composition (KB 044) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the joined piece, with its seams marked, is the evidence).**
 
-**Bibliography.** Wendell, Barrett. English Composition. 1891 — the principle of coherence. the company source library (PD verified both bases; forms limited). Carries this record's principle.
+**Bibliography.** Wendell, Barrett. English Composition. 1891 — the principle of coherence. Knowledge Bank 044 (PD verified both bases; forms limited). Carries this record's principle.
 
 **Address.** DH07 · Wendell, English Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -144,7 +144,7 @@ Parent source: Bain, English Composition and Rhetoric (KB 111) · family DEEP-HA
 
 **Voice: written artefact stands (the built paragraph, topic sentence marked, is the evidence).**
 
-**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the paragraph doctrine. the company source library (closures gather, PD verified both bases); second holding KB 071. Flank: Gardiner, Kittredge & Arnold, A Manual of Composition and Rhetoric (1907), KB 046. Carries this record's doctrine.
+**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the paragraph doctrine. Knowledge Bank 111 (closures gather, PD verified both bases); second holding KB 071. Flank: Gardiner, Kittredge & Arnold, A Manual of Composition and Rhetoric (1907), KB 046. Carries this record's doctrine.
 
 **Address.** DH08 · Bain, English Composition and Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -161,7 +161,7 @@ Parent source: Bain, English Composition and Rhetoric (KB 111) · family DEEP-HA
 
 **Voice: written artefact stands (the same matter written loose, periodic and balanced is the evidence).**
 
-**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the sentence in composition. the company source library (PD verified both bases). Flank: Genung, John Franklin. The Practical Elements of Rhetoric (1885), KB 112. Carries this record's doctrine.
+**Bibliography.** Bain, Alexander. English Composition and Rhetoric. 1866 (American ed. 1867) — the sentence in composition. Knowledge Bank 111 (PD verified both bases). Flank: Genung, John Franklin. The Practical Elements of Rhetoric (1885), KB 112. Carries this record's doctrine.
 
 **Address.** DH09 · Bain, English Composition and Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -178,7 +178,7 @@ Parent source: Genung, Practical Elements of Rhetoric (KB 112) · family DEEP-HA
 
 **Voice: written artefact stands (the collected matter, sorted under the standing questions, is the evidence).**
 
-**Bibliography.** Genung, John Franklin. The Practical Elements of Rhetoric. 1885 — invention and the topics. the company source library (closures gather, PD verified both bases); further holdings KB 057, KB 084. Flank: Whately, Richard. Elements of Rhetoric (1828), KB 087. Carries this record's performance.
+**Bibliography.** Genung, John Franklin. The Practical Elements of Rhetoric. 1885 — invention and the topics. Knowledge Bank 112 (closures gather, PD verified both bases); further holdings KB 057, KB 084. Flank: Whately, Richard. Elements of Rhetoric (1828), KB 087. Carries this record's performance.
 
 **Address.** DH10 · Genung, Practical Elements of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -195,7 +195,7 @@ Parent source: Whately, Elements of Rhetoric (KB 087) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the ordered proof, with objections answered, is the evidence).**
 
-**Bibliography.** Whately, Richard. Elements of Rhetoric. 1828 — argumentation and the fallacies. the company source library (PD verified both bases). Flank: Laycock & Scales, Argumentation and Debate (1904), KB 093 (US basis only, flagged on its face). Carries this record's doctrine.
+**Bibliography.** Whately, Richard. Elements of Rhetoric. 1828 — argumentation and the fallacies. Knowledge Bank 087 (PD verified both bases). Flank: Laycock & Scales, Argumentation and Debate (1904), KB 093 (US basis only, flagged on its face). Carries this record's doctrine.
 
 **Address.** DH11 · Whately, Elements of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -212,7 +212,7 @@ Parent source: Harvard English A/B sequence (KB 039) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the theme itself, written to the set subject, is the evidence).**
 
-**Bibliography.** Harvard University Catalogue 1894–95 — English A (freshman rhetoric) and English B 'Twelve Themes' (sophomore), read from the catalogue's own English section. the company source library (syllabus source, PD verified). Exercise stock: Carpenter, George Rice. Exercises in Rhetoric and English Composition (1891), KB 114. Carries this record's form and its place in the sequence.
+**Bibliography.** Harvard University Catalogue 1894–95 — English A (freshman rhetoric) and English B 'Twelve Themes' (sophomore), read from the catalogue's own English section. Knowledge Bank 039 (syllabus source, PD verified). Exercise stock: Carpenter, George Rice. Exercises in Rhetoric and English Composition (1891), KB 114. Carries this record's form and its place in the sequence.
 
 **Address.** DH12 · Harvard English A/B sequence · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -229,7 +229,7 @@ Parent source: Harvard English C sequence (KB 039) · family DEEP-HARVEST · kin
 
 **Voice: written artefact stands (the brief itself is the evidence; its delivery is DH14's).**
 
-**Bibliography.** Harvard University Catalogue 1894–95 — English C (junior year: briefs, then forensics), from the catalogue's own English section. the company source library (PD verified). Flank: Raymond, George Lansing. The Writer (rev. ed. 1911 of the 1893 work), KB 115 (US basis). Carries this record's form and sequence.
+**Bibliography.** Harvard University Catalogue 1894–95 — English C (junior year: briefs, then forensics), from the catalogue's own English section. Knowledge Bank 039 (PD verified). Flank: Raymond, George Lansing. The Writer (rev. ed. 1911 of the 1893 work), KB 115 (US basis). Carries this record's form and sequence.
 
 **Address.** DH13 · Harvard English C sequence · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -246,7 +246,7 @@ Parent source: Harvard English C sequence (KB 039) · family DEEP-HARVEST · kin
 
 **Voice: the delivered forensic is the evidence; the written text stands behind it, and voice ingestion is its native capture.**
 
-**Bibliography.** Harvard University Catalogue 1894–95 — English C sequence (briefs, then forensics). the company source library (PD verified). Carries this record's form and its capstone place.
+**Bibliography.** Harvard University Catalogue 1894–95 — English C sequence (briefs, then forensics). Knowledge Bank 039 (PD verified). Carries this record's form and its capstone place.
 
 **Address.** DH14 · Harvard English C sequence · Senior · DEEP-HARVEST · voice-carried · SEPARABLE
 
@@ -263,7 +263,7 @@ Parent source: Blair, Lectures on Rhetoric (KB 088) · family DEEP-HARVEST · ki
 
 **Voice: written artefact stands (the critical judgement, with its grounds stated, is the evidence).**
 
-**Bibliography.** Blair, Hugh. Lectures on Rhetoric and Belles Lettres. 1783 — taste, style and perspicuity. the company source library (PD verified both bases). Identification record: University of Virginia catalogue 1858 (Professor McGuffey's requisite list), KB 083. Carries this record's doctrine.
+**Bibliography.** Blair, Hugh. Lectures on Rhetoric and Belles Lettres. 1783 — taste, style and perspicuity. Knowledge Bank 088 (PD verified both bases). Identification record: University of Virginia catalogue 1858 (Professor McGuffey's requisite list), KB 083. Carries this record's doctrine.
 
 **Address.** DH15 · Blair, Lectures on Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -280,7 +280,7 @@ Parent source: Genung, Handbook of Rhetorical Analysis (KB 086) · family DEEP-H
 
 **Voice: written artefact stands (the marked-up piece, principles named against its parts, is the evidence).**
 
-**Bibliography.** Genung, John Franklin. Handbook of Rhetorical Analysis. 1888. the company source library (PD verified both bases). Carries this record's method.
+**Bibliography.** Genung, John Franklin. Handbook of Rhetorical Analysis. 1888. Knowledge Bank 086 (PD verified both bases). Carries this record's method.
 
 **Address.** DH16 · Genung, Handbook of Rhetorical Analysis · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -297,7 +297,7 @@ Parent source: Scott & Denney, Composition-Rhetoric (KB 059) · family DEEP-HARV
 
 **Voice: written artefact stands (the adapted lesson, with the pupil writing it governs, is the evidence).**
 
-**Bibliography.** Scott, Fred Newton & Denney, Joseph Villiers. Composition-Rhetoric. 1898. the company source library (PD verified both bases). Flank: Herrick & Damon, Composition and Rhetoric for Schools (1902), KB 060 (US basis only, flagged on its face). Carries this record's adaptation doctrine.
+**Bibliography.** Scott, Fred Newton & Denney, Joseph Villiers. Composition-Rhetoric. 1898. Knowledge Bank 059 (PD verified both bases). Flank: Herrick & Damon, Composition and Rhetoric for Schools (1902), KB 060 (US basis only, flagged on its face). Carries this record's adaptation doctrine.
 
 **Address.** DH39 · Scott & Denney, Composition-Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -314,7 +314,7 @@ Parent source: Canby et al., English Composition in Theory and Practice (KB 045)
 
 **Voice: written artefact stands (the draft and its revision, differences visible, are the evidence).**
 
-**Bibliography.** Canby, Henry Seidel et al. English Composition in Theory and Practice. 1909 (Yale / Sheffield Scientific School). the company source library (US basis, recorded on its face). Carries this record's performance and its classroom cycle.
+**Bibliography.** Canby, Henry Seidel et al. English Composition in Theory and Practice. 1909 (Yale / Sheffield Scientific School). Knowledge Bank 045 (US basis, recorded on its face). Carries this record's performance and its classroom cycle.
 
 **Address.** DH40 · Canby et al., English Composition in Theory and Practice · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -333,7 +333,7 @@ Parent source: Harvey's English Grammar (KB 031) · family DEEP-HARVEST · kind 
 
 **Voice: written artefact stands (the parsed sentence, every word accounted for, is the evidence).**
 
-**Bibliography.** Harvey, Thomas W. A Practical Grammar of the English Language. 1878 — parsing in the syntax parts. the company source library (US basis, recorded on its face). Flank: Nesfield, Manual of English Grammar and Composition (1898), KB 033. Carries this record's performance.
+**Bibliography.** Harvey, Thomas W. A Practical Grammar of the English Language. 1878 — parsing in the syntax parts. Knowledge Bank 031 (US basis, recorded on its face). Flank: Nesfield, Manual of English Grammar and Composition (1898), KB 033. Carries this record's performance.
 
 **Address.** DH17 · Harvey's English Grammar · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -350,7 +350,7 @@ Parent source: Nesfield, English Grammar Past and Present (KB 032) · family DEE
 
 **Voice: written artefact stands (the resolved sentence, parts and offices named, is the evidence).**
 
-**Bibliography.** Nesfield, J. C. English Grammar, Past and Present. 1898 — the syntax and analysis parts. the company source library (PD verified both bases). Form flank: Reed & Kellogg, Higher Lessons in English / Graded Lessons (1896), KB 034 — the diagram as analysis drawn. Carries this record's performance.
+**Bibliography.** Nesfield, J. C. English Grammar, Past and Present. 1898 — the syntax and analysis parts. Knowledge Bank 032 (PD verified both bases). Form flank: Reed & Kellogg, Higher Lessons in English / Graded Lessons (1896), KB 034 — the diagram as analysis drawn. Carries this record's performance.
 
 **Address.** DH18 · Nesfield, English Grammar Past and Present · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -367,7 +367,7 @@ Parent source: Nesfield, Manual of Grammar and Composition (KB 033) · family DE
 
 **Voice: written artefact stands (the clause, its office and mode named, is the evidence).**
 
-**Bibliography.** Nesfield, J. C. Manual of English Grammar and Composition. 1898 — Part I, the modes of dependence (§169 and its table). the company source library (PD verified both bases). Carries this record's classification; it is also the carrying source on S07's filled bibliography.
+**Bibliography.** Nesfield, J. C. Manual of English Grammar and Composition. 1898 — Part I, the modes of dependence (§169 and its table). Knowledge Bank 033 (PD verified both bases). Carries this record's classification; it is also the carrying source on S07's filled bibliography.
 
 **Address.** DH19 · Nesfield, Manual of Grammar and Composition · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -384,7 +384,7 @@ Parent source: Sweet, A New English Grammar (KB 118) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the word classed by its work in three sentences is the evidence).**
 
-**Bibliography.** Sweet, Henry. A New English Grammar, Logical and Historical. Part I 1892, Part II 1898. the company source library (closures gather, PD verified both bases). Carries this record's doctrine.
+**Bibliography.** Sweet, Henry. A New English Grammar, Logical and Historical. Part I 1892, Part II 1898. Knowledge Bank 118 (closures gather, PD verified both bases). Carries this record's doctrine.
 
 **Address.** DH20 · Sweet, A New English Grammar · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -403,7 +403,7 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the sentence before and after cutting is the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 (privately printed, Cornell) — the rule of concision. the company source library (PD verified both bases; forms limited — rule-and-example pairs). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 (privately printed, Cornell) — the rule of concision. Knowledge Bank 035 (PD verified both bases; forms limited — rule-and-example pairs). Carries this record's rule.
 
 **Address.** DH21 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -420,7 +420,7 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the converted sentences are the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the active-voice rule. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the active-voice rule. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH22 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -437,7 +437,7 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the recast statements are the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the positive-form rule. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the positive-form rule. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH23 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -454,7 +454,7 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the abstract passage made concrete is the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of definite, specific, concrete language. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of definite, specific, concrete language. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH24 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -471,7 +471,7 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the rejoined sentences are the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of keeping related words together. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of keeping related words together. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH25 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -488,7 +488,7 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the same sentence landed three ways is the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of emphatic placement. the company source library (PD verified both bases; forms limited). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 — the rule of emphatic placement. Knowledge Bank 035 (PD verified both bases; forms limited). Carries this record's rule.
 
 **Address.** DH26 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -505,7 +505,7 @@ Parent source: Fowler, A Dictionary of Modern English Usage (KB 117) · family D
 
 **Voice: written artefact stands (the usage call, with its idiom evidence, is the evidence).**
 
-**Bibliography.** Fowler, H. W. A Dictionary of Modern English Usage. 1926 (fourth impression, January 1927 — the pre-correction text). the company source library (closures gather, PD verified both bases). Carries this record's doctrine.
+**Bibliography.** Fowler, H. W. A Dictionary of Modern English Usage. 1926 (fourth impression, January 1927 — the pre-correction text). Knowledge Bank 117 (closures gather, PD verified both bases). Carries this record's doctrine.
 
 **Address.** DH27 · Fowler, A Dictionary of Modern English Usage · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -524,7 +524,7 @@ Parent source: Sweet, Handbook of Phonetics (KB 036) · family DEEP-HARVEST · k
 
 **Voice: the performance is spoken — the transcribed utterance, broad against narrow, is the evidence, and voice ingestion is its native capture.**
 
-**Bibliography.** Sweet, Henry. A Handbook of Phonetics. 1877 — broad and narrow Romic. the company source library (PD verified both bases). Flank: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922 of the 1918 work), KB 116 (US basis, Jones flag on its face). Carries this record's doctrine.
+**Bibliography.** Sweet, Henry. A Handbook of Phonetics. 1877 — broad and narrow Romic. Knowledge Bank 036 (PD verified both bases). Flank: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922 of the 1918 work), KB 116 (US basis, Jones flag on its face). Carries this record's doctrine.
 
 **Address.** DH28 · Sweet, Handbook of Phonetics · Primary–Senior (foundation) · DEEP-HARVEST · oral/spoken · SEPARABLE
 
@@ -541,7 +541,7 @@ Parent source: Jones, The Pronunciation of English (KB 037) · family DEEP-HARVE
 
 **Voice: the performance is spoken — the student's sounds set against the described standard are the evidence, and voice ingestion is its native capture.**
 
-**Bibliography.** Jones, Daniel. The Pronunciation of English. 2nd edition, Cambridge University Press, 1914 — Part I, the described standard and its inventory. the company source library (US basis only — Jones d. 1967, UK term to 2037 — flagged on the entry's face). Carries this record's reference doctrine; the owner's American standard it contrasts with is the owner's ruling of record (the American R, 13 Dec 2026).
+**Bibliography.** Jones, Daniel. The Pronunciation of English. 2nd edition, Cambridge University Press, 1914 — Part I, the described standard and its inventory. Knowledge Bank 037 (US basis only — Jones d. 1967, UK term to 2037 — flagged on the entry's face). Carries this record's reference doctrine; the owner's American standard it contrasts with is the owner's ruling of record (the American R, 13 Dec 2026).
 
 **Address.** DH29 · Jones, The Pronunciation of English · Primary–Senior (foundation) · DEEP-HARVEST · oral/spoken · SEPARABLE
 
@@ -558,7 +558,7 @@ Parent source: Walker, Critical Pronouncing Dictionary (KB 109) · family DEEP-H
 
 **Voice: the performance is spoken — the respelled word sounded aloud is the evidence, and voice ingestion is its native capture.**
 
-**Bibliography.** Walker, John. A Critical Pronouncing Dictionary. 1791. the company source library (PD verified both bases). American flank: Worcester, Joseph E. A Dictionary of the English Language (1860), KB 100. Carries this record's method.
+**Bibliography.** Walker, John. A Critical Pronouncing Dictionary. 1791. Knowledge Bank 109 (PD verified both bases). American flank: Worcester, Joseph E. A Dictionary of the English Language (1860), KB 100. Carries this record's method.
 
 **Address.** DH30 · Walker, Critical Pronouncing Dictionary · Primary–Senior (foundation) · DEEP-HARVEST · oral/spoken · SEPARABLE
 
@@ -577,7 +577,7 @@ Parent source: McGuffey, Eclectic Spelling Book (KB 029) · family DEEP-HARVEST 
 
 **Voice: written artefact stands (the worked table, words sorted and sounded, is the evidence).**
 
-**Bibliography.** McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 — the tables of the sounds of the vowels and the cancelled-silent-letter notation. the company source library (PD verified both bases; Gutenberg #15456). Founding flank: Webster, Noah. The American Spelling Book (1824 text), KB 030. Carries this record's method.
+**Bibliography.** McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 — the tables of the sounds of the vowels and the cancelled-silent-letter notation. Knowledge Bank 029 (PD verified both bases; Gutenberg #15456). Founding flank: Webster, Noah. The American Spelling Book (1824 text), KB 030. Carries this record's method.
 
 **Address.** DH31 · McGuffey, Eclectic Spelling Book · Primary–Senior (foundation) · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -594,7 +594,7 @@ Parent source: Ayres, A Measuring Scale for Ability in Spelling (KB 119) · fami
 
 **Voice: written artefact stands (the attempted list, with the level read from it, is the evidence).**
 
-**Bibliography.** Ayres, Leonard P. A Measuring Scale for Ability in Spelling. Russell Sage Foundation, 1915 (held copy the February 1919 reprint, printing history on its face listing reprints only). the company source library (closures gather, PD verified both bases). Carries this record's method.
+**Bibliography.** Ayres, Leonard P. A Measuring Scale for Ability in Spelling. Russell Sage Foundation, 1915 (held copy the February 1919 reprint, printing history on its face listing reprints only). Knowledge Bank 119 (closures gather, PD verified both bases). Carries this record's method.
 
 **Address.** DH32 · Ayres, A Measuring Scale for Ability in Spelling · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -611,7 +611,7 @@ Parent source: Webster, The American Spelling Book (KB 030) · family DEEP-HARVE
 
 **Voice: written artefact stands (the divided and accented word list is the evidence).**
 
-**Bibliography.** Webster, Noah. The American Spelling Book. 1824 text (the draw is on the 1824 text only, as KB 030 records) — syllabication and accent in the graduated tables. the company source library (PD verified both bases for the 1824 text). Carries this record's performance.
+**Bibliography.** Webster, Noah. The American Spelling Book. 1824 text (the draw is on the 1824 text only, as KB 030 records) — syllabication and accent in the graduated tables. Knowledge Bank 030 (PD verified both bases for the 1824 text). Carries this record's performance.
 
 **Address.** DH33 · Webster, The American Spelling Book · Primary–Senior (foundation) · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -630,7 +630,7 @@ Parent source: Johnson, A Dictionary of the English Language (KB 095) · family 
 
 **Voice: written artefact stands (the definition, with its quotation proof, is the evidence).**
 
-**Bibliography.** Johnson, Samuel. A Dictionary of the English Language. 1755 — the Preface's method and the entries' practice. the company source library (PD verified both bases). Flank: Richardson, Charles. A New Dictionary of the English Language (1836–37), KB 101. Carries this record's method.
+**Bibliography.** Johnson, Samuel. A Dictionary of the English Language. 1755 — the Preface's method and the entries' practice. Knowledge Bank 095 (PD verified both bases). Flank: Richardson, Charles. A New Dictionary of the English Language (1836–37), KB 101. Carries this record's method.
 
 **Address.** DH34 · Johnson, A Dictionary of the English Language · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -647,7 +647,7 @@ Parent source: Skeat, An Etymological Dictionary (KB 106) · family DEEP-HARVEST
 
 **Voice: written artefact stands (the traced word, root to present senses, is the evidence).**
 
-**Bibliography.** Skeat, Walter W. An Etymological Dictionary of the English Language. First edition 1879–82 (with the 1884 supplement). the company source library (PD verified both bases; the 1910 reset is excluded on the entry's face). Carries this record's method.
+**Bibliography.** Skeat, Walter W. An Etymological Dictionary of the English Language. First edition 1879–82 (with the 1884 supplement). Knowledge Bank 106 (PD verified both bases; the 1910 reset is excluded on the entry's face). Carries this record's method.
 
 **Address.** DH35 · Skeat, An Etymological Dictionary · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -664,7 +664,7 @@ Parent source: Richardson, A New Dictionary (KB 101) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the quotation chain, senses read off it, is the evidence).**
 
-**Bibliography.** Richardson, Charles. A New Dictionary of the English Language. 1836–37. the company source library (PD verified both bases). Carries this record's method.
+**Bibliography.** Richardson, Charles. A New Dictionary of the English Language. 1836–37. Knowledge Bank 101 (PD verified both bases). Carries this record's method.
 
 **Address.** DH36 · Richardson, A New Dictionary · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 
@@ -683,7 +683,7 @@ Parent source: McGuffey's Readers (KB 026–028) · family DEEP-HARVEST · kind 
 
 **Voice: written artefact stands (the climbed lessons, in their order, are the evidence).**
 
-**Bibliography.** McGuffey, William Holmes. McGuffey's First Reader (1879), Fourth Reader and Sixth Reader (Eclectic series). the company source library, 027, 028 (PD verified both bases; the McGuffey colophon is a third-party trademark — text and form drawn, brand not used, as the entries record). Carries this record's form.
+**Bibliography.** McGuffey, William Holmes. McGuffey's First Reader (1879), Fourth Reader and Sixth Reader (Eclectic series). Knowledge Bank 026, 027, 028 (PD verified both bases; the McGuffey colophon is a third-party trademark — text and form drawn, brand not used, as the entries record). Carries this record's form.
 
 **Address.** DH37 · McGuffey's Readers · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
 

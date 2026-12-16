@@ -24,6 +24,6 @@ Parent source: Canby et al., English Composition in Theory and Practice (KB 045)
 
 **Voice: written artefact stands (the draft and its revision, differences visible, are the evidence).**
 
-**Bibliography.** Canby, Henry Seidel et al. English Composition in Theory and Practice. 1909 (Yale / Sheffield Scientific School). the company source library (US basis, recorded on its face). Carries this record's performance and its classroom cycle.
+**Bibliography.** Canby, Henry Seidel et al. English Composition in Theory and Practice. 1909 (Yale / Sheffield Scientific School). Knowledge Bank 045 (US basis, recorded on its face). Carries this record's performance and its classroom cycle.
 
 **Address.** DH40 · Canby et al., English Composition in Theory and Practice · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

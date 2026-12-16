@@ -1,0 +1,91 @@
+{
+ "atom_id": "ATOM-ELAW-000051",
+ "cambridge_k6_mapping": {
+  "description": "Explore and use different ways of making notes — bulleted lists, mind maps — and use them to inform writing",
+  "objective_code": "5Wp.02",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
+  "basis": "Second source for this cluster, held as Knowledge Bank 159 (numbered by the coordinator's pass, 16 Dec 2026); the Week 5 unit was read in full in this pass (§§1.1, 2, 2.1, 2.2 and Activity 4), its CC BY-NC-SA 4.0 licence verified on its own Acknowledgements, and the carrying lines are quoted on this record's face in definition_verification.",
+  "cited_source": "Open University, OpenLearn: Succeed with learning, Week 5",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (§1.1 stage 4; §2; §2.2).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/nəʊt fɔːmz/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Process atom: the note-forms record of the Wp strand — the modern forms (bulleted lists, mind maps) that the period study-method texts cannot state. Distilled 2026-12-16 in the search phase from the Open University's OpenLearn unit Succeed with learning, Week 5 (second source for this cluster, noted to the coordinator for Knowledge Bank numbering), carrying objective 5Wp.02; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Open University, OpenLearn: Succeed with learning, Week 5 (CC BY-NC-SA 4.0)",
+  "verified_definition": "Having more than one way to make a note and choosing among them: a bulleted list when points run in order, a mind map when ideas branch from a centre — and then spending the notes in the writing that follows, the map or list serving as the writing's first stage. In house words: notes are made in the form that fits the material, and the writing is built out of the notes. NOTE ON THE OBJECTIVE TEXT: the framework base (0058 v2.1) reads '...and use them to inform writing'; the commissioning brief quoted the tail as 'to plan writing' — this record verifies against the framework base text, quoted in stage_verification."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000011",
+    "reinforcement_atom_id": "ATOM-ELAW-000011",
+    "remedial_atom_id": "ATOM-ELAW-000051"
+   },
+   "semantic_transformation_rules": [
+    "record_before_drafting",
+    "own_words_not_copying"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "TEXT_REFERENCE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000011"
+   ],
+   "trigger_patterns": [
+    "\\bnote\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "SOURCE_TEXT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Unit read 2026-12-16 at OpenLearn (https://www.open.edu/openlearn/mod/oucontent/view.php?id=19241, Week 5: Learning tool kit, printable full text). Licence verified on the unit's own Acknowledgements: 'Except for third party materials and otherwise stated, this content is made available under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 Licence.' Second source for this cluster, noted to the coordinator for numbering; not banked under KB 139.",
+  "cited_source": "Open University, OpenLearn: Succeed with learning, Week 5",
+  "date": "2026-12-16",
+  "reason": "Carrying lines, all from Week 5: §1.1 stage 4: 'Now make your notes. You may want to use mind mapping – this is the focus of the next section – or bullet-points to organise your thoughts.' §2: 'One technique that many people find helpful is to draw a mind map that allows you to explore how all your different ideas could be connected... Mind maps usually begin in the middle of the paper with a word, phrase, picture or symbol that represents the topic being explored... connect each of them to the centre with lines.' §2.2: 'Mind mapping can just stand alone, but it is often used as a first stage for letting your ideas run freely before putting them into some kind of structure – such as a more formal piece of writing... The final stage is to put them in a logical order in note form, maybe using headings and bullet-points.' These carry the objective whole: different ways of making notes, both framework examples named (bullet-points, mind mapping), explored and used, and the notes used to inform writing (the map as the writing's first stage, then structured notes drawn from it). No residue: the definition is synthesised in house words from these lines and stands verified.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Search phase W7, 2026-12-16: covering objective 5Wp.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
+  "covering_objective_code": "5Wp.02",
+  "covering_objective_text_a3": "Explore and use different ways of making notes (e.g. bulleted lists, mind maps) and use them to inform writing.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "5Wp.03",
+   "objective_text": "Begin to choose appropriate ways to lay out and present texts to suit the purpose and audience (handwritten, printed and onscreen).",
+   "relation": "The onscreen span of this objective — choosing how a text is laid out and presented on screen, for its purpose and audience — is post-1930 subject matter the period stock cannot state, and the standing WA scaffold filing (PARTIAL-5Wp.03) supplements the objective without it. The span is carried here supplementally from a licensable modern curriculum: at Year 5 ACARA pairs choosing text structures, images and sound 'appropriate to purpose and audience' (ACELY1704) with using word-processing software to 'select, edit and place visual, print and audio elements' (ACELY1707) in the same strand (Knowledge Bank 166, CC BY). Classroom-practice corroboration — children choosing font and layout features for a purpose in publishing software, and layout drawn to suit a purpose at Year 6 — stands at Knowledge Bank 167 (NCCE, OGL v3). The handwritten and printed spans are carried by held stock, as the covered-partial class already records.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's rulings of 2026-12-16 (evidence ruling 09:20; form ruling 09:22); not a primary coverage claim. MARKER — FUNCTIONALLY OBSOLESCENT FOR THE PERIOD (see the carriage filing CARRIAGE-5Wp.03)."
+  }
+ ],
+ "target_lexical_unit": "note forms"
+}

@@ -6,8 +6,8 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Cited source held in the company source library and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'movement' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913).",
-  "basis": "Cited source held in the company source library (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 4SLp.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
+  "access": "Cited source held as Knowledge Bank 123 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt); the target unit 'movement' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 123 (Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)); the carrying line for objective 4SLp.01 was read in that source at the section named in definition_verification and is quoted on this record's face there.",
   "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
   "date": "2026-12-15",
   "evidence": "Carrying line quoted in definition_verification.note; dictionary sense evidence in definition_verification.webster_1913_entry_evidence ('Movement').",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), carrying objective 4SLp.01; carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Performance atom: distilled 2026-12-15 in the harvest-route execution tranche (Step 2(b)+(c)) from Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902) (Knowledge Bank 123), carrying objective 4SLp.01; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
   "verified_definition": "Manner or style of moving; in delivery, the measure and rate of utterance — and, with the degrees of force, the scale of loudness fitted to room, audience and subject."
  },
@@ -56,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held in the company source library. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
+  "access": "Carrying source read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/practicalelement00fultrich/practicalelement00fultrich_djvu.txt), held as Knowledge Bank 123. Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902)",
   "date": "2026-12-15",
   "note": "Carrying lines (Fulton & Trueblood, Practical Elements of Elocution, Part II, Ch. IV §III, p. 307): “Movement is the measure and rate given to successive sounds, or to words in a sentence”, utterance being “slower and more measured in proportion to the dignity and import of the subject, more rapid and irregular in proportion to the excitement of the occasion”; and for volume (Degrees of Force, pp. 151–153): “a skillful management of the Degrees of Force suitable to the size of the room”, the speaker adjusting “his scale of Force to the audience rather than to the hall”. Webster 1913 sense check: 'Movement' carries manner of moving and, in music, pace and tempo — the pace half directly; the volume half is carried by the Force lines quoted with it.",
@@ -66,7 +66,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 4SLp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Part II, Chapter IV, §III, Movement (p. 307), with the Degrees of Force discussion (pp. 151–153); carrying line quoted in definition_verification.",
+  "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 4SLp.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Fulton & Trueblood, Practical Elements of Elocution (1893; held text 3rd ed. 1902), Part II, Chapter IV, §III, Movement (p. 307), with the Degrees of Force discussion (pp. 151–153) (Knowledge Bank 123); carrying line quoted in definition_verification.",
   "covering_objective_code": "4SLp.01",
   "covering_objective_text_a3": "Read aloud with expression, adapting the pace and volume appropriate to the content.",
   "date": "2026-12-15",

@@ -24,6 +24,6 @@ Parent source: Jones, The Pronunciation of English (KB 037) · family DEEP-HARVE
 
 **Voice: the performance is spoken — the student's sounds set against the described standard are the evidence, and voice ingestion is its native capture.**
 
-**Bibliography.** Jones, Daniel. The Pronunciation of English. 2nd edition, Cambridge University Press, 1914 — Part I, the described standard and its inventory. the company source library (US basis only — Jones d. 1967, UK term to 2037 — flagged on the entry's face). Carries this record's reference doctrine; the owner's American standard it contrasts with is the owner's ruling of record (the American R, 13 Dec 2026).
+**Bibliography.** Jones, Daniel. The Pronunciation of English. 2nd edition, Cambridge University Press, 1914 — Part I, the described standard and its inventory. Knowledge Bank 037 (US basis only — Jones d. 1967, UK term to 2037 — flagged on the entry's face). Carries this record's reference doctrine; the owner's American standard it contrasts with is the owner's ruling of record (the American R, 13 Dec 2026).
 
 **Address.** DH29 · Jones, The Pronunciation of English · Primary–Senior (foundation) · DEEP-HARVEST · oral/spoken · SEPARABLE

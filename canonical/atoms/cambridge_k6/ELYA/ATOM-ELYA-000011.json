@@ -62,9 +62,9 @@
  "citation_verification": {
   "status": "VERIFIED",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "basis": "Cited source held in the company source library (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source.",
   "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Sail / Sale — Sail n. 1: An extent of canvas or other fabric by means of which the wind is made serviceable as a power for propelling vessels through the water. Spot-checked in this pass: the sail and sale entries were re-read at the per-word GCIDE edition (websters1913.timcieplowski.com/word/) and the entries confirmed as carrying the record's material.",
-  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held in the company source library.",
+  "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used); the cited source is held as Knowledge Bank 038.",
   "date": "2026-12-15"
  },
  "family_strand_disposition": {

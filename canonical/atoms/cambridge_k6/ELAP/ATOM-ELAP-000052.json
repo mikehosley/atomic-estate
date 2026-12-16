@@ -6,8 +6,8 @@
   "stage": "Stage 2 (Grade 2)"
  },
  "citation_verification": {
-  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt); the cited source is held in the company source library.",
-  "basis": "Cited source held in the company source library (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its affix lessons (136, 144, 146, 147, 156, 158) were read this pass and checked as carrying every affix named in objective 2Rw.03.",
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt); the cited source is held as Knowledge Bank 029.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); its affix lessons (136, 144, 146, 147, 156, 158) were read this pass and checked as carrying every affix named in objective 2Rw.03.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "evidence": "Lesson headnotes quoted in definition_verification.note: re/un (Lesson 156), dis (Lesson 158), er/or (Lesson 144), er/est and ly/y (Lesson 146), full (Lesson 147).",
@@ -20,7 +20,7 @@
    "stress_pattern": "primary (syllable 2)",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Eclectic Spelling Book, Revised Edition (1879), carrying objective 2Rw.03; carrying lines quoted in definition_verification. Pattern atom: every affix named in the objective is glossed in the source's own affix lessons (Lessons 136-167), which the book's Preface singles out: 'A number of lessons have been added in the department of prefixes and suffixes, and now nearly all the more common of these etymological principles have been explained.'",
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Eclectic Spelling Book, Revised Edition (1879) (Knowledge Bank 029), carrying objective 2Rw.03; carrying lines quoted in definition_verification. Pattern atom: every affix named in the objective is glossed in the source's own affix lessons (Lessons 136-167), which the book's Preface singles out: 'A number of lessons have been added in the department of prefixes and suffixes, and now nearly all the more common of these etymological principles have been explained.'",
   "public_domain_source_citation": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879 (Lessons 136, 144, 146, 147, 156, 158)",
   "verified_definition": "Words formed by adding an affix to a base word are read by their parts, the base kept whole: a prefix stands before the word — re gives the idea of repetition or return (recall, to call back), un gives a negative meaning (unapt, not apt), dis has the force of a negative or privative (disagree, not to agree); a suffix follows it — er and or signify one who does (baker, one who bakes), er forms the comparative and est the superlative (rich, richer, richest), ly is like shortened further into y (manly, rocky), and the termination full adds its own meaning (joyful, full of joy). The record's exemplar unfruitful carries un- before and -ful after its base, exactly as the source's own Lesson 156 list prints it (un fruit'ful)."
  },
@@ -55,7 +55,7 @@
   }
  },
  "definition_verification": {
-  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. Source held in the company source library. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held in the company source library.",
+  "access": "McGuffey text read 2026-12-15 in this pass from Project Gutenberg eBook #15456 plain text (https://www.gutenberg.org/cache/epub/15456/pg15456.txt). Title page in the text confirms the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879. Source held as Knowledge Bank 029. Dictionary check: entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com), held as Knowledge Bank 038.",
   "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
   "date": "2026-12-15",
   "note": "Clause by clause, each affix in the objective glossed in the source's own words: framing — Lesson 136, 'Of Affixes': 'Many words are formed by adding something to the end of another word. The added part is called an affix; as ly, added to man, forms manly.' Prefixes — Lesson 156, 'Of Prefixes': 'When a syllable or word is placed before another word, it is called a prefix. The prefix re generally gives the idea of repetition or return; as, recall, to call back.'; 'The prefix un generally gives a negative meaning; as, unapt, not apt.' Lesson 158: 'Dis is a Latin particle, and has the force of a negative or privative; as, disagree, not to agree, disarm, to deprive of arms.' Suffixes — Lesson 144: 'Ar, er, and or signify one who does, or that which does; as, baker, one who bakes.' Lesson 146: 'In adjectives, er is generally added to form the comparative, and est to form the superlative; as, rich, richer, richest.'; 'Ly is an abbreviation of like; as manly for man-like, or like a man. Ly is still further shortened into y; as, rock, rocky.' Lesson 147: 'The termination full adds its own meaning to the word; as, joyful, full of joy.' Each lesson then sets word lists in the pattern for the pupil to read. No clause left unsupported.",
@@ -65,7 +65,7 @@
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Eclectic Spelling Book, Revised Edition (1879), Lessons 136-158; carrying lines quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Eclectic Spelling Book, Revised Edition (1879), Lessons 136-158 (Knowledge Bank 029); carrying lines quoted in definition_verification.",
   "covering_objective_code": "2Rw.03",
   "covering_objective_text_a3": "Read words with common prefixes and suffixes, including un-, dis-, re-, -er, -est, -ly, -y and -ful.",
   "date": "2026-12-15",

@@ -24,6 +24,6 @@ Parent source: Strunk, The Elements of Style (KB 035) · family DEEP-HARVEST · 
 
 **Voice: written artefact stands (the sentence before and after cutting is the evidence).**
 
-**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 (privately printed, Cornell) — the rule of concision. the company source library (PD verified both bases; forms limited — rule-and-example pairs). Carries this record's rule.
+**Bibliography.** Strunk, William, Jr. The Elements of Style. 1918 (privately printed, Cornell) — the rule of concision. Knowledge Bank 035 (PD verified both bases; forms limited — rule-and-example pairs). Carries this record's rule.
 
 **Address.** DH21 · Strunk, The Elements of Style · Senior · DEEP-HARVEST · written-artefact · SEPARABLE

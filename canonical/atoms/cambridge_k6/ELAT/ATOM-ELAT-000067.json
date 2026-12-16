@@ -1,0 +1,86 @@
+{
+ "atom_id": "ATOM-ELAT-000067",
+ "citation_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "basis": "Cited source held as Knowledge Bank 131; the carrying passages for KCG 5.4(a)/(b) were read in this pass at printed p. 80 and the carrying phrases are quoted on this record's face in definition_verification.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131",
+  "date": "2026-12-16",
+  "evidence": "Carrying phrases quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈmiːdiə/",
+   "stress_pattern": "primary",
+   "syllable_count": 5
+  },
+  "pragmatic_notes": "Full Pass Phase 2 Kindergarten distillation, 2026-12-16: distilled from the SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131, Outcome 5, printed p. 80, carrying KCG code KCG 5.4(a)/(b); carrying phrases quoted in definition_verification. FLAGGED PARTIAL: this record carries only the text-response and language-in-play content of KCG 5.4. NOT carried: investigating the properties of media and materials as materials — texture, colour, shape, line, space and form, making artworks, shaping, assembling and joining materials — Arts and materials stock, named as remainder in the Kindergarten list file.",
+  "public_domain_source_citation": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "verified_definition": "The English slice of media work: viewing, listening to and responding to simple printed, visual and multimedia texts and music, and expressing the feelings they raise; using language in play to imagine and create roles, scripts and ideas; and sharing stories and symbols of children's cultures and re-enacting well-known stories."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000067",
+    "reinforcement_atom_id": "ATOM-ELAT-000066",
+    "remedial_atom_id": "ATOM-ELAT-000067"
+   },
+   "semantic_transformation_rules": [
+    "respond_to_texts",
+    "use_language_in_play"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "READING_TASK",
+    "CLASSROOM_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000066"
+   ],
+   "trigger_patterns": [
+    "\\bviewing.*responding to.*texts\\b",
+    "\\broles, scripts and ideas\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131",
+  "date": "2026-12-16",
+  "note": "Carrying phrases (Outcome 5, Focus: Viewing and creating with media and materials, printed p. 80): 'viewing, listening and responding to simple printed, visual and multimedia texts or music and expressing the feelings they experience'; 'using language to engage in play to imagine and create roles, scripts and ideas'; 'sharing stories and symbols of children's cultures and re-enacting well known stories'. FLAGGED PARTIAL — see kindergarten_kcg_mapping: the part's materials and visual-arts content is not carried on this record.",
+  "status": "VERIFIED"
+ },
+ "kindergarten_kcg_mapping": {
+  "description": "The English slice of media work: viewing, listening to and responding to simple printed, visual and multimedia texts and music, and expressing the feelings they raise; using language in play to imagine and create roles, scripts and ideas; and sharing stories and symbols of children's cultures and re-enacting well-known stories. FLAGGED PARTIAL: this record carries only the text-response and language-in-play content of KCG 5.4. NOT carried: investigating the properties of media and materials as materials — texture, colour, shape, line, space and form, making artworks, shaping, assembling and joining materials — Arts and materials stock, named as remainder in the Kindergarten list file.",
+  "focus_point": "Viewing and creating with media and materials / Investigating the properties of a range of media and materials",
+  "framework": "SCSA Kindergarten Curriculum Guidelines — Learning Outcome 5: Communication",
+  "objective_code": "KCG 5.4(a)/(b)",
+  "part": "Expressing ideas and making meaning using a range of media and materials",
+  "stage": "Kindergarten (K)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "stage_verification": {
+  "basis": "Full Pass Phase 2, 2026-12-16: covering code KCG 5.4(a)/(b) verified against the Guidelines' Outcome 5 table (printed p. 74) and the companion Quick Reference p. 2, which agree. This is a Kindergarten Curriculum Guidelines code, not a Cambridge 0058 code; no 0058 carriage is claimed.",
+  "covering_objective_code": "KCG 5.4(a)/(b)",
+  "covering_objective_text_a3": "Viewing and creating with media and materials / Investigating the properties of a range of media and materials",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Kindergarten (K)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": "K",
+  "verified_stage_string": "Kindergarten (K)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "making meaning with media — viewing, responding, and language in dramatic play"
+}

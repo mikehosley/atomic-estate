@@ -1,0 +1,495 @@
+{
+ "title": "Phase 2 (TOTAL DISTILLATION) — WA/SCSA pass: item-level accounting",
+ "date": "2026-12-16",
+ "worker": "WA distillation worker (Phase 2)",
+ "sources": {
+  "crosswalk": "~/workspace/atomic-estate/canonical/crosswalk/a11-ts1-crosswalk-2026-12-15.json",
+  "framework_base": "~/workspace/atomic-estate/canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (581 objectives; every code named in this pass checked verbatim against it)",
+  "gap_register": "~/workspace/coverage-closeout/register/named-gap-register-2026-12-16.json (17 entries with before_class covered-partial)",
+  "wa_stock_read": "All 18 NOT_CARRIED atom files read in full; all 14 NOT_CARRIED container files read; all 14 partial-scaffold atom files read in full and their container rung statements read; full-statement term searches run over all 326 crosswalk atom records."
+ },
+ "id_allocation": {
+  "verified_maxima": "ELAI max ATOM-ELAI-000091 and ELAT max ATOM-ELAT-000032 verified on disk in canonical/atoms/cambridge_k6 AND in Phase 1 staging (~/workspace/coverage-closeout/records/) — both maxima are the Phase 1 staged records. Other family maxima on disk: ELALA 000074, ELAP 000058, ELICO 000038, ELIEN 000038, ELYA 000019, ELYC 000022.",
+  "allocated_this_pass": "NONE. No canonical record was built: no WA item in scope passed the yield rule (see report). No ID was reserved or consumed."
+ },
+ "not_carried_46": {
+  "entries": [
+   {
+    "entry": "spine_row",
+    "id": "WA1ELAI2",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAI2.json",
+    "objectives_named": "1Ra.04 / 2Ra.03"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA1ELAP1",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP1.json",
+    "objectives_named": "1Rw.03 / 1Rw.05 / 1Ww.05"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA1ELAP2",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP2-A.json + SUPP-WA1ELAP2-B.json + SUPP-WA1ELAP2-C.json",
+    "objectives_named": "1Rw.05 / 1Ww.05"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA1ELYC4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELYC4.json",
+    "objectives_named": "1Wp.05"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA2ELAI2",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELAI2.json",
+    "objectives_named": "2Ra.03"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA2ELYC4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELYC4.json",
+    "objectives_named": "2Wp.04"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA3ELAI2",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELAI2.json",
+    "objectives_named": "5Rg.05 / 5Wg.05"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA3ELALA2",
+    "placement": "NAMED_REMAINDER",
+    "filing": "REMAINDER-WA3ELALA2.json",
+    "objectives_named": "3Rg.07 (orientation only)"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA3ELALA4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELALA4.json",
+    "objectives_named": "3Ri.02"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA3ELYC4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELYC4.json",
+    "objectives_named": "3Wp.03"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA4ELALA5",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA4ELALA5.json",
+    "objectives_named": "4Ri.02"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA4ELYC4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA4ELYC4.json",
+    "objectives_named": "4Wp.03"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA5ELYC4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA5ELYC4.json",
+    "objectives_named": "5Wp.03"
+   },
+   {
+    "entry": "spine_row",
+    "id": "WA6ELYC4",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA6ELYC4.json",
+    "objectives_named": "6Wp.03"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELAP1",
+    "parent": "WA1ELAP1",
+    "file_read": "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap1.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP1.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELAP2(a)",
+    "parent": "WA1ELAP2",
+    "file_read": "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap2-a.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP2-A.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELAP2(b)",
+    "parent": "WA1ELAP2",
+    "file_read": "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap2-b.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP2-B.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELAP2(c)",
+    "parent": "WA1ELAP2",
+    "file_read": "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap2-c.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP2-C.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELAP4(b)",
+    "parent": "WA1ELAP4",
+    "file_read": "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap4-b.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP4-B.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELYC4",
+    "parent": "WA1ELYC4",
+    "file_read": "atoms/year-01/elyc/atom--year-01--elyc--separable--wa1elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELYC4.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA1ELAI2",
+    "parent": "WA1ELAI2",
+    "file_read": "atoms/year-01/elai/atom--year-01--elai--separable--wa1elai2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAI2.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA2ELAP1(a)",
+    "parent": "WA2ELAP1",
+    "file_read": "atoms/year-02/elap/atom--year-02--elap--separable--wa2elap1-a.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELAP1-A.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA2ELYC4",
+    "parent": "WA2ELYC4",
+    "file_read": "atoms/year-02/elyc/atom--year-02--elyc--separable--wa2elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELYC4.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA2ELAI2",
+    "parent": "WA2ELAI2",
+    "file_read": "atoms/year-02/elai/atom--year-02--elai--separable--wa2elai2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELAI2.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA3ELALA2",
+    "parent": "WA3ELALA2",
+    "file_read": "atoms/year-03/elala/atom--year-03--elala--separable--wa3elala2.md",
+    "placement": "NAMED_REMAINDER",
+    "filing": "REMAINDER-WA3ELALA2.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA3ELALA4",
+    "parent": "WA3ELALA4",
+    "file_read": "atoms/year-03/elala/atom--year-03--elala--separable--wa3elala4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELALA4.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA3ELYC4",
+    "parent": "WA3ELYC4",
+    "file_read": "atoms/year-03/elyc/atom--year-03--elyc--separable--wa3elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELYC4.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA3ELAI2",
+    "parent": "WA3ELAI2",
+    "file_read": "atoms/year-03/elai/atom--year-03--elai--separable--wa3elai2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELAI2.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA4ELALA5",
+    "parent": "WA4ELALA5",
+    "file_read": "atoms/year-04/elala/atom--year-04--elala--separable--wa4elala5.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA4ELALA5.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA4ELYC4",
+    "parent": "WA4ELYC4",
+    "file_read": "atoms/year-04/elyc/atom--year-04--elyc--separable--wa4elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA4ELYC4.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA5ELYC4",
+    "parent": "WA5ELYC4",
+    "file_read": "atoms/year-05/elyc/atom--year-05--elyc--separable--wa5elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA5ELYC4.json"
+   },
+   {
+    "entry": "atom_record",
+    "id": "WA6ELYC4",
+    "parent": "WA6ELYC4",
+    "file_read": "atoms/year-06/elyc/atom--year-06--elyc--separable--wa6elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA6ELYC4.json"
+   },
+   {
+    "entry": "container_record",
+    "id": "WA1ELAI2",
+    "file_read": "containers/year-01/elai/container--year-01--elai--bank--wa1elai2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAI2.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA1ELAP1",
+    "file_read": "containers/year-01/elap/container--year-01--elap--bank--wa1elap1.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP1.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA1ELAP2",
+    "file_read": "containers/year-01/elap/container--year-01--elap--bank--wa1elap2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELAP2-A.json + SUPP-WA1ELAP2-B.json + SUPP-WA1ELAP2-C.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA1ELYC4",
+    "file_read": "containers/year-01/elyc/container--year-01--elyc--bank--wa1elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA1ELYC4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA2ELAI2",
+    "file_read": "containers/year-02/elai/container--year-02--elai--bank--wa2elai2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELAI2.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA2ELYC4",
+    "file_read": "containers/year-02/elyc/container--year-02--elyc--bank--wa2elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA2ELYC4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA3ELAI2",
+    "file_read": "containers/year-03/elai/container--year-03--elai--bank--wa3elai2.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELAI2.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA3ELALA2",
+    "file_read": "containers/year-03/elala/container--year-03--elala--bank--wa3elala2.md",
+    "placement": "NAMED_REMAINDER",
+    "filing": "REMAINDER-WA3ELALA2.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA3ELALA4",
+    "file_read": "containers/year-03/elala/container--year-03--elala--bank--wa3elala4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELALA4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA3ELYC4",
+    "file_read": "containers/year-03/elyc/container--year-03--elyc--bank--wa3elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA3ELYC4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA4ELALA5",
+    "file_read": "containers/year-04/elala/container--year-04--elala--bank--wa4elala5.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA4ELALA5.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA4ELYC4",
+    "file_read": "containers/year-04/elyc/container--year-04--elyc--bank--wa4elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA4ELYC4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA5ELYC4",
+    "file_read": "containers/year-05/elyc/container--year-05--elyc--bank--wa5elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA5ELYC4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   },
+   {
+    "entry": "container_record",
+    "id": "WA6ELYC4",
+    "file_read": "containers/year-06/elyc/container--year-06--elyc--bank--wa6elyc4.md",
+    "placement": "SUPPLEMENTAL",
+    "filing": "SUPP-WA6ELYC4.json",
+    "note": "Container roll-up of the spine row of the same code; placement follows the code's atom-level filing."
+   }
+  ],
+  "totals": {
+   "entries_total": 46,
+   "spine_rows": 14,
+   "atom_records": 18,
+   "container_records": 14,
+   "supplemental_entries": 43,
+   "named_remainder_entries": 3,
+   "records_built": 0,
+   "distinct_atoms_supplemental": 17,
+   "distinct_atoms_remainder": 1,
+   "filings_written": 18
+  }
+ },
+ "partials_17": {
+  "entries": [
+   {
+    "code": "1Rs.04",
+    "disposition": "STANDING",
+    "reason": "No CARRIED_PARTIAL scaffold cites it. Its WA carriage (WA1ELAT1, WA1ELYT1) is already CARRIED_VERIFIED and counted; the Phase 1 residue is a source-class gap (a reader preface/apparatus on illustration by text kind), which WA skill statements cannot discharge. Nothing new to distil."
+   },
+   {
+    "code": "1Wp.01",
+    "disposition": "STANDING",
+    "reason": "No CARRIED_PARTIAL scaffold cites it. WA carriage behind it (WA1ELYC3, CARRIED_VERIFIED) states unjoined letter formation, not a pencil grip; no WA atom statement mentions grip (full-set search: zero hits). Residue needs a penmanship source, not held in WA stock."
+   },
+   {
+    "code": "3Rw.03",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-3Rw.03.json — WA semantic (meaning) knowledge is the contextual-information element in WA words; segmenting/phonic elements carried by WA3ELAP1. Not closed: carriage is process-statement level, no canonical build from WA stock."
+   },
+   {
+    "code": "3Ww.05",
+    "disposition": "STANDING",
+    "reason": "No CARRIED_PARTIAL scaffold cites it (its WA carriage, WA3ELAP1/WA3ELAP2, is CARRIED_VERIFIED). Residue elements — mnemonics and visual memory — appear in no WA atom statement (zero hits across 326)."
+   },
+   {
+    "code": "3Rg.01",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-3Rg.01.json — WA3ELYA2 states grammatical knowledge at work inside reading. Punctuation element unstated in WA; stands."
+   },
+   {
+    "code": "4Rw.01",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-4Rw.01.json — WA4ELYA2 semantic element = contextual information in WA words; morphological/segmenting elements in Year 4 ELAP set. Distributed process-statement carriage; not a canonical build."
+   },
+   {
+    "code": "4Ww.07",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-4Ww.07.json — WA4ELAP2 works pattern-derived generalisations throughout. Generate-and-test as a performance is unstated; stands."
+   },
+   {
+    "code": "4Ww.08",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-4Ww.08.json — rules and segmenting elements carried (WA4ELAP2, WA4ELAP1). Mnemonics and visual memory absent from all WA statements; stand."
+   },
+   {
+    "code": "5Ra.02",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-5Ra.02.json — WA1–3 ELIEN1 run carries opinions/reflections/personal response early. Prediction element unstated (zero hits); staging gap stands."
+   },
+   {
+    "code": "5Ra.04",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-5Ra.04.json — WA carries the when/where dimension from the text-creation side; the objective turns on the reader's when/where. Direction mismatch stands. Australian author-corpus material in WA5ELICO1 container stays WA-side."
+   },
+   {
+    "code": "5Wp.03",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-5Wp.03.json — layout-for-purpose (identification side, WA3/4ELAT3) plus digital creation for purpose/audience (WA5ELYC4). Production-side choice among handwritten/printed/onscreen not WA-carried; Phase 1 on-screen position untouched."
+   },
+   {
+    "code": "6Ww.06",
+    "disposition": "STANDING",
+    "reason": "No CARRIED_PARTIAL scaffold cites it (WA carriage WA6ELAP1/WA6ELAP2 is CARRIED_VERIFIED). Residue is the spelling-strategy class (mnemonics/visual memory), absent from WA statements."
+   },
+   {
+    "code": "6Rg.08",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-6Rg.08.json — WA6ELALA2 carries deep discussion of the verb-form feature family. Umbrella range (sentence types, word classes, range of texts) not carried by the single WA atom."
+   },
+   {
+    "code": "6Rs.01",
+    "disposition": "STANDING",
+    "reason": "No CARRIED_PARTIAL scaffold cites it (WA6ELAT1 is CARRIED_VERIFIED). Residue — progression of ideas and handling of time — is not in the WA statement; \"flashback\" appears in no WA atom statement (zero hits)."
+   },
+   {
+    "code": "6Ra.02",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-6Ra.02.json — WA6ELICO1 carries personal response to characters/events in context at Stage 6. Preferences on language/style/themes grounds unstated; author-corpus material stays WA-side."
+   },
+   {
+    "code": "6Ra.04",
+    "disposition": "SUPPLEMENTED",
+    "reason": "PARTIAL-6Ra.04.json — as 5Ra.04 at Stage 6 (WA6ELICO1, WA6ELYT1): text-side when/where carried; reader-side direction stands."
+   },
+   {
+    "code": "6SLr.02",
+    "disposition": "STANDING",
+    "reason": "No CARRIED_PARTIAL scaffold cites it. Its WA carriage (WA6ELAI1, language varying with formality and social distance) is already CARRIED_VERIFIED and counted; no partial scaffold remains to distil, and the Phase 1 residue is a source-class gap for the canonical record, not a WA skill gap."
+   }
+  ],
+  "totals": {
+   "closed": 0,
+   "supplemented": 11,
+   "standing": 6
+  }
+ },
+ "placements_by_home": {
+  "canonical_records_staged (~/workspace/coverage-closeout/phase2/records/)": 0,
+  "supplemental_apparatus_filings (~/workspace/coverage-closeout/phase2/wa/apparatus/)": 29,
+  "of_which_NOT_CARRIED_item_filings": 18,
+  "of_which_partial_objective_filings": 11,
+  "named_remainder_filings": 1,
+  "near_match_ledger_block": "Appended as ONE block to ~/workspace/coverage-closeout/phase2/NEAR-MATCH-LEDGER.md at the end of this pass (28 supplemental placements: 17 NOT_CARRIED atoms + 11 partial objectives). The named remainder is not a near-match placement and is not in the ledger."
+ },
+ "rules_applied": [
+  "Per-source completeness: every WA record opened is placed (filing or remainder) with item-level accounting — 46/46 entries placed, 0 left in any inbox.",
+  "Yield rule: nearest is orientation, never coverage; no build without real carriage as the objective is written. Result: 0 builds, stated plainly.",
+  "House synthesis: all filing text is written in house words in this pass; WA statements are paraphrased, never copied.",
+  "Locale/corpus fusion named, never silently carried: Australian author-corpus specification in WA5ELICO1/WA6ELICO1 containers stays WA-side (noted on PARTIAL-5Ra.04, PARTIAL-6Ra.02, PARTIAL-6Ra.04); WA oral-phonics containers are Australian-silo delivery and their spoken examples were not imported.",
+  "Placement-speed ruling (16 Dec 08:34): every supplemental filing is labelled NEAR MATCH on its face and logged in the shared near-match ledger; the label never claims coverage.",
+  "Held stock only; no git operations; atomic-estate repo read-only throughout."
+ ]
+}

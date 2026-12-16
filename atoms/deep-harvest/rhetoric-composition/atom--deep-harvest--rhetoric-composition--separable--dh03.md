@@ -24,6 +24,6 @@ Parent source: Hill, Principles of Rhetoric (KB 042) · family DEEP-HARVEST · k
 
 **Voice: written artefact stands (the chosen and rejected words, side by side, are the evidence).**
 
-**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I, choice of words. the company source library (PD verified both bases). Flank: Trench, Richard Chenevix. On the Study of Words (held ed. 1868) — word history as a guide to present force. Carries this record's doctrine.
+**Bibliography.** Hill, Adams Sherman. The Principles of Rhetoric and Their Application. 1878 (rev. 1895) — Part I, choice of words. Knowledge Bank 042 (PD verified both bases). Flank: Trench, Richard Chenevix. On the Study of Words (held ed. 1868), Knowledge Bank 061 — word history as a guide to present force. Carries this record's doctrine.
 
 **Address.** DH03 · Hill, Principles of Rhetoric · Senior · DEEP-HARVEST · written-artefact · SEPARABLE
