@@ -5,10 +5,19 @@
   "objective_code": "4Rv.07",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form (searches on record). The held source actually read in the definition pass was Webster's Revised Unabridged Dictionary (1913), entry read 2026-12-15 from the public-domain GCIDE text (per-word edition at websters1913.timcieplowski.com/word/cat/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), the 'Cat' entry read in full, including its phrase/collocation block.",
+  "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'let the cat out of the bag' could not be checked for an entry in the cited source at all. The definition's verification against Webster 1913 as a supplementary authority does not verify this citation — the two questions are distinct.",
+  "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+  "date": "2026-12-15",
+  "evidence": "The definition stands verified against Webster's Revised Unabridged Dictionary (1913) as a supplementary authority (definition_verification, Workstream 1): Webster (Cat) — 'To let the cat out of the bag, to tell a secret, carelessly or willfully. [Colloquial]' That verifies the definition, not this citation: definition_verification itself records that the record's named citation 'remains unverified, and that is a citation matter recorded separately', and the record's public_domain_source_citation is unchanged.",
+  "route": "Route: re-citation of the record to Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), the held supplementary authority whose entry carries the idiom and against which the definition already stands verified — the pattern Workstream 1 applied to the four verified ELYI records.",
+  "status": "FLAGGED"
+ },
  "core_lexical_properties": {
   "literal_compositional": false,
   "phonetics": {
-   "ipa": "/let \u00f0\u0259 k\u00e6t a\u028at \u0259v \u00f0\u0259 b\u00e6\u0261/",
+   "ipa": "/let ðə kæt aʊt əv ðə bæɡ/",
    "stress_pattern": "content-word stress",
    "syllable_count": 7
   },
@@ -52,113 +61,134 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com/word/cat/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). The 'Cat' entry was read in full, including its phrase/collocation block, where the idiom line sits.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Webster (Cat) states the record's core exactly: 'To let the cat out of the bag, to tell a secret, carelessly or willfully' \u2014 to reveal a secret, whether carelessly (by accident) or willfully. The record's 'often spoiling a surprise' and its hidden-animal image are its own elaboration, not contradicted by the entry. The definition is verified against the named held source, Webster's Revised Unabridged Dictionary (1913); the record's named citation, 'American Dialect & Idiom Corpus (Public Domain Baseline)', remains unverified, and that is a citation matter recorded separately. The record's public_domain_source_citation is unchanged.",
+  "note": "Webster (Cat) states the record's core exactly: 'To let the cat out of the bag, to tell a secret, carelessly or willfully' — to reveal a secret, whether carelessly (by accident) or willfully. The record's 'often spoiling a surprise' and its hidden-animal image are its own elaboration, not contradicted by the entry. The definition is verified against the named held source, Webster's Revised Unabridged Dictionary (1913); the record's named citation, 'American Dialect & Idiom Corpus (Public Domain Baseline)', remains unverified, and that is a citation matter recorded separately. The record's public_domain_source_citation is unchanged.",
   "prior_citation": "American Dialect & Idiom Corpus (Public Domain Baseline)",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "To let the cat out of the bag, to tell a secret, carelessly or willfully. [Colloquial]",
   "webster_1913_headword": "Cat"
  },
- "citation_verification": {
-  "access": "The cited source was not reached: 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form (searches on record). The held source actually read in the definition pass was Webster's Revised Unabridged Dictionary (1913), entry read 2026-12-15 from the public-domain GCIDE text (per-word edition at websters1913.timcieplowski.com/word/cat/; the same MICRA/GCIDE text as Project Gutenberg eBook #29765), the 'Cat' entry read in full, including its phrase/collocation block.",
-  "basis": "Cited source 'American Dialect & Idiom Corpus (Public Domain Baseline)' is not held in checkable form in the estate: no corpus text is held or was found (established finding; searches on record), so the record's target unit 'let the cat out of the bag' could not be checked for an entry in the cited source at all. The definition's verification against Webster 1913 as a supplementary authority does not verify this citation — the two questions are distinct.",
-  "cited_source": "American Dialect & Idiom Corpus (Public Domain Baseline)",
-  "date": "2026-12-15",
-  "evidence": "The definition stands verified against Webster's Revised Unabridged Dictionary (1913) as a supplementary authority (definition_verification, Workstream 1): Webster (Cat) — 'To let the cat out of the bag, to tell a secret, carelessly or willfully. [Colloquial]' That verifies the definition, not this citation: definition_verification itself records that the record's named citation 'remains unverified, and that is a citation matter recorded separately', and the record's public_domain_source_citation is unchanged.",
-  "route": "Route: re-citation of the record to Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), the held supplementary authority whose entry carries the idiom and against which the definition already stands verified — the pattern Workstream 1 applied to the four verified ELYI records.",
-  "status": "FLAGGED"
- },
  "family_strand_disposition": {
-  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md \u00a7sweep set 4 (5 family labels flagged)",
+  "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
   "disposition": "VERIFIED_STRAND_ASSIGNED",
-  "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading \u2014 Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
+  "evidence": "Every one of this family's 13 canonical records carries a verified 0058 objective in the single strand Rv (Reading — Vocabulary and language): ATOM-ELYI-000001=6Rv.05, ATOM-ELYI-000002=4Rv.07, ATOM-ELYI-000003=3Rv.07, ATOM-ELYI-000004=4Rv.07, ATOM-ELYI-000005=4Rv.07, ATOM-ELYI-000006=4Rv.07, ATOM-ELYI-000007=5Rv.02, ATOM-ELYI-000008=4Rv.07, ATOM-ELYI-000009=5Rv.02, ATOM-ELYI-000010=5Rv.02, ATOM-ELYI-000011=5Rv.02, ATOM-ELYI-000012=5Rv.02, ATOM-ELYI-000013=4Rv.07. Strand set per A3 authority (docs/a3-cambridge-objective-verification-2026-12-15.md) and the controller's verified strand set (canonical/schemas/master-schema-controller-config.json, frameworks.cambridge.strands): 0058 strands are Reading Rw/Rv/Rg/Rs/Ri/Ra, Writing Ww/Wv/Wg/Ws/Wc/Wp, Speaking and Listening SLm/SLs/SLg/SLp/SLr; there is no 'Use of English' strand in 0058.",
   "family": "ELYI",
   "family_name": "English Lexical & Vertical Silos - Idioms & Non-Compositional Phrases",
   "per_atom_strand_mapping": [
    {
     "atom_id": "ATOM-ELYI-000001",
     "objective_code": "6Rv.05",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000002",
     "objective_code": "4Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000003",
     "objective_code": "3Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000004",
     "objective_code": "4Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000005",
     "objective_code": "4Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000006",
     "objective_code": "4Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000007",
     "objective_code": "5Rv.02",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000008",
     "objective_code": "4Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000009",
     "objective_code": "5Rv.02",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000010",
     "objective_code": "5Rv.02",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000011",
     "objective_code": "5Rv.02",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000012",
     "objective_code": "5Rv.02",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    },
    {
     "atom_id": "ATOM-ELYI-000013",
     "objective_code": "4Rv.07",
-    "strand": "Reading \u2014 Vocabulary and language",
+    "strand": "Reading — Vocabulary and language",
     "strand_code": "Rv"
    }
   ],
   "previous_label": "Reading / Use of English",
   "previous_label_status": "Names no 0058 strand ('Use of English' is not a strand of Cambridge Primary English 0058); superseded on this record's face by the verified strand below. The family name itself is unchanged.",
-  "verified_0058_strand": "Reading \u2014 Vocabulary and language",
+  "verified_0058_strand": "Reading — Vocabulary and language",
   "verified_0058_strand_code": "Rv"
  },
  "linguistic_container_type": "VERTICAL_IDIOM_NON_COMPOSITIONAL",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYI-000007",
+    "ATOM-ELYI-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYI-000009",
+   "family": "ELYI",
+   "ordinal": 8,
+   "reinforcement_atom_id": "ATOM-ELYI-000009",
+   "remedial_atom_id": "ATOM-ELYI-000007",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "5377b05b1207ee0c5c0f90a14a657b18a906e07fdce65f17f768f4383eca9d31",
+   "substrate_ref": "American Dialect & Idiom Corpus (Public Domain Baseline)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Identify and recognise meaning of figurative language in texts Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "4Rv.07",
@@ -180,7 +210,7 @@
   "drawn": "2026-12-15",
   "pd_basis": "VERIFIED for the United States: published 1913 (pre-1930 US publication, US copyright expired); the GCIDE text of the 1913 edition is distributed by Project Gutenberg as public-domain eBook #29765.",
   "repository": "Project Gutenberg eBook #29765 (GCIDE text of Webster's Revised Unabridged Dictionary, 1913); read in the per-word edition at websters1913.timcieplowski.com",
-  "scope_note": "Supplementary definition authority added 2026-12-15 (Skills Bank gap-closure tranche, workstream A4 \u2014 idioms). Webster's 1913 entry for 'cat' carries the idiom with the meaning this record states, which the record's own cited source (the unheld 'American Dialect & Idiom Corpus (Public Domain Baseline)') could not be checked against. Definition text NOT rewritten; the record's public_domain_source_citation is unchanged.",
+  "scope_note": "Supplementary definition authority added 2026-12-15 (Skills Bank gap-closure tranche, workstream A4 — idioms). Webster's 1913 entry for 'cat' carries the idiom with the meaning this record states, which the record's own cited source (the unheld 'American Dialect & Idiom Corpus (Public Domain Baseline)') could not be checked against. Definition text NOT rewritten; the record's public_domain_source_citation is unchanged.",
   "url": "https://websters1913.timcieplowski.com/word/cat/"
  },
  "target_lexical_unit": "let the cat out of the bag"

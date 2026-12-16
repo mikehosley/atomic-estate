@@ -1,79 +1,107 @@
 {
  "atom_id": "ATOM-ELYC-000022",
- "target_lexical_unit": "topic vocabulary",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Use vocabulary relevant to a familiar topic — on every topic a copious store of words and phrases, arranged according to the ideas they express",
   "objective_code": "1Wv.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 127 and read 2026-12-15 from its public-domain Internet Archive full text (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the cited source is the 1852 work in the held 1883 edition, 1852 matter drawn.",
+  "basis": "Cited source held as Knowledge Bank 127 (Roget, Thesaurus of English Words and Phrases, 1852; held text 1883 edition, 1852 Introduction drawn); the carrying lines for objective 1Wv.01 were read in that source's Introduction and are quoted on this record's face in definition_verification.",
+  "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; Introduction evidence in definition_verification.roget_1852_entry_evidence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Routine — topic vocabulary: for a familiar topic, draw on the words that belong to that topic. Roget's Thesaurus (1852), Introduction, arranges its words 'not in alphabetical order as they are in a Dictionary, but according to the ideas which they express', and states its assistance to the writer as 'furnishing on every topic a copious store of words and phrases, adapted to express all the recognizable shades and modifications of the general idea'. The words for a topic are kept together, under the topic's general idea, ready for use.",
-  "public_domain_source_citation": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈtɒpɪk voʊˈkæbjʊləri/",
-   "syllable_count": 7,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 7
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition) (Knowledge Bank 127), Introduction, carrying objective 1Wv.01; carrying lines quoted in definition_verification. The passages drawn are P. M. Roget's own 1852 Introduction, as on companion records ATOM-ELYC-000017 and ATOM-ELYC-000018; the 1883 editorial layer is not drawn."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition) (Knowledge Bank 127), Introduction, carrying objective 1Wv.01; carrying lines quoted in definition_verification. The passages drawn are P. M. Roget's own 1852 Introduction, as on companion records ATOM-ELYC-000017 and ATOM-ELYC-000018; the 1883 editorial layer is not drawn.",
+  "public_domain_source_citation": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+  "verified_definition": "Routine — topic vocabulary: for a familiar topic, draw on the words that belong to that topic. Roget's Thesaurus (1852), Introduction, arranges its words 'not in alphabetical order as they are in a Dictionary, but according to the ideas which they express', and states its assistance to the writer as 'furnishing on every topic a copious store of words and phrases, adapted to express all the recognizable shades and modifications of the general idea'. The words for a topic are kept together, under the topic's general idea, ready for use."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELYC-000018"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITTEN_WORK",
-    "WORD_LIST"
-   ],
-   "trigger_patterns": [
-    "\\btopic\\b|\\bvocabulary\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_WORK",
-    "WORD_LIST"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELYC-000017",
+    "reinforcement_atom_id": "ATOM-ELYC-000018",
+    "remedial_atom_id": "ATOM-ELYC-000022"
+   },
    "semantic_transformation_rules": [
     "topic_supplies_its_words",
     "words_arranged_by_idea"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELYC-000022",
-    "reinforcement_atom_id": "ATOM-ELYC-000018",
-    "advancement_atom_id": "ATOM-ELYC-000017"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_WORK",
+    "WORD_LIST"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000018"
+   ],
+   "trigger_patterns": [
+    "\\btopic\\b|\\bvocabulary\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITTEN_WORK",
+    "WORD_LIST"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Introduction read 2026-12-15 from the public-domain Internet Archive full text of Roget's Thesaurus (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt), held as Knowledge Bank 127 (work 1852; held text the 1883 Longmans edition; the passage quoted is Roget's own 1852 Introduction).",
   "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
   "date": "2026-12-15",
-  "access": "Introduction read 2026-12-15 from the public-domain Internet Archive full text of Roget's Thesaurus (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt), held as Knowledge Bank 127 (work 1852; held text the 1883 Longmans edition; the passage quoted is Roget's own 1852 Introduction).",
   "note": "Carrying lines (Roget, Thesaurus, Introduction): “a collection of the words it contains and of the idiomatic combinations peculiar to it, arranged, not in alphabetical order as they are in a Dictionary, but according to the ideas which they express”; “The assistance it gives is that of furnishing on every topic a copious store of words and phrases, adapted to express all the recognizable shades and modifications of the general idea under which those words and phrases are arranged.” Clause by clause: (i) vocabulary relevant to a topic — the store is furnished 'on every topic': the words gathered under a topic are that topic's relevant vocabulary. (ii) a familiar topic — at Stage 1 the topic is the child's own subject; Roget's arrangement principle (words under the general idea they express) is what makes a topic's words findable as a set, for a familiar topic first. (iii) use — the store is furnished as 'assistance' to expression: the words are there to be used in the writer's work on that topic. No clause left unsupported.",
   "roget_1852_entry_evidence": "Introduction: 'The assistance it gives is that of furnishing on every topic a copious store of words and phrases, adapted to express all the recognizable shades and modifications of the general idea under which those words and phrases are arranged.'",
-  "roget_1852_headword": "Introduction (1852)"
+  "roget_1852_headword": "Introduction (1852)",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
-  "date": "2026-12-15",
-  "access": "Cited source held as Knowledge Bank 127 and read 2026-12-15 from its public-domain Internet Archive full text (https://archive.org/stream/thesaurusenglis05rogegoog/thesaurusenglis05rogegoog_djvu.txt); the cited source is the 1852 work in the held 1883 edition, 1852 matter drawn.",
-  "basis": "Cited source held as Knowledge Bank 127 (Roget, Thesaurus of English Words and Phrases, 1852; held text 1883 edition, 1852 Introduction drawn); the carrying lines for objective 1Wv.01 were read in that source's Introduction and are quoted on this record's face in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.note; Introduction evidence in definition_verification.roget_1852_entry_evidence."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000018"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000017",
+   "family": "ELYC",
+   "ordinal": 22,
+   "reinforcement_atom_id": "ATOM-ELYC-000018",
+   "remedial_atom_id": "ATOM-ELYC-000022",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "d0e0d09cbab10781d172f45296da84e3d01479e7cb7a6c75399dd5d0ac835f87",
+   "substrate_ref": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wv.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Introduction (Knowledge Bank 127); carrying lines quoted in definition_verification.",
   "covering_objective_code": "1Wv.01",
   "covering_objective_text_a3": "Use vocabulary relevant to a familiar topic.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Wv.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Introduction (Knowledge Bank 127); carrying lines quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wv.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wv.01 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Wv.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Wv.01 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -82,12 +110,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Wv.01",
    "objective_text": "Use vocabulary relevant to a familiar topic.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Wv.01: the framework repeats this objective text at Stage 2 as 2Wv.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "topic vocabulary"
 }
