@@ -66,6 +66,35 @@
   "stage": "Kindergarten (K)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000062"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000063",
+   "family": "ELAP",
+   "ordinal": 63,
+   "reinforcement_atom_id": "ATOM-ELAP-000062",
+   "remedial_atom_id": "ATOM-ELAP-000063",
+   "stage": "K"
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "9452bd1380cb13eee52dce51ee415d945104c63ee5a5996d6a027550936ed4c4",
+   "substrate_ref": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Full Pass Phase 2, 2026-12-16: covering code KCG 5.1(b) verified against the Guidelines' Outcome 5 table (printed p. 74) and the companion Quick Reference p. 2, which agree. This is a Kindergarten Curriculum Guidelines code, not a Cambridge 0058 code; no 0058 carriage is claimed.",
   "covering_objective_code": "KCG 5.1(b)",

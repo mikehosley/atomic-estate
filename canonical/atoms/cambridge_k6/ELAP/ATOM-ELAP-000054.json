@@ -64,6 +64,36 @@
   "webster_1913_headword": "Syllable"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000049",
+    "ATOM-ELAP-000051"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000055",
+   "family": "ELAP",
+   "ordinal": 54,
+   "reinforcement_atom_id": "ATOM-ELAP-000046",
+   "remedial_atom_id": "ATOM-ELAP-000054",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "5cc1f0a74aa3a7481d538324007bfcaeb2ab33e00c02eb8727ca7db390a52987",
+   "substrate_ref": "Webster, Noah. The American Spelling Book (1824 edition), Analysis of Sounds and orthography rule",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: Webster's American Spelling Book, 1824 edition, Analysis of Sounds and orthography rule (Knowledge Bank 030); carrying lines quoted in definition_verification.",
   "covering_objective_code": "2Rw.05",

@@ -5,6 +5,16 @@
   "objective_code": "2Ww.01",
   "stage": "Stage 2 (Grade 2)"
  },
+ "citation_verification": {
+  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held as Knowledge Bank 038 (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Jones 1914 authority Workstream 1 checked for this record was read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR) and is held as Knowledge Bank 037. Krapp 1919 checked 2026-12-15 from the Internet Archive full text (pronunciationst01krapgoog_djvu.txt OCR; Cornell copy cu31924027389562_djvu.txt cross-checked), held as Knowledge Bank 120.",
+  "basis": "Re-citation performed 2026-12-15 (harvest-route execution tranche, coordinator step) on the route named in this block's previous pass: the record's phonetics authorities are Jones 1914 (Knowledge Bank 037), carrying every clause of the definition but the 'or' spelling, supplemented by Krapp 1919 (Knowledge Bank 120), §154/§67, carrying the 'or' spelling. The as-written citation is preserved as prior_citation. House precedent: the re-cited Jones records of this family (ATOM-ELAP-000001, ATOM-ELAP-000038).",
+  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I; Krapp, George Philip. The Pronunciation of Standard English in America. Oxford University Press, American Branch, 1919.",
+  "date": "2026-12-15",
+  "evidence": "Re-cited 2026-12-15. Jones 1914 §166 heads this vowel 'Half-open mixed tense unrounded' (examples fir, fur) and §167 carries the er/ir/ur/ear spellings; Krapp 1919 §154 names 'worthy' — spelled with the vowel letter o before r — among the inverted-vowel spellings, and §67 names 'worth'. Together the two authorities carry the record's definition in full, which now stands VERIFIED in definition_verification. The previous as-written citation ('IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key') failed on its own terms — Webster's 1913 key uses its own diacritics, not IPA — and that failure stands recorded in this block's previous evidence, retained in the tranche log.",
+  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "route": "Closed by re-citation; no route outstanding.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -51,23 +61,42 @@
   "date": "2026-12-15",
   "jones_1914_evidence": "Half-open mixed tense unrounded. Examples fir, fur, fa:. (§166; §196(1) classes this vowel among the long vowels; §167 on words spelt with ur, ir, er, ear.)",
   "jones_1914_symbol": "ə:",
+  "krapp_1919_evidence": "§154: the short inverted vowel 'is represented in conventional spelling by various vowel letters before r final or followed by a consonant, as in bird, burr, sir, fir, fur, heard, person, serpent, worthy, myrtle, etc.' — 'worthy' spells this vowel with or before r. §67 (the inverted vowel): examples 'clerk, mercy, pert, dirt, shirt, hurt, spurt, dearth, worth, fur, fir, her, sir, murmur, infer, purr, slur, stir' — 'worth' spelled with or. (§65 gives the corresponding long vowel for speakers who pronounce no r: curse, hurt, fur, fir, church, dirt, person.)",
+  "krapp_1919_symbol": "short inverted vowel before r (§154); inverted vowel (§67)",
   "note": "VERIFIED — the single residue of the previous pass is closed by Krapp 1919. Previous pass (retained in substance): Jones §166 heads the sound 'Half-open mixed tense unrounded' ('mixed' = central, §§20-23; half-open = the record's mid) and §196 rule (1) classes it among the long vowels, carrying 'long mid-central vowel'; 'bird' is Jones's own classification example for this vowel (§23, bird) and 'her' and 'turn' contain it in his Standard Pronunciation; the rhotic clause is carried in substance by §§71-72 (final and pre-consonantal r heard either as a consonantal r or as 'inversion', a peculiar modification of the preceding vowel produced by turning back the tip of the tongue, applied at §172 where the vowel letter in the spelling is followed by r + a consonant or r final); the spelling clause was carried for er, ir, ur and ear by §167, but 'or' stood only under §167's unexpanded 'etc.', which is not named support — that was the residue. This pass: Krapp, The Pronunciation of Standard English in America (1919; Knowledge Bank 120), §154 states of the short inverted vowel (his form of this vowel before sounded r) that it 'is represented in conventional spelling by various vowel letters before r final or followed by a consonant' and names 'worthy' — spelled with the vowel letter o before r — among its examples (bird, burr, sir, fir, fur, heard, person, serpent, worthy, myrtle), and §67 likewise names 'worth' among the inverted-vowel examples (clerk, mercy, pert, dirt, shirt, hurt, spurt, dearth, worth, fur, fir, her, sir): the 'or' spelling within the r-controlled list is expressly carried by a named American authority. No clause left unsupported. Definition text not rewritten.",
   "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
-  "status": "VERIFIED",
-  "krapp_1919_evidence": "§154: the short inverted vowel 'is represented in conventional spelling by various vowel letters before r final or followed by a consonant, as in bird, burr, sir, fir, fur, heard, person, serpent, worthy, myrtle, etc.' — 'worthy' spells this vowel with or before r. §67 (the inverted vowel): examples 'clerk, mercy, pert, dirt, shirt, hurt, spurt, dearth, worth, fur, fir, her, sir, murmur, infer, purr, slur, stir' — 'worth' spelled with or. (§65 gives the corresponding long vowel for speakers who pronounce no r: curse, hurt, fur, fir, church, dirt, person.)",
-  "krapp_1919_symbol": "short inverted vowel before r (§154); inverted vowel (§67)"
- },
- "citation_verification": {
-  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held as Knowledge Bank 038 (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Jones 1914 authority Workstream 1 checked for this record was read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR) and is held as Knowledge Bank 037. Krapp 1919 checked 2026-12-15 from the Internet Archive full text (pronunciationst01krapgoog_djvu.txt OCR; Cornell copy cu31924027389562_djvu.txt cross-checked), held as Knowledge Bank 120.",
-  "basis": "Re-citation performed 2026-12-15 (harvest-route execution tranche, coordinator step) on the route named in this block's previous pass: the record's phonetics authorities are Jones 1914 (Knowledge Bank 037), carrying every clause of the definition but the 'or' spelling, supplemented by Krapp 1919 (Knowledge Bank 120), §154/§67, carrying the 'or' spelling. The as-written citation is preserved as prior_citation. House precedent: the re-cited Jones records of this family (ATOM-ELAP-000001, ATOM-ELAP-000038).",
-  "cited_source": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I; Krapp, George Philip. The Pronunciation of Standard English in America. Oxford University Press, American Branch, 1919.",
-  "date": "2026-12-15",
-  "evidence": "Re-cited 2026-12-15. Jones 1914 §166 heads this vowel 'Half-open mixed tense unrounded' (examples fir, fur) and §167 carries the er/ir/ur/ear spellings; Krapp 1919 §154 names 'worthy' — spelled with the vowel letter o before r — among the inverted-vowel spellings, and §67 names 'worth'. Together the two authorities carry the record's definition in full, which now stands VERIFIED in definition_verification. The previous as-written citation ('IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key') failed on its own terms — Webster's 1913 key uses its own diacritics, not IPA — and that failure stands recorded in this block's previous evidence, retained in the tranche log.",
-  "route": "Closed by re-citation; no route outstanding.",
-  "status": "VERIFIED",
-  "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key"
+  "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000008",
+   "family": "ELAP",
+   "ordinal": 7,
+   "reinforcement_atom_id": "ATOM-ELAP-000006",
+   "remedial_atom_id": "ATOM-ELAP-000006",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "368d1e5e0cb6a815df595c897bec08b218fd31f60343acb6d5c900923647fb93",
+   "substrate_ref": "Jones, Daniel. The Pronunciation of English. Second edition, Cambridge University Press, 1914, Part I; Krapp, George Philip. The Pronunciation of Standard English in America. Oxford University Press, American Branch, 1919.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 2 objective for different spellings of common phonemes, including long vowel phonemes Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "2Ww.01",

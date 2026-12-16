@@ -5,6 +5,15 @@
   "objective_code": "2Ww.01",
   "stage": "Stage 2 (Grade 2)"
  },
+ "citation_verification": {
+  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held as Knowledge Bank 038 (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Jones 1914 authority Workstream 1 checked for this record was read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR) and is held as Knowledge Bank 037.",
+  "basis": "Cited source as written is 'IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key'; the record's target unit '/ə/' is an IPA phoneme symbol, and the citation was checked on its own terms against Webster's 1913 phonetic key (Knowledge Bank 038) and against whether Workstream 1 re-cited the record to Jones.",
+  "cited_source": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "date": "2026-12-15",
+  "evidence": "Webster's 1913 phonetic key uses its own diacritics, not IPA, so it has no IPA symbol /ə/ to verify, and Workstream 1 did not re-cite this record to Jones — its public_domain_source_citation still stands as written. The Jones evidence on this record's face (Jones 1914 §171: 'Half-open mixed lax unrounded. Examples: over, ouva, alight, alait'; §173: only used in unstressed syllables) is not what the citation as written names; the definition in any case stands FLAGGED on two residues (the 'most frequent vowel in English' frequency clause and 'the last of pencil').",
+  "route": "Route: re-citation of the record to Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I (Knowledge Bank 037), the authority Workstream 1 actually checked for this sound, as worked for the Jones-cited records in this family.",
+  "status": "FLAGGED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -55,16 +64,36 @@
   "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
   "status": "FLAGGED"
  },
- "citation_verification": {
-  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held as Knowledge Bank 038 (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Jones 1914 authority Workstream 1 checked for this record was read from the Internet Archive full text (pronunciationofe00joneuoft_djvu.txt OCR) and is held as Knowledge Bank 037.",
-  "basis": "Cited source as written is 'IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key'; the record's target unit '/ə/' is an IPA phoneme symbol, and the citation was checked on its own terms against Webster's 1913 phonetic key (Knowledge Bank 038) and against whether Workstream 1 re-cited the record to Jones.",
-  "cited_source": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
-  "date": "2026-12-15",
-  "evidence": "Webster's 1913 phonetic key uses its own diacritics, not IPA, so it has no IPA symbol /ə/ to verify, and Workstream 1 did not re-cite this record to Jones — its public_domain_source_citation still stands as written. The Jones evidence on this record's face (Jones 1914 §171: 'Half-open mixed lax unrounded. Examples: over, ouva, alight, alait'; §173: only used in unstressed syllables) is not what the citation as written names; the definition in any case stands FLAGGED on two residues (the 'most frequent vowel in English' frequency clause and 'the last of pencil').",
-  "route": "Route: re-citation of the record to Jones, Daniel. The Pronunciation of English. Second edition (1914), Part I (Knowledge Bank 037), the authority Workstream 1 actually checked for this sound, as worked for the Jones-cited records in this family.",
-  "status": "FLAGGED"
- },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000005"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000007",
+   "family": "ELAP",
+   "ordinal": 6,
+   "reinforcement_atom_id": "ATOM-ELAP-000007",
+   "remedial_atom_id": "ATOM-ELAP-000005",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "91106adcd68aa7b05aa601526600c6994282ab2e908cf7f80bf2d4e555039dfa",
+   "substrate_ref": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 2 objective for different spellings of common phonemes, including long vowel phonemes Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "2Ww.01",

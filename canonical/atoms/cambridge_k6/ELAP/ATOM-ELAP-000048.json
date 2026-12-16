@@ -65,6 +65,37 @@
   "webster_1913_headword": "Read (rēd)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000033",
+    "ATOM-ELAP-000024",
+    "ATOM-ELAP-000039"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000052",
+   "family": "ELAP",
+   "ordinal": 48,
+   "reinforcement_atom_id": "ATOM-ELAP-000045",
+   "remedial_atom_id": "ATOM-ELAP-000048",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "39f475c930185b30e7c3fa4fe40831ee3b17b927d6e9504af50167686e9fc734",
+   "substrate_ref": "Harvey, Thomas W. A Practical Grammar of the English Language (Harvey's English Grammar), Revised Edition (1878), §§87, 88, 111",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15. Cambridge Primary English 0058 Curriculum Framework v2.1 objective base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), harvested verbatim from the published framework document: the covering objective below stands at the named stage in the base, and in 0058 an objective code's leading digit is its stage. Carrying source: Harvey's English Grammar, Revised Edition (1878), §§87, 88, 111 (Knowledge Bank 031); carrying lines quoted in definition_verification.",
   "covering_objective_code": "1Rw.04",

@@ -62,6 +62,35 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000058",
+   "family": "ELAP",
+   "ordinal": 60,
+   "reinforcement_atom_id": "ATOM-ELAP-000006",
+   "remedial_atom_id": "ATOM-ELAP-000060",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "7e87cf9c019f9f73a4c7f9e48999cb8630c5a7873e02b305cc638a555d906d27",
+   "substrate_ref": "Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); Walker, John. A Critical Pronouncing Dictionary (1791)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Phase 2 total-distillation tranche (dictionary and reference stratum), 2026-12-16: covering objective 5Ww.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Jones, Daniel. An Outline of English Phonetics (2nd ed. 1922); Walker, John. A Critical Pronouncing Dictionary (1791); carrying lines quoted in definition_verification.",
   "covering_objective_code": "5Ww.02",

@@ -5,6 +5,15 @@
   "objective_code": "1Rw.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held as Knowledge Bank 038 (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Krapp 1919 authority checked for this record in the Krapp pass was read from the Internet Archive full text (pronunciationst01krapgoog_djvu.txt OCR; Cornell copy cu31924027389562_djvu.txt cross-checked) and is held as Knowledge Bank 120.",
+  "basis": "Block added 2026-12-15 in the Krapp pass: this record previously carried no citation_verification block; the block is added because Krapp 1919 has become a phonetics authority for this record, carrying the rhoticity clause for which no public-domain authority was previously held. Cited source as written is 'IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key'; the record's target unit '/r/' is an IPA phoneme symbol, and the citation was checked on its own terms against Webster's 1913 phonetic key (Knowledge Bank 038) and against the authorities now held for this sound (Jones 1914, Knowledge Bank 037; Krapp 1919, Knowledge Bank 120).",
+  "cited_source": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+  "date": "2026-12-15",
+  "evidence": "Webster's 1913 phonetic key uses its own diacritics, not IPA, so it has no IPA symbol /r/ to verify, and the record has not been re-cited — its public_domain_source_citation still stands as written. The authorities on this record's face are Jones 1914 §§68 and 71 (which contradict both original residue clauses for his standard) and, from the Krapp pass, Krapp 1919 §§42 and 301 (Knowledge Bank 120), which carry the rhoticity clause; the definition in any case stands FLAGGED on the approximant articulation clause.",
+  "route": "Route: re-citation of the record, for its American-standard clauses, to Krapp, George Philip. The Pronunciation of Standard English in America (1919) (Knowledge Bank 120), the authority that carries the rhoticity clause, as worked for the re-cited records in this family.",
+  "status": "FLAGGED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -52,22 +61,42 @@
   "date": "2026-12-15",
   "jones_1914_evidence": "Voiced dental rolled. Formed by a rapid succession of taps made by the tip of the tongue against the upper gums. Examples right, write, rait. (§68) — and §71: When final or followed by a consonant, the letter r is not pronounced as a consonant at all in StP, e.g. farm, fa:m; purse, pa:s; nor, no:.",
   "jones_1914_symbol": "r",
+  "krapp_1919_evidence": "§42: the r-sound 'is commonly heard in American speech before consonants and finally, as in part, hard, heard, cord, fir, fur, car, dinner, color, never, etc.'; 'in all regions of the United States, especially away from the Atlantic seaboard, an orthographic r commonly has phonetic value before consonants and when final.' §301: omission of the sound before other consonants and finally is placed 'especially in the East and South'. Contrary on the articulatory clause — §§39-40: the standard initial r 'is produced by raising the body of the tongue so that the sides of it press against the upper teeth, tilting the point of the tongue so that it just barely touches the bony ridge of the gums, and allowing the breath to escape with a distinctly audible friction over the point of the tongue... It may be described, therefore, as an alveolar r'; 'This is the sound commonly heard in American speech for r initially, as in red.'",
+  "krapp_1919_symbol": "r (initial alveolar r, §§39-40); the final and pre-consonantal r-sound of §42",
   "note": "FLAGGED — the rhoticity residue is closed in the Krapp pass below; the articulatory residue stands. Previous passes (retained in substance): (1) the articulatory clause ('voiced postalveolar approximant: the tongue tip is raised toward the back of the teeth ridge without touching it') is NOT carried by Jones and is contradicted for his standard — §68 heads Standard Pronunciation r 'Voiced dental rolled', formed by taps of the tongue tip against the upper gums; §69 states the fully rolled sound is not generally used in StP, a semi-rolled single tap being common between vowels; §95 describes the other StP variant as a voiced dental fricative with the tip against the upper gums; the frictionless form with the tip raised and turned back appears in his book only as 'inversion', a modification he assigns to Northern, Western and London speech (§§71-72), not to Standard Pronunciation. (2) the rhoticity clause ('In the owner's American standard it is pronounced wherever the spelling carries r, including after vowels') is, as the definition itself states, grounded in the OWNER'S AMERICAN STANDARD RULING, not in Jones — and Jones states the opposite distribution for his standard (§71: final and pre-consonantal r 'is not pronounced as a consonant at all in StP'). Examples 'red' and 'write' do begin with Jones's r (§68 gives right, write). Route worked in this pass: the Knowledge Bank entry files were searched for an American public-domain phonetics authority. What is held: Jones 1914 (entry 037) and Jones, An Outline of English Phonetics, 1922 (entry 116) — both British, the same author whose account is set out above; Sweet 1877 (entry 036) — British; Walker, Critical Pronouncing Dictionary, 1791 (entry 109) — British. The one American spelling authority held, Webster's American Spelling Book, 1824 (entry 030), was read at its letter-sound table: it says only 'R has one sound only, as in barrel' — no articulation of r and no rhotic distribution rule. No American public-domain phonetics authority (no Krapp, Grandgent or Kenyon) is held in the Knowledge Bank. RESIDUE, exactly: (1) the approximant articulation clause — no held authority; (2) the rhoticity clause — grounded only in the owner's American standard ruling named in the definition itself, with no held public-domain authority behind it. Krapp pass (2026-12-15): the named route was worked — Krapp, The Pronunciation of Standard English in America (1919; Knowledge Bank 120), read in full text from the Internet Archive (two copies cross-checked), Chapter II §§39-44 and Chapter III §§301-306 read in full. (2) The rhoticity clause IS now carried by a held public-domain authority: §42 states the r-sound 'is commonly heard in American speech before consonants and finally, as in part, hard, heard, cord, fir, fur, car, dinner, color, never, etc.' and that 'in all regions of the United States, especially away from the Atlantic seaboard, an orthographic r commonly has phonetic value before consonants and when final', with §301 placing omission of the sound before consonants and finally 'especially in the East and South' — Krapp stands behind the owner's American standard ruling named in the definition. (1) The articulatory clause is NOT carried: Krapp's standard initial r (§39; §40, 'This is the sound commonly heard in American speech for r initially, as in red') is an alveolar fricative r whose point 'just barely touches the bony ridge of the gums', the breath escaping 'with a distinctly audible friction' — not an approximant formed without touching; his no-touch raised-tip articulation (§42: the point is 'not tilted as high as in [r]', and 'if it were permitted to touch the roof of the mouth, which it does not do, it would strike the region just back of the upper teeth') belongs to his final and pre-consonantal r-sound, §43 recording its use in initial position only among speakers 'of an unenergetic habit of enunciation', and his bent-back 'back r' (§44) is a North Central and Middle West dialect feature, not his standard. RESIDUE, exactly: (1) the approximant articulation clause — no held authority; residue (2), the rhoticity clause, is closed. Definition text not rewritten.",
   "prior_citation": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
-  "status": "FLAGGED",
-  "krapp_1919_evidence": "§42: the r-sound 'is commonly heard in American speech before consonants and finally, as in part, hard, heard, cord, fir, fur, car, dinner, color, never, etc.'; 'in all regions of the United States, especially away from the Atlantic seaboard, an orthographic r commonly has phonetic value before consonants and when final.' §301: omission of the sound before other consonants and finally is placed 'especially in the East and South'. Contrary on the articulatory clause — §§39-40: the standard initial r 'is produced by raising the body of the tongue so that the sides of it press against the upper teeth, tilting the point of the tongue so that it just barely touches the bony ridge of the gums, and allowing the breath to escape with a distinctly audible friction over the point of the tongue... It may be described, therefore, as an alveolar r'; 'This is the sound commonly heard in American speech for r initially, as in red.'",
-  "krapp_1919_symbol": "r (initial alveolar r, §§39-40); the final and pre-consonantal r-sound of §42"
- },
- "citation_verification": {
-  "access": "Cited source as written checked 2026-12-15 against Webster's Revised Unabridged Dictionary (1913), held as Knowledge Bank 038 (public-domain GCIDE text; per-word edition at websters1913.timcieplowski.com), whose phonetic key uses its own diacritics, not IPA; the Krapp 1919 authority checked for this record in the Krapp pass was read from the Internet Archive full text (pronunciationst01krapgoog_djvu.txt OCR; Cornell copy cu31924027389562_djvu.txt cross-checked) and is held as Knowledge Bank 120.",
-  "basis": "Block added 2026-12-15 in the Krapp pass: this record previously carried no citation_verification block; the block is added because Krapp 1919 has become a phonetics authority for this record, carrying the rhoticity clause for which no public-domain authority was previously held. Cited source as written is 'IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key'; the record's target unit '/r/' is an IPA phoneme symbol, and the citation was checked on its own terms against Webster's 1913 phonetic key (Knowledge Bank 038) and against the authorities now held for this sound (Jones 1914, Knowledge Bank 037; Krapp 1919, Knowledge Bank 120).",
-  "cited_source": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
-  "date": "2026-12-15",
-  "evidence": "Webster's 1913 phonetic key uses its own diacritics, not IPA, so it has no IPA symbol /r/ to verify, and the record has not been re-cited — its public_domain_source_citation still stands as written. The authorities on this record's face are Jones 1914 §§68 and 71 (which contradict both original residue clauses for his standard) and, from the Krapp pass, Krapp 1919 §§42 and 301 (Knowledge Bank 120), which carry the rhoticity clause; the definition in any case stands FLAGGED on the approximant articulation clause.",
-  "route": "Route: re-citation of the record, for its American-standard clauses, to Krapp, George Philip. The Pronunciation of Standard English in America (1919) (Knowledge Bank 120), the authority that carries the rhoticity clause, as worked for the re-cited records in this family.",
   "status": "FLAGGED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000041"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000043",
+   "family": "ELAP",
+   "ordinal": 42,
+   "reinforcement_atom_id": "ATOM-ELAP-000041",
+   "remedial_atom_id": "ATOM-ELAP-000041",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "a490d04a561128fc4d57165ffb251285f00db0749261c72bb6873ce19fdd1010",
+   "substrate_ref": "IPA / Webster's Revised Unabridged Dictionary (1913) Phonetic Key",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Stage 1 letter-sound objective: most common phoneme associated with each letter Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective. Stage string normalised from 'Stage 1 (K-1)' to the estate's consistent form 'Stage 1 (Grade 1)' (string form only; the stage claimed was correct).",
   "covering_objective_code": "1Rw.01",
