@@ -1,19 +1,17 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "4SLg.02",
-   "objective_text": "Respond politely to another point of view with a personal point of view.",
-   "stage": 4,
-   "relation": "Cross-stage twin of this record's covering objective 3SLg.02: the framework repeats this objective text at Stage 4 as 4SLg.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAI-000004",
  "cambridge_k6_mapping": {
   "description": "Agree with a speaker and give the reason",
   "objective_code": "3SLg.02",
   "stage": "Stage 3 (Grade 3)"
+ },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'agree' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Agree — To harmonize in opinion, statement, or action;",
+  "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
@@ -67,15 +65,37 @@
   "webster_1913_entry_evidence": "To harmonize in opinion, statement, or action; to be in unison or concord; to be or become united or consistent; to concur.",
   "webster_1913_headword": "Agree"
  },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'agree' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Agree — To harmonize in opinion, statement, or action;",
-  "status": "VERIFIED"
- },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000003",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000005",
+   "family": "ELAI",
+   "ordinal": 4,
+   "reinforcement_atom_id": "ATOM-ELAI-000005",
+   "remedial_atom_id": "ATOM-ELAI-000003",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "f46bbaa281750c15af3225fe1c681c4f378a65326b747fa1c4d3bb8cae60c766",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Respond politely to another point of view with a personal point of view Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "3SLg.02",
@@ -92,5 +112,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "4SLg.02",
+   "objective_text": "Respond politely to another point of view with a personal point of view.",
+   "relation": "Cross-stage twin of this record's covering objective 3SLg.02: the framework repeats this objective text at Stage 4 as 4SLg.02.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "agree"
 }

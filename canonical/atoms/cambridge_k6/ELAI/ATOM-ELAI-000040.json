@@ -1,30 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "4SLr.01",
-   "objective_text": "Begin to evaluate own and others' talk, including what went well and what could be improved next time.",
-   "stage": 4,
-   "relation": "Cross-stage twin of this record's covering objective 3SLr.01: the framework repeats this objective text at Stage 4 as 4SLr.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "5SLr.01",
-   "objective_text": "Evaluate own and others' talk, including what went well and what could be improved next time.",
-   "stage": 5,
-   "relation": "Cross-stage twin of this record's covering objective 3SLr.01: the framework repeats this objective text at Stage 5 as 5SLr.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "6SLr.01",
-   "objective_text": "Evaluate own and others' talk, including what went well and what could be improved next time.",
-   "stage": 6,
-   "relation": "Cross-stage twin of this record's covering objective 3SLr.01: the framework repeats this objective text at Stage 6 as 6SLr.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAI-000040",
  "cambridge_k6_mapping": {
   "description": "Begin to evaluate own and others' talk, including what went well and what could be improved next time — criticism in which praise is expected as well as blame",
@@ -91,6 +65,35 @@
   "webster_1913_headword": "Praise"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000039"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000039",
+   "family": "ELAI",
+   "ordinal": 40,
+   "reinforcement_atom_id": "ATOM-ELAI-000037",
+   "remedial_atom_id": "ATOM-ELAI-000040",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "a180df30a923ffc4309c64443962173ad36e3e77409cb1be7d56d03dcd1f607a",
+   "substrate_ref": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 2(b)+(c), 2026-12-15): covering objective 3SLr.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 89) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "3SLr.01",
@@ -107,5 +110,31 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "4SLr.01",
+   "objective_text": "Begin to evaluate own and others' talk, including what went well and what could be improved next time.",
+   "relation": "Cross-stage twin of this record's covering objective 3SLr.01: the framework repeats this objective text at Stage 4 as 4SLr.01.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "5SLr.01",
+   "objective_text": "Evaluate own and others' talk, including what went well and what could be improved next time.",
+   "relation": "Cross-stage twin of this record's covering objective 3SLr.01: the framework repeats this objective text at Stage 5 as 5SLr.01.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "6SLr.01",
+   "objective_text": "Evaluate own and others' talk, including what went well and what could be improved next time.",
+   "relation": "Cross-stage twin of this record's covering objective 3SLr.01: the framework repeats this objective text at Stage 6 as 6SLr.01.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "praise"
 }

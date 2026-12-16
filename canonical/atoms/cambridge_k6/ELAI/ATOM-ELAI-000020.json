@@ -1,14 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "5SLg.02",
-   "objective_text": "Show consideration of another point of view.",
-   "stage": 5,
-   "relation": "Cross-stage twin of this record's covering objective 6SLg.02: the framework repeats this objective text at Stage 5 as 5SLg.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAI-000020",
  "cambridge_k6_mapping": {
   "description": "Show consideration of another point of view by taking differing ideas and opinions into account",
@@ -16,23 +6,23 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'consider' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Consider \u2014 To have regard to; to take into view or account; to pay due attention to; to respect.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Consider — To have regard to; to take into view or account; to pay due attention to; to respect.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/k\u0259n\u02c8s\u026ad\u0259/",
+   "ipa": "/kənˈsɪdə/",
    "stress_pattern": "primary",
    "syllable_count": 3
   },
-  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y5/records/elai/atom--year-05--elai--separable--wa5elai2.md, carrying objective 6SLg.02; carrying line quoted: \u201cUnderstand how to move beyond making bare assertions by taking account of differing ideas or opinions and authoritative sources.\u201d",
+  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y5/records/elai/atom--year-05--elai--separable--wa5elai2.md, carrying objective 6SLg.02; carrying line quoted: “Understand how to move beyond making bare assertions by taking account of differing ideas or opinions and authoritative sources.”",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "To have regard to; to take into view or account; to pay due attention to. Showing consideration of another point of view means taking differing ideas or opinions into account \u2014 and authoritative sources with them \u2014 instead of making a bare assertion of your own."
+  "verified_definition": "To have regard to; to take into view or account; to pay due attention to. Showing consideration of another point of view means taking differing ideas or opinions into account — and authoritative sources with them — instead of making a bare assertion of your own."
  },
  "couplers": {
   "back_coupler": {
@@ -67,7 +57,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Webster v.t. sense 3 states the record definition's core exactly (to have regard to; to take into view or account); the carrying stock's own phrase is 'taking account of differing ideas or opinions', the same sense in the stock's words.",
@@ -76,6 +66,36 @@
   "webster_1913_headword": "Consider"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000006",
+    "ATOM-ELAI-000005"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000005",
+   "family": "ELAI",
+   "ordinal": 20,
+   "reinforcement_atom_id": "ATOM-ELAI-000006",
+   "remedial_atom_id": "ATOM-ELAI-000020",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "d8c130119998c477aeadff0968bd1e4c8aec08bb2ac2ae33154ba47f540e7952",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche (Phase 2 build, 2026-12-15): covering objective 6SLg.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying stock: canonical/scsa_y1_9/y5/records/elai/atom--year-05--elai--separable--wa5elai2.md, whose statement states the objective's skill (carrying line quoted in core_lexical_properties.pragmatic_notes).",
   "covering_objective_code": "6SLg.02",
@@ -92,5 +112,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "5SLg.02",
+   "objective_text": "Show consideration of another point of view.",
+   "relation": "Cross-stage twin of this record's covering objective 6SLg.02: the framework repeats this objective text at Stage 5 as 5SLg.02.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "consider"
 }

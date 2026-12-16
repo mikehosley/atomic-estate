@@ -6,23 +6,23 @@
   "stage": "Stage 4 (Grade 4)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'precise' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Precise \u2014 Having determinate limitations; exactly or sharply defined or stated; definite; exact; nice; not vague or equivocal; as, precise rules of morality.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Precise — Having determinate limitations; exactly or sharply defined or stated; definite; exact; nice; not vague or equivocal; as, precise rules of morality.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/pr\u026a\u02c8sa\u026as/",
+   "ipa": "/prɪˈsaɪs/",
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y6/records/elyc/atom--year-06--elyc--separable--wa6elyc2.md, carrying objective 4SLm.03; carrying line quoted: \u201cPlan, create, rehearse and deliver spoken and multimodal presentations that include information, arguments and details that develop a theme or idea, organising ideas using precise topic-specific and technical vocabulary, pitch, tone, pace, volume, and visual and digital features.\u201d",
+  "pragmatic_notes": "Interaction atom: distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y6/records/elyc/atom--year-06--elyc--separable--wa6elyc2.md, carrying objective 4SLm.03; carrying line quoted: “Plan, create, rehearse and deliver spoken and multimodal presentations that include information, arguments and details that develop a theme or idea, organising ideas using precise topic-specific and technical vocabulary, pitch, tone, pace, volume, and visual and digital features.”",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "Exactly or sharply defined or stated; definite; exact; not vague or equivocal. In speaking, precise vocabulary \u2014 the exact topic-specific or technical word, chosen for the presentation \u2014 makes the meaning clear instead of approximate."
+  "verified_definition": "Exactly or sharply defined or stated; definite; exact; not vague or equivocal. In speaking, precise vocabulary — the exact topic-specific or technical word, chosen for the presentation — makes the meaning clear instead of approximate."
  },
  "couplers": {
   "back_coupler": {
@@ -58,7 +58,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Webster adj. sense 1 states the record definition's core exactly (exactly or sharply defined or stated; not vague or equivocal); the record's spoken-presentation application is the carrying stock's, not contradicted by the entry.",
@@ -67,6 +67,36 @@
   "webster_1913_headword": "Precise"
  },
  "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000008",
+    "ATOM-ELAI-000010"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000010",
+   "family": "ELAI",
+   "ordinal": 16,
+   "reinforcement_atom_id": "ATOM-ELAI-000008",
+   "remedial_atom_id": "ATOM-ELAI-000016",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "b03e2171d2fcf5e6353bf79fab268608c64896d5e7b9f46811786559729b6394",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche (Phase 2 build, 2026-12-15): covering objective 4SLm.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying stock: canonical/scsa_y1_9/y6/records/elyc/atom--year-06--elyc--separable--wa6elyc2.md, whose statement states the objective's skill (carrying line quoted in core_lexical_properties.pragmatic_notes).",
   "covering_objective_code": "4SLm.03",
