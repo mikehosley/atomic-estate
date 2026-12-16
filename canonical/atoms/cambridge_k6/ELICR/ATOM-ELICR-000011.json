@@ -1,30 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "4Ri.12",
-   "objective_text": "Begin to distinguish between fact and opinion in texts.",
-   "stage": 4,
-   "relation": "Cross-stage twin of this record's covering objective 3Ri.13: the framework repeats this objective text at Stage 4 as 4Ri.12.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "5Ri.12",
-   "objective_text": "Distinguish between fact and opinion in a range of texts.",
-   "stage": 5,
-   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.13: the framework repeats this objective at Stage 5 as 5Ri.12 with stage-graded wording only — the 'Begin to' prefix of the primary text is dropped and the scope phrase reads 'in a range of texts' where the primary text reads 'in texts'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "6Ri.12",
-   "objective_text": "Distinguish between fact and opinion in a range of texts.",
-   "stage": 6,
-   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.13: the framework repeats this objective at Stage 6 as 6Ri.12 with stage-graded wording only — the 'Begin to' prefix of the primary text is dropped and the scope phrase reads 'in a range of texts' where the primary text reads 'in texts'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELICR-000011",
  "cambridge_k6_mapping": {
   "description": "Distinguish a fact, which states what is real and can be checked, from an opinion, which is a judgement a person holds",
@@ -32,23 +6,23 @@
   "stage": "Stage 3 (Grade 3)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'fact and opinion' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_g10_12/g11/records/lesson-M3-L03/atom--grade-11--lesson-m3-l03--std--carried-in-rewrite--m3-l03-std-02.md is held in the atomic estate and was read in this pass.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Fact \u2014 Reality; actuality; truth; as, he, in fact, excelled all the rest; the fact is, he was beaten.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Fact — Reality; actuality; truth; as, he, in fact, excelled all the rest; the fact is, he was beaten.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/f\u00e6kt \u0259nd \u0259\u02c8p\u026anj\u0259n/",
+   "ipa": "/fækt ənd əˈpɪnjən/",
    "stress_pattern": "content-word stress",
    "syllable_count": 5
   },
   "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_g10_12/g11/records/lesson-M3-L03/atom--grade-11--lesson-m3-l03--std--carried-in-rewrite--m3-l03-std-02.md, carrying objective 3Ri.13. Carrying line quoted: \"distinguishing between main ideas and supporting details and between fact and opinion\"",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "A fact is reality; actuality; truth \u2014 a statement of a thing done or existing, which can be checked. An opinion is a notion or conviction founded on probable evidence; belief stronger than impression, less strong than positive knowledge. Telling the two apart is the first critical-reading distinction."
+  "verified_definition": "A fact is reality; actuality; truth — a statement of a thing done or existing, which can be checked. An opinion is a notion or conviction founded on probable evidence; belief stronger than impression, less strong than positive knowledge. Telling the two apart is the first critical-reading distinction."
  },
  "couplers": {
   "back_coupler": {
@@ -82,7 +56,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Webster n. sense 3 under Fact states the fact pole exactly ('Reality; actuality; truth'); the opinion pole is Webster n. sense 1 under Opinion, read on the same entry face pass: 'a notion or conviction founded on probable evidence; belief stronger than impression, less strong than positive knowledge'. Together the two entries carry the distinction the record teaches.",
@@ -91,6 +65,35 @@
   "webster_1913_headword": "Fact"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000006",
+   "family": "ELICR",
+   "ordinal": 11,
+   "reinforcement_atom_id": "ATOM-ELICR-000002",
+   "remedial_atom_id": "ATOM-ELICR-000011",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "258ef3f68f43abfbba2ee46719ee33475dcac57150d1eb2367f4bbf530ea0e88",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.13 verbatim as quoted here. Carrying stock: canonical/scsa_g10_12/g11/records/lesson-M3-L03/atom--grade-11--lesson-m3-l03--std--carried-in-rewrite--m3-l03-std-02.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
   "covering_objective_code": "3Ri.13",
@@ -107,5 +110,31 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "4Ri.12",
+   "objective_text": "Begin to distinguish between fact and opinion in texts.",
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.13: the framework repeats this objective text at Stage 4 as 4Ri.12.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "5Ri.12",
+   "objective_text": "Distinguish between fact and opinion in a range of texts.",
+   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.13: the framework repeats this objective at Stage 5 as 5Ri.12 with stage-graded wording only — the 'Begin to' prefix of the primary text is dropped and the scope phrase reads 'in a range of texts' where the primary text reads 'in texts'; the skill substance is identical.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "6Ri.12",
+   "objective_text": "Distinguish between fact and opinion in a range of texts.",
+   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.13: the framework repeats this objective at Stage 6 as 6Ri.12 with stage-graded wording only — the 'Begin to' prefix of the primary text is dropped and the scope phrase reads 'in a range of texts' where the primary text reads 'in texts'; the skill substance is identical.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "fact and opinion"
 }

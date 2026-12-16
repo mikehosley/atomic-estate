@@ -6,17 +6,17 @@
   "stage": "Stage 6 (Grade 6)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'quote' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md is held in the atomic estate and was read in this pass.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Quote \u2014 To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Quote — To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/kw\u0259\u028at/",
+   "ipa": "/kwəʊt/",
    "stress_pattern": "primary",
    "syllable_count": 1
   },
@@ -58,15 +58,45 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Webster v.t. sense 1 states the record definition's core exactly: citing a passage by way of authority \u2014 the supporting move the objective names. The record's four-to-eight-word embedding rule is the carrying stock's discipline for doing it.",
+  "note": "Webster v.t. sense 1 states the record definition's core exactly: citing a passage by way of authority — the supporting move the objective names. The record's four-to-eight-word embedding rule is the carrying stock's discipline for doing it.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "To cite, as a passage from some author; to name, repeat, or adduce, as a passage from an author or speaker, by way of authority or illustration; as, to quote a passage from Homer.",
   "webster_1913_headword": "Quote"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000002",
+    "ATOM-ELICO-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000006",
+   "family": "ELICR",
+   "ordinal": 10,
+   "reinforcement_atom_id": "ATOM-ELICR-000002",
+   "remedial_atom_id": "ATOM-ELICR-000010",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "0654b3983858acb5beb0e23722b68b0dfb27557f0390ed592a45313d513b7842",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 6Ri.14 verbatim as quoted here. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--fused-exemplar--s03.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
   "covering_objective_code": "6Ri.14",

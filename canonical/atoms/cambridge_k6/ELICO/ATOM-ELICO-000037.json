@@ -1,50 +1,56 @@
 {
  "atom_id": "ATOM-ELICO-000037",
- "target_lexical_unit": "story",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Identify the characteristics of simple stories: a narration of what has occurred, told as a short narrative or tale of an incident",
   "objective_code": "1Ri.02",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'story' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Story — A narration or recital of that which has occurred… a short narrative; a tale.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "A narration or recital of that which has occurred; the relation of an incident or minor event; a short narrative; a tale; especially, a fictitious narrative less elaborate than a novel; a short romance (Webster 1913, 'Story', n., senses 1–2). A simple story is known by these marks: it tells what happened, it is short, and it turns on an incident rather than on the elaboration of a novel.",
-  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈstɔːri/",
-   "syllable_count": 2,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 2
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1)."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 1Ri.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "A narration or recital of that which has occurred; the relation of an incident or minor event; a short narrative; a tale; especially, a fictitious narrative less elaborate than a novel; a short romance (Webster 1913, 'Story', n., senses 1–2). A simple story is known by these marks: it tells what happened, it is short, and it turns on an incident rather than on the elaboration of a novel."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELICO-000001"
-   ],
-   "valid_preceding_syntactic_types": [
-    "READING_TASK",
-    "TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bstory\\b|\\bstories\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "ANSWER_SPAN"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000036",
+    "reinforcement_atom_id": "ATOM-ELICO-000001",
+    "remedial_atom_id": "ATOM-ELICO-000037"
+   },
    "semantic_transformation_rules": [
     "narrate_what_occurred",
     "short_incident_tale"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELICO-000037",
-    "reinforcement_atom_id": "ATOM-ELICO-000001",
-    "advancement_atom_id": "ATOM-ELICO-000036"
-   }
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "ANSWER_SPAN"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001"
+   ],
+   "trigger_patterns": [
+    "\\bstory\\b|\\bstories\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
   }
  },
  "definition_verification": {
@@ -53,27 +59,49 @@
   "date": "2026-12-15",
   "note": "Carrying lines (Webster 1913, 'Story', n., second entry): sense 1 — 'A narration or recital of that which has occurred; a description of past events; a history; a statement; a record.' Sense 2 — 'The relation of an incident or minor event; a short narrative; a tale; especially, a fictitious narrative less elaborate than a novel; a short romance.' The characteristics of a simple story are those two senses together: it narrates what has occurred, as a short narrative or tale of an incident, less elaborate than a novel.",
   "status": "VERIFIED",
-  "webster_1913_headword": "Story",
-  "webster_1913_entry_evidence": "1. A narration or recital of that which has occurred; a description of past events; a history; a statement; a record. 2. The relation of an incident or minor event; a short narrative; a tale; especially, a fictitious narrative less elaborate than a novel; a short romance."
+  "webster_1913_entry_evidence": "1. A narration or recital of that which has occurred; a description of past events; a history; a statement; a record. 2. The relation of an incident or minor event; a short narrative; a tale; especially, a fictitious narrative less elaborate than a novel; a short romance.",
+  "webster_1913_headword": "Story"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'story' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Story — A narration or recital of that which has occurred… a short narrative; a tale."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICO-000036",
+   "family": "ELICO",
+   "ordinal": 37,
+   "reinforcement_atom_id": "ATOM-ELICO-000001",
+   "remedial_atom_id": "ATOM-ELICO-000037",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "6fdabb3075acf959590553454e759157c1f1627180e4a89435575bc1782e6d00",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
   "covering_objective_code": "1Ri.02",
   "covering_objective_text_a3": "Identify the characteristics of simple stories.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.03 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.02 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.03 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.02 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -82,12 +110,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Ri.03",
    "objective_text": "Identify the characteristics of simple stories.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Ri.02: the framework repeats this objective text at Stage 2 as 2Ri.03.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "story"
 }

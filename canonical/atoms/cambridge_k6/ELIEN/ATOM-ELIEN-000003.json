@@ -5,6 +5,14 @@
   "objective_code": "3Ww.02",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'making — drop the e' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 140 is headed 'Words ending in e silent, generally drop the e in adding ing' and lists mak'ing, nam'ing, rul'ing, ach'ing, writ'ing, ex pir'ing; its retention list gives hoe'ing, singe'ing, change'a...",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -54,14 +62,6 @@
   "mcguffey_1879_evidence": "Lesson 140 is headed 'Words ending in e silent, generally drop the e in adding ing' and lists mak'ing, nam'ing, rul'ing, ach'ing, writ'ing, ex pir'ing; its retention list gives hoe'ing, singe'ing, change'a ble, trace'a ble, blue'ness; Lesson 144: 'If the word ends in e, r only is added' (bak'er); Lesson 37 lists care'ful ness; Lesson 147 lists fierce'ness, hoarse'ness.",
   "note": "Clause by clause: (i) 'a word ending in silent e drops the e before a vowel suffix' — carried in prose for -ing: Lesson 140's heading states the rule and its list gives the record's two examples literally (mak'ing, writ'ing); the same dropping before another vowel suffix is shown at Lesson 144 ('If the word ends in e, r only is added'). (ii) 'Before a consonant suffix the e stays (careful)' — carried by the book's listed forms, not by a prose sentence: care'ful ness (Lesson 37) keeps the e of care before -ful, and blue'ness (Lesson 140 retention list), fierce'ness and hoarse'ness (Lesson 147) keep it before -ness. (iii) Lesson 140's own stated retention case (the e kept 'when it is necessary to prevent a change of pronunciation, or to maintain the identity of a word' — hoe'ing, singe'ing, change'a ble) is an additional case and does not contradict clause (ii). Form of support named honestly: a prose rule for the dropping, listed forms for the staying; no clause left unsupported.",
   "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "status": "VERIFIED"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'making — drop the e' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 140 is headed 'Words ending in e silent, generally drop the e in adding ing' and lists mak'ing, nam'ing, rul'ing, ach'ing, writ'ing, ex pir'ing; its retention list gives hoe'ing, singe'ing, change'a...",
   "status": "VERIFIED"
  },
  "family_strand_disposition": {
@@ -150,6 +150,36 @@
   "verified_0058_strand_code": "Ww"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000002",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000004",
+   "family": "ELIEN",
+   "ordinal": 3,
+   "reinforcement_atom_id": "ATOM-ELIEN-000004",
+   "remedial_atom_id": "ATOM-ELIEN-000002",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "02407722aa0929fd4a5c138c88f583be532b180373f83573438055e8e4d2175d",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Add -s, -ed and -ing to verbs, including omitting -e before -ing; objective sits at Stage 3, the record at Stage 2 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 2 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 3.",
   "covering_objective_code": "3Ww.02",

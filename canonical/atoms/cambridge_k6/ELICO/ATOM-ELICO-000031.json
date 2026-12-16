@@ -1,78 +1,106 @@
 {
  "atom_id": "ATOM-ELICO-000031",
- "target_lexical_unit": "non-fiction text types",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Read and explore a range of simple non-fiction text types: history, biography, description, reflection and technical writing, each limited to facts",
   "objective_code": "1Ri.03",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Nesfield Manual Ch. XXVIII §386 read in the construction pass; evidence stands on this record's face in definition_verification.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The range of prose kinds that deal in fact rather than invention: technical or instructional writing, whose one aim is to instruct, and the literary non-fiction kinds — history (events of interest), biography (persons of interest), description (objects of interest) and reflection. Nesfield's Manual (Ch. XXVIII, §386) divides prose-compositions into Technical and Literary, and literary prose under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour; the non-fiction types are those whose writer is limited to facts.",
-  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/nɒnˈfɪkʃən tekst taɪps/",
-   "syllable_count": 5,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 1Ri.03; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1); at Stage 1 the framework's 'simple' is met by the graded, fact-limited kinds in Nesfield's scheme."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, J. C. Manual of English Grammar and Composition (1898), carrying objective 1Ri.03; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1); at Stage 1 the framework's 'simple' is met by the graded, fact-limited kinds in Nesfield's scheme.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "The range of prose kinds that deal in fact rather than invention: technical or instructional writing, whose one aim is to instruct, and the literary non-fiction kinds — history (events of interest), biography (persons of interest), description (objects of interest) and reflection. Nesfield's Manual (Ch. XXVIII, §386) divides prose-compositions into Technical and Literary, and literary prose under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour; the non-fiction types are those whose writer is limited to facts."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELICO-000014"
-   ],
-   "valid_preceding_syntactic_types": [
-    "READING_TASK",
-    "TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bnon-fiction\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "TEXT"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICO-000038",
+    "reinforcement_atom_id": "ATOM-ELICO-000014",
+    "remedial_atom_id": "ATOM-ELICO-000031"
+   },
    "semantic_transformation_rules": [
     "range_defines_exploration",
     "fact_distinguishes_nonfiction"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELICO-000031",
-    "reinforcement_atom_id": "ATOM-ELICO-000014",
-    "advancement_atom_id": "ATOM-ELICO-000038"
-   }
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "TEXT"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000014"
+   ],
+   "trigger_patterns": [
+    "\\bnon-fiction\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
   }
  },
  "definition_verification": {
   "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
+  "nesfield_manual_evidence": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §386, pp. 266–267): 'Prose-compositions may be divided into A, Technical or non-Literary; and B, Non-Technical or Literary. Literary prose may be further subdivided under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour.' Of the non-fiction kinds: 'Technical composition deals with those branches of study that concern the specialist… Its one aim is to instruct'; 'History deals with events of interest, Biography with persons of interest, and Description with objects of interest.' The range of non-fiction text types the learner reads and explores is this named range: technical/instructional writing, history, biography, description and reflection, each limited to facts (see §392).",
   "note": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §386, pp. 266–267): 'Prose-compositions may be divided into A, Technical or non-Literary; and B, Non-Technical or Literary. Literary prose may be further subdivided under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour.' Of the non-fiction kinds: 'Technical composition deals with those branches of study that concern the specialist… Its one aim is to instruct'; 'History deals with events of interest, Biography with persons of interest, and Description with objects of interest.' The range of non-fiction text types the learner reads and explores is this named range: technical/instructional writing, history, biography, description and reflection, each limited to facts (see §392).",
-  "status": "VERIFIED",
-  "nesfield_manual_evidence": "Carrying lines (Nesfield, Manual, Ch. XXVIII, §386, pp. 266–267): 'Prose-compositions may be divided into A, Technical or non-Literary; and B, Non-Technical or Literary. Literary prose may be further subdivided under the eight headings of History, Biography, Description, Reflection, Fiction, Persuasion, Censure, and Humour.' Of the non-fiction kinds: 'Technical composition deals with those branches of study that concern the specialist… Its one aim is to instruct'; 'History deals with events of interest, Biography with persons of interest, and Description with objects of interest.' The range of non-fiction text types the learner reads and explores is this named range: technical/instructional writing, history, biography, description and reflection, each limited to facts (see §392)."
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "date": "2026-12-15",
-  "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
-  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying sections were read in that source and checked as carrying the record's material.",
-  "evidence": "Nesfield Manual Ch. XXVIII §386 read in the construction pass; evidence stands on this record's face in definition_verification."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000014"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICO-000038",
+   "family": "ELICO",
+   "ordinal": 31,
+   "reinforcement_atom_id": "ATOM-ELICO-000014",
+   "remedial_atom_id": "ATOM-ELICO-000031",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "4f3f0136bccf38c288c3bbb5045edacc4a2d581fa49161925d7e4b64d8782ec8",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
   "covering_objective_code": "1Ri.03",
   "covering_objective_text_a3": "Read and explore a range of simple non-fiction text types.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, J. C. Manual of English Grammar and Composition (1898); carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.04, 3Ri.04, 4Ri.04, 5Ri.04, 6Ri.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.03 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.04, 3Ri.04, 4Ri.04, 5Ri.04, 6Ri.04 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.03 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -81,44 +109,45 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Ri.04",
    "objective_text": "Read and explore a range of simple non-fiction text types.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Ri.03: the framework repeats this objective text at Stage 2 as 2Ri.04.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "3Ri.04",
    "objective_text": "Read and explore a range of non-fiction text types.",
-   "stage": 3,
    "relation": "Cross-stage near-twin of this record's covering objective 1Ri.03: the framework repeats this objective at Stage 3 as 3Ri.04 with stage-graded wording only — the word 'simple' in the primary text ('simple non-fiction text types') is dropped at this stage, the scope reading 'a range of non-fiction text types'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "4Ri.04",
    "objective_text": "Read and explore a range of non-fiction text types.",
-   "stage": 4,
    "relation": "Cross-stage near-twin of this record's covering objective 1Ri.03: the framework repeats this objective at Stage 4 as 4Ri.04 with stage-graded wording only — the word 'simple' in the primary text ('simple non-fiction text types') is dropped at this stage, the scope reading 'a range of non-fiction text types'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Ri.04",
    "objective_text": "Read and explore a range of non-fiction text types.",
-   "stage": 5,
    "relation": "Cross-stage near-twin of this record's covering objective 1Ri.03: the framework repeats this objective at Stage 5 as 5Ri.04 with stage-graded wording only — the word 'simple' in the primary text ('simple non-fiction text types') is dropped at this stage, the scope reading 'a range of non-fiction text types'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Ri.04",
    "objective_text": "Read and explore a range of non-fiction text types.",
-   "stage": 6,
    "relation": "Cross-stage near-twin of this record's covering objective 1Ri.03: the framework repeats this objective at Stage 6 as 6Ri.04 with stage-graded wording only — the word 'simple' in the primary text ('simple non-fiction text types') is dropped at this stage, the scope reading 'a range of non-fiction text types'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "non-fiction text types"
 }

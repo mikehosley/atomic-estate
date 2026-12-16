@@ -1,7 +1,7 @@
 {
  "atom_id": "ATOM-ELICR-000023",
  "cambridge_k6_mapping": {
-  "description": "Comment on how a writer influences the reaction of readers, including how they present characters and settings and evoke particular moods \u2014 a temporary state of mind in regard to passion or feeling, such as suspense, anger or excitement",
+  "description": "Comment on how a writer influences the reaction of readers, including how they present characters and settings and evoke particular moods — a temporary state of mind in regard to passion or feeling, such as suspense, anger or excitement",
   "objective_code": "6Ri.11",
   "stage": "Stage 6 (Grade 6)"
  },
@@ -10,19 +10,19 @@
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Mood \u2014 Temper of mind; temporary state of the mind in regard to passion or feeling; Suspense n. 1.",
+  "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Mood — Temper of mind; temporary state of the mind in regard to passion or feeling; Suspense n. 1.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/mu\u02d0d/",
+   "ipa": "/muːd/",
    "stress_pattern": "primary",
    "syllable_count": 1
   },
   "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), with the writer's influence on readers instanced from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 6Ri.11; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "Temper of mind; temporary state of the mind in regard to passion or feeling; humor; as, a melancholy mood. A writer evokes such a mood in readers as persuasion influences the will 'by means of words': Nesfield's Mark Antony, having obtained a hearing, 'begins to correct their judgment of Caesar... and finally so exasperates them that they seize lighted torches and run off to Brutus's house' \u2014 anger worked up by presentation and arrangement. Suspense, the framework's first named mood, is 'a state of uncertainty and expectation, with anxiety or apprehension'."
+  "verified_definition": "Temper of mind; temporary state of the mind in regard to passion or feeling; humor; as, a melancholy mood. A writer evokes such a mood in readers as persuasion influences the will 'by means of words': Nesfield's Mark Antony, having obtained a hearing, 'begins to correct their judgment of Caesar... and finally so exasperates them that they seize lighted torches and run off to Brutus's house' — anger worked up by presentation and arrangement. Suspense, the framework's first named mood, is 'a state of uncertainty and expectation, with anxiety or apprehension'."
  },
  "couplers": {
   "back_coupler": {
@@ -58,14 +58,43 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Carrying lines: Webster 1913 'Mood' (temper entry) states what a mood is; 'Suspense' n. 1 states the framework's named mood. Nesfield Manual \u00a7394 defines the writer's influence ('Persuasion is the art of influencing the will of another by means of words') and \u00a7394(c) instances a reaction evoked to the point of action in the Antony passage; presentation of characters and settings is carried by the companion record ATOM-ELICR-000016 (character, 4Ri.08).",
+  "note": "Carrying lines: Webster 1913 'Mood' (temper entry) states what a mood is; 'Suspense' n. 1 states the framework's named mood. Nesfield Manual §394 defines the writer's influence ('Persuasion is the art of influencing the will of another by means of words') and §394(c) instances a reaction evoked to the point of action in the Antony passage; presentation of characters and settings is carried by the companion record ATOM-ELICR-000016 (character, 4Ri.08).",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Mood, n.: 'Temper of mind; temporary state of the mind in regard to passion or feeling; humor; as, a melancholy mood; a suppliant mood.' Suspense, n. 1: 'The state of being suspended; specifically, a state of uncertainty and expectation, with anxiety or apprehension; indetermination; indecision; as, the suspense of a person waiting for the verdict of a jury.'",
   "webster_1913_headword": "Mood"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000016"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000026",
+   "family": "ELICR",
+   "ordinal": 23,
+   "reinforcement_atom_id": "ATOM-ELICR-000006",
+   "remedial_atom_id": "ATOM-ELICR-000023",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "191b137ee60c10fd950e33f0e3a39fed385f120c3420f013eba22a7cc82d4945",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.11 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Mood and Suspense (Knowledge Bank 038); Nesfield Manual \u00a7394 (Knowledge Bank 033); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.11 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Mood and Suspense (Knowledge Bank 038); Nesfield Manual §394 (Knowledge Bank 033); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ri.11",
   "covering_objective_text_a3": "Comment on how a writer influences the reaction of readers, including how they present characters and settings, and evoke particular moods (e.g. suspense, anger, excitement).",
   "date": "2026-12-15",

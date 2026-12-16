@@ -1,7 +1,7 @@
 {
  "atom_id": "ATOM-ELICR-000017",
  "cambridge_k6_mapping": {
-  "description": "Identify the viewpoint from which a story is told \u2014 the relative position from which its events are seen and related",
+  "description": "Identify the viewpoint from which a story is told — the relative position from which its events are seen and related",
   "objective_code": "4Ri.17",
   "stage": "Stage 4 (Grade 4)"
  },
@@ -10,19 +10,19 @@
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Point \u2014 Point of view: the relative position from which anything is seen or any subject is considered.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Point — Point of view: the relative position from which anything is seen or any subject is considered.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/p\u0254\u026ant \u0259v vju\u02d0/",
+   "ipa": "/pɔɪnt əv vjuː/",
    "stress_pattern": "content-word stress",
    "syllable_count": 3
   },
   "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), with the telling positions instanced from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 4Ri.17; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "The relative position from which anything is seen or any subject is considered. A story is told from a point of view: the position of the one who relates it, and the position colours the telling \u2014 Nesfield's biography chapter instances a life 'written from the point of view of an admirer, nay, of a disciple'. His forms of composition mark the positions a telling can take: narration, where the subject is expressed 'in the form of continuous narrative', and dramatic composition, where 'the whole of the story... is told in the conversations of the dramatis personae'."
+  "verified_definition": "The relative position from which anything is seen or any subject is considered. A story is told from a point of view: the position of the one who relates it, and the position colours the telling — Nesfield's biography chapter instances a life 'written from the point of view of an admirer, nay, of a disciple'. His forms of composition mark the positions a telling can take: narration, where the subject is expressed 'in the form of continuous narrative', and dramatic composition, where 'the whole of the story... is told in the conversations of the dramatis personae'."
  },
  "couplers": {
   "back_coupler": {
@@ -58,14 +58,43 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Carrying line (Webster 1913, Point, collocations): 'Point of view, the relative position from which anything is seen or any subject is considered' \u2014 the record definition's core. Nesfield Manual \u00a7389 instances the position at work in a telling ('written from the point of view of an admirer, nay, of a disciple'), and \u00a7\u00a7398(3), 401 mark narration and dramatic telling as the positions from which a story can be told. This record is the Stage 4 story-specific companion to ATOM-ELICR-000008 (viewpoint, 5Ri.17).",
+  "note": "Carrying line (Webster 1913, Point, collocations): 'Point of view, the relative position from which anything is seen or any subject is considered' — the record definition's core. Nesfield Manual §389 instances the position at work in a telling ('written from the point of view of an admirer, nay, of a disciple'), and §§398(3), 401 mark narration and dramatic telling as the positions from which a story can be told. This record is the Stage 4 story-specific companion to ATOM-ELICR-000008 (viewpoint, 5Ri.17).",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Point of view, the relative position from which anything is seen or any subject is considered.",
   "webster_1913_headword": "Point of view (under Point)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000008"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000026",
+   "family": "ELICR",
+   "ordinal": 17,
+   "reinforcement_atom_id": "ATOM-ELICR-000008",
+   "remedial_atom_id": "ATOM-ELICR-000017",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "e541e186957e1638c1ad01604e6d90965c920226593662934b83dfe0a0c9c59d",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Point (Knowledge Bank 038); Nesfield Manual \u00a7\u00a7389, 398, 401 (Knowledge Bank 033); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Point (Knowledge Bank 038); Nesfield Manual §§389, 398, 401 (Knowledge Bank 033); carrying line quoted in definition_verification.",
   "covering_objective_code": "4Ri.17",
   "covering_objective_text_a3": "Identify the viewpoint from which a story is told.",
   "date": "2026-12-15",

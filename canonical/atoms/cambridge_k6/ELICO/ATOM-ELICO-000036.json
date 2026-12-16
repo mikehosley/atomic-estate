@@ -1,81 +1,109 @@
 {
  "atom_id": "ATOM-ELICO-000036",
- "target_lexical_unit": "illustration",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Identify the contribution of visual elements in simple stories and poems: illustrations designed and engraved specially for the lessons in which they occur",
   "objective_code": "1Ri.01",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held as Knowledge Bank 026.",
+  "basis": "Cited source held as Knowledge Bank 026 (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's target unit 'illustration' was checked against that source's Preface, and the Preface was checked as carrying the record's material.",
+  "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "date": "2026-12-15",
+  "evidence": "Preface point 4 read in the construction pass; evidence stands on this record's face in definition_verification.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "A picture designed to decorate a volume or elucidate a literary work (Webster 1913, 'Illustration', n. 3). In the First Reader the contribution is stated on the book's face (Preface, point 4): 'The illustrations have been designed and engraved specially for the lessons in which they occur. Many of the engravings will serve admirably as the basis for oral lessons in language' — the picture belongs to its lesson and carries work of its own.",
-  "public_domain_source_citation": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˌɪləˈstreɪʃən/",
-   "syllable_count": 4,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 4
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's First Eclectic Reader, Revised Edition (1879), carrying objective 1Ri.01; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1)."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's First Eclectic Reader, Revised Edition (1879), carrying objective 1Ri.01; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1).",
+  "public_domain_source_citation": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+  "verified_definition": "A picture designed to decorate a volume or elucidate a literary work (Webster 1913, 'Illustration', n. 3). In the First Reader the contribution is stated on the book's face (Preface, point 4): 'The illustrations have been designed and engraved specially for the lessons in which they occur. Many of the engravings will serve admirably as the basis for oral lessons in language' — the picture belongs to its lesson and carries work of its own."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELICO-000014"
-   ],
-   "valid_preceding_syntactic_types": [
-    "READING_TASK",
-    "TEXT"
-   ],
-   "trigger_patterns": [
-    "\\billustration\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "SPOKEN_RESPONSE"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000027",
+    "reinforcement_atom_id": "ATOM-ELICO-000014",
+    "remedial_atom_id": "ATOM-ELICO-000036"
+   },
    "semantic_transformation_rules": [
     "picture_elucidates_text",
     "image_made_for_lesson"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELICO-000036",
-    "reinforcement_atom_id": "ATOM-ELICO-000014",
-    "advancement_atom_id": "ATOM-ELICR-000027"
-   }
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "SPOKEN_RESPONSE"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000014"
+   ],
+   "trigger_patterns": [
+    "\\billustration\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "READING_TASK",
+    "TEXT"
+   ]
   }
  },
  "definition_verification": {
   "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held as Knowledge Bank 026. Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
   "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
   "date": "2026-12-15",
+  "mcguffey_1879_entry_evidence": "Preface, point 4: 'The illustrations have been designed and engraved specially for the lessons in which they occur.'",
+  "mcguffey_1879_headword": "Preface, point 4",
   "note": "Carrying lines (McGuffey's First Eclectic Reader, Preface, point 4): 'The illustrations have been designed and engraved specially for the lessons in which they occur. Many of the engravings will serve admirably as the basis for oral lessons in language.' The visual element is made for the lesson it stands in and itself carries lesson work. Dictionary check (Webster 1913, 'Illustration', n. 3): 'A picture designed to decorate a volume or elucidate a literary work.'",
   "status": "VERIFIED",
-  "webster_1913_headword": "Illustration",
   "webster_1913_entry_evidence": "3. A picture designed to decorate a volume or elucidate a literary work.",
-  "mcguffey_1879_entry_evidence": "Preface, point 4: 'The illustrations have been designed and engraved specially for the lessons in which they occur.'",
-  "mcguffey_1879_headword": "Preface, point 4"
+  "webster_1913_headword": "Illustration"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
-  "date": "2026-12-15",
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14640 text of McGuffey's First Eclectic Reader, Revised Edition (1879) (https://www.gutenberg.org/cache/epub/14640/pg14640.txt); the cited source is held as Knowledge Bank 026.",
-  "basis": "Cited source held as Knowledge Bank 026 (McGuffey's First Eclectic Reader, Revised Edition, 1879; Project Gutenberg #14640); the record's target unit 'illustration' was checked against that source's Preface, and the Preface was checked as carrying the record's material.",
-  "evidence": "Preface point 4 read in the construction pass; evidence stands on this record's face in definition_verification."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000014"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000027",
+   "family": "ELICO",
+   "ordinal": 36,
+   "reinforcement_atom_id": "ATOM-ELICO-000014",
+   "remedial_atom_id": "ATOM-ELICO-000036",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "3ac39b8b38b922d390771665f37fd1e2a2edb03b6fb5d61a9bcfc24ff8805084",
+   "substrate_ref": "McGuffey's First Eclectic Reader, Revised Edition (1879)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's First Eclectic Reader, Revised Edition (1879); carrying line quoted in definition_verification.",
   "covering_objective_code": "1Ri.01",
   "covering_objective_text_a3": "Read and explore a range of simple stories and poems, including identifying the contribution of any visual elements.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's First Eclectic Reader, Revised Edition (1879); carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.01 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.01 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -84,12 +112,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Ri.02",
    "objective_text": "Read and explore a range of simple stories and poems, including identifying the contribution of any visual elements.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Ri.01: the framework repeats this objective text at Stage 2 as 2Ri.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "illustration"
 }

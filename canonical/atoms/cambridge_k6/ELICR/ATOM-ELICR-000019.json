@@ -1,7 +1,7 @@
 {
  "atom_id": "ATOM-ELICR-000019",
  "cambridge_k6_mapping": {
-  "description": "Locate and use relevant information \u2014 knowledge that bears upon the case in hand \u2014 from a single text or from different texts",
+  "description": "Locate and use relevant information — knowledge that bears upon the case in hand — from a single text or from different texts",
   "objective_code": "5Ri.14",
   "stage": "Stage 5 (Grade 5)"
  },
@@ -16,13 +16,13 @@
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8rel\u0259v\u0259nt \u02cc\u026anf\u0259\u02c8me\u026a\u0283\u0259n/",
+   "ipa": "/ˈreləvənt ˌɪnfəˈmeɪʃən/",
    "stress_pattern": "content-word stress",
    "syllable_count": 6
   },
   "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), carrying objective 5Ri.14; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "Knowledge derived from reading, observation, or instruction, that bears upon the case in hand. Webster defines information as knowledge 'derived from reading, observation, or instruction', and relevant as 'bearing upon, or properly applying to, the case in hand; pertinent; applicable'. The reader locates it by examining the text quickly, from point to point, in search of the specific thing required, and uses what bears on the question \u2014 drawn from a single text or from different texts."
+  "verified_definition": "Knowledge derived from reading, observation, or instruction, that bears upon the case in hand. Webster defines information as knowledge 'derived from reading, observation, or instruction', and relevant as 'bearing upon, or properly applying to, the case in hand; pertinent; applicable'. The reader locates it by examining the text quickly, from point to point, in search of the specific thing required, and uses what bears on the question — drawn from a single text or from different texts."
  },
  "couplers": {
   "back_coupler": {
@@ -64,6 +64,35 @@
   "webster_1913_headword": "Information; Relevant"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000018"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000024",
+   "family": "ELICR",
+   "ordinal": 19,
+   "reinforcement_atom_id": "ATOM-ELICR-000018",
+   "remedial_atom_id": "ATOM-ELICR-000019",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "2e8f9b54bd57baf8b1971bb973493601c4c3927410a814559c45f5d7d4640437",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.14 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Information, Relevant and Scan (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "5Ri.14",

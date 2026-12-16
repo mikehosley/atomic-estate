@@ -10,13 +10,13 @@
   "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material. The target unit 'character' was additionally checked the same day against Webster's Revised Unabridged Dictionary (1913), Knowledge Bank 038.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7\u00a7390, 392(3), 398(1).",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §§390, 392(3), 398(1).",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8k\u00e6r\u0259kt\u0259/",
+   "ipa": "/ˈkærəktə/",
    "stress_pattern": "primary",
    "syllable_count": 3
   },
@@ -58,15 +58,44 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md). Dictionary check: Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Nesfield Manual \u00a7392(3): 'A novel is a tale that turns chiefly on manners and character... In such writings personal character is shown less by startling adventures than by trivial incidents.' \u00a7398(1): 'Those novelists who make the imitation of nature the secret of their art, cause their actors to talk in a manner suited to their respective characters and ranks.' \u00a7390: 'Under this heading we place that kind of composition which describes objects, as distinct from history or biography, which relates events, public or private'; its models 'describe countries and places of world-wide interest... and give graphic descriptions of natural scenery.'",
-  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII \u00a7\u00a7390, 392, 398): character is developed by incident and by the character's own words (the key words and phrases the objective asks the reader to identify); setting is developed by description of objects and places. Webster 1913 sense check: 'Character' is both the sum of distinguishing qualities and one of the persons of a drama or novel.",
+  "nesfield_manual_evidence": "Nesfield Manual §392(3): 'A novel is a tale that turns chiefly on manners and character... In such writings personal character is shown less by startling adventures than by trivial incidents.' §398(1): 'Those novelists who make the imitation of nature the secret of their art, cause their actors to talk in a manner suited to their respective characters and ranks.' §390: 'Under this heading we place that kind of composition which describes objects, as distinct from history or biography, which relates events, public or private'; its models 'describe countries and places of world-wide interest... and give graphic descriptions of natural scenery.'",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §§390, 392, 398): character is developed by incident and by the character's own words (the key words and phrases the objective asks the reader to identify); setting is developed by description of objects and places. Webster 1913 sense check: 'Character' is both the sum of distinguishing qualities and one of the persons of a drama or novel.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Sense 3: 'The peculiar quality, or the sum of qualities, by which a person or a thing is distinguished from others; the stamp impressed by nature, education, or habit; that which a person or thing really is; nature; disposition.' Sense 10: 'One of the persons of a drama or novel.'",
   "webster_1913_headword": "Character"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000023",
+   "family": "ELICR",
+   "ordinal": 16,
+   "reinforcement_atom_id": "ATOM-ELICR-000010",
+   "remedial_atom_id": "ATOM-ELICR-000016",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "c1f9209f676f557515e243ee968498b1b44fde7c21c5b64a546dd790ae2e2807",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII \u00a7\u00a7390, 392, 398 (Knowledge Bank 033); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 4Ri.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield Manual Ch. XXVIII §§390, 392, 398 (Knowledge Bank 033); carrying line quoted in definition_verification.",
   "covering_objective_code": "4Ri.08",
   "covering_objective_text_a3": "Explain how settings and characters are developed, identifying key words and phrases from the story.",
   "date": "2026-12-15",

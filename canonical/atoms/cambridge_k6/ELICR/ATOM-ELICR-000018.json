@@ -16,7 +16,7 @@
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8sk\u026am\u026a\u014b \u0259nd \u02c8sk\u00e6n\u026a\u014b/",
+   "ipa": "/ˈskɪmɪŋ ənd ˈskænɪŋ/",
    "stress_pattern": "content-word stress",
    "syllable_count": 5
   },
@@ -58,12 +58,41 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Carrying lines (Webster 1913): 'Skim' v.t. sense 4 states skimming's reading act and its yield (the principal facts or thoughts); 'Scan' v.t. sense 4 states scanning's reading act and its object (something specific). The choice between them is the framework's 'depending on the type of information required': principal facts \u2014 skim; a specific item \u2014 scan.",
+  "note": "Carrying lines (Webster 1913): 'Skim' v.t. sense 4 states skimming's reading act and its yield (the principal facts or thoughts); 'Scan' v.t. sense 4 states scanning's reading act and its object (something specific). The choice between them is the framework's 'depending on the type of information required': principal facts — skim; a specific item — scan.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Skim, v.t. 4: 'Fig.: To read or examine superficially and rapidly, in order to cull the principal facts or thoughts; as, to skim a book or a newspaper.' Scan, v.t. 4: 'To examine quickly, from point to point, in search of something specific; as, to scan an article for mention of a particular person.'",
   "webster_1913_headword": "Skim; Scan"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000024",
+   "family": "ELICR",
+   "ordinal": 18,
+   "reinforcement_atom_id": "ATOM-ELICR-000019",
+   "remedial_atom_id": "ATOM-ELICR-000018",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "b33ad07bc84b50718198d07269edef509310b5cfdbc509ce56c99ce73dbf905c",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Skim and Scan (Knowledge Bank 038); carrying line quoted in definition_verification.",
   "covering_objective_code": "5Ri.13",

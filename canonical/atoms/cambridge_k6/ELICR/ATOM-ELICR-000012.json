@@ -1,68 +1,26 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "1Ri.09",
-   "objective_text": "Explore implicit meanings in simple texts.",
-   "stage": 1,
-   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 1 as 1Ri.09 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "2Ri.10",
-   "objective_text": "Explore implicit meanings in simple texts.",
-   "stage": 2,
-   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 2 as 2Ri.10 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "4Ri.09",
-   "objective_text": "Explore implicit meanings in a range of texts.",
-   "stage": 4,
-   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 4 as 4Ri.09.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "5Ri.09",
-   "objective_text": "Explore implicit meanings in a range of texts.",
-   "stage": 5,
-   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 5 as 5Ri.09.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "6Ri.08",
-   "objective_text": "Explore implicit meanings in a range of texts.",
-   "stage": 6,
-   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 6 as 6Ri.08.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELICR-000012",
  "cambridge_k6_mapping": {
-  "description": "Explore what a text implies but does not say outright \u2014 the meaning carried beneath the surface words",
+  "description": "Explore what a text implies but does not say outright — the meaning carried beneath the surface words",
   "objective_code": "3Ri.10",
   "stage": "Stage 3 (Grade 3)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'implication' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md is held in the atomic estate and was read in this pass.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Implication \u2014 An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Implication — An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02cc\u026ampl\u026a\u02c8ke\u026a\u0283\u0259n/",
+   "ipa": "/ˌɪmplɪˈkeɪʃən/",
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md, carrying objective 3Ri.10. Carrying line quoted: \"Connect a poetic sound or form choice, or a dramatic stage direction, to the hidden subtext beneath it \u2014 never to the surface literal action alone\"",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md, carrying objective 3Ri.10. Carrying line quoted: \"Connect a poetic sound or form choice, or a dramatic stage direction, to the hidden subtext beneath it — never to the surface literal action alone\"",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "An implying, or that which is implied, but not expressed; something which may fairly be understood, though not expressed in words. An implication is the hidden meaning beneath a text's surface: the reader connects a clue in the text to the subtext it carries, never to the surface literal action alone."
  },
@@ -100,15 +58,45 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Webster n. sense 2 states the record definition's core exactly: what is implied but not expressed \u2014 the implicit meaning the objective names. Note on the unit: 'subtext', the carrying stock's own term, has no entry in Webster's Revised Unabridged Dictionary (1913) (entry face checked 2026-12-15; no entry), so the unit is cut as 'implication', the 1913 headword carrying the same sense.",
+  "note": "Webster n. sense 2 states the record definition's core exactly: what is implied but not expressed — the implicit meaning the objective names. Note on the unit: 'subtext', the carrying stock's own term, has no entry in Webster's Revised Unabridged Dictionary (1913) (entry face checked 2026-12-15; no entry), so the unit is cut as 'implication', the 1913 headword carrying the same sense.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "An implying, or that which is implied, but not expressed; an inference, or something which may fairly be understood, though not expressed in words.",
   "webster_1913_headword": "Implication"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000001",
+    "ATOM-ELICO-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000001",
+   "family": "ELICR",
+   "ordinal": 12,
+   "reinforcement_atom_id": "ATOM-ELICR-000003",
+   "remedial_atom_id": "ATOM-ELICR-000012",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "e73fa6604998a5ff7e127d6cb8a2ae243af12d0e0ef1eea576bc51efaeabe75b",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Ri.10 verbatim as quoted here. Carrying stock: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s08.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
   "covering_objective_code": "3Ri.10",
@@ -125,5 +113,47 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "1Ri.09",
+   "objective_text": "Explore implicit meanings in simple texts.",
+   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 1 as 1Ri.09 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
+   "stage": 1,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "2Ri.10",
+   "objective_text": "Explore implicit meanings in simple texts.",
+   "relation": "Cross-stage near-twin of this record's covering objective 3Ri.10: the framework repeats this objective at Stage 2 as 2Ri.10 with stage-graded wording only — the scope phrase reads 'in simple texts' at Stages 1–2 where the primary text reads 'in a range of texts'; the skill substance is identical.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "4Ri.09",
+   "objective_text": "Explore implicit meanings in a range of texts.",
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 4 as 4Ri.09.",
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "5Ri.09",
+   "objective_text": "Explore implicit meanings in a range of texts.",
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 5 as 5Ri.09.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "6Ri.08",
+   "objective_text": "Explore implicit meanings in a range of texts.",
+   "relation": "Cross-stage twin of this record's covering objective 3Ri.10: the framework repeats this objective text at Stage 6 as 6Ri.08.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "implication"
 }

@@ -5,6 +5,14 @@
   "objective_code": "3Ww.02",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'running — double the consonant' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 139: 'The last letter is doubled when the word ends with a single consonant preceded by a single vowel', listing plan'ning, win'ning, stop'ping, gun'ning, bid'ding, rob'bing, with a contrast list that...",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -54,14 +62,6 @@
   "mcguffey_1879_evidence": "Lesson 139: 'The last letter is doubled when the word ends with a single consonant preceded by a single vowel', listing plan'ning, win'ning, stop'ping, gun'ning, bid'ding, rob'bing, with a contrast list that does not double (act'ing, fail'ing, mean'ing, build'ing); Lesson 142, of the affix -ed: 'the last letter is doubled in words of one syllable, or in words accented on the last syllable, when they end with a single consonant preceded by a single vowel; as, wed, wed'ded', listing tap'ped, rub'bed, fit'ted, o mit'ted; Lesson 2, Short Sound of U, lists rub, tug, run, sung; Lesson 5 lists stop among plod, drug, shut.",
   "note": "Clause by clause: (i) 'when a short-vowel word ends in one consonant, double that consonant before -ing' — carried in prose: Lesson 139 states the doubling rule on exactly the record's conditions (a single consonant preceded by a single vowel) and lists stop'ping; run and stop both stand in the book's own short-vowel lists (Lesson 2, Short Sound of U; Lesson 5), and the Table of Vocals sets those short sounds against the long sounds. (ii) 'or -ed' — carried in prose: Lesson 142 states the same doubling rule for the affix -ed ('as, wed, wed'ded'). (iii) the example pairs — stop's doubled form is listed literally in its -ing shape (stop'ping); running and stopped are not themselves listed, and are the stated rule's direct applications to the book's listed base words run and stop. (iv) 'The doubling protects the short vowel' — carried in the rule's own form, not as a purpose sentence: both lessons make the single (short) vowel the condition of doubling, and Lesson 139's contrast list (act'ing, fail'ing, mean'ing) shows no doubling where the vowel is not single and short. Form of support named honestly: prose rule statements in Lessons 139 and 142, with graded lists; no clause left unsupported.",
   "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "status": "VERIFIED"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'running — double the consonant' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 139: 'The last letter is doubled when the word ends with a single consonant preceded by a single vowel', listing plan'ning, win'ning, stop'ping, gun'ning, bid'ding, rob'bing, with a contrast list that...",
   "status": "VERIFIED"
  },
  "family_strand_disposition": {
@@ -150,6 +150,36 @@
   "verified_0058_strand_code": "Ww"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000001",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000003",
+   "family": "ELIEN",
+   "ordinal": 2,
+   "reinforcement_atom_id": "ATOM-ELIEN-000003",
+   "remedial_atom_id": "ATOM-ELIEN-000001",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "970cc24c220893ab5f488cc17d62339ab113b00a2600601ff2c55e78dcf107fe",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Add -s, -ed and -ing to verbs, including doubling consonants where necessary; objective sits at Stage 3, the record at Stage 2 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 2 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 3.",
   "covering_objective_code": "3Ww.02",

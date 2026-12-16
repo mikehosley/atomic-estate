@@ -5,6 +5,14 @@
   "objective_code": "4Ww.02",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'babies — plural -ies' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 137: 'Words in which Y final is changed into ies in the Plural', listing skies, la'dies, du'ties, can'dies, tro'phies, gal'ler ies; Lesson 138 lists the plurals toys, drays, buoys, mon'eys, tur'keys,... Spot-check in this pass: Lesson 137 was re-read in the local McGuffey text (/tmp/gaptranche/mcguffey_spelling.txt) — 'Words in which Y final is changed into ies in the Plural' confirmed.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -54,14 +62,6 @@
   "mcguffey_1879_evidence": "Lesson 137: 'Words in which Y final is changed into ies in the Plural', listing skies, la'dies, du'ties, can'dies, tro'phies, gal'ler ies; Lesson 138 lists the plurals toys, drays, buoys, mon'eys, tur'keys, Sat'ur days, hol'i days, mon'keys, jour'neys (its heading in the plain text reads 'Words ending in Y which form the Plural by adding a'; the listed forms themselves all end in -s).",
   "note": "Clause by clause: (i) 'nouns ending in consonant + y form the plural with -ies' — carried by Lesson 137's heading statement and its list (la'dies, du'ties, can'dies, tro'phies); baby -> babies and city -> cities are not themselves listed and are the stated rule's direct applications. (ii) 'Vowel + y takes plain -s (days, boys)' — carried by Lesson 138's list of vowel+y plurals keeping y and adding s (toys, buoys, mon'keys, tur'keys, jour'neys); days is carried inside Sat'ur days and hol'i days; boys is not listed, and buoys and toys are the same oy shape with the same -s plural. Form of support named honestly: a heading rule statement with graded plural lists in Lessons 137-138; no clause left unsupported.",
   "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "status": "VERIFIED"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'babies — plural -ies' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 137: 'Words in which Y final is changed into ies in the Plural', listing skies, la'dies, du'ties, can'dies, tro'phies, gal'ler ies; Lesson 138 lists the plurals toys, drays, buoys, mon'eys, tur'keys,... Spot-check in this pass: Lesson 137 was re-read in the local McGuffey text (/tmp/gaptranche/mcguffey_spelling.txt) — 'Words in which Y final is changed into ies in the Plural' confirmed.",
   "status": "VERIFIED"
  },
  "family_strand_disposition": {
@@ -150,6 +150,36 @@
   "verified_0058_strand_code": "Ww"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000005",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000007",
+   "family": "ELIEN",
+   "ordinal": 6,
+   "reinforcement_atom_id": "ATOM-ELIEN-000007",
+   "remedial_atom_id": "ATOM-ELIEN-000005",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "19ed1272521e691bbf6a35fa1c7a99271f783f6a0e8839608182151a225661d1",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Spelling patterns for pluralisation, including -y/-ies; objective sits at Stage 4, the record at Stage 2 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 2 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 4.",
   "covering_objective_code": "4Ww.02",

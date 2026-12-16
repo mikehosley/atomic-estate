@@ -1,7 +1,7 @@
 {
  "atom_id": "ATOM-ELICR-000026",
  "cambridge_k6_mapping": {
-  "description": "Distinguish between texts with a writer's voice \u2014 the writer's own language, words and expression \u2014 and texts with a narrator's voice, where one who narrates relates the series of events",
+  "description": "Distinguish between texts with a writer's voice — the writer's own language, words and expression — and texts with a narrator's voice, where one who narrates relates the series of events",
   "objective_code": "6Ri.17",
   "stage": "Stage 6 (Grade 6)"
  },
@@ -10,19 +10,19 @@
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Narrator \u2014 One who narrates; one who relates a series of events or transactions; Voice n. 5.",
+  "evidence": "Entries read in the construction pass; evidence stands on this record's face in definition_verification: Narrator — One who narrates; one who relates a series of events or transactions; Voice n. 5.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/n\u0259\u02c8re\u026at\u0259/",
+   "ipa": "/nəˈreɪtə/",
    "stress_pattern": "primary",
    "syllable_count": 3
   },
   "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913) (Knowledge Bank 038), with the forms of telling instanced from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), carrying objective 6Ri.17; carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "One who narrates; one who relates a series of events or transactions. Where the events are related by such a narrator, the voice the reader hears is the narrator's; where the writer speaks in his own person, the voice is the writer's \u2014 voice in Webster's sense of 'language; words; speech; expression; signification of feeling or opinion'. Nesfield's forms of prose mark the same boundary: narration expresses its subject 'in the form of continuous narrative', while in dramatic composition 'the whole of the story... is told in the conversations of the dramatis personae', with no relating voice between reader and speakers."
+  "verified_definition": "One who narrates; one who relates a series of events or transactions. Where the events are related by such a narrator, the voice the reader hears is the narrator's; where the writer speaks in his own person, the voice is the writer's — voice in Webster's sense of 'language; words; speech; expression; signification of feeling or opinion'. Nesfield's forms of prose mark the same boundary: narration expresses its subject 'in the form of continuous narrative', while in dramatic composition 'the whole of the story... is told in the conversations of the dramatis personae', with no relating voice between reader and speakers."
  },
  "couplers": {
   "back_coupler": {
@@ -58,16 +58,45 @@
   "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Nesfield check: Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "note": "Carrying lines: Webster 1913 'Narrator' states who a narrator is; 'Voice' n. 5 states what a voice is in the language sense ('language; words; speech; expression; signification of feeling or opinion'), which is what makes a voice attributable \u2014 to the writer speaking in his own person, or to the narrator who relates the events. Nesfield Manual \u00a7\u00a7398(3), 401 instance the forms of telling across which the distinction is drawn.",
+  "note": "Carrying lines: Webster 1913 'Narrator' states who a narrator is; 'Voice' n. 5 states what a voice is in the language sense ('language; words; speech; expression; signification of feeling or opinion'), which is what makes a voice attributable — to the writer speaking in his own person, or to the narrator who relates the events. Nesfield Manual §§398(3), 401 instance the forms of telling across which the distinction is drawn.",
   "status": "VERIFIED",
   "webster_1913_entry_evidence": "Narrator, n.: 'One who narrates; one who relates a series of events or transactions.' Voice, n. 5: 'Language; words; speech; expression; signification of feeling or opinion.'",
   "webster_1913_headword": "Narrator"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000017"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000008",
+   "family": "ELICR",
+   "ordinal": 26,
+   "reinforcement_atom_id": "ATOM-ELICR-000017",
+   "remedial_atom_id": "ATOM-ELICR-000026",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "f0eba560b9e5723dd841bf7ba4ed4ecbf8473605da9d7ee116188b8990d164bc",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Narrator and Voice (Knowledge Bank 038); Nesfield Manual \u00a7\u00a7398, 401 (Knowledge Bank 033); carrying line quoted in definition_verification.",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 6Ri.17 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster 1913, Narrator and Voice (Knowledge Bank 038); Nesfield Manual §§398, 401 (Knowledge Bank 033); carrying line quoted in definition_verification.",
   "covering_objective_code": "6Ri.17",
-  "covering_objective_text_a3": "Distinguish between texts with a writer\u2019s voice and texts with a narrator\u2019s voice.",
+  "covering_objective_text_a3": "Distinguish between texts with a writer’s voice and texts with a narrator’s voice.",
   "date": "2026-12-15",
   "multi_stage_coverage": "Primary coverage only.",
   "previous_stage_string": "Stage 6 (Grade 6)",

@@ -1,80 +1,109 @@
 {
  "atom_id": "ATOM-ELICR-000029",
- "target_lexical_unit": "answering questions",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Answer questions about texts with some explanation of thinking: the reader answers what the text asks, including why-questions that require thinking about the text",
   "objective_code": "1Ri.13",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held as Knowledge Bank 027.",
+  "basis": "Cited source held as Knowledge Bank 027 (McGuffey's Fourth Eclectic Reader, 1879; Project Gutenberg #14880); the record's target routine was checked against that source's Exercises apparatus, and the apparatus was checked as carrying the record's material.",
+  "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
+  "date": "2026-12-15",
+  "evidence": "Lesson I Exercises read in the construction pass; evidence stands on this record's face in definition_verification.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The routine of answering questions set on a text just read, as in McGuffey's Fourth Eclectic Reader (1879), whose Exercises follow each lesson: 'What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this?' Some questions are answered from the text; the why-questions are answered with the reader's thinking about it — the explanation of thinking the objective names.",
-  "public_domain_source_citation": "McGuffey's Fourth Eclectic Reader (1879)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈɑːnsərɪŋ ˈkwestʃənz/",
-   "syllable_count": 5,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 5
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Fourth Eclectic Reader (1879), carrying objective 1Ri.13; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1); the carrying apparatus is a Stage-matched reader's own exercise form."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from McGuffey's Fourth Eclectic Reader (1879), carrying objective 1Ri.13; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 1); the carrying apparatus is a Stage-matched reader's own exercise form.",
+  "public_domain_source_citation": "McGuffey's Fourth Eclectic Reader (1879)",
+  "verified_definition": "The routine of answering questions set on a text just read, as in McGuffey's Fourth Eclectic Reader (1879), whose Exercises follow each lesson: 'What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this?' Some questions are answered from the text; the why-questions are answered with the reader's thinking about it — the explanation of thinking the objective names."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELICR-000002",
+    "reinforcement_atom_id": "ATOM-ELICO-000006",
+    "remedial_atom_id": "ATOM-ELICR-000029"
+   },
+   "semantic_transformation_rules": [
+    "answer_from_text",
+    "explain_thinking"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "ANSWER_SPAN",
+    "TEXT_REFERENCE"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELICO-000006",
     "ATOM-ELICO-000002"
    ],
+   "trigger_patterns": [
+    "\\bquestion\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "READING_TASK",
     "TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bquestion\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "ANSWER_SPAN",
-    "TEXT_REFERENCE"
-   ],
-   "semantic_transformation_rules": [
-    "answer_from_text",
-    "explain_thinking"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELICR-000029",
-    "reinforcement_atom_id": "ATOM-ELICO-000006",
-    "advancement_atom_id": "ATOM-ELICR-000002"
-   }
   }
  },
  "definition_verification": {
   "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held as Knowledge Bank 027.",
   "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
   "date": "2026-12-15",
-  "note": "Carrying lines (McGuffey's Fourth Eclectic Reader, Lesson I, 'Perseverance', Exercises): 'EXERCISES--What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this? What should be our motto if we expect to be successful?' The exercises are questions about the text just read; the 'Why' and 'What may we learn' questions cannot be answered from the text's words alone — they require the reader's thinking about the text, which is the explanation the objective asks for. The same Exercises apparatus follows the lessons throughout the Reader (e.g. Lesson II).",
-  "status": "VERIFIED",
   "mcguffey_1879_entry_evidence": "Lesson I, Exercises: 'What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this?'",
-  "mcguffey_1879_headword": "Exercises (apparatus following each lesson)"
+  "mcguffey_1879_headword": "Exercises (apparatus following each lesson)",
+  "note": "Carrying lines (McGuffey's Fourth Eclectic Reader, Lesson I, 'Perseverance', Exercises): 'EXERCISES--What is the subject of this lesson? Why was John discouraged in his attempts to fly his kite? What did his aunt say to him? What may we learn from this? What should be our motto if we expect to be successful?' The exercises are questions about the text just read; the 'Why' and 'What may we learn' questions cannot be answered from the text's words alone — they require the reader's thinking about the text, which is the explanation the objective asks for. The same Exercises apparatus follows the lessons throughout the Reader (e.g. Lesson II).",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "McGuffey's Fourth Eclectic Reader (1879)",
-  "date": "2026-12-15",
-  "access": "Source reached 2026-12-15 as the public-domain Project Gutenberg eBook #14880 text of McGuffey's Fourth Eclectic Reader (1879) (https://www.gutenberg.org/cache/epub/14880/pg14880.txt); the cited source is held as Knowledge Bank 027.",
-  "basis": "Cited source held as Knowledge Bank 027 (McGuffey's Fourth Eclectic Reader, 1879; Project Gutenberg #14880); the record's target routine was checked against that source's Exercises apparatus, and the apparatus was checked as carrying the record's material.",
-  "evidence": "Lesson I Exercises read in the construction pass; evidence stands on this record's face in definition_verification."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000006",
+    "ATOM-ELICO-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000002",
+   "family": "ELICR",
+   "ordinal": 29,
+   "reinforcement_atom_id": "ATOM-ELICO-000006",
+   "remedial_atom_id": "ATOM-ELICR-000029",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "2a8404d1683333b4d7adecef5b894efc793f26db1864f654595f64545532e3f9",
+   "substrate_ref": "McGuffey's Fourth Eclectic Reader (1879)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Fourth Eclectic Reader (1879); carrying line quoted in definition_verification.",
   "covering_objective_code": "1Ri.13",
   "covering_objective_text_a3": "Answer questions about texts with some explanation of thinking.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1Ri.13 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: McGuffey's Fourth Eclectic Reader (1879); carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.15 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.13 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 2Ri.15 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 1Ri.13 alone.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,12 +112,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Ri.15",
    "objective_text": "Answer questions about texts with some explanation of thinking.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Ri.13: the framework repeats this objective text at Stage 2 as 2Ri.15.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "answering questions"
 }

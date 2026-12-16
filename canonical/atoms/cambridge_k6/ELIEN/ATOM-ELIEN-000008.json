@@ -5,6 +5,14 @@
   "objective_code": "4Ww.03",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
+  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'action — the -tion ending' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
+  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+  "date": "2026-12-15",
+  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 130: 'Ti has often the sound of sh: followed by on, it is pronounced shun', listing na'tion, sta'tion, mo'tion, no'tion, crea'tion, dic ta'tion; Lesson 131: 'Other examples in which final tion is...",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -54,14 +62,6 @@
   "mcguffey_1879_evidence": "Lesson 130: 'Ti has often the sound of sh: followed by on, it is pronounced shun', listing na'tion, sta'tion, mo'tion, no'tion, crea'tion, dic ta'tion; Lesson 131: 'Other examples in which final tion is pronounced shun', listing men'tion, sec'tion, frac'tion, dic'tion, ac'tion, cap'tion, op'tion, fac'tion; Lesson 152: 'Ion and ment denote the state of being, or the act of', listing ex cep'tion, e lec'tion, con di'tion.",
   "note": "Clause by clause: (i) 'the /ʃən/ ending of abstract nouns is spelled -tion' — carried in prose: Lesson 130 states that ti followed by on 'is pronounced shun' and Lesson 131 is devoted to 'final tion pronounced shun'; the record's phonetic value /ʃən/ is the modern statement of the book's 'shun'. (ii) the examples action and station are listed literally (ac'tion at Lesson 131, sta'tion at Lesson 130). (iii) 'question (with -tion after t)' — question does not appear in the book's -tion lists; the word stands spelled in the book's punctuation section ('used at the end of a question'), so its t + ion spelling is on the book's face in running text, not in a pattern list. (iv) 'It turns verbs into nouns: act becomes action' — carried in general form by Lesson 152, where -ion 'denote[s] the state of being, or the act of' and the listed -tion words (exception, election, condition) are nouns naming acts and states; the specific pair act -> action is not stated as a derivation, though ac'tion is listed at Lesson 131. Form of support named honestly: prose pronunciation rules (Lessons 130-131) plus the -ion statement at Lesson 152; no clause left unsupported.",
   "prior_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "status": "VERIFIED"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 029 and its lessons checked 2026-12-15 from Project Gutenberg eBook #15456 plain text (local tranche copy at /tmp/gaptranche/mcguffey_spelling.txt). Title page and copyright line in the text confirm the Revised Edition, copyright 1879, Van Antwerp, Bragg & Co.; Preface dated December 1879.",
-  "basis": "Cited source held as Knowledge Bank 029 (McGuffey's Eclectic Spelling Book, revised edition, 1879; Project Gutenberg #15456); the record's target unit 'action — the -tion ending' was checked for treatment in that source, and the cited lessons were checked as carrying the record's material.",
-  "cited_source": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
-  "date": "2026-12-15",
-  "evidence": "Lessons read in the construction pass; evidence stands on this record's face in definition_verification: Lesson 130: 'Ti has often the sound of sh: followed by on, it is pronounced shun', listing na'tion, sta'tion, mo'tion, no'tion, crea'tion, dic ta'tion; Lesson 131: 'Other examples in which final tion is...",
   "status": "VERIFIED"
  },
  "family_strand_disposition": {
@@ -150,6 +150,36 @@
   "verified_0058_strand_code": "Ww"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEN-000007",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEN-000009",
+   "family": "ELIEN",
+   "ordinal": 8,
+   "reinforcement_atom_id": "ATOM-ELIEN-000009",
+   "remedial_atom_id": "ATOM-ELIEN-000007",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "5a6afa2d3d593e693deb1cd4706acf11e62b8ce7c69cdf8c6c825f662e4f8710",
+   "substrate_ref": "McGuffey, William Holmes. McGuffey's Eclectic Spelling Book. Revised edition, 1879.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Spell words with a range of common prefixes and suffixes, including -ion and -ation Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 3 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 4.",
   "covering_objective_code": "4Ww.03",
