@@ -1,6 +1,5 @@
 {
  "atom_id": "ATOM-ELIEX-000039",
- "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEX-000033 (3Wv.06, carried by Worcester 1860) under the Full Pass Phase 2 dictionaries brief, 2026-12-16.",
  "cambridge_k6_mapping": {
   "description": "Supplemental stock for: use simple figurative language, including sound effects and simple onomatopoeia — a second dictionary definition of onomatopoeia with its own example words (buzz, hum, pewit, whip-poor-will, ding-dong, bow-wow, quack-quack)",
   "objective_code": "3Wv.06",
@@ -57,6 +56,7 @@
    ]
   }
  },
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEX-000033 (3Wv.06, carried by Worcester 1860) under the Full Pass Phase 2 dictionaries brief, 2026-12-16.",
  "definition_verification": {
   "access": "Entry read 2026-12-16 from the public-domain Internet Archive full text named in citation_verification (Ogilvie–Annandale 1882, Vol. 3), held as Knowledge Bank 103.",
   "cited_source": "Ogilvie, John; revised by Charles Annandale. The Imperial Dictionary of the English Language (1882), Vol. 3",
@@ -68,6 +68,35 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000033"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000032",
+   "family": "ELIEX",
+   "ordinal": 39,
+   "reinforcement_atom_id": "ATOM-ELIEX-000033",
+   "remedial_atom_id": "ATOM-ELIEX-000039",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "ba53e9b8ccfe2ff4b7f57619d12aba57d6868ac15c87f18d4f5a1385bf850222",
+   "substrate_ref": "Ogilvie, John; revised by Charles Annandale. The Imperial Dictionary of the English Language (1882)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json), as carried on the standing record ATOM-ELIEX-000033.",
   "covering_objective_code": "3Wv.06",

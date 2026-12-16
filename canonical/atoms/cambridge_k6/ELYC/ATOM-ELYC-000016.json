@@ -1,22 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "3Wv.01",
-   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
-   "stage": 3,
-   "relation": "Cross-stage twin of this record's covering objective 4Wv.01: the framework repeats this objective text at Stage 3 as 3Wv.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  },
-  {
-   "objective_code": "5Wv.01",
-   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
-   "stage": 5,
-   "relation": "Cross-stage twin of this record's covering objective 4Wv.01: the framework repeats this objective text at Stage 5 as 5Wv.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELYC-000016",
  "cambridge_k6_mapping": {
   "description": "Use the graphic-novel term set accurately for the parts of a comic page: gutter, bleed, panel, splash, transitions, emanata",
@@ -25,22 +7,22 @@
  },
  "citation_verification": {
   "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held as Knowledge Bank 038.",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'panel \u2014 graphic-novel term set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'panel — graphic-novel term set' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Panel \u2014 Panel, n. sense 1: (Architecture) A sunken compartment with raised margins, molded or otherwise. Panel, n. sense 7: (Painting) A slab or plank of wood upon which, instead of canvas, a picture is painted.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Panel — Panel, n. sense 1: (Architecture) A sunken compartment with raised margins, molded or otherwise. Panel, n. sense 7: (Painting) A slab or plank of wood upon which, instead of canvas, a picture is painted.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8p\u00e6n\u0259l/",
+   "ipa": "/ˈpænəl/",
    "stress_pattern": "primary",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-07/elala/container--year-07--elala--bank--wa7elala4.md, carrying objective 4Wv.01. Carrying line: the container's code sentence and probe items 1-3: 'Investigate the role of vocabulary in building specialist and technical knowledge, including terms that have both everyday and technical meanings. Ex: graphic novel terms \u2014 gutter, bleed, panel, splash, transitions, emanata.' Definition verification is FLAGGED on this record's face: the set's comics senses postdate the 1913 dictionary.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-07/elala/container--year-07--elala--bank--wa7elala4.md, carrying objective 4Wv.01. Carrying line: the container's code sentence and probe items 1-3: 'Investigate the role of vocabulary in building specialist and technical knowledge, including terms that have both everyday and technical meanings. Ex: graphic novel terms — gutter, bleed, panel, splash, transitions, emanata.' Definition verification is FLAGGED on this record's face: the set's comics senses postdate the 1913 dictionary.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "Specialised vocabulary set for the familiar topic of graphic novels, as held: gutter, bleed, panel, splash, transitions, emanata \u2014 terms that have both everyday and technical meanings, each naming a part or effect of a comic page, with panel (one framed picture in the sequence) as the set's anchor term. The set is learned as a set: the accurate word is the one the topic's own practice uses, not the everyday word it resembles."
+  "verified_definition": "Specialised vocabulary set for the familiar topic of graphic novels, as held: gutter, bleed, panel, splash, transitions, emanata — terms that have both everyday and technical meanings, each naming a part or effect of a comic page, with panel (one framed picture in the sequence) as the set's anchor term. The set is learned as a set: the accurate word is the one the topic's own practice uses, not the everyday word it resembles."
  },
  "couplers": {
   "back_coupler": {
@@ -77,16 +59,46 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Panel, n. sense 1: (Architecture) A sunken compartment with raised margins, molded or otherwise, as in ceilings, wainscotings, etc. Panel, n. sense 7: (Painting) A slab or plank of wood upon which, instead of canvas, a picture is painted. Gutter, n. sense 3: Any narrow channel or groove.",
-  "note": "FLAGGED, with route. Webster 1913 carries the set's everyday bases \u2014 panel as a framed compartment and as a picture-bearing board (senses 1 and 7), gutter as any narrow channel or groove (sense 3) \u2014 and those bases explain the technical coinages (a panel is the framed compartment holding one picture; the gutter is the narrow space between panels). But the comics senses themselves, and the member 'emanata', are not entered in the 1913 dictionary: the specialised vocabulary of the graphic novel is a later, practice-made terminology. The record's set and its topic use stand on the held stock quoted in pragmatic_notes. Route to closure: a modern comics-terminology authority harvested into stock (a public-domain or lawfully held comics craft source), against which each technical sense can be quoted. The definition above is worded to claim only what the two sources jointly carry.",
+  "note": "FLAGGED, with route. Webster 1913 carries the set's everyday bases — panel as a framed compartment and as a picture-bearing board (senses 1 and 7), gutter as any narrow channel or groove (sense 3) — and those bases explain the technical coinages (a panel is the framed compartment holding one picture; the gutter is the narrow space between panels). But the comics senses themselves, and the member 'emanata', are not entered in the 1913 dictionary: the specialised vocabulary of the graphic novel is a later, practice-made terminology. The record's set and its topic use stand on the held stock quoted in pragmatic_notes. Route to closure: a modern comics-terminology authority harvested into stock (a public-domain or lawfully held comics craft source), against which each technical sense can be quoted. The definition above is worded to claim only what the two sources jointly carry.",
   "status": "FLAGGED",
   "webster_1913_entry_evidence": "Panel, n. sense 1: (Architecture) A sunken compartment with raised margins, molded or otherwise, as in ceilings, wainscotings, etc. Panel, n. sense 7: (Painting) A slab or plank of wood upon which, instead of canvas, a picture is painted. Gutter, n. sense 3: Any narrow channel or groove.",
   "webster_1913_headword": "Panel (set members: Gutter, Bleed, Splash, Transitions, Emanata)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000003",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000014",
+   "family": "ELYC",
+   "ordinal": 16,
+   "reinforcement_atom_id": "ATOM-ELYC-000016",
+   "remedial_atom_id": "ATOM-ELYC-000003",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "37ed5ea467e98545ccc0af8d65361c28b216cf4f18a1285cc6de8f39a72c8f19",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-07/elala/container--year-07--elala--bank--wa7elala4.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "4Wv.01",
@@ -103,5 +115,23 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "panel \u2014 graphic-novel term set"
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "3Wv.01",
+   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
+   "relation": "Cross-stage twin of this record's covering objective 4Wv.01: the framework repeats this objective text at Stage 3 as 3Wv.01.",
+   "stage": 3,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-15",
+   "objective_code": "5Wv.01",
+   "objective_text": "Use specialised vocabulary accurately to match a familiar topic.",
+   "relation": "Cross-stage twin of this record's covering objective 4Wv.01: the framework repeats this objective text at Stage 5 as 5Wv.01.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
+ "target_lexical_unit": "panel — graphic-novel term set"
 }

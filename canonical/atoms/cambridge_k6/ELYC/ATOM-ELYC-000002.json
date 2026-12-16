@@ -16,6 +16,15 @@
   },
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'do homework' was checked in that source: neither the noun 'homework' (nor the spelling 'home work') nor the pairing occurs anywhere in Webster 1913 — the Do entry exists, but the citation cannot carry a unit whose noun the source does not enter at all.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Evidence stands on this record's face in definition_verification: Do, v. t. sense 4 — To perform, as an action; to execute; as, to do a good or a bad act; do our duty; Six days shalt thou labor and do all thy work — carries the do-plus-task pattern only; its note records that 'homework' occurs nowhere in Webster's 1913 and in none of the searched grammar/rhetoric full texts. Spot-check in this pass: the Gutenberg #29765 full text was searched for 'homework' and 'home work' and returned no occurrence.",
+  "route": "Route: a supplementary authority that enters 'homework' — a later public-domain dictionary or schoolbook that enters the noun and the 'do homework' pairing — since Webster 1913 enters neither the noun nor the pairing.",
+  "status": "FLAGGED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -65,17 +74,8 @@
   "date": "2026-12-15",
   "note": "FLAGGED, residue narrowed 2026-12-15. Carried in part: Webster's Do entry pairs 'do' with work and duty on its face (Do, v. t. sense 4: 'To perform, as an action; to execute... as, to do a good or a bad act; do our duty... Six days shalt thou labor and do all thy work'), so the do-plus-task pattern behind the record is the cited source's own. Still unsupported, exactly: the record's noun itself -- 'homework' (and the spelling 'home work') occurs nowhere in Webster's 1913 and nowhere in the full texts of Nesfield (1898), Harvey (1878), Reed & Kellogg (1896), Hill (either rhetoric), Genung (any of the three) or Strunk (1918), all searched; and no searched source states the pairing 'do homework' or the rule that 'make' would be wrong here. A3 likewise notes 0058 names no collocation objective; the covering objective is 3Wv.01. The definition stands unchanged.",
   "status": "FLAGGED",
-  "webster_1913_headword": "Do homework (no Webster headword for the collocation)",
-  "webster_1913_entry_evidence": "Do, v. t. sense 4: To perform, as an action; to execute; to transact; to carry out in action; as, to do a good or a bad act; do our duty; to do what I can. Six days shalt thou labor and do all thy work."
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'do homework' was checked in that source: neither the noun 'homework' (nor the spelling 'home work') nor the pairing occurs anywhere in Webster 1913 — the Do entry exists, but the citation cannot carry a unit whose noun the source does not enter at all.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Evidence stands on this record's face in definition_verification: Do, v. t. sense 4 — To perform, as an action; to execute; as, to do a good or a bad act; do our duty; Six days shalt thou labor and do all thy work — carries the do-plus-task pattern only; its note records that 'homework' occurs nowhere in Webster's 1913 and in none of the searched grammar/rhetoric full texts. Spot-check in this pass: the Gutenberg #29765 full text was searched for 'homework' and 'home work' and returned no occurrence.",
-  "route": "Route: a supplementary authority that enters 'homework' — a later public-domain dictionary or schoolbook that enters the noun and the 'do homework' pairing — since Webster 1913 enters neither the noun nor the pairing.",
-  "status": "FLAGGED"
+  "webster_1913_entry_evidence": "Do, v. t. sense 4: To perform, as an action; to execute; to transact; to carry out in action; as, to do a good or a bad act; do our duty; to do what I can. Six days shalt thou labor and do all thy work.",
+  "webster_1913_headword": "Do homework (no Webster headword for the collocation)"
  },
  "family_strand_disposition": {
   "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
@@ -163,6 +163,36 @@
   "verified_0058_strand_code": null
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000001",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000003",
+   "family": "ELYC",
+   "ordinal": 2,
+   "reinforcement_atom_id": "ATOM-ELYC-000003",
+   "remedial_atom_id": "ATOM-ELYC-000001",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "0a99660d4bf41f971f1dd750405d001ee8b9b3c0dcfd428aaf77bcd52d093fd8",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use specialised vocabulary accurately to match a familiar topic; 0058 names no collocation objective Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "3Wv.01",

@@ -62,6 +62,33 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NONE_DECLARED",
+   "prerequisite_atom_ids": []
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000038",
+   "family": "ELIEX",
+   "ordinal": 38,
+   "reinforcement_atom_id": "ATOM-ELIEX-000038",
+   "remedial_atom_id": "ATOM-ELIEX-000038",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "00bbfa0518e92e11ed8709c516b6e5c4915ae6367c338445cbfc95d89481011a",
+   "substrate_ref": "Webster's New Standard Dictionary of the English Language (Syndicate Publishing Company, New York, 1911) — US BASIS ONLY (editors' death years not verified; no life-plus-70 claim), as flagged in Knowledge Bank 128",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Webster's New Standard Dictionary (1911), Preface and Table of Contents (Knowledge Bank 128; US basis only). Treatment: supplemental near-match carriage on ATOM-ELIEX-000036.",
   "covering_objective_code": "2Rv.01",

@@ -5,6 +5,15 @@
   "objective_code": "4Ww.05",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'there / their / they're' was checked for entries in that source: There and Their are entered and carry their members, but the third member, 'they're', has no Webster 1913 entry at all, so the citation cannot carry the record's unit as a whole.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Evidence stands on this record's face in definition_verification: There, adverb, sense 1: 'In or at that place', with the expletive use stated on the entry's face, and Their: 'The possessive case of the personal pronoun they' carry two members; the per-word GCIDE edition returns no entry for they're under the slugs theyre or they-re (both read as page not found). Spot-check in this pass: the There entry was re-read at websters1913.timcieplowski.com/word/there/ and sense 1 confirmed, and /word/theyre/ was re-requested and returned no page (404) — Webster 1913 has no headword for the contraction.",
+  "route": "Route: a supplementary authority from the held stratum that enters 'they're' as the contraction of 'they are', to carry the third member, alongside re-citation of the two carried members to the Webster 1913 There and Their entries.",
+  "status": "FLAGGED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -56,15 +65,6 @@
   "note": "Re-checked in the gap-closure pass (Workstream 1), 2026-12-15, against the per-word GCIDE edition of Webster's Revised Unabridged Dictionary (1913), and the flag is narrowed to one clause. Entry lines read in full: There, adverb, sense 1: 'In or at that place'; and of its introductory use: 'There is often used as an expletive, and in this use, when it introduces a sentence or clause, the verb precedes its subject' (the entry's examples include 'There is a path which no fowl knoweth') — so 'there' pointing to a place and 'there' introducing existence are both carried by the entry itself, beyond the sense-1 line quoted in the earlier pass. Their, pronoun and adjective: 'The possessive case of the personal pronoun they; as, their houses; their country' — carried exactly as the record gives it. They, pronoun, plural: 'The plural of he, she, or it' — the entry carries no contraction note. They're: the per-word edition returns no entry under the slugs theyre or they-re (both read as page not found, 2026-12-15); Webster's 1913 has no headword for the contraction. Cross-checks found no carrier elsewhere in the held spellers: McGuffey (1879) contains no 'they're' and no contraction statement — its Lesson 189 discrimination list gives only 'their, belonging to them' beside 'there, in that place' — and Webster's American Spelling Book (1824) states no contraction rule for it. Exact residue left unsupported: the single clause 'they're is the contraction of they are' — and with it the set's three-way completeness, and the shared /ðeə/ homophone claim as it applies to the third member. The there and their clauses stand verified on the Webster entry lines quoted above. Definition text unchanged; status remains FLAGGED on that residue only.",
   "status": "FLAGGED",
   "webster_1913_headword": "There / Their (no Webster headword for They're)"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'there / their / they're' was checked for entries in that source: There and Their are entered and carry their members, but the third member, 'they're', has no Webster 1913 entry at all, so the citation cannot carry the record's unit as a whole.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Evidence stands on this record's face in definition_verification: There, adverb, sense 1: 'In or at that place', with the expletive use stated on the entry's face, and Their: 'The possessive case of the personal pronoun they' carry two members; the per-word GCIDE edition returns no entry for they're under the slugs theyre or they-re (both read as page not found). Spot-check in this pass: the There entry was re-read at websters1913.timcieplowski.com/word/there/ and sense 1 confirmed, and /word/theyre/ was re-requested and returned no page (404) — Webster 1913 has no headword for the contraction.",
-  "route": "Route: a supplementary authority from the held stratum that enters 'they're' as the contraction of 'they are', to carry the third member, alongside re-citation of the two carried members to the Webster 1913 There and Their entries.",
-  "status": "FLAGGED"
  },
  "family_strand_disposition": {
   "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
@@ -194,6 +194,35 @@
   "verified_0058_strand_code": "Ww"
  },
  "linguistic_container_type": "VERTICAL_HOMOPHONE_HOMONYM",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYA-000003",
+   "family": "ELYA",
+   "ordinal": 2,
+   "reinforcement_atom_id": "ATOM-ELYA-000003",
+   "remedial_atom_id": "ATOM-ELYA-000002",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "de989c500974cd7335eef5baed2c5ef965953c92fca9216961b64a147b1f87aa",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Spell common homophones correctly to match their grammatical purpose, including they're, their, there; objective sits at Stage 4, the record at Stage 3 Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage 3 disagreed with the verified stage of the A3-verified covering objective; stage field corrected to Stage 4.",
   "covering_objective_code": "4Ww.05",

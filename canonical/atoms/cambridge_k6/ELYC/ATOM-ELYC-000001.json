@@ -16,6 +16,14 @@
   },
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'make a decision' was checked for an entry in that source, and the entry was checked as carrying the record's material. Decision is a Webster 1913 headword, and the phrase itself is Webster's own usage in that source (the Resolve entry glosses a sense with it). The definition stands FLAGGED on a narrowed residue (the make/do selection rule itself); that residue is a definition matter, distinct from the citation question — the citation names the source that carries the unit.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry evidence stands on this record's face in definition_verification: Decision, n. sense 2: The act of deciding; act of settling or terminating, as a controversy, by giving judgment on the matter at issue. Resolve, v. i. sense 4: To form a purpose; to make a decision; especially, to determine by oneself. Spot-check in this pass: the phrase was re-found in the Gutenberg #29765 full text at the Resolve entry and in the Arbiter entry's etymology ('to make a decision, to give judgment').",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
@@ -66,14 +74,6 @@
   "status": "FLAGGED",
   "webster_1913_entry_evidence": "Decision, n. sense 2: The act of deciding; act of settling or terminating, as a controversy, by giving judgment on the matter at issue; determination, as of a question or doubt; settlement; conclusion. Resolve, v. i. sense 4: To form a purpose; to make a decision; especially, to determine by oneself.",
   "webster_1913_headword": "Decision (record unit: make a decision)"
- },
- "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'make a decision' was checked for an entry in that source, and the entry was checked as carrying the record's material. Decision is a Webster 1913 headword, and the phrase itself is Webster's own usage in that source (the Resolve entry glosses a sense with it). The definition stands FLAGGED on a narrowed residue (the make/do selection rule itself); that residue is a definition matter, distinct from the citation question — the citation names the source that carries the unit.",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "evidence": "Entry evidence stands on this record's face in definition_verification: Decision, n. sense 2: The act of deciding; act of settling or terminating, as a controversy, by giving judgment on the matter at issue. Resolve, v. i. sense 4: To form a purpose; to make a decision; especially, to determine by oneself. Spot-check in this pass: the phrase was re-found in the Gutenberg #29765 full text at the Resolve entry and in the Arbiter entry's etymology ('to make a decision, to give judgment').",
-  "status": "VERIFIED"
  },
  "family_strand_disposition": {
   "citation": "docs/a3-cambridge-objective-verification-2026-12-15.md (A3, Cambridge Primary English 0058 v2.1 verification, discrepancy table); docs/code-verification-sweep-2026-12-15.md §sweep set 4 (5 family labels flagged)",
@@ -161,6 +161,35 @@
   "verified_0058_strand_code": null
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000002",
+   "family": "ELYC",
+   "ordinal": 1,
+   "reinforcement_atom_id": "ATOM-ELYC-000002",
+   "remedial_atom_id": "ATOM-ELYC-000001",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "af96086ed62ea15ae4321ae4078d774d7023f3882e6550dfd6baabc41dcbc8c3",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English 0058 Curriculum Framework v2.1, as harvested and verified in A3 (docs/a3-cambridge-objective-verification-2026-12-15.md): Use specialised vocabulary accurately to match a familiar topic; 0058 names no collocation objective — formulaic vocabulary is carried by the stage's vocabulary-use objective Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage, and A3 verified both the code's existence and its coverage of this atom against the framework document itself. Claimed stage number agrees with the verified stage of the A3-verified covering objective.",
   "covering_objective_code": "4Wv.01",

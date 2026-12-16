@@ -7,22 +7,22 @@
  },
  "citation_verification": {
   "access": "Source reached 2026-12-15 as the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765); the cited source is held as Knowledge Bank 038.",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'Later that same morning \u2014 sentence-opening time phrase' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'Later that same morning — sentence-opening time phrase' was checked for an entry in that source, and the entry was checked as carrying the record's material.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Morning \u2014 Morning, n. sense 1: The first or early part of the day, variously understood as the earliest hours of light, the time near sunrise.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Morning — Morning, n. sense 1: The first or early part of the day, variously understood as the earliest hours of light, the time near sunrise.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8le\u026at\u0259 \u00f0\u00e6t se\u026am \u02c8m\u0254\u02d0n\u026a\u014b/",
+   "ipa": "/ˈleɪtə ðæt seɪm ˈmɔːnɪŋ/",
    "stress_pattern": "content-word stress",
    "syllable_count": 6
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-05/elala/container--year-05--elala--bank--wa5elala5.md, carrying objective 2Wv.03. Carrying line: the container's Fill supplement: 'the code's own example sentence (\"Later that same morning, Joe crept into the garden\u2026\") shows the smallest division doing structural work: the opening phrase is fenced so the reader knows exactly when scene-setting ends and the sentence's spine (Joe crept) begins.' Collocation atom: the phrase is produced as one fixed opening unit.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-05/elala/container--year-05--elala--bank--wa5elala5.md, carrying objective 2Wv.03. Carrying line: the container's Fill supplement: 'the code's own example sentence (\"Later that same morning, Joe crept into the garden…\") shows the smallest division doing structural work: the opening phrase is fenced so the reader knows exactly when scene-setting ends and the sentence's spine (Joe crept) begins.' Collocation atom: the phrase is produced as one fixed opening unit.",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
-  "verified_definition": "Sentence-opening phrase in the language of time: later (afterwards, far on in the period \u2014 Webster, Late adv. senses 2-3) set against that same morning (morning: the first or early part of the day \u2014 Webster, Morning n. sense 1). Placed before the subject and fenced by a comma, it tells the reader when before telling what happened: 'Later that same morning, Joe crept into the garden\u2026'"
+  "verified_definition": "Sentence-opening phrase in the language of time: later (afterwards, far on in the period — Webster, Late adv. senses 2-3) set against that same morning (morning: the first or early part of the day — Webster, Morning n. sense 1). Placed before the subject and fenced by a comma, it tells the reader when before telling what happened: 'Later that same morning, Joe crept into the garden…'"
  },
  "couplers": {
   "back_coupler": {
@@ -57,7 +57,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "evidence": "Morning, n. sense 1: The first or early part of the day, variously understood as the earliest hours of light, the time near sunrise; the time from midnight to noon, from rising to noon, etc. Late, adv. sense 2: Not long ago; lately. Late, adv. sense 3: Far in the night, day, week, or other particular period; as, to lie abed late.",
@@ -67,10 +67,40 @@
   "webster_1913_headword": "Morning (with Late)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000002",
+    "ATOM-ELAP-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000014",
+   "family": "ELYC",
+   "ordinal": 13,
+   "reinforcement_atom_id": "ATOM-ELYC-000013",
+   "remedial_atom_id": "ATOM-ELYC-000002",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "455429e4f7c4f1ae15257b5b98c04a3232b1369ce8062715528238b279e556a5",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Coverage-completion tranche, 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: containers/year-05/elala/container--year-05--elala--bank--wa5elala5.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "2Wv.03",
-  "covering_objective_text_a3": "Begin to vary sentence openings, including using language of time, e.g. Suddenly \u2026, That morning \u2026",
+  "covering_objective_text_a3": "Begin to vary sentence openings, including using language of time, e.g. Suddenly …, That morning …",
   "date": "2026-12-15",
   "multi_stage_coverage": "None recorded",
   "previous_stage_string": "Stage 2 (Grade 2)",
@@ -83,5 +113,5 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "Later that same morning \u2014 sentence-opening time phrase"
+ "target_lexical_unit": "Later that same morning — sentence-opening time phrase"
 }

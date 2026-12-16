@@ -1,6 +1,5 @@
 {
  "atom_id": "ATOM-ELIEX-000040",
- "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEX-000033 (3Wv.06, carried by Worcester 1860) under the Full Pass Phase 2 dictionaries brief, 2026-12-16. US BASIS ONLY (per Knowledge Bank 105).",
  "cambridge_k6_mapping": {
   "description": "Supplemental stock for: use simple figurative language, including sound effects and simple onomatopoeia — a further dictionary statement that an onomatopoeic word imitates the sound of the thing signified",
   "objective_code": "3Wv.06",
@@ -55,17 +54,47 @@
    ]
   }
  },
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing record ATOM-ELIEX-000033 (3Wv.06, carried by Worcester 1860) under the Full Pass Phase 2 dictionaries brief, 2026-12-16. US BASIS ONLY (per Knowledge Bank 105).",
  "definition_verification": {
   "access": "Entry read 2026-12-16 from the public-domain Internet Archive full text named in citation_verification (Funk & Wagnalls 1893–95, Vol. 2), held as Knowledge Bank 105. US BASIS ONLY, as flagged in citation_verification.",
   "cited_source": "Funk, Isaac K. (editor-in-chief). A Standard Dictionary of the English Language (1893–95), Vol. 2 — US BASIS ONLY",
   "date": "2026-12-16",
   "evidence": "Entry ONOMATOPOEIC (optical-recognition spelling normalised): 'Pertaining to onomatopoeia; formed or characterized by onomatopoeia: imitating the sound of the thing signified; imitative; as, an onomatopoeic name.'",
-  "note": "Supplemental filing against 3Wv.06: a third independent dictionary authority for the same figure, in the adjective form a child meets in commentary on texts. Primary carriage stands on ATOM-ELIEX-000033 (Worcester 1860); near match in the filing sense — a definition, not a teaching statement of the skill.",
   "funk_wagnalls_entry_evidence": "formed or characterized by onomatopoeia: imitating the sound of the thing signified; imitative",
   "funk_wagnalls_headword": "ONOMATOPOEIC",
+  "note": "Supplemental filing against 3Wv.06: a third independent dictionary authority for the same figure, in the adjective form a child meets in commentary on texts. Primary carriage stands on ATOM-ELIEX-000033 (Worcester 1860); near match in the filing sense — a definition, not a teaching statement of the skill.",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000033"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELIEX-000032",
+   "family": "ELIEX",
+   "ordinal": 40,
+   "reinforcement_atom_id": "ATOM-ELIEX-000033",
+   "remedial_atom_id": "ATOM-ELIEX-000040",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "07e191f896ede0a8fd6d35413f204bf9ed6b896ec9b84a774aa99f038a00386e",
+   "substrate_ref": "Funk, Isaac K. (editor-in-chief). A Standard Dictionary of the English Language (1893–95) — US BASIS ONLY",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base, as carried on the standing record ATOM-ELIEX-000033.",
   "covering_objective_code": "3Wv.06",

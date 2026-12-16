@@ -60,11 +60,40 @@
   "date": "2026-12-15",
   "evidence": "Preface to the First Edition: 'It is now nearly fifty years since I first projected a system of verbal classification similar to that on which the present Work is founded. Conceiving that such a compilation might help to supply my own deficiencies, I had, in the year 1805, completed a classed catalogue of words on a small scale, but on the same principle, and nearly in the same form, as the Thesaurus now published. I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition, and often contemplated its extension and improvement.'",
   "note": "Clause by clause: (i) own lists — the catalogue is the author's own compilation, made to 'supply my own deficiencies': a personal word list, not a published reference. (ii) of interesting and significant words — the list is a gathered collection of words the writer found wanting and worth keeping; its selection principle is the writer's own need, which is the Stage 1 form of the framework's criterion. (iii) use to extend vocabulary in written work — 'of much use to me in literary composition' is the use stated outright, over 'that long interval' of his writing life; 'extension and improvement' of the list is its growth alongside the writing. No clause left unsupported.",
-  "status": "VERIFIED",
   "roget_1852_entry_evidence": "Preface to the First Edition: 'I had, in the year 1805, completed a classed catalogue of words on a small scale... I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition.'",
-  "roget_1852_headword": "Preface to the First Edition (1852)"
+  "roget_1852_headword": "Preface to the First Edition (1852)",
+  "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELIEX-000018"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000017",
+   "family": "ELYC",
+   "ordinal": 18,
+   "reinforcement_atom_id": "ATOM-ELYC-000018",
+   "remedial_atom_id": "ATOM-ELYC-000018",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "e42d0aff7d6cf568ac7e3508aa23f391138b4bf93aa504871b12ce045b95f000",
+   "substrate_ref": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Preface to the First Edition (Knowledge Bank 127); carrying line quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "1Wv.03",
@@ -81,15 +110,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "word list",
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "2Wv.05",
    "objective_text": "Use own lists of interesting and significant words to extend the range of vocabulary used in written work.",
-   "stage": 2,
    "relation": "Cross-stage twin of this record's covering objective 1Wv.03: the framework repeats this objective text word for word at Stage 2 as 2Wv.05 (exact twin set, twin register §8 row 32).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "word list"
 }

@@ -62,11 +62,41 @@
   "date": "2026-12-15",
   "evidence": "Introduction: 'a collection of the words it contains and of the idiomatic combinations peculiar to it, arranged, not in alphabetical order as they are in a Dictionary, but according to the ideas which they express. The purpose of an ordinary dictionary is simply to explain the meaning of words; and the problem of which it professes to furnish the solution may be stated thus: — The word being given, to find its signification, or the idea it is intended to convey. The object aimed at in the present undertaking is exactly the converse of this: namely, — The idea being given, to find the word, or words, by which that idea may be most fitly and aptly expressed.' And: 'The assistance it gives is that of furnishing on every topic a copious store of words and phrases, adapted to express all the recognizable shades and modifications of the general idea under which those words and phrases are arranged.' Preface to the First Edition (the own-list clause): 'I had, in the year 1805, completed a classed catalogue of words on a small scale... I had often, during that long interval, found this little collection, scanty and imperfect as it was, of much use to me in literary composition.'",
   "note": "Clause by clause: (i) dictionaries — the Introduction defines the dictionary's direction (word given → signification) as the baseline the writer uses. (ii) thesauruses — the converse direction (idea given → the word most fitly expressing it) and the 'copious store of words and phrases' on every topic are the vocabulary-extending act the objective names. (iii) own lists — the objective's third tool is carried by the same author's Preface passage quoted in the evidence (his own classed catalogue, of much use in his literary composition), and in full on companion record ATOM-ELYC-000018. (iv) to extend vocabulary in written work — Roget frames the whole work as assistance to those 'struggling with the difficulties of composition'. No clause left unsupported.",
-  "status": "VERIFIED",
   "roget_1852_entry_evidence": "Introduction: 'The object aimed at in the present undertaking is exactly the converse of this: namely, — The idea being given, to find the word, or words, by which that idea may be most fitly and aptly expressed.'",
-  "roget_1852_headword": "Introduction; Preface to the First Edition"
+  "roget_1852_headword": "Introduction; Preface to the First Edition",
+  "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000018",
+    "ATOM-ELIEX-000017"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELYC-000017",
+   "family": "ELYC",
+   "ordinal": 17,
+   "reinforcement_atom_id": "ATOM-ELYC-000017",
+   "remedial_atom_id": "ATOM-ELYC-000018",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "798f0cb135a329445617a9b3da6cb902bf8cac4b8be22df673106a4afd9673ff",
+   "substrate_ref": "Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Harvest-route execution tranche (Step 3 — Process objectives, 2026-12-15). Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken verbatim from the held framework base (canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json). Carrying stock: Roget, Thesaurus of English Words and Phrases (1852; held text 1883 edition), Introduction and Preface to the First Edition (Knowledge Bank 127); carrying lines quoted in definition_verification. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage.",
   "covering_objective_code": "3Wv.07",
@@ -83,31 +113,31 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "target_lexical_unit": "dictionary and thesaurus use",
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "4Wv.06",
    "objective_text": "Use own lists of interesting and significant words, dictionaries and thesauruses to extend the range of vocabulary used in written work.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 3Wv.07: the framework repeats this objective text word for word at Stage 4 as 4Wv.06 (exact twin set, twin register §8 row 14).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Wv.05",
    "objective_text": "Use own lists of interesting and significant words, dictionaries and thesauruses to extend the range of vocabulary used in written work.",
-   "stage": 5,
    "relation": "Cross-stage twin of this record's covering objective 3Wv.07: the framework repeats this objective text word for word at Stage 5 as 5Wv.05 (exact twin set, twin register §8 row 14).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Wv.06",
    "objective_text": "Use own lists of interesting and significant words, dictionaries and thesauruses to extend the range of vocabulary used in written work.",
-   "stage": 6,
    "relation": "Cross-stage twin of this record's covering objective 3Wv.07: the framework repeats this objective text word for word at Stage 6 as 6Wv.06 (exact twin set, twin register §8 row 14).",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "dictionary and thesaurus use"
 }
