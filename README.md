@@ -64,13 +64,6 @@ reproduction of expression; this bank reproduces none. Deep-harvest
 records name their public-domain sources (Webster 1913, Strunk, Reed
 & Kellogg, Hill, and their peers) on their face.
 
-## The Australian strand
-
-The Australian (SCSA) estate is dedicated to **Alec John Dench and
-Lillian Russell**, who sailed from Australia in 1929 — the owner's
-grandparents. It was built first because it was the proving ground,
-and it is published here as part of the standard.
-
 ## What this repository is
 
 This repository publishes the standard: the Skills Bank — the atoms,
