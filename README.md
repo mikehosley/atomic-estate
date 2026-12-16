@@ -64,26 +64,34 @@ reproduction of expression; this bank reproduces none. Deep-harvest
 records name their public-domain sources (Webster 1913, Strunk, Reed
 & Kellogg, Hill, and their peers) on their face.
 
-## The Australian strand is a gift
+## The Australian strand
 
 The Australian (SCSA) estate is dedicated to **Alec John Dench and
 Lillian Russell**, who sailed from Australia in 1929 — the owner's
-grandparents. It is parked here in monetisable fashion as a gift:
-built first because it was the proving ground, kept open because a
-standard only works if everyone can build on it.
+grandparents. It was built first because it was the proving ground,
+and it is published here as part of the standard.
 
-## What is not published here
+## What this repository is
 
-The company's source library (the Knowledge Bank) is not published:
-its bodies are company-held, and only distilled, teachable material
-crosses into this bank. No individual's record is published here —
-no student's work, marks or voice, and no learner's living file.
-What is published is the generic bank: the standard, the atoms, the
-containers, and the instruments.
+This repository publishes the standard: the Skills Bank — the atoms,
+the blocks, the containers and the instruments. The company's source
+library is not part of it. No individual's record is published
+here — no student's work, marks or voice, and no learner's living
+file.
+
+## Terms
+
+This standard is published for reading and study, and all rights are
+reserved by the proprietor. The whole bank as a downloadable copy is
+a product, priced at US$15,000: to buy it, open a pull request from
+your named GitHub account stating who you are and the use you
+intend, and the copy is delivered on approval and payment. Querying
+the bank and building on the answers you receive is welcome; taking
+the corpus wholesale without the approved copy is not permitted. The
+notice stands in full in [NOTICE](NOTICE).
 
 ## Status of this repository
 
-This repository is the system of record for the atomic estate and
-stands public, by the owner's ruling of 16 December 2026, while it
-fills — so the standard stands open ahead of its completion, and its
-gaps stand open with it.
+This repository is the system of record for the atomic estate. It
+is published while it fills — the standard stands ahead of its
+completion, and its gaps stand named with it.
