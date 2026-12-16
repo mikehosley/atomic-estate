@@ -1,81 +1,110 @@
 {
  "atom_id": "ATOM-ELAT-000047",
- "target_lexical_unit": "recommendation",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Develop preferences about favourite books and share recommendations with others — recommendation: a reader's own settled preference, spoken to another reader as a steer — read this one — in book talk and book club",
   "objective_code": "4Ra.03",
   "stage": "Stage 4 (Grade 4)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "In house words, from the DfE Reading Framework (2023): through reading widely, talking about books and discussing how to choose them, pupils gradually develop their personal tastes and interests and find increased pleasure in reading; and book club is the space on the timetable for teachers to promote books and for pupils to make recommendations to each other. A Stage 4 recommendation is a developed preference about a favourite book, passed reader to reader.",
-  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˌrekəmenˈdeɪʃən/",
-   "syllable_count": 5,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 5
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8 (book club; choice and motivation). The preference half and the sharing half are both stated by the Framework, in the two passages quoted."
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8 (book club; choice and motivation). The preference half and the sharing half are both stated by the Framework, in the two passages quoted.",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "verified_definition": "In house words, from the DfE Reading Framework (2023): through reading widely, talking about books and discussing how to choose them, pupils gradually develop their personal tastes and interests and find increased pleasure in reading; and book club is the space on the timetable for teachers to promote books and for pupils to make recommendations to each other. A Stage 4 recommendation is a developed preference about a favourite book, passed reader to reader."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000048",
+    "reinforcement_atom_id": "ATOM-ELAT-000046",
+    "remedial_atom_id": "ATOM-ELAT-000047"
+   },
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAT-000046"
    ],
+   "trigger_patterns": [
+    "\\brecommendation\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "TEXT_FEATURE",
     "READING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\brecommendation\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "READING_TASK"
-   ],
-   "semantic_transformation_rules": [
-    "reader_response_in_practice"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000047",
-    "reinforcement_atom_id": "ATOM-ELAT-000046",
-    "advancement_atom_id": "ATOM-ELAT-000048"
-   }
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
   "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
-  "reason": "Carrying lines (DfE, The Reading Framework, July 2023): (Section 8, 'Choice and motivation'): 'Pupils will not always pick a text they enjoy every time or one that captures their attention, any more than adults do, but through reading widely, talking about books and discussing how to choose them, they will gradually develop their personal tastes and interests and, in the process, find increased pleasure in reading.' (Section 8, 'Promoting books'): 'Book club is a space on the timetable… for teachers to promote books and for pupils to make recommendations to each other.' (Section 8, core strategies): 'informal book talk, including recommendations from peers and adults' is a core strategy to encourage sustained, voluntary reading. These carry the objective whole: preferences developed (personal tastes and interests, gradually, through wide reading and book talk) and recommendations shared with others (pupils to each other, in book club and informal book talk). No residue."
+  "reason": "Carrying lines (DfE, The Reading Framework, July 2023): (Section 8, 'Choice and motivation'): 'Pupils will not always pick a text they enjoy every time or one that captures their attention, any more than adults do, but through reading widely, talking about books and discussing how to choose them, they will gradually develop their personal tastes and interests and, in the process, find increased pleasure in reading.' (Section 8, 'Promoting books'): 'Book club is a space on the timetable… for teachers to promote books and for pupils to make recommendations to each other.' (Section 8, core strategies): 'informal book talk, including recommendations from peers and adults' is a core strategy to encourage sustained, voluntary reading. These carry the objective whole: preferences developed (personal tastes and interests, gradually, through wide reading and book talk) and recommendations shared with others (pupils to each other, in book club and informal book talk). No residue.",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
-  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000046"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000048",
+   "family": "ELAT",
+   "ordinal": 47,
+   "reinforcement_atom_id": "ATOM-ELAT-000046",
+   "remedial_atom_id": "ATOM-ELAT-000047",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "d1b60b9d5e2cff17aa90e403f256917f27d7dfb5c453599fada49bc6b33d26a2",
+   "substrate_ref": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 4,
-  "verified_stage_string": "Stage 4 (Grade 4)",
-  "previous_stage_string": "Stage 4 (Grade 4)",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 4Ra.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "4Ra.03",
   "covering_objective_text_a3": "Develop preferences about favourite books and share recommendations with others.",
   "date": "2026-12-16",
-  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 4Ra.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 4 (Grade 4)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 4,
+  "verified_stage_string": "Stage 4 (Grade 4)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "supplemental_bibliography": []
+ "supplemental_bibliography": [],
+ "target_lexical_unit": "recommendation"
 }

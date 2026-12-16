@@ -62,6 +62,35 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000011"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000008",
+   "family": "ELAT",
+   "ordinal": 65,
+   "reinforcement_atom_id": "ATOM-ELAT-000065",
+   "remedial_atom_id": "ATOM-ELAT-000011",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "f02fdedd2d262435ce14aa4d1e3a2e680fb4d4cdbed48b37b166d727743a9334",
+   "substrate_ref": "Department for Education (UK). The Reading Framework (July 2023) — Crown copyright material published under the Open Government Licence; substance distilled in house words.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Search Phase, 2026-12-16: covering objective 3Rg.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1), as quoted in the Phase 2 supplemental filing PARTIAL-3Rg.01.json; in 0058 an objective code's leading digit is its stage. Carrying source: DfE, The Reading Framework (July 2023); carrying lines quoted in definition_verification.",
   "covering_objective_code": "3Rg.01",
@@ -142,6 +171,14 @@
    "relation": "Strengthening supplemental for 4Rg.01 (carried-supplemental on this host by CARRIAGE-4Rg.01, Knowledge Bank 136). The two period school grammars worked whole in this pass show the period classroom form of this skill: the pupil is set passages he has not been taught in the book and must apply his grammar to them. West closes his grammar with 'PASSAGES FOR ANALYSIS' — sixty-plus proverbs and literary extracts set for analysis and parsing — after stated directions: 'Suppose, then, that a sentence is placed before you, and that you are told to analyse it.' Meiklejohn's Exercises are keyed to every section and his Examination Questions reprint real papers requiring candidates to analyse and parse set passages in the examination room; his Punctuation chapter states the punctuation half of the knowledge (points 'used in sentences to mark off their different parts, and to show the relation of each part to the organic whole'). Neither book states, in so many words, drawing on punctuation-and-grammar knowledge to READ an UNFAMILIAR text WITH UNDERSTANDING: West contains no punctuation treatment at all, and both books frame the application as analysis/parsing and examination performance, not as reading comprehension. The residue named in CARRIAGE-4Rg.01 therefore stands, narrowed but not removed. MARKER — DOCUMENTATION INCOMPLETE (see the carriage filing SUPP-4Rg.01-WM).",
    "stage": 4,
    "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "4Rg.01",
+   "objective_text": "Use knowledge of punctuation and grammar to read unfamiliar texts with understanding.",
+   "relation": "Strengthening carriage for 4Rg.01 (carried-supplemental on this host by CARRIAGE-4Rg.01, Knowledge Bank 136), filed as CARRIAGE-RI-4Rg.01-FOWLER under the Reading Initiative Phase 2 brief (16 Dec 2026), in the form of the carriages already standing on this record. Source: H. W. Fowler, A Dictionary of Modern English Usage (first edition 1926; copy read: fourth impression, January 1927; Knowledge Bank 208) — a period usage authority attesting the word UNFAMILIAR of words a reader does not know, with reader-side doctrine (staging Target 4, ~/workspace/reading-initiative-2026-12-16/distilled-fowler.md). Five RULED items: TECHNICAL TERMS (introduction) — the article's list omits at one extreme words most readers may be assumed to know, at the other those so unfamiliar that no sensible writer would use them unless addressing experts or students: unfamiliarity keyed to the reader's knowledge and to audience. FRENCH WORDS §1 (Use) — to use French words that your reader or hearer does not know or does not fully understand is inconsiderate and rude; the whole question is audience and occasion. VOGUE-WORDS — a vogue-word often does not explain itself to the average man, who has to find out its meaning as best he can, and his wrestlings alter its meaning. AVOIDANCE OF THE OBVIOUS — swapping a plain word for a rare one fails when the reader asks why it was done and the only answer is an attempt to impart unfamiliarity to a platitude. NOVELTY-HUNTING — casting about for words because they are not the words that would have occurred to the ordinary man is a confession of weakness. Supporting matter in the same filing: glossary)(vocabulary — a glossary is the list a reader goes to for explanation of unfamiliar terms; -AL NOUNS — make shift with the gerund rather than revive an unfamiliar -al noun. UPGRADE RECORDED: the residue on CARRIAGE-4Rg.01 had been narrowed to the single word 'unfamiliar'; Fowler supplies that word, attested in a 1926 usage authority, of words a reader does not know, with the reader-side doctrine stated. The residue is met and the marker is discharged for the 4Rg.01 family, as recorded in the footnote register rows CARRIAGE-4Rg.01, CARRIAGE-R2F2-4Rg.01 and SUPP-4Rg.01-WM (closed 2026-12-16).",
+   "stage": 4,
+   "treatment": "STRENGTHENING CARRIAGE — CARRIAGE-RI-4Rg.01-FOWLER, filed against the residue named in CARRIAGE-4Rg.01 under the Reading Initiative Phase 2 brief (16 Dec 2026). MARKER DISCHARGED for the 4Rg.01 family — the narrowed residue (the single word 'unfamiliar') is met on the evidence stated in this filing; see the footnote register."
   }
  ],
  "target_lexical_unit": "sentence structure, including punctuation — knowledge drawn on to read with understanding"

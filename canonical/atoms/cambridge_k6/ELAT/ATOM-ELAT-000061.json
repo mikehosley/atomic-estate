@@ -1,1 +1,121 @@
-{"atom_id":"ATOM-ELAT-000061","cambridge_k6_mapping":{"description":"Comment on how readers might react differently to the same text, depending on where or when they are reading it — context: the situation a reader reads from — their culture, community and circumstances — which the held sources state as the ground on which the same text is answered differently (the objective's where-dimension, carried in contextual form only and flagged as such)","objective_code":"6Ra.04","stage":"Stage 6 (Grade 6)"},"citation_verification":{"access":"Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 ; e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.","basis":"Cited sources held as Knowledge Bank 137; the carrying passages were read at the passages quoted in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.","cited_source":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","date":"2026-12-16","evidence":"Carrying lines quoted in definition_verification.reason (OpenLearn Session 2 §5; Sen Gupta module, Social and Subjective Reader-Response Theory sections).","status":"VERIFIED"},"core_lexical_properties":{"literal_compositional":true,"phonetics":{"ipa":"/ˈkɒntekst/","stress_pattern":"primary","syllable_count":2},"pragmatic_notes":"Search Phase distillation, worker W5, 2026-12-16: distilled from Knowledge Bank 137, carrying the WHERE dimension of objective 6Ra.04 FLAGGED at the highest honesty setting of the four W5 records — see definition_verification: the sources state the reader's situation (context, culture, community) in terms, and do NOT state the geographical place of reading in terms; this record is the flagged partial carriage of that dimension, filed so the residue is visible on a record's face and not buried in a bibliography.","public_domain_source_citation":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","verified_definition":"A reader's context, in the reader-response doctrine stated in the OpenLearn course Developing Reading for Pleasure (2022) and Sen Gupta's e-PG Pathshala module: the whole situation the reader reads from — their lived experience, their contextual, emotional and cultural knowledge and beliefs, and the interpretive community whose shared strategies they read with, knowledge being accumulated by readers' own understandings and situational demands — which is why readers situated differently construct different meanings from the same text. In house words: context is the where of a reading stated as the reader's ground — the culture, community and circumstances the reading happens inside — and the response follows the ground."},"couplers":{"back_coupler":{"downstream_routing_pointers":{"advancement_atom_id":"ATOM-ELAT-000006","reinforcement_atom_id":"ATOM-ELAT-000059","remedial_atom_id":"ATOM-ELAT-000059"},"semantic_transformation_rules":["situation_shapes_response","community_shares_strategies"],"valid_succeeding_syntactic_types":["TEXT_REFERENCE","READING_TASK"]},"front_coupler":{"prerequisite_atom_ids":["ATOM-ELAT-000059"],"trigger_patterns":["\\bcontext\\b","\\bcommunity\\b"],"valid_preceding_syntactic_types":["TEXT_FEATURE","READING_TASK"]}},"definition_verification":{"access":"Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 (Session 2, §5, 'Reading as a personal process'); e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.","cited_source":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","date":"2026-12-16","reason":"FLAGGED, honestly, on the residue named here — this is the thinnest carriage of the W5 pass and is labelled so. Carrying lines (OpenLearn, Session 2 §5): 'each and every reader brings their own lived experiences and their own contextual, emotional and cultural knowledge and beliefs to the process.' Carrying lines (Sen Gupta, e-PG Pathshala, Social Reader-Response Theory): 'This community, which Fish calls the interpretive community, is one that comprises of individuals who have common interpretive strategies.' And (Subjective Reader-Response Theory): 'knowledge is subjective and accumulated by readers' own understandings and situational demands.' These carry the reader's situation — context, culture, community, circumstance — as the ground of differing response. NOT carried in terms: the framework's WHERE as the geographical place in which the reading happens; no line in either source states that reading a text in one place rather than another changes the response. Place is carried only as one element inside the stated situation. 6Ra.04 (and its twin 5Ra.04) therefore stand ADVANCED, not closed: exact closure requires a source stating place-of-reading variation in terms, or an owner ruling that the contextual form suffices. The definition text is synthesised in house words for this record and stands flagged.","status":"FLAGGED"},"linguistic_container_type":"STANDARD_POS_NOUN","stage_verification":{"basis":"Search Phase distillation (reader-response cluster, W5), 2026-12-16: covering objective 6Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources and lines quoted in definition_verification.","covering_objective_code":"6Ra.04","covering_objective_text_a3":"Comment on how readers might react differently to the same text, depending on where or when they are reading it.","date":"2026-12-16","multi_stage_coverage":"Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.","previous_stage_string":"Stage 6 (Grade 6)","status":"VERIFIED_AS_CLAIMED","verified_stage":6,"verified_stage_string":"Stage 6 (Grade 6)"},"status_diagnostics":{"build_validation_passed":true,"is_populated":true,"requires_ingestion_fill":false},"supplemental_bibliography":[{"date":"2026-12-16","objective_code":"5Ra.04","objective_text":"Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.","relation":"Same context lines at the twin's lower stage: the where-dimension of 5Ra.04 in the same contextual form, with the same residue (place-of-reading not stated in terms). The Stage 5 primary records are ATOM-ELAT-000058 and ATOM-ELAT-000060. Supplemental only.","stage":5,"treatment":"SUPPLEMENTAL — carried in this record's bibliography as supplemental work; not a primary coverage claim for 5Ra.04."}],"target_lexical_unit":"context"}
+{
+ "atom_id": "ATOM-ELAT-000061",
+ "cambridge_k6_mapping": {
+  "description": "Comment on how readers might react differently to the same text, depending on where or when they are reading it — context: the situation a reader reads from — their culture, community and circumstances — which the held sources state as the ground on which the same text is answered differently (the objective's where-dimension, carried in contextual form only and flagged as such)",
+  "objective_code": "6Ra.04",
+  "stage": "Stage 6 (Grade 6)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 ; e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.",
+  "basis": "Cited sources held as Knowledge Bank 137; the carrying passages were read at the passages quoted in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
+  "cited_source": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (OpenLearn Session 2 §5; Sen Gupta module, Social and Subjective Reader-Response Theory sections).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈkɒntekst/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Phase distillation, worker W5, 2026-12-16: distilled from Knowledge Bank 137, carrying the WHERE dimension of objective 6Ra.04 FLAGGED at the highest honesty setting of the four W5 records — see definition_verification: the sources state the reader's situation (context, culture, community) in terms, and do NOT state the geographical place of reading in terms; this record is the flagged partial carriage of that dimension, filed so the residue is visible on a record's face and not buried in a bibliography.",
+  "public_domain_source_citation": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "verified_definition": "A reader's context, in the reader-response doctrine stated in the OpenLearn course Developing Reading for Pleasure (2022) and Sen Gupta's e-PG Pathshala module: the whole situation the reader reads from — their lived experience, their contextual, emotional and cultural knowledge and beliefs, and the interpretive community whose shared strategies they read with, knowledge being accumulated by readers' own understandings and situational demands — which is why readers situated differently construct different meanings from the same text. In house words: context is the where of a reading stated as the reader's ground — the culture, community and circumstances the reading happens inside — and the response follows the ground."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000006",
+    "reinforcement_atom_id": "ATOM-ELAT-000059",
+    "remedial_atom_id": "ATOM-ELAT-000059"
+   },
+   "semantic_transformation_rules": [
+    "situation_shapes_response",
+    "community_shares_strategies"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000059"
+   ],
+   "trigger_patterns": [
+    "\\bcontext\\b",
+    "\\bcommunity\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 (Session 2, §5, 'Reading as a personal process'); e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.",
+  "cited_source": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "date": "2026-12-16",
+  "reason": "FLAGGED, honestly, on the residue named here — this is the thinnest carriage of the W5 pass and is labelled so. Carrying lines (OpenLearn, Session 2 §5): 'each and every reader brings their own lived experiences and their own contextual, emotional and cultural knowledge and beliefs to the process.' Carrying lines (Sen Gupta, e-PG Pathshala, Social Reader-Response Theory): 'This community, which Fish calls the interpretive community, is one that comprises of individuals who have common interpretive strategies.' And (Subjective Reader-Response Theory): 'knowledge is subjective and accumulated by readers' own understandings and situational demands.' These carry the reader's situation — context, culture, community, circumstance — as the ground of differing response. NOT carried in terms: the framework's WHERE as the geographical place in which the reading happens; no line in either source states that reading a text in one place rather than another changes the response. Place is carried only as one element inside the stated situation. 6Ra.04 (and its twin 5Ra.04) therefore stand ADVANCED, not closed: exact closure requires a source stating place-of-reading variation in terms, or an owner ruling that the contextual form suffices. The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000059"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000006",
+   "family": "ELAT",
+   "ordinal": 61,
+   "reinforcement_atom_id": "ATOM-ELAT-000059",
+   "remedial_atom_id": "ATOM-ELAT-000059",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "1b182c2fecb0ef19ee2532307a24a25c040714794eadb555496c6777e4ca3d41",
+   "substrate_ref": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
+ "stage_verification": {
+  "basis": "Search Phase distillation (reader-response cluster, W5), 2026-12-16: covering objective 6Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources and lines quoted in definition_verification.",
+  "covering_objective_code": "6Ra.04",
+  "covering_objective_text_a3": "Comment on how readers might react differently to the same text, depending on where or when they are reading it.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "5Ra.04",
+   "objective_text": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.",
+   "relation": "Same context lines at the twin's lower stage: the where-dimension of 5Ra.04 in the same contextual form, with the same residue (place-of-reading not stated in terms). The Stage 5 primary records are ATOM-ELAT-000058 and ATOM-ELAT-000060. Supplemental only.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work; not a primary coverage claim for 5Ra.04."
+  }
+ ],
+ "target_lexical_unit": "context"
+}

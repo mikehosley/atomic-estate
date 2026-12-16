@@ -62,6 +62,33 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NONE_DECLARED",
+   "prerequisite_atom_ids": []
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000065",
+   "family": "ELAP",
+   "ordinal": 65,
+   "reinforcement_atom_id": "ATOM-ELAP-000065",
+   "remedial_atom_id": "ATOM-ELAP-000065",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "6c03136b972bc5267cb60730ab6af23f731de978618f84067802e6a8c1b5c487",
+   "substrate_ref": "Krapp, George Philip. The Pronunciation of Standard English in America (Oxford University Press, American Branch, 1919)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Krapp (1919), sections 66 and 94 (Knowledge Bank 120). Coverage status: 5Ww.01 closed in Phase 2 on a British basis; this record is the American-basis counterpart, flagged on its face.",
   "covering_objective_code": "5Ww.01",

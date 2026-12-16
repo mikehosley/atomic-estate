@@ -1,76 +1,104 @@
 {
  "atom_id": "ATOM-ELAT-000038",
- "target_lexical_unit": "join in",
- "linguistic_container_type": "STANDARD_POS_VERB",
  "cambridge_k6_mapping": {
   "description": "Join in with some words and phrases when reading familiar simple stories and poems together — join in: the listener-reader takes up the text's own words and phrases aloud, in time with the shared reading, as familiarity with the text grows",
   "objective_code": "1Ra.02",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "In house words, from the DfE Reading Framework (2023): when a familiar story is read aloud in a similar way each time, children can gradually join in with particular words and phrases, and even respect the pauses; learning poetry and songs by call and response likewise lets children join in gradually. Joining in is the beginner's share in shared reading — saying the known words and phrases of a familiar story or poem aloud, together, at the moment they come.",
-  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/dʒɔɪn ɪn/",
-   "syllable_count": 2,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 2
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 2 (story times; poetry and rhymes). The source is modern pedagogy guidance and states the pupil act directly, in the pupil's own progression (gradually, as repetition builds familiarity)."
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 2 (story times; poetry and rhymes). The source is modern pedagogy guidance and states the pupil act directly, in the pupil's own progression (gradually, as repetition builds familiarity).",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "verified_definition": "In house words, from the DfE Reading Framework (2023): when a familiar story is read aloud in a similar way each time, children can gradually join in with particular words and phrases, and even respect the pauses; learning poetry and songs by call and response likewise lets children join in gradually. Joining in is the beginner's share in shared reading — saying the known words and phrases of a familiar story or poem aloud, together, at the moment they come."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000039",
+    "reinforcement_atom_id": "ATOM-ELAT-000037",
+    "remedial_atom_id": "ATOM-ELAT-000038"
+   },
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAT-000037"
    ],
+   "trigger_patterns": [
+    "\\bjoin\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "TEXT_FEATURE",
     "READING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\bjoin\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "READING_TASK"
-   ],
-   "semantic_transformation_rules": [
-    "reader_response_in_practice"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000038",
-    "reinforcement_atom_id": "ATOM-ELAT-000037",
-    "advancement_atom_id": "ATOM-ELAT-000039"
-   }
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
   "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
-  "reason": "Carrying lines (DfE, The Reading Framework, July 2023, Section 2, 'First and subsequent readings'): 'If the story is read aloud in a similar way each time, the children can gradually join in with particular words and phrases, and even respect the pauses.' And (Section 2, 'Poetry and rhymes in Reception and year 1'): 'Learning poetry and songs using call and response allows children to join in gradually.' And (Section 2, 'Thriving on repetition'): children wait for their favourite bits, 'ready to join in or ready to be scared, even when they already know what happens.' These carry the objective whole: some words and phrases, familiar simple stories and poems, read together. No residue."
+  "reason": "Carrying lines (DfE, The Reading Framework, July 2023, Section 2, 'First and subsequent readings'): 'If the story is read aloud in a similar way each time, the children can gradually join in with particular words and phrases, and even respect the pauses.' And (Section 2, 'Poetry and rhymes in Reception and year 1'): 'Learning poetry and songs using call and response allows children to join in gradually.' And (Section 2, 'Thriving on repetition'): children wait for their favourite bits, 'ready to join in or ready to be scared, even when they already know what happens.' These carry the objective whole: some words and phrases, familiar simple stories and poems, read together. No residue.",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
-  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason."
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000037"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000039",
+   "family": "ELAT",
+   "ordinal": 38,
+   "reinforcement_atom_id": "ATOM-ELAT-000037",
+   "remedial_atom_id": "ATOM-ELAT-000038",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "9e5514decc54c8023813e7445fd478ad78e4938056d4a5b7e8ed37a08ec43a0b",
+   "substrate_ref": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "1Ra.02",
   "covering_objective_text_a3": "Join in with some words and phrases when reading familiar simple stories and poems together.",
   "date": "2026-12-16",
-  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -79,20 +107,21 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "1Ra.01",
    "objective_text": "Enjoy reading and hearing a range of simple stories, poems and non-fiction texts.",
-   "stage": 1,
    "relation": "NEAR MATCH. The Framework states the enjoyment outcome and its nurture, not enjoyment as a statable pupil skill: story time has pupils listening to 'a wide range of fiction, nonfiction and poetry' and a class finishing a read-aloud novel 'which they enjoyed immensely' (Section 8), while Section 8 also states the limit plainly — 'It is impossible to mandate that pupils read for pleasure, but teachers can inspire pupils and engage them in reading widely.' Enjoyment of a range of simple stories, poems and non-fiction is therefore carried as the experienced outcome of the practices this record and its siblings state, not as a performance any source states the pupil doing. Supplemental only; gap 1Ra.01 marked ADVANCED, not closed.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 1,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "2Ra.01",
    "objective_text": "Enjoy reading and hearing a range of simple stories, poems and non-fiction texts.",
-   "stage": 2,
    "relation": "NEAR MATCH. Stage 2 twin of 1Ra.01 on identical reasoning and identical carrying lines: the Framework's story-time and reading-aloud passages run from Reception through key stage 2 without separating a Stage 2 enjoyment performance from a Stage 1 one, and enjoyment remains an inspired outcome, not a stated skill, at both stages. Supplemental only; gap 2Ra.01 marked ADVANCED, not closed.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 2,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call."
   }
- ]
+ ],
+ "target_lexical_unit": "join in"
 }

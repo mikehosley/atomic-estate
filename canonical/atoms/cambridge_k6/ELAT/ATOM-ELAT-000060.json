@@ -1,1 +1,121 @@
-{"atom_id":"ATOM-ELAT-000060","cambridge_k6_mapping":{"description":"Begin to consider how readers might react differently to the same text, depending on where or when they are reading it — occasion: one particular reading event, set in its own time, on which the same text can meet the same reader differently than on another occasion (the objective's when-dimension, carried in terms)","objective_code":"5Ra.04","stage":"Stage 5 (Grade 5)"},"citation_verification":{"access":"Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 ; e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.","basis":"Cited sources held as Knowledge Bank 137; the carrying passages were read at the passages quoted in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.","cited_source":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","date":"2026-12-16","evidence":"Carrying lines quoted in definition_verification.reason (OpenLearn Session 2 §5; Sen Gupta module, Reader-Response Theory section).","status":"VERIFIED"},"core_lexical_properties":{"literal_compositional":true,"phonetics":{"ipa":"/əˈkeɪʒn/","stress_pattern":"primary","syllable_count":2},"pragmatic_notes":"Search Phase distillation, worker W5, 2026-12-16: distilled from Knowledge Bank 137, carrying the WHEN dimension of objective 5Ra.04 FLAGGED — see definition_verification: the occasion/time dependence is carried in terms by both sources (this record's whole substance); the record is flagged because the objective it serves is carried only partially overall — the where-dimension stands on ATOM-ELAT-000061 in contextual form only.","public_domain_source_citation":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","verified_definition":"An occasion of reading, in the reader-response doctrine stated in the OpenLearn course Developing Reading for Pleasure (2022) and Sen Gupta's e-PG Pathshala module: one single act of reading, happening at its own time, in which a reader constructs the text's meaning out of what they bring to that moment — so that the same reader may construct different meanings from a single text on different occasions, the multiplicity of meanings being produced not only by different readers but by the same reader reading the text on different occasions, and every reading, first or re-reading, a unique experience. In house words: the occasion is the when of a reading — the text stays the same, the moment does not, and the response belongs to the moment as much as to the page."},"couplers":{"back_coupler":{"downstream_routing_pointers":{"advancement_atom_id":"ATOM-ELAT-000059","reinforcement_atom_id":"ATOM-ELAT-000058","remedial_atom_id":"ATOM-ELAT-000060"},"semantic_transformation_rules":["same_reader_new_occasion","first_reading_vs_rereading"],"valid_succeeding_syntactic_types":["TEXT_REFERENCE","READING_TASK"]},"front_coupler":{"prerequisite_atom_ids":["ATOM-ELAT-000058"],"trigger_patterns":["\\boccasion\\b","\\bre-?reading\\b"],"valid_preceding_syntactic_types":["TEXT_FEATURE","READING_TASK"]}},"definition_verification":{"access":"Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 (Session 2, §5, 'Reading as a personal process'); e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.","cited_source":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","date":"2026-12-16","reason":"FLAGGED, honestly, on the residue named here. Carrying lines (OpenLearn, Session 2 §5): 'the same reader may construct different meanings from a single text on different occasions.' And: 'Reader Response theory illustrates that every reading of a text is a unique experience. Whether it is a first reading or a re-reading, the reader constructs meaning by finding connections between the text and their personal knowledge and understandings.' Carrying line (Sen Gupta, e-PG Pathshala): 'The multiplicity of meanings are not only produced by subjective readings of different readers but also from the same reader who is reading the text in different occasions.' These carry the objective's WHEN dependence in terms: the response to the same text varies with the occasion/time of reading, for the same reader as between readers. The flag stands because this record carries one dimension of its objective: the WHERE dependence is carried on ATOM-ELAT-000061 in contextual form only, not in terms, and 5Ra.04 as a whole is ADVANCED, not closed, by this pass. The definition text is synthesised in house words for this record and stands flagged.","status":"FLAGGED"},"linguistic_container_type":"STANDARD_POS_NOUN","stage_verification":{"basis":"Search Phase distillation (reader-response cluster, W5), 2026-12-16: covering objective 5Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources and lines quoted in definition_verification.","covering_objective_code":"5Ra.04","covering_objective_text_a3":"Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.","date":"2026-12-16","multi_stage_coverage":"Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.","previous_stage_string":"Stage 5 (Grade 5)","status":"VERIFIED_AS_CLAIMED","verified_stage":5,"verified_stage_string":"Stage 5 (Grade 5)"},"status_diagnostics":{"build_validation_passed":true,"is_populated":true,"requires_ingestion_fill":false},"supplemental_bibliography":[{"date":"2026-12-16","objective_code":"6Ra.04","objective_text":"Comment on how readers might react differently to the same text, depending on where or when they are reading it.","relation":"Same occasion lines at the twin's higher stage: the when-dimension of 6Ra.04 is stated by the same passages; the Stage 6 when/where records are ATOM-ELAT-000059 and ATOM-ELAT-000061. Supplemental only.","stage":6,"treatment":"SUPPLEMENTAL — carried in this record's bibliography as supplemental work; not a primary coverage claim for 6Ra.04."}],"target_lexical_unit":"occasion"}
+{
+ "atom_id": "ATOM-ELAT-000060",
+ "cambridge_k6_mapping": {
+  "description": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it — occasion: one particular reading event, set in its own time, on which the same text can meet the same reader differently than on another occasion (the objective's when-dimension, carried in terms)",
+  "objective_code": "5Ra.04",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 ; e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.",
+  "basis": "Cited sources held as Knowledge Bank 137; the carrying passages were read at the passages quoted in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
+  "cited_source": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (OpenLearn Session 2 §5; Sen Gupta module, Reader-Response Theory section).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/əˈkeɪʒn/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Phase distillation, worker W5, 2026-12-16: distilled from Knowledge Bank 137, carrying the WHEN dimension of objective 5Ra.04 FLAGGED — see definition_verification: the occasion/time dependence is carried in terms by both sources (this record's whole substance); the record is flagged because the objective it serves is carried only partially overall — the where-dimension stands on ATOM-ELAT-000061 in contextual form only.",
+  "public_domain_source_citation": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "verified_definition": "An occasion of reading, in the reader-response doctrine stated in the OpenLearn course Developing Reading for Pleasure (2022) and Sen Gupta's e-PG Pathshala module: one single act of reading, happening at its own time, in which a reader constructs the text's meaning out of what they bring to that moment — so that the same reader may construct different meanings from a single text on different occasions, the multiplicity of meanings being produced not only by different readers but by the same reader reading the text on different occasions, and every reading, first or re-reading, a unique experience. In house words: the occasion is the when of a reading — the text stays the same, the moment does not, and the response belongs to the moment as much as to the page."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000059",
+    "reinforcement_atom_id": "ATOM-ELAT-000058",
+    "remedial_atom_id": "ATOM-ELAT-000060"
+   },
+   "semantic_transformation_rules": [
+    "same_reader_new_occasion",
+    "first_reading_vs_rereading"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000058"
+   ],
+   "trigger_patterns": [
+    "\\boccasion\\b",
+    "\\bre-?reading\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 (Session 2, §5, 'Reading as a personal process'); e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.",
+  "cited_source": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "date": "2026-12-16",
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines (OpenLearn, Session 2 §5): 'the same reader may construct different meanings from a single text on different occasions.' And: 'Reader Response theory illustrates that every reading of a text is a unique experience. Whether it is a first reading or a re-reading, the reader constructs meaning by finding connections between the text and their personal knowledge and understandings.' Carrying line (Sen Gupta, e-PG Pathshala): 'The multiplicity of meanings are not only produced by subjective readings of different readers but also from the same reader who is reading the text in different occasions.' These carry the objective's WHEN dependence in terms: the response to the same text varies with the occasion/time of reading, for the same reader as between readers. The flag stands because this record carries one dimension of its objective: the WHERE dependence is carried on ATOM-ELAT-000061 in contextual form only, not in terms, and 5Ra.04 as a whole is ADVANCED, not closed, by this pass. The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000058"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000059",
+   "family": "ELAT",
+   "ordinal": 60,
+   "reinforcement_atom_id": "ATOM-ELAT-000058",
+   "remedial_atom_id": "ATOM-ELAT-000060",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "62f8e41db1f1758e32234e23b0f05319975c103d2c0938bcce94a8d5f605a970",
+   "substrate_ref": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
+ "stage_verification": {
+  "basis": "Search Phase distillation (reader-response cluster, W5), 2026-12-16: covering objective 5Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources and lines quoted in definition_verification.",
+  "covering_objective_code": "5Ra.04",
+  "covering_objective_text_a3": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Ra.04",
+   "objective_text": "Comment on how readers might react differently to the same text, depending on where or when they are reading it.",
+   "relation": "Same occasion lines at the twin's higher stage: the when-dimension of 6Ra.04 is stated by the same passages; the Stage 6 when/where records are ATOM-ELAT-000059 and ATOM-ELAT-000061. Supplemental only.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work; not a primary coverage claim for 6Ra.04."
+  }
+ ],
+ "target_lexical_unit": "occasion"
+}

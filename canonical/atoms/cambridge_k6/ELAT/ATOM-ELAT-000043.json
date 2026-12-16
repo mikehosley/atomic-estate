@@ -1,81 +1,110 @@
 {
  "atom_id": "ATOM-ELAT-000043",
- "target_lexical_unit": "choice",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Make choices about books to read for pleasure — choice: the pupil's own selection of his next book, made by browsing, by returning to a known author, by a friend's suggestion or by asking, and owned by the pupil",
   "objective_code": "2Ra.04",
   "stage": "Stage 2 (Grade 2)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full text read 2026-12-16 from the Open University Reading for Pleasure site PDF (https://cdn.ourfp.org/wp-content/uploads/20220825152734/Childrens-Reading-Choices-2022.pdf), read throughout. Source held as Knowledge Bank 157 (interim number).",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "In house words, from the DfE Reading Framework (2023) and Cremin & Coles (2022): if young readers are to be motivated, knowing what they like to read and enabling them to choose is essential — choice and agency in reading matter; and children in fact choose their next book chiefly by looking at the shelves, then by taking something by the same author, by a friend's suggestion, by re-reading something known, or by asking an adult. A Stage 2 choice is the pupil making that selection himself, for pleasure.",
-  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/tʃɔɪs/",
-   "syllable_count": 1,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 1
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8, and Cremin & Coles, Children's Reading Choices (Open University, 2022) (Knowledge Bank 157), 'Choosing what to read next'. The Stage 2 record drops the Stage 1 'begin to' (ATOM-ELAT-000041) and adds how the choice is actually made, from the OU survey evidence."
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Section 8, and Cremin & Coles, Children's Reading Choices (Open University, 2022) (Knowledge Bank 157), 'Choosing what to read next'. The Stage 2 record drops the Stage 1 'begin to' (ATOM-ELAT-000041) and adds how the choice is actually made, from the OU survey evidence.",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber)",
+  "verified_definition": "In house words, from the DfE Reading Framework (2023) and Cremin & Coles (2022): if young readers are to be motivated, knowing what they like to read and enabling them to choose is essential — choice and agency in reading matter; and children in fact choose their next book chiefly by looking at the shelves, then by taking something by the same author, by a friend's suggestion, by re-reading something known, or by asking an adult. A Stage 2 choice is the pupil making that selection himself, for pleasure."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000044",
+    "reinforcement_atom_id": "ATOM-ELAT-000042",
+    "remedial_atom_id": "ATOM-ELAT-000043"
+   },
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAT-000042"
    ],
+   "trigger_patterns": [
+    "\\bchoice\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "TEXT_FEATURE",
     "READING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\bchoice\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "READING_TASK"
-   ],
-   "semantic_transformation_rules": [
-    "reader_response_in_practice"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000043",
-    "reinforcement_atom_id": "ATOM-ELAT-000042",
-    "advancement_atom_id": "ATOM-ELAT-000044"
-   }
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full text read 2026-12-16 from the Open University Reading for Pleasure site PDF (https://cdn.ourfp.org/wp-content/uploads/20220825152734/Childrens-Reading-Choices-2022.pdf), read throughout. Source held as Knowledge Bank 157 (interim number).",
   "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full text read 2026-12-16 from the Open University Reading for Pleasure site PDF (https://cdn.ourfp.org/wp-content/uploads/20220825152734/Childrens-Reading-Choices-2022.pdf), read throughout. Source held as Knowledge Bank 157 (interim number).",
-  "reason": "Carrying lines: (Cremin & Coles, Children's Reading Choices, OU, 2022, Introduction): 'If we want to motivate young readers, then knowing what they like to read and enabling them to choose is essential. Choice and agency in reading matter.' (Same report, 'Choosing what to read next'): to 'When you've finished reading something, how do you choose what to read next?' the leading answers were looking at the shelves (56%), something by the same author/writer (32%), friends suggesting something (21%), reading something already known (15%) and asking an adult (14%). (DfE, Section 8): 'Being able to choose is a powerful motivator. Pupils are much more likely to enjoy reading if they have chosen the book because it appeals to them.' These carry the objective whole at Stage 2: the pupil's own choice of books to read for pleasure, with its real methods named. No residue."
+  "reason": "Carrying lines: (Cremin & Coles, Children's Reading Choices, OU, 2022, Introduction): 'If we want to motivate young readers, then knowing what they like to read and enabling them to choose is essential. Choice and agency in reading matter.' (Same report, 'Choosing what to read next'): to 'When you've finished reading something, how do you choose what to read next?' the leading answers were looking at the shelves (56%), something by the same author/writer (32%), friends suggesting something (21%), reading something already known (15%) and asking an adult (14%). (DfE, Section 8): 'Being able to choose is a powerful motivator. Pupils are much more likely to enjoy reading if they have chosen the book because it appeals to them.' These carry the objective whole at Stage 2: the pupil's own choice of books to read for pleasure, with its real methods named. No residue.",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber)",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full text read 2026-12-16 from the Open University Reading for Pleasure site PDF (https://cdn.ourfp.org/wp-content/uploads/20220825152734/Childrens-Reading-Choices-2022.pdf), read throughout. Source held as Knowledge Bank 157 (interim number).",
-  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000042"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000044",
+   "family": "ELAT",
+   "ordinal": 43,
+   "reinforcement_atom_id": "ATOM-ELAT-000042",
+   "remedial_atom_id": "ATOM-ELAT-000043",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "24edde8b09cb4eb28b52bea39cc28b49697c5aff9858a481567677859ecfec67",
+   "substrate_ref": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Cremin & Coles, Children's Reading Choices (Open University, 2022) — Knowledge Bank 157 (interim number, coordinator to renumber)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 2,
-  "verified_stage_string": "Stage 2 (Grade 2)",
-  "previous_stage_string": "Stage 2 (Grade 2)",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 2Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "2Ra.04",
   "covering_objective_text_a3": "Make choices about books to read for pleasure.",
   "date": "2026-12-16",
-  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 2Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 2 (Grade 2)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 2,
+  "verified_stage_string": "Stage 2 (Grade 2)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "supplemental_bibliography": []
+ "supplemental_bibliography": [],
+ "target_lexical_unit": "choice"
 }

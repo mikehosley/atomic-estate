@@ -1,26 +1,26 @@
 {
  "atom_id": "ATOM-ELAT-000011",
  "cambridge_k6_mapping": {
-  "description": "Recognise how a sentence opening, such as 'Later that day, \u2026', links a sentence to what came before and guides the reader",
+  "description": "Recognise how a sentence opening, such as 'Later that day, …', links a sentence to what came before and guides the reader",
   "objective_code": "3Rs.04",
   "stage": "Stage 3 (Grade 3)"
  },
  "citation_verification": {
-  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Cited source held as Knowledge Bank 038 and its entry checked 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'sentence opening' was checked for an entry in that source, and the entry was checked as carrying the record's material. Carrying stock canonical/scsa_y1_9/y5/records/elat/atom--year-05--elat--separable--wa5elat2.md is held in the atomic estate and was read in this pass.",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Opening \u2014 The act or process of opening; a beginning; commencement; first appearance; as, the opening of a speech.",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Opening — The act or process of opening; a beginning; commencement; first appearance; as, the opening of a speech.",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8sent\u0259ns \u02c8\u0259\u028ap\u0259n\u026a\u014b/",
+   "ipa": "/ˈsentəns ˈəʊpənɪŋ/",
    "stress_pattern": "content-word stress",
    "syllable_count": 5
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y5/records/elat/atom--year-05--elat--separable--wa5elat2.md, carrying objective 3Rs.04. Carrying line quoted: \"Understand how a text is made cohesive by its starting points \u2014 the opening of a sentence or paragraph used to give prominence to the message and guide the reader through the text.\"",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from canonical/scsa_y1_9/y5/records/elat/atom--year-05--elat--separable--wa5elat2.md, carrying objective 3Rs.04. Carrying line quoted: \"Understand how a text is made cohesive by its starting points — the opening of a sentence or paragraph used to give prominence to the message and guide the reader through the text.\"",
   "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
   "verified_definition": "The act or process of opening; a beginning; commencement. In a text, a sentence opening is a starting point: the opening of a sentence is used to give prominence to the message and guide the reader through the text, linking the sentence to the one before it."
  },
@@ -57,7 +57,7 @@
   }
  },
  "definition_verification": {
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 \u2014 the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765 — the Gutenberg single-file download exceeded the fetch proxy's size limit, so the per-word edition of the identical text was used).",
   "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
   "date": "2026-12-15",
   "note": "Webster n. sense 1 states the record definition's core: an opening is a beginning or commencement. The record's linking function is the carrying stock's own statement about sentence starting points.",
@@ -66,10 +66,40 @@
   "webster_1913_headword": "Opening"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000003",
+    "ATOM-ELICO-000003"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000012",
+   "family": "ELAT",
+   "ordinal": 11,
+   "reinforcement_atom_id": "ATOM-ELAT-000009",
+   "remedial_atom_id": "ATOM-ELAT-000011",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "ded6c328088982a535dc042abad7ee81d3d9c62645e9cfddf1c7d9e6c85963cd",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge coverage-completion tranche, 2026-12-15. Framework document: canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework), which records objective 3Rs.04 verbatim as quoted here. Carrying stock: canonical/scsa_y1_9/y5/records/elat/atom--year-05--elat--separable--wa5elat2.md. Stage is the stage of the record's assigned covering objective; in 0058 an objective code's leading digit is its stage. Claimed stage number agrees with the verified stage of the covering objective.",
   "covering_objective_code": "3Rs.04",
-  "covering_objective_text_a3": "Explore and recognise how sentence openings in texts establish links between sentences, e.g. Later that day, \u2026",
+  "covering_objective_text_a3": "Explore and recognise how sentence openings in texts establish links between sentences, e.g. Later that day, …",
   "date": "2026-12-15",
   "multi_stage_coverage": "None recorded",
   "previous_stage_string": "Stage 3 (Grade 3)",

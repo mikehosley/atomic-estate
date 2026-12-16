@@ -1,51 +1,57 @@
 {
  "atom_id": "ATOM-ELAT-000029",
- "target_lexical_unit": "text structure",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Explore and recognise the key features of text structure — the arrangement of a text's parts — across fiction, non-fiction, poems and playscripts",
   "objective_code": "3Rs.02",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
+  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'structure' was checked for an entry in that source, and the entry was checked as carrying the record's material. Feature evidence: Nesfield Manual (KB 033), §§385, 397–398 and Ch. XXX.",
+  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
+  "date": "2026-12-15",
+  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Structure — Arrangement of parts… as, the structure of a sentence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "The arrangement of the parts of a text (Webster 1913, 'Structure', n. 3: 'Arrangement of parts… as, the structure of a sentence'). Its key features are recognised by form: prose takes the forms of conversation, letter-writing, speech-making and narration (Nesfield, Manual, §397); a playscript tells its whole story in the conversations of the dramatis personae, apart from the stage directions (§398); poems divide by kind into epic, lyric and dramatic (Ch. XXX).",
-  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/tekst ˈstrʌktʃə/",
-   "syllable_count": 3,
-   "stress_pattern": "content-word stress"
+   "stress_pattern": "content-word stress",
+   "syllable_count": 3
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 3Rs.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3)."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Webster's Revised Unabridged Dictionary (1913), carrying objective 3Rs.02; carrying line quoted in definition_verification. Primary at the set's lowest stage (Stage 3).",
+  "public_domain_source_citation": "Webster's Revised Unabridged Dictionary (1913)",
+  "verified_definition": "The arrangement of the parts of a text (Webster 1913, 'Structure', n. 3: 'Arrangement of parts… as, the structure of a sentence'). Its key features are recognised by form: prose takes the forms of conversation, letter-writing, speech-making and narration (Nesfield, Manual, §397); a playscript tells its whole story in the conversations of the dramatis personae, apart from the stage directions (§398); poems divide by kind into epic, lyric and dramatic (Ch. XXX)."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000011",
+    "reinforcement_atom_id": "ATOM-ELAT-000002",
+    "remedial_atom_id": "ATOM-ELAT-000029"
+   },
+   "semantic_transformation_rules": [
+    "arrangement_of_parts",
+    "form_follows_kind"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_FEATURE",
+    "TEXT_REFERENCE"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAT-000001",
     "ATOM-ELAT-000002"
    ],
+   "trigger_patterns": [
+    "\\bstructure\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "READING_TASK",
     "TEXT_FEATURE"
-   ],
-   "trigger_patterns": [
-    "\\bstructure\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_FEATURE",
-    "TEXT_REFERENCE"
-   ],
-   "semantic_transformation_rules": [
-    "arrangement_of_parts",
-    "form_follows_kind"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000029",
-    "reinforcement_atom_id": "ATOM-ELAT-000002",
-    "advancement_atom_id": "ATOM-ELAT-000011"
-   }
   }
  },
  "definition_verification": {
@@ -54,27 +60,50 @@
   "date": "2026-12-15",
   "note": "Carrying line (Webster 1913, 'Structure', n., sense 3): 'Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence.' A text's structure is its arrangement of parts. The features are named in held stock by kind: Nesfield, Manual, §385 — composition may be classified by matter or by form; §397 — 'There are four different forms of prose-composition, — Conversation, Letter-writing, Speech-making, Narration'; §398(3), of the playscript's form: 'In dramatic composition the whole of the story, excepting the short directions given to the stage manager, is told in the conversations of the dramatis personae'; and Ch. XXX (§§421–431) divides poetry by kind (epic, lyric, dramatic) on the same plan.",
   "status": "VERIFIED",
-  "webster_1913_headword": "Structure",
-  "webster_1913_entry_evidence": "3. Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence."
+  "webster_1913_entry_evidence": "3. Arrangement of parts, of organs, or of constituent particles, in a substance or body; as, the structure of a rock or a mineral; the structure of a sentence.",
+  "webster_1913_headword": "Structure"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Webster's Revised Unabridged Dictionary (1913)",
-  "date": "2026-12-15",
-  "access": "Entry read 2026-12-15 from the public-domain GCIDE text of Webster's Revised Unabridged Dictionary (1913) (per-word edition at websters1913.timcieplowski.com; the same MICRA/GCIDE text as Project Gutenberg eBook #29765). Source held as Knowledge Bank 038.",
-  "basis": "Cited source held as Knowledge Bank 038 (Webster's Revised Unabridged Dictionary, 1913; Project Gutenberg #29765 / GCIDE text); the record's target unit 'structure' was checked for an entry in that source, and the entry was checked as carrying the record's material. Feature evidence: Nesfield Manual (KB 033), §§385, 397–398 and Ch. XXX.",
-  "evidence": "Entry read in the construction pass; evidence stands on this record's face in definition_verification: Structure — Arrangement of parts… as, the structure of a sentence."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000001",
+    "ATOM-ELAT-000002"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000011",
+   "family": "ELAT",
+   "ordinal": 29,
+   "reinforcement_atom_id": "ATOM-ELAT-000002",
+   "remedial_atom_id": "ATOM-ELAT-000029",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "498e6a39adcfd4c1f8cb90d9ef85d7f3c8c574c91de23547df196e11c2e6f1fa",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 3,
-  "verified_stage_string": "Stage 3 (Grade 3)",
-  "previous_stage_string": "Stage 3 (Grade 3)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Rs.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
   "covering_objective_code": "3Rs.02",
   "covering_objective_text_a3": "Explore and recognise the key features of text structure in a range of different fiction and non-fiction texts, including poems and playscripts.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Rs.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Webster's Revised Unabridged Dictionary (1913); carrying line quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Rs.02, 5Rs.02, 6Rs.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Rs.02 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Rs.02, 5Rs.02, 6Rs.02 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Rs.02 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,28 +112,29 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "4Rs.02",
    "objective_text": "Explore and recognise the key features of text structure in a range of different fiction and non-fiction texts, including poems and playscripts.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 3Rs.02: the framework repeats this objective text at Stage 4 as 4Rs.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Rs.02",
    "objective_text": "Explore and recognise the key features of text structure in a range of different fiction and non-fiction texts, including poems and playscripts.",
-   "stage": 5,
    "relation": "Cross-stage twin of this record's covering objective 3Rs.02: the framework repeats this objective text at Stage 5 as 5Rs.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Rs.02",
    "objective_text": "Explore and recognise the key features of text structure in a range of different fiction and non-fiction texts, including poems and playscripts.",
-   "stage": 6,
    "relation": "Cross-stage twin of this record's covering objective 3Rs.02: the framework repeats this objective text at Stage 6 as 6Rs.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "text structure"
 }

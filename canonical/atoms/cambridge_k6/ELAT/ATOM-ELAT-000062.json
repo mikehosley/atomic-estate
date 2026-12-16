@@ -62,6 +62,35 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000008"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000062",
+   "family": "ELAT",
+   "ordinal": 62,
+   "reinforcement_atom_id": "ATOM-ELAT-000008",
+   "remedial_atom_id": "ATOM-ELAT-000062",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "e978866b67d84d85798673ef97537754a95830be69fe5228c6ce6226cebf4fb1",
+   "substrate_ref": "Myhill and the University of Exeter Centre for Research in Writing, Grammar for Writing / Grammar as Choice pedagogy (findings published 2012; Exeter teacher-resource pages read 2026-12-16), with the Pearson Education Ltd guide to the same pedagogy (T444) — openly published organisational sources on their owners' own sites, held as Knowledge Bank 145; NOT public domain (copyright retained by the University of Exeter / Pearson Education Ltd; substance distilled in house words under the openly-published-source method)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Search Phase, 2026-12-16: covering objective 6Rg.08 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and lines quoted in definition_verification.",
   "covering_objective_code": "6Rg.08",
@@ -88,12 +117,12 @@
    "treatment": "SUPPLEMENTAL — the WA filing stands on its own face as a PARTIAL / near-match filing from Phase 2; this record's primary claim rests on Knowledge Bank 145 alone."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "6Rg.08",
    "objective_text": "Explore and discuss grammatical features in a range of texts, e.g. verb forms, sentence types, use of different word classes.",
-   "stage": 6,
    "relation": "NEAR MATCH filings from this pass, entered in the Search Phase NEAR-MATCH-LEDGER (W12 block): Abbott, How to Parse (1875) — parsing in connected narrative and the author's discussion of difficulties in prose and poetry, learner act is parsing not discussion; Nesfield, Manual (1898, KB 033) — parsing and analysis of sentence types and word classes, no discussion-across-texts task; Bain, Higher English Grammar (1863) and Companion (1874) — scholarly discussion of contested rules, no learner exercises; the held period stratum (KB 031, 032, 034, 118) — grammar knowledge and exercise forms only; UCL Englicious — lessons stating identify / analyse / apply on features in genre texts, discussion not its stated core. Each is supplemental stock beside this record, none is claimed as carriage.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filings on the closest home under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; this record's primary coverage rests on Knowledge Bank 145 alone.",
-   "date": "2026-12-16"
+   "stage": 6,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filings on the closest home under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; this record's primary coverage rests on Knowledge Bank 145 alone."
   }
  ],
  "target_lexical_unit": "grammar discussion"

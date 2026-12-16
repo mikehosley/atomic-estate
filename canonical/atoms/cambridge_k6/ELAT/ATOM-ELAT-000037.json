@@ -1,77 +1,105 @@
 {
  "atom_id": "ATOM-ELAT-000037",
- "target_lexical_unit": "taste",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Express personal responses to texts, including preferences in terms of language, style and themes — taste: the reader's own judgment of a work's beauties and faults in style and matter, felt first and then supported by reasons",
   "objective_code": "6Ra.02",
   "stage": "Stage 6 (Grade 6)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Blair's Lectures (https://archive.org/stream/lecturesonrhetor00blai/lecturesonrhetor00blai_djvu.txt); Lectures II (Taste) and XLV (Tragedy) were read at the carrying passages. Source held as Knowledge Bank 088.",
+  "basis": "Cited source held as Knowledge Bank 088 (Blair, Lectures, 1783; held edition 1829); Lecture II was read at the carrying passage in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
+  "cited_source": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (Lecture II, 'Taste').",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "A reader's personal response to a text, stated as a faculty with a discipline, in Blair's Lectures on Rhetoric and Belles Lettres (1783), Lecture II (Taste): the reader who admires or censures a work is expressing taste — a compound power in which the light of the understanding mingles with the feelings of sentiment; its conclusions rest at last on sense and perception, on feeling, yet an improved taste can assign reasons for its decision, appealing to principles and pointing out the grounds on which it proceeds; and tastes differ between readers (the diversity of taste in different men is, for Blair, no evidence that any of them is corrupted). In house words: a preference about a text's language, style or matter is a real response, felt by the reader and answerable with reasons.",
-  "public_domain_source_citation": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/teɪst/",
-   "syllable_count": 1,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 1
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Blair, Lectures (1783) (Knowledge Bank 088), Lecture II, carrying objective 6Ra.02 FLAGGED — see definition_verification: Blair states the personal response and its reason-giving in full; the classroom act of a Stage 6 learner expressing responses is a modern pedagogy framing stated in no period body, and the where/when variation of the Ra.04 twins is carried only as diversity between readers, not as place/time variation."
+  "pragmatic_notes": "Phase 2 total distillation, 2026-12-16: distilled from Blair, Lectures (1783) (Knowledge Bank 088), Lecture II, carrying objective 6Ra.02 FLAGGED — see definition_verification: Blair states the personal response and its reason-giving in full; the classroom act of a Stage 6 learner expressing responses is a modern pedagogy framing stated in no period body, and the where/when variation of the Ra.04 twins is carried only as diversity between readers, not as place/time variation.",
+  "public_domain_source_citation": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+  "verified_definition": "A reader's personal response to a text, stated as a faculty with a discipline, in Blair's Lectures on Rhetoric and Belles Lettres (1783), Lecture II (Taste): the reader who admires or censures a work is expressing taste — a compound power in which the light of the understanding mingles with the feelings of sentiment; its conclusions rest at last on sense and perception, on feeling, yet an improved taste can assign reasons for its decision, appealing to principles and pointing out the grounds on which it proceeds; and tastes differ between readers (the diversity of taste in different men is, for Blair, no evidence that any of them is corrupted). In house words: a preference about a text's language, style or matter is a real response, felt by the reader and answerable with reasons."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAT-000036"
-   ],
-   "valid_preceding_syntactic_types": [
-    "TEXT_FEATURE",
-    "READING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\btaste\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "READING_TASK"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000006",
+    "reinforcement_atom_id": "ATOM-ELAT-000036",
+    "remedial_atom_id": "ATOM-ELAT-000037"
+   },
    "semantic_transformation_rules": [
     "feel_then_reason",
     "preference_with_grounds"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000037",
-    "reinforcement_atom_id": "ATOM-ELAT-000036",
-    "advancement_atom_id": "ATOM-ELAT-000006"
-   }
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000036"
+   ],
+   "trigger_patterns": [
+    "\\btaste\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
   }
  },
  "definition_verification": {
-  "status": "FLAGGED",
+  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Blair's Lectures (https://archive.org/stream/lecturesonrhetor00blai/lecturesonrhetor00blai_djvu.txt); Lectures II (Taste) and XLV (Tragedy) were read at the carrying passages. Source held as Knowledge Bank 088.",
   "cited_source": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Blair's Lectures (https://archive.org/stream/lecturesonrhetor00blai/lecturesonrhetor00blai_djvu.txt); Lectures II (Taste) and XLV (Tragedy) were read at the carrying passages. Source held as Knowledge Bank 088.",
-  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines (Blair, Lectures, Lecture II, 'Taste'): 'He who admires or censures any work of genius, is always ready, if his taste be in any degree improved, to assign some reasons for his decision. He appeals to principles, and points out the grounds on which he proceeds. Taste is a sort of compound power, in which the light of the understanding always mingles, more or less, with the feelings of sentiment... the ultimate conclusions to which our reasonings lead, refer at last to sense and perception.' These carry: personal responses to texts (admiration/censure of a work), preferences in language and style (taste's objects throughout the Lectures are style's beauties and faults), and the response made articulate with reasons. NOT carried, exactly: (i) the learner-performance framing — a pupil expressing responses as a school act is modern pedagogy, stated in no period body; (ii) preferences 'in terms of themes' as a named category — Blair's taste ranges over works whole, themes included in substance but not named as a response category. The definition text is synthesised in house words for this record and stands flagged."
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines (Blair, Lectures, Lecture II, 'Taste'): 'He who admires or censures any work of genius, is always ready, if his taste be in any degree improved, to assign some reasons for his decision. He appeals to principles, and points out the grounds on which he proceeds. Taste is a sort of compound power, in which the light of the understanding always mingles, more or less, with the feelings of sentiment... the ultimate conclusions to which our reasonings lead, refer at last to sense and perception.' These carry: personal responses to texts (admiration/censure of a work), preferences in language and style (taste's objects throughout the Lectures are style's beauties and faults), and the response made articulate with reasons. NOT carried, exactly: (i) the learner-performance framing — a pupil expressing responses as a school act is modern pedagogy, stated in no period body; (ii) preferences 'in terms of themes' as a named category — Blair's taste ranges over works whole, themes included in substance but not named as a response category. The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the Internet Archive djvu text of Blair's Lectures (https://archive.org/stream/lecturesonrhetor00blai/lecturesonrhetor00blai_djvu.txt); Lectures II (Taste) and XLV (Tragedy) were read at the carrying passages. Source held as Knowledge Bank 088.",
-  "basis": "Cited source held as Knowledge Bank 088 (Blair, Lectures, 1783; held edition 1829); Lecture II was read at the carrying passage in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited source as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason (Lecture II, 'Taste')."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000036"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000006",
+   "family": "ELAT",
+   "ordinal": 37,
+   "reinforcement_atom_id": "ATOM-ELAT-000036",
+   "remedial_atom_id": "ATOM-ELAT-000037",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "540744ac801f50f93795f642a1d499626ec0d8c032086c5a1f475a6b32b201d0",
+   "substrate_ref": "Blair, Lectures on Rhetoric and Belles Lettres (1783; held edition 1829)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 6,
-  "verified_stage_string": "Stage 6 (Grade 6)",
-  "previous_stage_string": "Stage 6 (Grade 6)",
+  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 6Ra.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "6Ra.02",
   "covering_objective_text_a3": "Express personal responses to texts, including preferences in terms of language, style and themes.",
   "date": "2026-12-16",
-  "basis": "Phase 2 total distillation (College Rhetoric stratum), 2026-12-16: covering objective 6Ra.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 6 (Grade 6)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 6,
+  "verified_stage_string": "Stage 6 (Grade 6)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -80,28 +108,29 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "5Ra.02",
    "objective_text": "Express personal responses to texts, including predictions, opinions and reflections.",
-   "stage": 5,
    "relation": "Same carrying passage at the twin's lower stage: admiration/censure with reasons assigned is the opinion-and-reflection substance of 5Ra.02; predictions are not in Blair's taste doctrine and are carried instead by ATOM-ELICR-000030 (Baldwin, foreshadowing). Supplemental only.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-16"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "5Ra.04",
    "objective_text": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.",
-   "stage": 5,
    "relation": "NEAR MATCH. Blair's taste doctrine includes the diversity of taste between different readers (Lecture II and its standard-of-taste discussion: diversity is no evidence of corruption, the test referred to the concurring voice of polished readers). That carries readers reacting differently; it does NOT carry the framework's 'depending on where or when' — place/time variation of response is stated in no body opened this pass (searched Blair, Genung, Bain, Baldwin, Newcomer, Raymond). Supplemental only, with that residue named.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 5,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   },
   {
+   "date": "2026-12-16",
    "objective_code": "6Ra.04",
    "objective_text": "Comment on how readers might react differently to the same text, depending on where or when they are reading it.",
-   "stage": 6,
    "relation": "NEAR MATCH. Same basis and same residue as the 5Ra.04 supplemental entry above: reader-difference carried, where/when variation not carried anywhere in the stratum bodies opened this pass. Supplemental only.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 6,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Cleanup is the owner's later call."
   }
- ]
+ ],
+ "target_lexical_unit": "taste"
 }

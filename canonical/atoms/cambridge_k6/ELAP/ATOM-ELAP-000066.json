@@ -1,6 +1,5 @@
 {
  "atom_id": "ATOM-ELAP-000066",
- "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing records ATOM-ELAP-000059 (5Ww.01) and ATOM-ELAP-000060 (5Ww.02) under the Full Pass Phase 2 dictionaries brief, 2026-12-16.",
  "cambridge_k6_mapping": {
   "description": "Supplemental doctrine for: unstressed (unaccented) vowels sink toward one neutral vowel sound — the general rule behind the final unstressed vowels of 5Ww.01 and the weakened syllables of 5Ww.02",
   "objective_code": "5Ww.01",
@@ -57,6 +56,7 @@
    ]
   }
  },
+ "coverage_status": "SUPPLEMENTAL CARRIAGE — near match, NOT primary coverage. Filed on the standing records ATOM-ELAP-000059 (5Ww.01) and ATOM-ELAP-000060 (5Ww.02) under the Full Pass Phase 2 dictionaries brief, 2026-12-16.",
  "definition_verification": {
   "access": "Passages read 2026-12-16 from the public-domain Internet Archive full texts named in citation_verification: Porter (1864), Principles of Pronunciation, 'Vowels in Unaccented Syllables', §§43–47; Webster's International (1890), Guide to Pronunciation, §§17 and 39.",
   "cited_source": "Webster–Porter, An American Dictionary of the English Language (1864); Webster's International Dictionary of the English Language (1890)",
@@ -65,11 +65,41 @@
   "note": "Supplemental filing against 5Ww.01 and 5Ww.02: both objectives turn on what happens to vowels and syllables without stress; these two apparatuses state that general doctrine in so many words, in the Webster line's own pronunciation guides of 1864 and 1890. Neither passage names the objectives' example words, and neither is a spelling exercise; the filing is therefore near match, and primary carriage remains with Jones 1922 on ATOM-ELAP-000059 / ATOM-ELAP-000060.",
   "porter_1864_entry_evidence": "in familiar speech, it is almost always so slighted and obscured as to be indistinguishable from the neutral vowel",
   "porter_1864_headword": "Vowels in Unaccented Syllables (Principles of Pronunciation, §§43–47)",
+  "status": "VERIFIED",
   "webster_1890_entry_evidence": "there is a general tendency, on the remission of accent, to fall towards or sink into the neutral-vowel sound",
-  "webster_1890_headword": "Guide to Pronunciation, §§17, 39 (the neutral vowel)",
-  "status": "VERIFIED"
+  "webster_1890_headword": "Guide to Pronunciation, §§17, 39 (the neutral vowel)"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAP-000006",
+    "ATOM-ELAP-000059"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAP-000060",
+   "family": "ELAP",
+   "ordinal": 66,
+   "reinforcement_atom_id": "ATOM-ELAP-000059",
+   "remedial_atom_id": "ATOM-ELAP-000066",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "214a9c4e6d7d6deed79a50b4ad43157981b3aa6f0c6cacf9fef877ac8519b7b4",
+   "substrate_ref": "Webster–Porter, An American Dictionary of the English Language (1864); Webster's International Dictionary of the English Language (1890)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective texts taken verbatim from the held framework base, as carried on the standing records ATOM-ELAP-000059 and ATOM-ELAP-000060.",
   "covering_objective_code": "5Ww.01",

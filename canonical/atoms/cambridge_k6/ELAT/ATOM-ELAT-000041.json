@@ -1,81 +1,110 @@
 {
  "atom_id": "ATOM-ELAT-000041",
- "target_lexical_unit": "choose",
- "linguistic_container_type": "STANDARD_POS_VERB",
  "cambridge_k6_mapping": {
   "description": "Begin to make choices about books to read or listen to for pleasure — choose: the beginning reader picks, from books on offer, the book he will read himself or have read to him, because it appeals to him",
   "objective_code": "1Ra.05",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "In house words, from the DfE Reading Framework (2023): being able to choose is a powerful motivator, and pupils are much more likely to enjoy reading a book they have chosen because it appeals to them than one they have been told to read; at the beginning stage the choice includes books for someone else to read to the child, until he can read for himself. A beginning choice is a real pick, made by the child, from a feast of books put within his reach.",
-  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/tʃuːz/",
-   "syllable_count": 1,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 1
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 7 and 8 (book club; choice and motivation). The Stage 1 'begin to' grade is carried by the Framework's youngest-reader passages (choosing books to be read to)."
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 7 and 8 (book club; choice and motivation). The Stage 1 'begin to' grade is carried by the Framework's youngest-reader passages (choosing books to be read to).",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+  "verified_definition": "In house words, from the DfE Reading Framework (2023): being able to choose is a powerful motivator, and pupils are much more likely to enjoy reading a book they have chosen because it appeals to them than one they have been told to read; at the beginning stage the choice includes books for someone else to read to the child, until he can read for himself. A beginning choice is a real pick, made by the child, from a feast of books put within his reach."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000042",
+    "reinforcement_atom_id": "ATOM-ELAT-000040",
+    "remedial_atom_id": "ATOM-ELAT-000041"
+   },
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAT-000040"
    ],
+   "trigger_patterns": [
+    "\\bchoose\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "TEXT_FEATURE",
     "READING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\bchoose\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "READING_TASK"
-   ],
-   "semantic_transformation_rules": [
-    "reader_response_in_practice"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000041",
-    "reinforcement_atom_id": "ATOM-ELAT-000040",
-    "advancement_atom_id": "ATOM-ELAT-000042"
-   }
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
   "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
-  "reason": "Carrying lines (DfE, The Reading Framework, July 2023): (Section 8, 'Choice and motivation'): 'Being able to choose is a powerful motivator. Pupils are much more likely to enjoy reading if they have chosen the book because it appeals to them rather than because they have been told to read it.' (Section 8, book club): 'Harry (George) should be encouraged to choose books for someone to read to him until he can read for himself' — the listen-to arm of the objective, at its beginning grade. (Section 8): 'Pupils must be offered a feast of books: easy reads, books about how things work, graphic novels, joke books, irreverent books, books about animals – anything that might hook them into reading.' These carry the objective whole: the pupil's own beginning choice, of books to read or to listen to, for pleasure. No residue."
+  "reason": "Carrying lines (DfE, The Reading Framework, July 2023): (Section 8, 'Choice and motivation'): 'Being able to choose is a powerful motivator. Pupils are much more likely to enjoy reading if they have chosen the book because it appeals to them rather than because they have been told to read it.' (Section 8, book club): 'Harry (George) should be encouraged to choose books for someone to read to him until he can read for himself' — the listen-to arm of the objective, at its beginning grade. (Section 8): 'Pupils must be offered a feast of books: easy reads, books about how things work, graphic novels, joke books, irreverent books, books about animals – anything that might hook them into reading.' These carry the objective whole: the pupil's own beginning choice, of books to read or to listen to, for pleasure. No residue.",
+  "status": "VERIFIED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136.",
-  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason."
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000040"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000042",
+   "family": "ELAT",
+   "ordinal": 41,
+   "reinforcement_atom_id": "ATOM-ELAT-000040",
+   "remedial_atom_id": "ATOM-ELAT-000041",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "f5b91e3a17ea05d6e72578e0bc30a7bf2feaddb2f04d762b3743ad6037050eb9",
+   "substrate_ref": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "1Ra.05",
   "covering_objective_text_a3": "Begin to make choices about books to read or listen to for pleasure.",
   "date": "2026-12-16",
-  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
   "is_populated": true,
   "requires_ingestion_fill": false
  },
- "supplemental_bibliography": []
+ "supplemental_bibliography": [],
+ "target_lexical_unit": "choose"
 }

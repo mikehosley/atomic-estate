@@ -1,76 +1,104 @@
 {
  "atom_id": "ATOM-ELAT-000040",
- "target_lexical_unit": "book talk",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Talk about texts heard or read, including making links with own experiences and expressing likes and dislikes — book talk: spoken exchange about a text, in which the pupil connects the text to his own life and says what he likes and dislikes",
   "objective_code": "1Ra.04",
   "stage": "Stage 1 (Grade 1)"
  },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number).",
+  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
+  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "In house words, from the DfE Reading Framework (2023) and Reading Rockets (2026): pupils take part in discussion about books read to them and books they read themselves, taking turns and listening to others; the teacher reading aloud pauses to connect the story to pupils' own experience; and the pupil's own response work relates what he has read to his own life, while book-club practice runs on teachers knowing their pupils' likes, dislikes and interests and on pupils recommending from them. Book talk is talk about a text that carries the talker's own experience and judgement with it.",
-  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/bʊk tɔːk/",
-   "syllable_count": 2,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 2
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 8 and 10, with Reading Rockets' 101 Activities (Knowledge Bank 158) carrying the pupil-side relating-to-own-life act. FLAGGED on the synthesis named in definition_verification."
+  "pragmatic_notes": "Search phase W4 distillation, 2026-12-16: distilled from the DfE Reading Framework (July 2023) (Knowledge Bank 136), Sections 8 and 10, with Reading Rockets' 101 Activities (Knowledge Bank 158) carrying the pupil-side relating-to-own-life act. FLAGGED on the synthesis named in definition_verification.",
+  "public_domain_source_citation": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+  "verified_definition": "In house words, from the DfE Reading Framework (2023) and Reading Rockets (2026): pupils take part in discussion about books read to them and books they read themselves, taking turns and listening to others; the teacher reading aloud pauses to connect the story to pupils' own experience; and the pupil's own response work relates what he has read to his own life, while book-club practice runs on teachers knowing their pupils' likes, dislikes and interests and on pupils recommending from them. Book talk is talk about a text that carries the talker's own experience and judgement with it."
  },
  "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000041",
+    "reinforcement_atom_id": "ATOM-ELAT-000039",
+    "remedial_atom_id": "ATOM-ELAT-000040"
+   },
+   "semantic_transformation_rules": [
+    "reader_response_in_practice"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
   "front_coupler": {
    "prerequisite_atom_ids": [
     "ATOM-ELAT-000039"
    ],
+   "trigger_patterns": [
+    "\\bbook\\b"
+   ],
    "valid_preceding_syntactic_types": [
     "TEXT_FEATURE",
     "READING_TASK"
-   ],
-   "trigger_patterns": [
-    "\\bbook\\b"
    ]
-  },
-  "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "TEXT_REFERENCE",
-    "READING_TASK"
-   ],
-   "semantic_transformation_rules": [
-    "reader_response_in_practice"
-   ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAT-000040",
-    "reinforcement_atom_id": "ATOM-ELAT-000039",
-    "advancement_atom_id": "ATOM-ELAT-000041"
-   }
   }
  },
  "definition_verification": {
-  "status": "FLAGGED",
+  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number).",
   "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
   "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number).",
-  "reason": "Carrying lines: (DfE, Section 8, quoting the national curriculum for key stage 2, applied by the Framework across its reading culture): pupils should 'participate in discussion about both books that are read to them and those they can read for themselves, taking turns and listening to what others say.' (DfE, Section 10, teacher reading aloud): the teacher pauses to 'connect the story to pupils' own experience'. (DfE, Section 8, book club audit): 'Teachers take time to get to know their pupils as readers and know their likes, dislikes and interests.' (Reading Rockets, 101 Activities, no. 11, Response journal): 'reflect and relate what you have read to your own life'; (no. 98, Book club): 'share favorite books and authors and talk about how characters reflect your own life or help you understand someone else's.' FLAGGED on this residue: the likes/dislikes element is carried by the Framework as the content of book-club knowledge and recommendation rather than as a named pupil utterance, and the own-experience link is carried jointly by a teacher move (DfE) and a pupil activity (Reading Rockets); no single passage states the whole Stage 1 act at once. The definition is synthesised in house words and stands flagged."
+  "reason": "Carrying lines: (DfE, Section 8, quoting the national curriculum for key stage 2, applied by the Framework across its reading culture): pupils should 'participate in discussion about both books that are read to them and those they can read for themselves, taking turns and listening to what others say.' (DfE, Section 10, teacher reading aloud): the teacher pauses to 'connect the story to pupils' own experience'. (DfE, Section 8, book club audit): 'Teachers take time to get to know their pupils as readers and know their likes, dislikes and interests.' (Reading Rockets, 101 Activities, no. 11, Response journal): 'reflect and relate what you have read to your own life'; (no. 98, Book club): 'share favorite books and authors and talk about how characters reflect your own life or help you understand someone else's.' FLAGGED on this residue: the likes/dislikes element is carried by the Framework as the content of book-club knowledge and recommendation rather than as a named pupil utterance, and the own-experience link is carried jointly by a teacher move (DfE) and a pupil activity (Reading Rockets); no single passage states the whole Stage 1 act at once. The definition is synthesised in house words and stands flagged.",
+  "status": "FLAGGED"
  },
- "citation_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
-  "date": "2026-12-16",
-  "access": "Full text read 2026-12-16 from the official GOV.UK publishing-service PDF (https://assets.publishing.service.gov.uk/media/664f600c05e5fe28788fc437/The_reading_framework_.pdf); the sections named were read at the carrying passages. Source held as Knowledge Bank 136. Full page read 2026-12-16 at https://www.readingrockets.org/topics/activities/articles/101-activities-engage-young-readers-around-books ; all 101 activities read. Source held as Knowledge Bank 158 (interim number).",
-  "basis": "Cited source(s) held as Knowledge Bank 136 / 157 / 158 as named; the carrying passages were read in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands as marked in definition_verification.",
-  "evidence": "Carrying lines quoted in definition_verification.reason."
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000039"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000041",
+   "family": "ELAT",
+   "ordinal": 40,
+   "reinforcement_atom_id": "ATOM-ELAT-000039",
+   "remedial_atom_id": "ATOM-ELAT-000040",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "b3bc56aaa701a853f2b8bba63f36d0b348e349c2b6a12053699bcf0f3f735815",
+   "substrate_ref": "Department for Education, The Reading Framework (July 2023) — Knowledge Bank 136 ; Walker, 101 Activities to Engage Young Readers Around Books (Reading Rockets, 2026) — Knowledge Bank 158 (interim number, coordinator to renumber)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 1,
-  "verified_stage_string": "Stage 1 (Grade 1)",
-  "previous_stage_string": "Stage 1 (Grade 1)",
+  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
   "covering_objective_code": "1Ra.04",
   "covering_objective_text_a3": "Talk about texts heard or read, including making links with own experiences and expressing likes and dislikes.",
   "date": "2026-12-16",
-  "basis": "Search phase W4 distillation, 2026-12-16: covering objective 1Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source and line quoted in definition_verification.",
-  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary."
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 1 (Grade 1)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 1,
+  "verified_stage_string": "Stage 1 (Grade 1)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -79,12 +107,13 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-16",
    "objective_code": "1Ra.06",
    "objective_text": "Begin to identify how contexts and events in stories are the same as or different from real life.",
-   "stage": 1,
    "relation": "NEAR MATCH. The nearest carried material compares a book element with the pupil's own life, one element at a time: (Reading Rockets, 101 Activities, no. 26, Conflict comparison): 'Think of a time you had a problem, like an argument with a friend, a hard choice, or something that scared you, and compare it to a conflict in your book.' And the Framework's mirror/window doctrine (Section 7): pupils should 'encounter characters, situations and viewpoints that mirror their own lives' and books should 'give them a window into the lives of others.' That carries same-as/different-from-real-life for a chosen conflict and for characters' lives generally; it does NOT state the beginner identifying how a story's contexts and events, as a class, are the same as or different from real life. Supplemental only; gap 1Ra.06 marked ADVANCED, not closed.",
-   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call.",
-   "date": "2026-12-16"
+   "stage": 1,
+   "treatment": "NEAR MATCH — SUPPLEMENTAL filing on the closest near match under the owner's placement-speed ruling of 2026-12-16 08:34; NOT coverage of this objective; coverage classes move only on real carriage under the yield rule. Entered in the search-phase NEAR-MATCH-LEDGER by W4, 2026-12-16. Cleanup is the owner's later call."
   }
- ]
+ ],
+ "target_lexical_unit": "book talk"
 }

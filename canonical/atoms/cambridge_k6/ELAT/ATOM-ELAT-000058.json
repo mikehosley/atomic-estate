@@ -1,1 +1,121 @@
-{"atom_id":"ATOM-ELAT-000058","cambridge_k6_mapping":{"description":"Begin to consider how readers might react differently to the same text, depending on where or when they are reading it — response: the meaning and feeling a reader makes in transaction with a text, which differs between readers and changes for the same reader on a different occasion","objective_code":"5Ra.04","stage":"Stage 5 (Grade 5)"},"citation_verification":{"access":"Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 ; e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.","basis":"Cited sources held as Knowledge Bank 137; the carrying passages were read at the passages quoted in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.","cited_source":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","date":"2026-12-16","evidence":"Carrying lines quoted in definition_verification.reason (OpenLearn Session 2 §5; Sen Gupta module, Reader-Response Theory section).","status":"VERIFIED"},"core_lexical_properties":{"literal_compositional":true,"phonetics":{"ipa":"/rɪˈspɒns/","stress_pattern":"primary","syllable_count":2},"pragmatic_notes":"Search Phase distillation, worker W5, 2026-12-16: distilled from Knowledge Bank 137 (OpenLearn course, 2022, CC BY-NC-SA 4.0 as per OpenLearn's standing statement; e-PG Pathshala module, open university repository), carrying objective 5Ra.04 FLAGGED — see definition_verification: reader-difference and the when-dependence (different occasions) are carried in terms by both sources; the where-dependence is carried only in its contextual/cultural form (the reader's situation), not as the geographical place of reading in terms.","public_domain_source_citation":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","verified_definition":"A reader's response to a text, stated as doctrine in the OpenLearn course Developing Reading for Pleasure: engaging young readers (The Open University, 2022), Session 2, §5: the reader is not a passive consumer but actively constructs meaning in transaction with the text, and because each reader brings their own lived experience and their own contextual, emotional and cultural knowledge and beliefs to the reading, different readers interpret the same text in different ways, and the same reader may construct different meanings from a single text on different occasions — every engagement with a text a unique and distinct experience. Corroborated as theory in Sen Gupta's e-PG Pathshala module: the multiplicity of meanings is produced not only by different readers but by the same reader reading the text on different occasions. In house words: a response belongs to the reading event, not to the page alone — change the reader, or change the occasion of reading, and the response changes with them."},"couplers":{"back_coupler":{"downstream_routing_pointers":{"advancement_atom_id":"ATOM-ELAT-000059","reinforcement_atom_id":"ATOM-ELAT-000037","remedial_atom_id":"ATOM-ELAT-000058"},"semantic_transformation_rules":["reader_differs","occasion_changes_response"],"valid_succeeding_syntactic_types":["TEXT_REFERENCE","READING_TASK"]},"front_coupler":{"prerequisite_atom_ids":["ATOM-ELAT-000037"],"trigger_patterns":["\\bresponse\\b","\\brespond\\w*\\b"],"valid_preceding_syntactic_types":["TEXT_FEATURE","READING_TASK"]}},"definition_verification":{"access":"Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 (Session 2, §5, 'Reading as a personal process'); e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.","cited_source":"OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137","date":"2026-12-16","reason":"FLAGGED, honestly, on the residue named here. Carrying lines (OpenLearn, Session 2 §5): 'each and every reader brings their own lived experiences and their own contextual, emotional and cultural knowledge and beliefs to the process... This means that different readers will interpret the same text in different ways. Likewise, the same reader may construct different meanings from a single text on different occasions. Every engagement with a text is a unique and distinct experience.' Carrying lines (Sen Gupta, e-PG Pathshala): 'The multiplicity of meanings are not only produced by subjective readings of different readers but also from the same reader who is reading the text in different occasions.' These carry: readers reacting differently to the same text (in terms), and the framework's WHEN dependence — response varying with the occasion/time of reading (in terms, both sources). NOT carried in terms: the WHERE dependence as the geographical place in which the reading happens — neither source states place-of-reading; both state the reader's situation (contextual and cultural knowledge and beliefs; the interpretive community), of which place is one element. The gap is therefore ADVANCED, not closed: full closure requires a source stating place-of-reading variation in terms, or an owner ruling that the contextual form suffices. The definition text is synthesised in house words for this record and stands flagged.","status":"FLAGGED"},"linguistic_container_type":"STANDARD_POS_NOUN","stage_verification":{"basis":"Search Phase distillation (reader-response cluster, W5), 2026-12-16: covering objective 5Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources and lines quoted in definition_verification.","covering_objective_code":"5Ra.04","covering_objective_text_a3":"Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.","date":"2026-12-16","multi_stage_coverage":"Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.","previous_stage_string":"Stage 5 (Grade 5)","status":"VERIFIED_AS_CLAIMED","verified_stage":5,"verified_stage_string":"Stage 5 (Grade 5)"},"status_diagnostics":{"build_validation_passed":true,"is_populated":true,"requires_ingestion_fill":false},"supplemental_bibliography":[{"date":"2026-12-16","objective_code":"6Ra.04","objective_text":"Comment on how readers might react differently to the same text, depending on where or when they are reading it.","relation":"Same carrying passages at the twin's higher stage: the OpenLearn and e-PG Pathshala lines quoted on this record's face state the Stage 6 substance (reader-difference; occasion/time variation) with the same residue — the where carried in contextual form only. The Stage 6 primary record is ATOM-ELAT-000059. Supplemental only.","stage":6,"treatment":"SUPPLEMENTAL — carried in this record's bibliography as supplemental work; not a primary coverage claim for 6Ra.04."}],"target_lexical_unit":"response"}
+{
+ "atom_id": "ATOM-ELAT-000058",
+ "cambridge_k6_mapping": {
+  "description": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it — response: the meaning and feeling a reader makes in transaction with a text, which differs between readers and changes for the same reader on a different occasion",
+  "objective_code": "5Ra.04",
+  "stage": "Stage 5 (Grade 5)"
+ },
+ "citation_verification": {
+  "access": "Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 ; e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.",
+  "basis": "Cited sources held as Knowledge Bank 137; the carrying passages were read at the passages quoted in this pass and the carrying lines are quoted on this record's face in definition_verification. The citation question is distinct from the definition question: the lines exist in the cited sources as quoted; the definition stands FLAGGED on the residue named in definition_verification.",
+  "cited_source": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "date": "2026-12-16",
+  "evidence": "Carrying lines quoted in definition_verification.reason (OpenLearn Session 2 §5; Sen Gupta module, Reader-Response Theory section).",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/rɪˈspɒns/",
+   "stress_pattern": "primary",
+   "syllable_count": 2
+  },
+  "pragmatic_notes": "Search Phase distillation, worker W5, 2026-12-16: distilled from Knowledge Bank 137 (OpenLearn course, 2022, CC BY-NC-SA 4.0 as per OpenLearn's standing statement; e-PG Pathshala module, open university repository), carrying objective 5Ra.04 FLAGGED — see definition_verification: reader-difference and the when-dependence (different occasions) are carried in terms by both sources; the where-dependence is carried only in its contextual/cultural form (the reader's situation), not as the geographical place of reading in terms.",
+  "public_domain_source_citation": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "verified_definition": "A reader's response to a text, stated as doctrine in the OpenLearn course Developing Reading for Pleasure: engaging young readers (The Open University, 2022), Session 2, §5: the reader is not a passive consumer but actively constructs meaning in transaction with the text, and because each reader brings their own lived experience and their own contextual, emotional and cultural knowledge and beliefs to the reading, different readers interpret the same text in different ways, and the same reader may construct different meanings from a single text on different occasions — every engagement with a text a unique and distinct experience. Corroborated as theory in Sen Gupta's e-PG Pathshala module: the multiplicity of meanings is produced not only by different readers but by the same reader reading the text on different occasions. In house words: a response belongs to the reading event, not to the page alone — change the reader, or change the occasion of reading, and the response changes with them."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000059",
+    "reinforcement_atom_id": "ATOM-ELAT-000037",
+    "remedial_atom_id": "ATOM-ELAT-000058"
+   },
+   "semantic_transformation_rules": [
+    "reader_differs",
+    "occasion_changes_response"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "TEXT_REFERENCE",
+    "READING_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000037"
+   ],
+   "trigger_patterns": [
+    "\\bresponse\\b",
+    "\\brespond\\w*\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "TEXT_FEATURE",
+    "READING_TASK"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Full text read 2026-12-16 at the sources' own front doors: OpenLearn carrying section https://www.open.edu/openlearn/mod/oucontent/view.php?id=113689&section=5 (Session 2, §5, 'Reading as a personal process'); e-PG Pathshala chapter https://ebooks.inflibnet.ac.in/engp10/chapter/reader-response-theory-wimsatt-and-beardsley-fallacies/ . Sources held as Knowledge Bank 137.",
+  "cited_source": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+  "date": "2026-12-16",
+  "reason": "FLAGGED, honestly, on the residue named here. Carrying lines (OpenLearn, Session 2 §5): 'each and every reader brings their own lived experiences and their own contextual, emotional and cultural knowledge and beliefs to the process... This means that different readers will interpret the same text in different ways. Likewise, the same reader may construct different meanings from a single text on different occasions. Every engagement with a text is a unique and distinct experience.' Carrying lines (Sen Gupta, e-PG Pathshala): 'The multiplicity of meanings are not only produced by subjective readings of different readers but also from the same reader who is reading the text in different occasions.' These carry: readers reacting differently to the same text (in terms), and the framework's WHEN dependence — response varying with the occasion/time of reading (in terms, both sources). NOT carried in terms: the WHERE dependence as the geographical place in which the reading happens — neither source states place-of-reading; both state the reader's situation (contextual and cultural knowledge and beliefs; the interpretive community), of which place is one element. The gap is therefore ADVANCED, not closed: full closure requires a source stating place-of-reading variation in terms, or an owner ruling that the contextual form suffices. The definition text is synthesised in house words for this record and stands flagged.",
+  "status": "FLAGGED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000037"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000059",
+   "family": "ELAT",
+   "ordinal": 58,
+   "reinforcement_atom_id": "ATOM-ELAT-000037",
+   "remedial_atom_id": "ATOM-ELAT-000058",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "9548772bdbd5d8ff82dfbff7a0d578266c10b1b0271209942581841c3353999b",
+   "substrate_ref": "OpenLearn (The Open University), Developing Reading for Pleasure: engaging young readers (2022), Session 2 §5; Sen Gupta, 'Reader Response Theory', in Literary Criticism and Theory, e-PG Pathshala (INFLIBNET) — held as Knowledge Bank 137",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
+ "stage_verification": {
+  "basis": "Search Phase distillation (reader-response cluster, W5), 2026-12-16: covering objective 5Ra.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources and lines quoted in definition_verification.",
+  "covering_objective_code": "5Ra.04",
+  "covering_objective_text_a3": "Begin to consider how readers might react differently to the same text, depending on where or when they are reading it.",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only on this record's face; any cross-stage carriage is entered in supplemental_bibliography as supplemental, not primary.",
+  "previous_stage_string": "Stage 5 (Grade 5)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 5,
+  "verified_stage_string": "Stage 5 (Grade 5)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-16",
+   "objective_code": "6Ra.04",
+   "objective_text": "Comment on how readers might react differently to the same text, depending on where or when they are reading it.",
+   "relation": "Same carrying passages at the twin's higher stage: the OpenLearn and e-PG Pathshala lines quoted on this record's face state the Stage 6 substance (reader-difference; occasion/time variation) with the same residue — the where carried in contextual form only. The Stage 6 primary record is ATOM-ELAT-000059. Supplemental only.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work; not a primary coverage claim for 6Ra.04."
+  }
+ ],
+ "target_lexical_unit": "response"
+}
