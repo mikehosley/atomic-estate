@@ -1,3 +1,5 @@
+English | [العربية](README.ar.md)
+
 # Atomic Estate — an open atomic standard for English
 
 English, taken down to its smallest teachable parts and rebuilt as a
