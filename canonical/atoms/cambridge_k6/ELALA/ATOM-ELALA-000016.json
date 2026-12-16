@@ -10,19 +10,19 @@
   "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a759: 'The degrees of comparison are three in number, \u2014 the Positive, the Comparative, and the Superlative. The Comparative denotes a higher degr",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §59: 'The degrees of comparison are three in number, — the Positive, the Comparative, and the Superlative. The Comparative denotes a higher degr",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/\u02c8sm\u0254\u02d0l\u0259 \u02c8sm\u0254\u02d0l\u026ast/",
+   "ipa": "/ˈsmɔːlə ˈsmɔːlɪst/",
    "stress_pattern": "primary",
    "syllable_count": 4
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. IV \u00a7\u00a759\u201361 (Comparison of Adjectives), carrying objective 2Wg.10, with the carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. IV §§59–61 (Comparison of Adjectives), carrying objective 2Wg.10, with the carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "verified_definition": "Adjectives have three degrees of comparison: the positive (small), the comparative (smaller \u2014 a higher degree, used when two things are compared), and the superlative (smallest \u2014 the highest degree, one thing compared with all others of its kind). Adjectives of one syllable form the comparative with -er and the superlative with -est."
+  "verified_definition": "Adjectives have three degrees of comparison: the positive (small), the comparative (smaller — a higher degree, used when two things are compared), and the superlative (smallest — the highest degree, one thing compared with all others of its kind). Adjectives of one syllable form the comparative with -er and the superlative with -est."
  },
  "couplers": {
   "back_coupler": {
@@ -59,13 +59,42 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Nesfield Manual \u00a759: 'The degrees of comparison are three in number, \u2014 the Positive, the Comparative, and the Superlative. The Comparative denotes a higher degree of the quality... This is used when two things are compared. The Superlative denotes the highest degree of the quality... used when one thing is compared with all other things of the same kind.' \u00a761 table: 'Small smaller smallest'.",
-  "note": "Definition follows \u00a759 degree by degree; the -er/-est formation and the small/smaller/smallest set are \u00a761's inflexional method and its first table row.",
+  "nesfield_manual_evidence": "Nesfield Manual §59: 'The degrees of comparison are three in number, — the Positive, the Comparative, and the Superlative. The Comparative denotes a higher degree of the quality... This is used when two things are compared. The Superlative denotes the highest degree of the quality... used when one thing is compared with all other things of the same kind.' §61 table: 'Small smaller smallest'.",
+  "note": "Definition follows §59 degree by degree; the -er/-est formation and the small/smaller/smallest set are §61's inflexional method and its first table row.",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_ADJECTIVE",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000004"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000005",
+   "family": "ELALA",
+   "ordinal": 16,
+   "reinforcement_atom_id": "ATOM-ELALA-000004",
+   "remedial_atom_id": "ATOM-ELALA-000004",
+   "stage": 2
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "275985de3c4adc255ff6dbc070a501664acaf6b4a7f5c83cf54aa07a2e7fcace",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.10 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. IV \u00a7\u00a759\u201361 (Comparison of Adjectives).",
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 2Wg.10 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. IV §§59–61 (Comparison of Adjectives).",
   "covering_objective_code": "2Wg.10",
   "covering_objective_text_a3": "Use common adjectives appropriately in sentences, including simple comparative and superlative forms.",
   "date": "2026-12-15",

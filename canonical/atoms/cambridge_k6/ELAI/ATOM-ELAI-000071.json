@@ -1,14 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "2SLm.03",
-   "objective_text": "Use relevant vocabulary to describe events and feelings.",
-   "stage": 2,
-   "relation": "Near twin of this record's covering objective 1SLm.03: at Stage 2 the framework drops the grading word 'some' — 1SLm.03 reads 'Use some relevant vocabulary to describe events and feelings.', 2SLm.03 reads 'Use relevant vocabulary to describe events and feelings.'; the substance is identical.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAI-000071",
  "cambridge_k6_mapping": {
   "description": "Use some relevant vocabulary to describe events and feelings — Curry's vocabulary of delivery, acquired so that the voice's modulations reveal feeling",
@@ -75,6 +65,35 @@
   "webster_1913_headword": "Vocabulary"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000070"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000072",
+   "family": "ELAI",
+   "ordinal": 71,
+   "reinforcement_atom_id": "ATOM-ELAI-000070",
+   "remedial_atom_id": "ATOM-ELAI-000071",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "90dccfa373d1e8c5d016ec23d2aebfa1676e196f91b7139d927c08564e1d1d04",
+   "substrate_ref": "Curry, Spoken English (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1SLm.03 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Curry, Spoken English (1913), An Initiatory Word (p. 6) (Knowledge Bank 124); carrying line quoted in definition_verification.",
   "covering_objective_code": "1SLm.03",
@@ -91,5 +110,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "2SLm.03",
+   "objective_text": "Use relevant vocabulary to describe events and feelings.",
+   "relation": "Near twin of this record's covering objective 1SLm.03: at Stage 2 the framework drops the grading word 'some' — 1SLm.03 reads 'Use some relevant vocabulary to describe events and feelings.', 2SLm.03 reads 'Use relevant vocabulary to describe events and feelings.'; the substance is identical.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "vocabulary"
 }

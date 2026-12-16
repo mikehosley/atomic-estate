@@ -1,14 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "2SLg.02",
-   "objective_text": "Show understanding of the opinions of others.",
-   "stage": 2,
-   "relation": "Cross-stage twin of this record's covering objective 1SLg.02: the framework repeats this objective text at Stage 2 as 2SLg.02.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAI-000070",
  "cambridge_k6_mapping": {
   "description": "Show understanding of the opinions of others — the Littleman class gauging first the opinion of others before it votes on a speaker",
@@ -75,6 +65,35 @@
   "webster_1913_headword": "Opinion"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000034"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000071",
+   "family": "ELAI",
+   "ordinal": 70,
+   "reinforcement_atom_id": "ATOM-ELAI-000034",
+   "remedial_atom_id": "ATOM-ELAI-000070",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "1b05faa6623eedd52e1da33c290c753515ff1988cc7b252bf8d7d9fe0b5abbbd",
+   "substrate_ref": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15: covering objective 1SLg.02 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter IV, Littleman Lectures (p. 85) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "1SLg.02",
@@ -91,5 +110,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "2SLg.02",
+   "objective_text": "Show understanding of the opinions of others.",
+   "relation": "Cross-stage twin of this record's covering objective 1SLg.02: the framework repeats this objective text at Stage 2 as 2SLg.02.",
+   "stage": 2,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "opinion"
 }

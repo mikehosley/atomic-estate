@@ -1,14 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "6SLp.04",
-   "objective_text": "Begin to make choices about the most appropriate media for a particular presentation.",
-   "stage": 6,
-   "relation": "Cross-stage twin of this record's covering objective 5SLp.04: the framework repeats this objective text at Stage 6 as 6SLp.04.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAI-000079",
  "cambridge_k6_mapping": {
   "description": "Begin to make choices about the most appropriate media for a particular presentation — every form of representation has certain conditions proper to itself, things it can do and things it cannot do",
@@ -75,6 +65,35 @@
   "webster_1913_headword": "Medium"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAI-000078"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAI-000033",
+   "family": "ELAI",
+   "ordinal": 79,
+   "reinforcement_atom_id": "ATOM-ELAI-000028",
+   "remedial_atom_id": "ATOM-ELAI-000079",
+   "stage": 5
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "338edd902a874d794feb10dd16bfa0daf5eab24057bb3c886f36203c188cf320",
+   "substrate_ref": "Cook, The Play Way (1917; held text 2nd ed. 1919)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Overnight distillation tranche, 2026-12-15: covering objective 5SLp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Cook, The Play Way (1917; held text 2nd ed. 1919), Chapter VIII, Miming and the Ballads (pp. 228–229) (Knowledge Bank 122); carrying line quoted in definition_verification.",
   "covering_objective_code": "5SLp.04",
@@ -91,5 +110,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "6SLp.04",
+   "objective_text": "Begin to make choices about the most appropriate media for a particular presentation.",
+   "relation": "Cross-stage twin of this record's covering objective 5SLp.04: the framework repeats this objective text at Stage 6 as 6SLp.04.",
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "medium"
 }

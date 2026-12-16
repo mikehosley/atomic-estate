@@ -16,13 +16,13 @@
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/na\u028anz v\u025c\u02d0bz \u0259nd \u02c8\u00e6d\u0292\u026akt\u026avz/",
+   "ipa": "/naʊnz vɜːbz ənd ˈædʒɪktɪvz/",
    "stress_pattern": "content-word stress",
    "syllable_count": 6
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-01/elala/container--year-01--elala--bank--wa1elala2.md (WA1ELALA2) and Nesfield Manual Ch. II \u00a7\u00a712\u201313, carrying objective 3Rg.07, with the carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from containers/year-01/elala/container--year-01--elala--bank--wa1elala2.md (WA1ELALA2) and Nesfield Manual Ch. II §§12–13, carrying objective 3Rg.07, with the carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "verified_definition": "The three word classes that build a sentence: nouns represent people, places and things (naming words); verbs represent happenings and states \u2014 a verb is a word used for saying something about something else; adjectives express qualities \u2014 an adjective is a word used to qualify a noun."
+  "verified_definition": "The three word classes that build a sentence: nouns represent people, places and things (naming words); verbs represent happenings and states — a verb is a word used for saying something about something else; adjectives express qualities — an adjective is a word used to qualify a noun."
  },
  "couplers": {
   "back_coupler": {
@@ -61,13 +61,43 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Carrying stock WA1ELALA2: 'words can represent people, places and things (nouns, including pronouns), happenings and states (verbs), qualities (adjectives)'. Nesfield Manual Ch. II: adjective \u2014 'An adjective is a word used to qualify a noun'; verb \u00a713 \u2014 'A verb is a word used for saying something about something else.'",
+  "nesfield_manual_evidence": "Carrying stock WA1ELALA2: 'words can represent people, places and things (nouns, including pronouns), happenings and states (verbs), qualities (adjectives)'. Nesfield Manual Ch. II: adjective — 'An adjective is a word used to qualify a noun'; verb §13 — 'A verb is a word used for saying something about something else.'",
   "note": "The class-by-class wording is WA1ELALA2's rung statement; the verb and adjective clauses are verified against Nesfield Ch. II's definitions, and the noun clause against ATOM-ELALA-000002's Webster-verified noun definition.",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000002",
+    "ATOM-ELALA-000003"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000004",
+   "family": "ELALA",
+   "ordinal": 17,
+   "reinforcement_atom_id": "ATOM-ELALA-000002",
+   "remedial_atom_id": "ATOM-ELALA-000001",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "65a435303311c28b9273db1c315263a86dfe5f552e4790dbf363fecc5520dfdb",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Rg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-01/elala/container--year-01--elala--bank--wa1elala2.md (WA1ELALA2) and Nesfield Manual Ch. II \u00a7\u00a712\u201313.",
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Rg.07 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: containers/year-01/elala/container--year-01--elala--bank--wa1elala2.md (WA1ELALA2) and Nesfield Manual Ch. II §§12–13.",
   "covering_objective_code": "3Rg.07",
   "covering_objective_text_a3": "Explore the purpose and grammar of nouns, verbs and adjectives in sentences.",
   "date": "2026-12-15",

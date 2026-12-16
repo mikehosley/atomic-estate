@@ -10,17 +10,17 @@
   "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the record's target unit was checked for treatment in that source, and the cited sections were checked as carrying the record's material.",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual \u00a7220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker: \u2014 \"Wine is a mock",
+  "evidence": "Sections read in the construction pass; evidence stands on this record's face in definition_verification: Nesfield Manual §220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker: — \"Wine is a mock",
   "status": "VERIFIED"
  },
  "core_lexical_properties": {
   "literal_compositional": true,
   "phonetics": {
-   "ipa": "/spi\u02d0t\u0283 m\u0251\u02d0ks/",
+   "ipa": "/spiːtʃ mɑːks/",
    "stress_pattern": "content-word stress",
    "syllable_count": 2
   },
-  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. XIV \u00a7220 (Inverted Commas), carrying objective 3Wg.03, with the carrying line quoted in definition_verification.",
+  "pragmatic_notes": "Distilled 2026-12-15 in the coverage-completion tranche from Nesfield Manual Ch. XIV §220 (Inverted Commas), carrying objective 3Wg.03, with the carrying line quoted in definition_verification.",
   "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "verified_definition": "Speech marks (inverted commas) are placed at the beginning and end of the actual words used by a speaker, so the reader can see exactly where the spoken words start and finish."
  },
@@ -58,13 +58,42 @@
   "access": "Full text read 2026-12-15 via browser.open from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033 (docs/public-domain-deep-harvest-register-2026-12-15.md).",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "nesfield_manual_evidence": "Nesfield Manual \u00a7220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker: \u2014 \"Wine is a mocker,\" said the wise king.'",
-  "note": "The record definition is \u00a7220's rule restated for direct speech; the quoted example is the section's own.",
+  "nesfield_manual_evidence": "Nesfield Manual §220: 'Inverted Commas are used for indicating the beginning and end of a quotation, or of the actual words used by a speaker: — \"Wine is a mocker,\" said the wise king.'",
+  "note": "The record definition is §220's rule restated for direct speech; the quoted example is the section's own.",
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000019",
+   "family": "ELALA",
+   "ordinal": 18,
+   "reinforcement_atom_id": "ATOM-ELALA-000018",
+   "remedial_atom_id": "ATOM-ELALA-000001",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "0e18435afeed37daba972175c067d4de5f016549408001b272ccfbee64629ae4",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
-  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. XIV \u00a7220 (Inverted Commas).",
+  "basis": "Coverage-completion tranche 2026-12-15. Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective 3Wg.03 checked verbatim against canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json. Carrying stock: Nesfield Manual Ch. XIV §220 (Inverted Commas).",
   "covering_objective_code": "3Wg.03",
   "covering_objective_text_a3": "Use speech marks to punctuate direct speech.",
   "date": "2026-12-15",
