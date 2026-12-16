@@ -1,80 +1,108 @@
 {
  "atom_id": "ATOM-ELAW-000040",
- "target_lexical_unit": "writing for a specified audience",
- "linguistic_container_type": "STANDARD_POS_VERB",
  "cambridge_k6_mapping": {
   "description": "Develop writing of a range of text types for a specified audience, using appropriate content and language — much depends upon the occasion, and upon the character of the audience",
   "objective_code": "3Wc.06",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Writing addressed to a named audience, with content and language chosen for that audience. Nesfield, Manual of English Grammar and Composition (1898), §394 (Persuasion): 'Much depends upon the occasion, and upon the character of the audience', and the writer addressing an audience will 'avoid subtle arguments that cannot be grasped as soon as they are heard, reflections that are above the ordinary level of intelligence, and points of view with which the bulk of the audience are less familiar than himself'. Who the readers are settles what is said and how it is said.",
-  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈraɪtɪŋ fɔːr ə ˈspɛsɪfaɪd ˈɔːdiəns/",
-   "syllable_count": 10,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 10
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §§386–387 and §394, carrying objective 3Wc.06; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §§386–387 and §394, carrying objective 3Wc.06; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Writing addressed to a named audience, with content and language chosen for that audience. Nesfield, Manual of English Grammar and Composition (1898), §394 (Persuasion): 'Much depends upon the occasion, and upon the character of the audience', and the writer addressing an audience will 'avoid subtle arguments that cannot be grasped as soon as they are heard, reflections that are above the ordinary level of intelligence, and points of view with which the bulk of the audience are less familiar than himself'. Who the readers are settles what is said and how it is said."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000039"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\baudience\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "PUNCTUATION",
-    "CLEAN_COPY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000041",
+    "reinforcement_atom_id": "ATOM-ELAW-000039",
+    "remedial_atom_id": "ATOM-ELAW-000040"
+   },
    "semantic_transformation_rules": [
     "name_audience_before_writing",
     "content_follows_audience"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000040",
-    "reinforcement_atom_id": "ATOM-ELAW-000039",
-    "advancement_atom_id": "ATOM-ELAW-000041"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000039"
+   ],
+   "trigger_patterns": [
+    "\\baudience\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "date": "2026-12-15",
   "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
-  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §394): “The typical form of this kind of composition is that of a speech or sermon addressed to an audience”; “For the arrangement of facts and arguments no absolute rules can be laid down. Much depends upon the occasion, and upon the character of the audience”; “he will avoid subtle arguments that cannot be grasped as soon as they are heard, reflections that are above the ordinary level of intelligence, and points of view with which the bulk of the audience are less familiar than himself.” And §386: “Technical composition deals with those branches of study that concern the specialist, but do not interest the general reader.” Clause by clause: (i) specified audience — the composition is 'addressed to an audience' whose character is taken into account before arrangement begins; technical writing's audience is specified the other way, 'the specialist' against 'the general reader'. (ii) appropriate content — selection and arrangement of facts are governed by that audience (what it can grasp at a hearing, what is familiar to it). (iii) appropriate language — the avoided matter is defined in language terms: subtlety and level of intelligence are properties of the words chosen. (iv) a range of text types — §394's forms run from speech and sermon to pamphlets, magazine articles, books and the official letter. No clause left unsupported.",
-  "nesfield_manual_evidence": "§394: 'Much depends upon the occasion, and upon the character of the audience.' §386: 'Technical composition deals with those branches of study that concern the specialist, but do not interest the general reader.'",
-  "nesfield_manual_headword": "Ch. XXVIII §394 (Persuasion); §386"
- },
- "citation_verification": {
-  "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
-  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence."
+  "nesfield_manual_evidence": "§394: 'Much depends upon the occasion, and upon the character of the audience.' §386: 'Technical composition deals with those branches of study that concern the specialist, but do not interest the general reader.'",
+  "nesfield_manual_headword": "Ch. XXVIII §394 (Persuasion); §386",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §394): “The typical form of this kind of composition is that of a speech or sermon addressed to an audience”; “For the arrangement of facts and arguments no absolute rules can be laid down. Much depends upon the occasion, and upon the character of the audience”; “he will avoid subtle arguments that cannot be grasped as soon as they are heard, reflections that are above the ordinary level of intelligence, and points of view with which the bulk of the audience are less familiar than himself.” And §386: “Technical composition deals with those branches of study that concern the specialist, but do not interest the general reader.” Clause by clause: (i) specified audience — the composition is 'addressed to an audience' whose character is taken into account before arrangement begins; technical writing's audience is specified the other way, 'the specialist' against 'the general reader'. (ii) appropriate content — selection and arrangement of facts are governed by that audience (what it can grasp at a hearing, what is familiar to it). (iii) appropriate language — the avoided matter is defined in language terms: subtlety and level of intelligence are properties of the words chosen. (iv) a range of text types — §394's forms run from speech and sermon to pamphlets, magazine articles, books and the official letter. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000039"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000041",
+   "family": "ELAW",
+   "ordinal": 40,
+   "reinforcement_atom_id": "ATOM-ELAW-000039",
+   "remedial_atom_id": "ATOM-ELAW-000040",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "912ec62e498d81e4b797f1ac9b44bce55bdd36c1146896538316031e6a877450",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 3,
-  "verified_stage_string": "Stage 3 (Grade 3)",
-  "previous_stage_string": "Stage 3 (Grade 3)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §394, with §386 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
   "covering_objective_code": "3Wc.06",
   "covering_objective_text_a3": "Develop writing of a range of text types for a specified audience, using appropriate content and language.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.06 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §394, with §386 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.09, 5Wc.07, 6Wc.07 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.06 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.09, 5Wc.07, 6Wc.07 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.06 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,28 +111,29 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "4Wc.09",
    "objective_text": "Develop writing of a range of text types for a specified audience, using appropriate content and language.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.06: the framework repeats this objective text at Stage 4 as 4Wc.09.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Wc.07",
    "objective_text": "Develop writing of a range of text types for a specified audience, using appropriate content and language.",
-   "stage": 5,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.06: the framework repeats this objective text at Stage 5 as 5Wc.07.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Wc.07",
    "objective_text": "Develop writing of a range of text types for a specified audience, using appropriate content and language.",
-   "stage": 6,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.06: the framework repeats this objective text at Stage 6 as 6Wc.07.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "writing for a specified audience"
 }

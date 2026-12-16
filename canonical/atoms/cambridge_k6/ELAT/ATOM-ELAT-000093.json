@@ -70,6 +70,35 @@
  },
  "documentation_marker": "documentation_incomplete",
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELYC-000014"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000062",
+   "family": "ELAT",
+   "ordinal": 93,
+   "reinforcement_atom_id": "ATOM-ELAT-000093",
+   "remedial_atom_id": "ATOM-ELYC-000014",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "cdf6bec7dd9a13ac753f47c16babb8ed52e398ec8ae49cd518972cbebf55c165",
+   "substrate_ref": "Knowledge Bank 183 (Brooks & Hubbard 1905, §36, §84, §97, §98)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Explore how different sentence openings are used for different purposes, including time, place and manner' at Stage 3, Reading vocabulary strand (Rv). Objective text and its three examples verified verbatim in cambridge-0058-framework-base-2026-12-15.json.",
   "covering_objective_code": "3Rv.06",
@@ -103,6 +132,14 @@
    "relation": "Naming supplemental for the host record's named residue. Meiklejohn names the adverb classes in so many words: 'Adverbs — so far as their meaning is concerned — are of several kinds. There are Adverbs: (i) of Time, (ii) of Place, (iii) of Number, (iv) of Manner, (v) of Degree, (vi) of Assertion, and (vii) of Reasoning' — manner stands named as a class beside time and place. In analysis the same book treats adverbial additions as Extensions of the Predicate ('Mr Smith spoke with great effect'), and in composition it teaches that 'emphatic words may be thrown to the beginning or to the end of the sentence. This is the device of Inversion.' West carries the fronting in a beginners' grammar: 'Adverbs may often be moved about in a sentence without destroying its grammatical structure. Thus, in the sentence, \"Meanwhile the mob continued shouting,\" we may shift the adverb meanwhile…' and his first adverb passage shows the three kinds by example ('He played cricket yesterday… here… well'). Stated limit: Meiklejohn names classes of ADVERBS, not a taxonomy of sentence OPENINGS; the step from named adverb classes plus attested fronting (inversion; movable adverb) to openings of time/place/manner is a short, stated step, and the host record's marker is narrowed, not removed, by this filing.",
    "stage": 3,
    "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's placement law (ruling of 2026-12-16 10:07); not a primary coverage claim."
+  },
+  {
+   "date": "2026-12-16",
+   "objective_code": "3Rv.06",
+   "objective_text": "Explore how different sentence openings are used for different purposes, including time, place and manner.",
+   "relation": "Strengthening supplemental (filing SUPP-RI-3Rv.06-FOWLER; Reading Initiative Phase 2, 16 Dec 2026). H. W. Fowler, A Dictionary of Modern English Usage (first edition 1926; copy read: fourth impression, January 1927; Knowledge Bank 208), four items filed (staging Target 2, ~/workspace/reading-initiative-2026-12-16/distilled-fowler.md). INVERSION (general article): a taxonomy of what may be put first in a statement and why — the whole predicate fronted to save a slight predicate from a heavy subject (Balance Inversion); a predicate word fronted to link with what precedes (Link Inversion), to put the reader early in possession of the theme (Signpost Inversion), or to warn that the sentence is negative (Negative Inversion, compulsory after the fronted negative); questions, commands, exclamations and if-less hypothetical clauses invert as their normal form; uncalled-for inversion is named one of the most repellent vices of modern writing. PARTICIPLES §4 (Initial participle &c.): the book's one direct ruling on a named paragraph-opening form — newspaper filler paragraphs opening with a participle posted in advance of the subject (Described as…, Composed of…, Aged seventy-nine…) condemned as a fussy form, a sentry challenging the reader before he meets the subject. because: after the openings The reason is… and The reason why… is…, the reason clause must begin with that, not because. PARENTHESIS (the not merely…but… passage): where parallel parts pull in opposite directions, the prescribed remedy is to start the sentence with And — an And-opening used as the right solution, without apology. RESIDUE, narrowed and restated exactly: INVERSION taxonomises fronting by MOTIVE (Balance/Link/Signpost/Negative), not manner openings as a class; the openings-as-class residue stands in that narrowed form. The and-article and FETISHES items are silence evidence only and are ledgered, not placed as substance (see the Reading Initiative near-match ledger).",
+   "stage": 3,
+   "treatment": "STRENGTHENING SUPPLEMENTAL — filed against the residue named on ATOM-ELAT-000093 under the Reading Initiative Phase 2 brief (16 Dec 2026). MARKER RETAINED — DOCUMENTATION INCOMPLETE (footnote 12), residue narrowed as stated in this filing."
   }
  ],
  "target_lexical_unit": "sentence opening for purpose"

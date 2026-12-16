@@ -1,80 +1,108 @@
 {
  "atom_id": "ATOM-ELAW-000039",
- "target_lexical_unit": "writing for a purpose",
- "linguistic_container_type": "STANDARD_POS_VERB",
  "cambridge_k6_mapping": {
   "description": "Develop writing for a purpose using language and features appropriate for a range of text types — each kind of composition has its own aim, and its language and features follow the aim",
   "objective_code": "3Wc.05",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Writing shaped by its purpose: the writer first fixes the aim of the piece, then uses the language and features of the text type that serves that aim. Nesfield, Manual of English Grammar and Composition (1898), §386, scheme of prose-composition: 'V. Fiction: aim — to please the imagination… VI. Persuasion: aim — to incite men to do some particular act', against Technical composition, whose 'one aim is to instruct'. Purpose is what distinguishes the types, and the type carries its own language and features with it.",
-  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈraɪtɪŋ fɔːr ə ˈpɜːpəs/",
-   "syllable_count": 6,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 6
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §386, carrying objective 3Wc.05; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §386, carrying objective 3Wc.05; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Writing shaped by its purpose: the writer first fixes the aim of the piece, then uses the language and features of the text type that serves that aim. Nesfield, Manual of English Grammar and Composition (1898), §386, scheme of prose-composition: 'V. Fiction: aim — to please the imagination… VI. Persuasion: aim — to incite men to do some particular act', against Technical composition, whose 'one aim is to instruct'. Purpose is what distinguishes the types, and the type carries its own language and features with it."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000001"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bpurpose\\b|\\baim\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "PUNCTUATION",
-    "CLEAN_COPY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000040",
+    "reinforcement_atom_id": "ATOM-ELAW-000042",
+    "remedial_atom_id": "ATOM-ELAW-000039"
+   },
    "semantic_transformation_rules": [
     "fix_aim_before_drafting",
     "features_follow_purpose"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000039",
-    "reinforcement_atom_id": "ATOM-ELAW-000042",
-    "advancement_atom_id": "ATOM-ELAW-000040"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000001"
+   ],
+   "trigger_patterns": [
+    "\\bpurpose\\b|\\baim\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "date": "2026-12-15",
   "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
-  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §386): “Technical composition… Its one aim is to instruct — to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need”; “But the chief, and sometimes the only, aim of Fiction is to please the imagination, instruction (if it comes in at all) being only an accessory”; and the scheme at §386: “VI. Persuasion: aim — to incite men to do some particular act.” Clause by clause: (i) for a purpose — each division of prose-composition is defined by its aim (instruct, please, incite, correct and reform, excite laughter). (ii) language and features appropriate — the aim fixes the kind, and Nesfield treats each kind's own language and features under its head (e.g. §387, technical composition 'cannot dispense with the use of technical terms'). (iii) a range of text types — the §386 scheme is the range: Technical, History, Biography, Description, Reflection, Fiction, Persuasion, Censure, Humour. No clause left unsupported.",
-  "nesfield_manual_evidence": "§386: 'Its one aim is to instruct'; 'the chief, and sometimes the only, aim of Fiction is to please the imagination'; scheme: 'VI. Persuasion: aim — to incite men to do some particular act.'",
-  "nesfield_manual_headword": "Ch. XXVIII §386 (Subjects of Prose-composition)"
- },
- "citation_verification": {
-  "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
-  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence."
+  "nesfield_manual_evidence": "§386: 'Its one aim is to instruct'; 'the chief, and sometimes the only, aim of Fiction is to please the imagination'; scheme: 'VI. Persuasion: aim — to incite men to do some particular act.'",
+  "nesfield_manual_headword": "Ch. XXVIII §386 (Subjects of Prose-composition)",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §386): “Technical composition… Its one aim is to instruct — to impart any such information in art, science, philosophy, law, language, or theology as the inquirer may need”; “But the chief, and sometimes the only, aim of Fiction is to please the imagination, instruction (if it comes in at all) being only an accessory”; and the scheme at §386: “VI. Persuasion: aim — to incite men to do some particular act.” Clause by clause: (i) for a purpose — each division of prose-composition is defined by its aim (instruct, please, incite, correct and reform, excite laughter). (ii) language and features appropriate — the aim fixes the kind, and Nesfield treats each kind's own language and features under its head (e.g. §387, technical composition 'cannot dispense with the use of technical terms'). (iii) a range of text types — the §386 scheme is the range: Technical, History, Biography, Description, Reflection, Fiction, Persuasion, Censure, Humour. No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000040",
+   "family": "ELAW",
+   "ordinal": 39,
+   "reinforcement_atom_id": "ATOM-ELAW-000042",
+   "remedial_atom_id": "ATOM-ELAW-000039",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "b31d997f26fce0d95eb552799aea0466d2cc488995a26b10c815b741e79f8b23",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 3,
-  "verified_stage_string": "Stage 3 (Grade 3)",
-  "previous_stage_string": "Stage 3 (Grade 3)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §386 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
   "covering_objective_code": "3Wc.05",
   "covering_objective_text_a3": "Develop writing for a purpose using language and features appropriate for a range of text types.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.05 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §386 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.08, 5Wc.06, 6Wc.06 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.05 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.08, 5Wc.06, 6Wc.06 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.05 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,28 +111,29 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "4Wc.08",
    "objective_text": "Develop writing for a purpose using language and features appropriate for a range of text types.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.05: the framework repeats this objective text at Stage 4 as 4Wc.08.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Wc.06",
    "objective_text": "Develop writing for a purpose using language and features appropriate for a range of text types.",
-   "stage": 5,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.05: the framework repeats this objective text at Stage 5 as 5Wc.06.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Wc.06",
    "objective_text": "Develop writing for a purpose using language and features appropriate for a range of text types.",
-   "stage": 6,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.05: the framework repeats this objective text at Stage 6 as 6Wc.06.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "writing for a purpose"
 }

@@ -61,6 +61,35 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELALA-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELALA-000038",
+   "family": "ELAT",
+   "ordinal": 82,
+   "reinforcement_atom_id": "ATOM-ELAT-000082",
+   "remedial_atom_id": "ATOM-ELALA-000001",
+   "stage": 1
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "d33da536429c84df024237cf4c474bda071a4cd1d5d7b907a2dbd58d9193cd8e",
+   "substrate_ref": "Arnold, S. L. & Kittredge, G. L. The Mother Tongue, Book I (Ginn & Company, 1900); Dunton, L. & Kelley, A. H. Inductive Course in English (Thompson, Brown & Co., copyright 1901-1903) — public-domain texts; substance distilled in house words.",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Search Round Two, 2026-12-16: covering objective 1Rg.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying sources: Arnold & Kittredge, The Mother Tongue, Book I (1900), sections 354-355 (Knowledge Bank 155), and Dunton & Kelley, Inductive Course in English (Knowledge Bank 172); carrying lines quoted in definition_verification.",
   "covering_objective_code": "1Rg.04",

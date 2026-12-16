@@ -1,80 +1,108 @@
 {
  "atom_id": "ATOM-ELAW-000038",
- "target_lexical_unit": "fiction and poetry genres",
- "linguistic_container_type": "STANDARD_POS_NOUN",
  "cambridge_k6_mapping": {
   "description": "Develop creative writing in a range of different genres of fiction and types of poems — fiction distinguished into allegory, romances, novels, idylls and fairy tales; poetry classified by subject on lines analogous to prose",
   "objective_code": "3Wc.01",
   "stage": "Stage 3 (Grade 3)"
  },
+ "citation_verification": {
+  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
+  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
+  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "date": "2026-12-15",
+  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence.",
+  "status": "VERIFIED"
+ },
  "core_lexical_properties": {
-  "verified_definition": "Creative writing worked across the kinds of fiction and of poetry. Nesfield, Manual of English Grammar and Composition (1898), §392: 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' For poetry, §421: 'Poetry can be classified, according to subject, on lines analogous to those of prose', and §423 names under History '(a) the Epic poem, (b) the Historical drama, (c) the Historical lyric'. To develop creative writing in a range of genres is to write in these distinguished kinds, kind by kind.",
-  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "literal_compositional": true,
   "phonetics": {
    "ipa": "/ˈfɪkʃən ənd ˈpoʊətri ˈʒɒnrəz/",
-   "syllable_count": 8,
-   "stress_pattern": "primary"
+   "stress_pattern": "primary",
+   "syllable_count": 8
   },
-  "literal_compositional": true,
-  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §392 and Ch. XXX §§421–423, carrying objective 3Wc.01; carrying lines quoted in definition_verification."
+  "pragmatic_notes": "Overnight distillation tranche, 2026-12-15: distilled from Nesfield, Manual of English Grammar and Composition (1898) (Knowledge Bank 033), Ch. XXVIII §392 and Ch. XXX §§421–423, carrying objective 3Wc.01; carrying lines quoted in definition_verification.",
+  "public_domain_source_citation": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+  "verified_definition": "Creative writing worked across the kinds of fiction and of poetry. Nesfield, Manual of English Grammar and Composition (1898), §392: 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' For poetry, §421: 'Poetry can be classified, according to subject, on lines analogous to those of prose', and §423 names under History '(a) the Epic poem, (b) the Historical drama, (c) the Historical lyric'. To develop creative writing in a range of genres is to write in these distinguished kinds, kind by kind."
  },
  "couplers": {
-  "front_coupler": {
-   "prerequisite_atom_ids": [
-    "ATOM-ELAW-000001"
-   ],
-   "valid_preceding_syntactic_types": [
-    "WRITING_TASK",
-    "DRAFT_TEXT"
-   ],
-   "trigger_patterns": [
-    "\\bfiction\\b|\\bgenres?\\b|\\bpoems?\\b"
-   ]
-  },
   "back_coupler": {
-   "valid_succeeding_syntactic_types": [
-    "WRITTEN_OUTPUT",
-    "PUNCTUATION",
-    "CLEAN_COPY"
-   ],
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAW-000039",
+    "reinforcement_atom_id": "ATOM-ELAW-000001",
+    "remedial_atom_id": "ATOM-ELAW-000038"
+   },
    "semantic_transformation_rules": [
     "distinguish_kind_before_writing",
     "write_in_the_kind"
    ],
-   "downstream_routing_pointers": {
-    "remedial_atom_id": "ATOM-ELAW-000038",
-    "reinforcement_atom_id": "ATOM-ELAW-000001",
-    "advancement_atom_id": "ATOM-ELAW-000039"
-   }
+   "valid_succeeding_syntactic_types": [
+    "WRITTEN_OUTPUT",
+    "PUNCTUATION",
+    "CLEAN_COPY"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000001"
+   ],
+   "trigger_patterns": [
+    "\\bfiction\\b|\\bgenres?\\b|\\bpoems?\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "WRITING_TASK",
+    "DRAFT_TEXT"
+   ]
   }
  },
  "definition_verification": {
-  "status": "VERIFIED",
-  "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
-  "date": "2026-12-15",
   "access": "Full text read 2026-12-15 from the Internet Archive djvu text of Nesfield's Manual of English Grammar and Composition (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt); the cited sections were read at the carrying part. Source held as Knowledge Bank 033.",
-  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §392): “Imaginative composition differs from all that have been described hitherto, since it deals with fiction, not with fact… Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales”; (Ch. XXX §421): “Poetry can be classified, according to subject, on lines analogous to those of prose”; (§423): “Under this heading we have (a) the Epic poem, (b) the Historical drama, (c) the Historical lyric.” Clause by clause: (i) genres of fiction — §392 distinguishes fiction into its five kinds, each then treated in turn (allegory/parable/fable, romances, novels, idylls, fairy tales). (ii) types of poems — §§421–423 classify poetry by subject on the prose lines and name its kinds, epic, historical drama and historical lyric among them. (iii) develop creative writing in a range — the classification is the range; the writer develops by working in kind after kind, as Nesfield treats each kind's own character (a romance 'turns chiefly on adventure', a novel 'turns chiefly on manners and character', §392). No clause left unsupported.",
-  "nesfield_manual_evidence": "§392: 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' §421: 'Poetry can be classified, according to subject, on lines analogous to those of prose.' §423: 'Under this heading we have (a) the Epic poem, (b) the Historical drama, (c) the Historical lyric.'",
-  "nesfield_manual_headword": "Ch. XXVIII §392 (Fiction); Ch. XXX §§421–423 (Divisions of Poetry)"
- },
- "citation_verification": {
-  "status": "VERIFIED",
   "cited_source": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
   "date": "2026-12-15",
-  "access": "Cited source held as Knowledge Bank 033 and read 2026-12-15 from its public-domain full text at Internet Archive (https://archive.org/stream/manualofenglishg00nesf/manualofenglishg00nesf_djvu.txt).",
-  "basis": "Cited source held as Knowledge Bank 033 (Nesfield, Manual of English Grammar and Composition, 1898); the carrying lines for the objective were read in that source at the sections named in definition_verification and are quoted on this record's face there.",
-  "evidence": "Carrying lines quoted in definition_verification.note; section evidence in definition_verification.nesfield_manual_evidence."
+  "nesfield_manual_evidence": "§392: 'Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales.' §421: 'Poetry can be classified, according to subject, on lines analogous to those of prose.' §423: 'Under this heading we have (a) the Epic poem, (b) the Historical drama, (c) the Historical lyric.'",
+  "nesfield_manual_headword": "Ch. XXVIII §392 (Fiction); Ch. XXX §§421–423 (Divisions of Poetry)",
+  "note": "Carrying lines (Nesfield Manual, Ch. XXVIII §392): “Imaginative composition differs from all that have been described hitherto, since it deals with fiction, not with fact… Imaginative composition may be distinguished into (1) Allegory, including parable and fable, (2) Romances, (3) Novels, (4) Idylls, (5) Fairy Tales”; (Ch. XXX §421): “Poetry can be classified, according to subject, on lines analogous to those of prose”; (§423): “Under this heading we have (a) the Epic poem, (b) the Historical drama, (c) the Historical lyric.” Clause by clause: (i) genres of fiction — §392 distinguishes fiction into its five kinds, each then treated in turn (allegory/parable/fable, romances, novels, idylls, fairy tales). (ii) types of poems — §§421–423 classify poetry by subject on the prose lines and name its kinds, epic, historical drama and historical lyric among them. (iii) develop creative writing in a range — the classification is the range; the writer develops by working in kind after kind, as Nesfield treats each kind's own character (a romance 'turns chiefly on adventure', a novel 'turns chiefly on manners and character', §392). No clause left unsupported.",
+  "status": "VERIFIED"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000001"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000039",
+   "family": "ELAW",
+   "ordinal": 38,
+   "reinforcement_atom_id": "ATOM-ELAW-000001",
+   "remedial_atom_id": "ATOM-ELAW-000038",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "0ec63058f8f408e69173c6c3a8ef450dbe265947a75aa70945733cdbd3c9269b",
+   "substrate_ref": "Nesfield, J. C. Manual of English Grammar and Composition (1898)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
  },
  "stage_verification": {
-  "status": "VERIFIED_AS_CLAIMED",
-  "verified_stage": 3,
-  "verified_stage_string": "Stage 3 (Grade 3)",
-  "previous_stage_string": "Stage 3 (Grade 3)",
+  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §392 and Ch. XXX §§421–423 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
   "covering_objective_code": "3Wc.01",
   "covering_objective_text_a3": "Develop creative writing in a range of different genres of fiction and types of poems.",
   "date": "2026-12-15",
-  "basis": "Overnight distillation tranche, 2026-12-15: covering objective 3Wc.01 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework v2.1); in 0058 an objective code's leading digit is its stage. Carrying source: Nesfield, Manual of English Grammar and Composition (1898), Ch. XXVIII §392 and Ch. XXX §§421–423 (Knowledge Bank 033); carrying lines quoted in definition_verification.",
-  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.01, 5Wc.01, 6Wc.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.01 alone."
+  "multi_stage_coverage": "Supplemental carriage only: twin objective(s) 4Wc.01, 5Wc.01, 6Wc.01 entered in this record's supplemental_bibliography under the owner's ruling 2026-12-15; primary coverage remains 3Wc.01 alone.",
+  "previous_stage_string": "Stage 3 (Grade 3)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": 3,
+  "verified_stage_string": "Stage 3 (Grade 3)"
  },
  "status_diagnostics": {
   "build_validation_passed": true,
@@ -83,28 +111,29 @@
  },
  "supplemental_bibliography": [
   {
+   "date": "2026-12-15",
    "objective_code": "4Wc.01",
    "objective_text": "Develop creative writing in a range of different genres of fiction and types of poems.",
-   "stage": 4,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.01: the framework repeats this objective text at Stage 4 as 4Wc.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 4,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "5Wc.01",
    "objective_text": "Develop creative writing in a range of different genres of fiction and types of poems.",
-   "stage": 5,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.01: the framework repeats this objective text at Stage 5 as 5Wc.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   },
   {
+   "date": "2026-12-15",
    "objective_code": "6Wc.01",
    "objective_text": "Develop creative writing in a range of different genres of fiction and types of poems.",
-   "stage": 6,
    "relation": "Cross-stage twin of this record's covering objective 3Wc.01: the framework repeats this objective text at Stage 6 as 6Wc.01.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
+   "stage": 6,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
   }
- ]
+ ],
+ "target_lexical_unit": "fiction and poetry genres"
 }

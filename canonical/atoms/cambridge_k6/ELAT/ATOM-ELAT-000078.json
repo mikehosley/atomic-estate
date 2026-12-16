@@ -62,6 +62,33 @@
   "status": "VERIFIED"
  },
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NONE_DECLARED",
+   "prerequisite_atom_ids": []
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000078",
+   "family": "ELAT",
+   "ordinal": 78,
+   "reinforcement_atom_id": "ATOM-ELAT-000078",
+   "remedial_atom_id": "ATOM-ELAT-000078",
+   "stage": 4
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "393a4f73602bce1f5f6de11b2370ea9994e2cf25329d56ff399ff2ba73bd162e",
+   "substrate_ref": "Crabb, George. English Synonymes Explained (1816; held text the Harper & Brothers 'New Edition with Additions and Corrections', New York, 1881)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Framework document: Cambridge Primary English 0058 Curriculum Framework v2.1, objective text taken from the held framework base and the FINAL coverage map of 2026-12-16, where 4Wv.02 stood classed 'not covered'; in 0058 an objective code's leading digit is its stage. Full Pass Phase 2 (remainder cluster), 2026-12-16. Carrying source: Crabb (1816; 1881), article 'GREAT, LARGE, BIG' (Knowledge Bank 126).",
   "covering_objective_code": "4Wv.02",

@@ -1,0 +1,115 @@
+{
+ "atom_id": "ATOM-ELAT-000096",
+ "citation_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "basis": "Cited source held as Knowledge Bank 131; the carrying passages for KCG 1.3(b) were read in this pass at printed p. 33 and the carrying phrases are quoted on this record's face in definition_verification.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "date": "2026-12-16",
+  "evidence": "Carrying phrases quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˈfæmɪli/",
+   "stress_pattern": "primary",
+   "syllable_count": 3
+  },
+  "pragmatic_notes": "Kindergarten conversion (minimum viable product), 2026-12-16: distilled from the SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131, Outcome 1, printed p. 33, carrying KCG 1.3(b); carrying phrases quoted in definition_verification. The conversion's period method authorities stand held whole in the substrate: Peabody & Mann 1877 (Knowledge Bank 213), Wilderspin 1840 (Knowledge Bank 214), Blow 1894 (Knowledge Bank 215), Wiggin & Smith 1896 (Knowledge Bank 216), Montessori 1912 (Knowledge Bank 217); they are cited as the conversion's method shelf and no per-record attestation is claimed from them.",
+  "public_domain_source_citation": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "verified_definition": "Presenting oneself and one's people: displaying positive self-esteem and describing aspects that make them unique, being aware and respectful of their own cultural background and world view as well as those of others, knowing their own values, rights and responsibilities, using vocabulary focused on objects, ideas and people that are important to them, talking about and naming who is in their family and recognising not all family structures are the same, feeling confident to use their home language or dialect at school, and sharing aspects of themselves, their family and culture with others."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000096",
+    "reinforcement_atom_id": "ATOM-ELAT-000067",
+    "remedial_atom_id": "ATOM-ELAT-000096"
+   },
+   "semantic_transformation_rules": [
+    "name_my_family",
+    "share_who_we_are"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "READING_TASK",
+    "CLASSROOM_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000067"
+   ],
+   "trigger_patterns": [
+    "\\bpositive image of self\\b",
+    "\\btheir family\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "date": "2026-12-16",
+  "note": "Carrying phrases (Outcome 1, Focus: Displaying a positive image of self, their family, culture and communities, printed p. 33): 'talking about and naming who is in their family'; 'using vocabulary focused on objects, ideas and people that are important to them'; 'feeling confident to use their home language or dialect at school'. No residue.",
+  "status": "VERIFIED"
+ },
+ "kindergarten_kcg_mapping": {
+  "description": "Presenting oneself and one's people: displaying positive self-esteem and describing aspects that make them unique, being aware and respectful of their own cultural background and world view as well as those of others, knowing their own values, rights and responsibilities, using vocabulary focused on objects, ideas and people that are important to them, talking about and naming who is in their family and recognising not all family structures are the same, feeling confident to use their home language or dialect at school, and sharing aspects of themselves, their family and culture with others.",
+  "focus_point": "Displaying a positive image of self, their family, culture and communities",
+  "framework": "SCSA Kindergarten Curriculum Guidelines — Learning Outcome 1: Identity",
+  "objective_code": "KCG 1.3(b)",
+  "part": "Building knowledgeable, confident self-identities and a positive sense of self-worth",
+  "stage": "Kindergarten (K)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000067"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000096",
+   "family": "ELAT",
+   "ordinal": 96,
+   "reinforcement_atom_id": "ATOM-ELAT-000067",
+   "remedial_atom_id": "ATOM-ELAT-000096",
+   "stage": "K"
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "a58332f4366f5ef8f6745aac87f77079433fa12f57a89739b3cb0a9bb693c76c",
+   "substrate_ref": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
+ "stage_verification": {
+  "basis": "Kindergarten conversion, 2026-12-16: covering code KCG 1.3(b) verified against the Guidelines' Outcome 1 table (printed p. 30) and the companion Quick Reference p. 2, which agree. This is a Kindergarten Curriculum Guidelines code, not a Cambridge 0058 code; no 0058 carriage is claimed.",
+  "covering_objective_code": "KCG 1.3(b)",
+  "covering_objective_text_a3": "Displaying a positive image of self, their family, culture and communities",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Kindergarten (K)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": "K",
+  "verified_stage_string": "Kindergarten (K)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "family — naming, describing and sharing who we are"
+}

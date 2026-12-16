@@ -74,6 +74,35 @@
  },
  "documentation_marker": "documentation_incomplete",
  "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICR-000013"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000025",
+   "family": "ELAT",
+   "ordinal": 95,
+   "reinforcement_atom_id": "ATOM-ELAT-000095",
+   "remedial_atom_id": "ATOM-ELICR-000013",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "4cd17ac51049d432416ec0408f0179c987b60dc566f62121ea2d4230f88ab6db",
+   "substrate_ref": "Knowledge Bank 187 (Quiller-Couch 1920, Preface, Lectures II and X)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Recognise explicit and implicit ways in which the theme of a text is conveyed' at Stage 6, Reading comprehension strand (Ri). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json. Stage reasoning faced: the attesting lectures were delivered to university men, but the distinction they draw is a recognition distinction, and Stage 6 is the framework's highest primary stage; the record carries the substance at recognition level, which is what the objective asks.",
   "covering_objective_code": "6Ri.15",

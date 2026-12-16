@@ -1,0 +1,115 @@
+{
+ "atom_id": "ATOM-ELAT-000099",
+ "citation_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "basis": "Cited source held as Knowledge Bank 131; the carrying passages for KCG 4.3(b) were read in this pass at printed p. 66 and the carrying phrases are quoted on this record's face in definition_verification.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "date": "2026-12-16",
+  "evidence": "Carrying phrases quoted in definition_verification.note.",
+  "status": "VERIFIED"
+ },
+ "core_lexical_properties": {
+  "literal_compositional": true,
+  "phonetics": {
+   "ipa": "/ˌrɛprɪˈzɛntɪŋ/",
+   "stress_pattern": "primary",
+   "syllable_count": 4
+  },
+  "pragmatic_notes": "Kindergarten conversion (minimum viable product), 2026-12-16: distilled from the SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131, Outcome 4, printed p. 66, carrying KCG 4.3(b); carrying phrases quoted in definition_verification. The conversion's period method authorities stand held whole in the substrate: Peabody & Mann 1877 (Knowledge Bank 213), Wilderspin 1840 (Knowledge Bank 214), Blow 1894 (Knowledge Bank 215), Wiggin & Smith 1896 (Knowledge Bank 216), Montessori 1912 (Knowledge Bank 217); they are cited as the conversion's method shelf and no per-record attestation is claimed from them.",
+  "public_domain_source_citation": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "verified_definition": "Making meaning visible and audible: engaging in music-making and creating simple compositions, using singing, dancing and drama in play, responding to, expressing and communicating ideas and feelings in a variety of ways to a range of stimuli, engaging in dramatic, fantasy and role play, using objects, sounds, movement and language to symbolise ideas, using simple tools and materials to investigate, construct, change and represent ideas, and retelling or creating simple stories, acting them out using voice, movement and space."
+ },
+ "couplers": {
+  "back_coupler": {
+   "downstream_routing_pointers": {
+    "advancement_atom_id": "ATOM-ELAT-000099",
+    "reinforcement_atom_id": "ATOM-ELAT-000098",
+    "remedial_atom_id": "ATOM-ELAT-000099"
+   },
+   "semantic_transformation_rules": [
+    "represent_ideas",
+    "retell_and_create_stories"
+   ],
+   "valid_succeeding_syntactic_types": [
+    "SPOKEN_RESPONSE",
+    "READING_TASK",
+    "CLASSROOM_TASK"
+   ]
+  },
+  "front_coupler": {
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000098"
+   ],
+   "trigger_patterns": [
+    "\\brepresenting ideas\\b",
+    "\\bcreative ways\\b"
+   ],
+   "valid_preceding_syntactic_types": [
+    "CLASSROOM_TASK",
+    "TEACHER_PROMPT"
+   ]
+  }
+ },
+ "definition_verification": {
+  "access": "Source read 2026-12-16 from the held PDF on disk (~/workspace/afis-school-system/files/extraction/kindergarten-docs/Kindergarten-Curriculum-Guidelines.PDF, 122 pages), text extracted with pdftotext and read at the printed pages named on this record. Source held as Knowledge Bank 131; it is a current Authority document, not public domain — the record distils its substance in house words and quotes only short carrying phrases as evidence.",
+  "cited_source": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+  "date": "2026-12-16",
+  "note": "Carrying phrases (Outcome 4, Focus: Representing ideas, feelings and experiences in creative ways, printed p. 66): 'using objects, sounds, movement and language to symbolise ideas'; 'retelling or creating simple stories, acting them out using voice, movement and space'; 'engaging in music-making and creating simple compositions'. No residue.",
+  "status": "VERIFIED"
+ },
+ "kindergarten_kcg_mapping": {
+  "description": "Making meaning visible and audible: engaging in music-making and creating simple compositions, using singing, dancing and drama in play, responding to, expressing and communicating ideas and feelings in a variety of ways to a range of stimuli, engaging in dramatic, fantasy and role play, using objects, sounds, movement and language to symbolise ideas, using simple tools and materials to investigate, construct, change and represent ideas, and retelling or creating simple stories, acting them out using voice, movement and space.",
+  "focus_point": "Representing ideas, feelings and experiences in creative ways",
+  "framework": "SCSA Kindergarten Curriculum Guidelines — Learning Outcome 4: Learning and Thinking",
+  "objective_code": "KCG 4.3(b)",
+  "part": "Engaging in creative and inventive ways of thinking and doing",
+  "stage": "Kindergarten (K)"
+ },
+ "linguistic_container_type": "STANDARD_POS_NOUN",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in neither evidence class of the rebuilt 0058 coverage map; it carries framework stock outside the 0058 primary/supplemental classes",
+  "priority_class": "STANDARD",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAT-000098"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAT-000099",
+   "family": "ELAT",
+   "ordinal": 99,
+   "reinforcement_atom_id": "ATOM-ELAT-000098",
+   "remedial_atom_id": "ATOM-ELAT-000099",
+   "stage": "K"
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "36b226bebda8b0a4a13584954b3430881a43e87c34f6f02778d814c868fd6607",
+   "substrate_ref": "SCSA, Kindergarten Curriculum Guidelines (copyright SCSA 2025; document code 2021/49528[v17]), held as Knowledge Bank 131 (not public domain; distilled under the house lawful-distillation posture — substance in our own words, no expression lifted beyond short evidence phrases)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
+ "stage_verification": {
+  "basis": "Kindergarten conversion, 2026-12-16: covering code KCG 4.3(b) verified against the Guidelines' Outcome 4 table (printed p. 62) and the companion Quick Reference p. 2, which agree. This is a Kindergarten Curriculum Guidelines code, not a Cambridge 0058 code; no 0058 carriage is claimed.",
+  "covering_objective_code": "KCG 4.3(b)",
+  "covering_objective_text_a3": "Representing ideas, feelings and experiences in creative ways",
+  "date": "2026-12-16",
+  "multi_stage_coverage": "Primary coverage only.",
+  "previous_stage_string": "Kindergarten (K)",
+  "status": "VERIFIED_AS_CLAIMED",
+  "verified_stage": "K",
+  "verified_stage_string": "Kindergarten (K)"
+ },
+ "status_diagnostics": {
+  "build_validation_passed": true,
+  "is_populated": true,
+  "requires_ingestion_fill": false
+ },
+ "target_lexical_unit": "representing — showing ideas and feelings in stories, music and making"
+}

@@ -1,14 +1,4 @@
 {
- "supplemental_bibliography": [
-  {
-   "objective_code": "5Wp.04",
-   "objective_text": "Evaluate own and others’ writing, suggesting improvements for sense, accuracy and content, including to enhance the effect.",
-   "stage": 5,
-   "relation": "Cross-stage twin of this record's covering objective 6Wp.04: the framework repeats this objective text at Stage 5 as 5Wp.04.",
-   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim.",
-   "date": "2026-12-15"
-  }
- ],
  "atom_id": "ATOM-ELAW-000013",
  "cambridge_k6_mapping": {
   "description": "Evaluate own and others' writing, suggesting improvements for sense, accuracy and content, including to enhance the effect",
@@ -76,6 +66,36 @@
   "webster_1913_headword": "Revise"
  },
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELAW-000002",
+    "ATOM-ELAW-000003"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELAW-000004",
+   "family": "ELAW",
+   "ordinal": 13,
+   "reinforcement_atom_id": "ATOM-ELAW-000003",
+   "remedial_atom_id": "ATOM-ELAW-000013",
+   "stage": 6
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "d0530d034a59b77a1541bcb3c006b27530e7ec073b74554416bc89e9a2f6a01f",
+   "substrate_ref": "Webster's Revised Unabridged Dictionary (1913)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge coverage-completion tranche, 2026-12-15: covering objective 6Wp.04 verified verbatim against the framework base canonical/crosswalk/cambridge-0058-framework-base-2026-12-15.json (Cambridge Primary English 0058 Curriculum Framework); carrying stock atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh40.md, whose statement states the objective's skill. In 0058 an objective code's leading digit is its stage; the claimed stage agrees with the covering objective's stage.",
   "covering_objective_code": "6Wp.04",
@@ -92,5 +112,15 @@
   "is_populated": true,
   "requires_ingestion_fill": false
  },
+ "supplemental_bibliography": [
+  {
+   "date": "2026-12-15",
+   "objective_code": "5Wp.04",
+   "objective_text": "Evaluate own and others’ writing, suggesting improvements for sense, accuracy and content, including to enhance the effect.",
+   "relation": "Cross-stage twin of this record's covering objective 6Wp.04: the framework repeats this objective text at Stage 5 as 5Wp.04.",
+   "stage": 5,
+   "treatment": "SUPPLEMENTAL — carried in this record's bibliography as supplemental work under the owner's ruling of 2026-12-15; not a primary coverage claim."
+  }
+ ],
  "target_lexical_unit": "revise"
 }

@@ -69,6 +69,35 @@
  },
  "documentation_marker": "methodology_substitution",
  "linguistic_container_type": "STANDARD_POS_VERB",
+ "packet_header": {
+  "format": "ASB-PACKET-1",
+  "priority_basis": "record stands in the canonical_records evidence of a covered-verified Cambridge 0058 objective (rebuilt coverage map, 2026-12-16)",
+  "priority_class": "EXAM_LOAD_BEARING",
+  "rests_on": {
+   "doctrine": "Doctrine of 2026-12-16: compounds bond; composites rest on; a record's declared prerequisites are the necessary edges it rests on — remove one and the record's own teaching sequence does not stand as designed.",
+   "necessity": "NECESSARY",
+   "prerequisite_atom_ids": [
+    "ATOM-ELICO-000028"
+   ]
+  },
+  "review_by": "2027-12-16",
+  "sequence": {
+   "advancement_atom_id": "ATOM-ELICR-000012",
+   "family": "ELAT",
+   "ordinal": 94,
+   "reinforcement_atom_id": "ATOM-ELAT-000094",
+   "remedial_atom_id": "ATOM-ELICO-000028",
+   "stage": 3
+  },
+  "verification": {
+   "substance_definition": "sha256 over the record serialised as canonical JSON (sorted keys, compact separators, UTF-8), excluding the packet_header key itself",
+   "substance_sha256": "0608fc931420d1ae7ca6e8e9098b233b60c2d0481d0d45d0b4427890057698db",
+   "substrate_ref": "Knowledge Bank 189 (Boy Mechanic 1913) with Knowledge Bank 188 (Earhart 1909)",
+   "substrate_ref_field": "core_lexical_properties.public_domain_source_citation",
+   "verified_by": "packet-header pass 2026-12-16 (estate-tools/packet/packet_header_pass.py); re-verified standing by estate-tools/validation/integrity_sweep.py",
+   "verified_on": "2026-12-16"
+  }
+ },
  "stage_verification": {
   "basis": "Cambridge Primary English (0058) Curriculum Framework v2.1 places 'Follow written instructions to carry out an activity' at Stage 3, Reading comprehension strand (Ri). Objective text verified verbatim in cambridge-0058-framework-base-2026-12-15.json. The exemplar text was written for young readers and Earhart's subjects were elementary-age children, so the stage fit is faced and sound.",
   "covering_objective_code": "3Ri.09",
