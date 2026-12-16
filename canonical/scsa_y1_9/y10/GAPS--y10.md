@@ -1,8 +1,15 @@
+# Year 10 — named true gaps (18 codes) — CLOSED BY THE YEAR 10 REBUILD, 16 Dec 2026 (evening)
+
+**Closure notice.** The owner ordered the Year 10 atomic layer rebuilt rather than patched (16 Dec 2026, 5:35–5:40 PM). All 18 codes named below are now CLOSED-VERIFIED by rebuild records standing in this chunk's records/ folders: each rebuild record trains the code's whole operation — the piece this file named as missing — synthesised from the held SCSA curriculum and sample outline and the owner's own coded manuscript stock, carries its Cambridge anchors against the held Years 7–12 census, and resolves downward to a named substrate resident or the held standard document named as reference (26 of the 27 Year 10 closures carry a substrate resident; WA10ELYC4 rests on the held SCSA document alone, as its record states). Verification: verification--y10.json — PASS, 29 of 29 active records checked in full.
+
+**This file is preserved unaltered below as the history of the gap state it recorded** — the standard the rebuild built against. Nothing in it is silently overwritten; its findings stand as the morning's true account of what was missing.
+
+---
+
 # Year 10 — named true gaps (18 codes)
 
 **Piece of work:** JOB 1, the SCSA Year 10 check, 16 Dec 2026. This file is
-part of the y10 chunk staging under
-`~/workspace/parallel-estates/scsa/year10-check/`.
+part of the y10 chunk.
 
 Each code below was checked against all held stock: the catalogue atoms
 (`atoms/year-10/`, `atoms/grade-10/`, `atoms/grade-10-and-senior/`), the

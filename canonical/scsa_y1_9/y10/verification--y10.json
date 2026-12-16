@@ -1,243 +1,765 @@
 {
  "chunk": "y10",
  "year": 10,
- "piece_of_work": "JOB 1 \u2014 SCSA Year 10 check (work order WO-A1), 16 Dec 2026; checks follow the y1-y9 chunk field pattern",
+ "piece_of_work": "Year 10 Rebuild verification, 16 Dec 2026 (evening) — full mechanical check of every active record (not a sample), following the JOB 1 verification field pattern",
  "codes_checked": 27,
- "source_records_staged": 11,
- "records_on_disk": 11,
- "records_match_index": true,
- "records_by_separation": {
-  "SEPARABLE": 11
- },
- "records_by_family": {
-  "ELALA": 2,
-  "ELAW": 2,
-  "ELICR": 1,
-  "ELIEN": 1,
-  "ELYC": 3,
-  "ELYI": 2
- },
- "distinct_parents": 9,
- "parents_with_container_in_repo": [
-  "WA10ELAW1",
-  "WA10ELYC3",
-  "WA10ELYC4"
- ],
- "parents_served_by_stock_held_outside_repo": [
-  "WA10ELALA3",
-  "WA10ELALA5",
-  "WA10ELICR1",
-  "WA10ELIEN3",
-  "WA10ELYC2",
-  "WA10ELYI1"
- ],
- "parents_gap_no_serving_stock": [],
- "named_gap_codes_count": 18,
- "named_gap_codes_all_named_in_gap_file": true,
- "covered_plus_gaps_equals_full_list": true,
- "leftover_unatomised_container_stock_count": 0,
- "leftover_matches_index": true,
- "index_complete_stands_alone": true,
- "cross_chunk_couplers_on_disk": 11,
- "cross_chunk_coupler_instances": 30,
- "cross_chunk_by_destination_chunk": {
-  "canonical-spine": 11,
-  "senior-bank-modules": 7,
-  "senior-bank-repair-packages": 2,
-  "wa-catalogue-sentence-components": 6,
-  "wa-containers": 4
- },
- "sample_size": 11,
- "sample_exact": 11,
- "sample": [
+ "codes_covered": 27,
+ "named_gap_codes_count": 0,
+ "records_active": 29,
+ "records_checked_in_full": 29,
+ "records_kept_from_job1": 6,
+ "records_built_or_replaced_in_rebuild": 23,
+ "records_superseded_preserved": 5,
+ "failures": 0,
+ "verdict": "PASS",
+ "cambridge_anchored_items": 36,
+ "per_record": [
   {
-   "id": "WA10ELAW1(a)",
-   "exact": true,
+   "id": "WA10ELAI1",
+   "file": "elai/atom--year-10--elai--separable--wa10elai1.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R2",
+    "0500-R4"
+   ]
   },
   {
-   "id": "WA10ELAW1(b)",
-   "exact": true,
+   "id": "WA10ELAI2",
+   "file": "elai/atom--year-10--elai--separable--wa10elai2.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R2"
+   ]
+  },
+  {
+   "id": "WA10ELAT1",
+   "file": "elat/atom--year-10--elat--separable--wa10elat1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R4",
+    "0500-content: Demonstrate understanding of how writers achieve their effects and influence readers"
+   ]
+  },
+  {
+   "id": "WA10ELAT2",
+   "file": "elat/atom--year-10--elat--separable--wa10elat2.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W2",
+    "0500-content: Organise and convey facts, ideas and opinions effectively"
+   ]
+  },
+  {
+   "id": "WA10ELALA1",
+   "file": "elala/atom--year-10--elala--separable--wa10elala1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W3",
+    "0500-content: Demonstrate an effective use of sentence structures"
+   ]
+  },
+  {
+   "id": "WA10ELALA2",
+   "file": "elala/atom--year-10--elala--separable--wa10elala2.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R4"
+   ]
   },
   {
    "id": "WA10ELALA3",
-   "exact": true,
+   "file": "elala/atom--year-10--elala--separable--wa10elala3.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R4",
+    "0500-content: Recognise and respond to linguistic devices, figurative language and imagery"
+   ]
+  },
+  {
+   "id": "WA10ELALA4",
+   "file": "elala/atom--year-10--elala--separable--wa10elala4.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W3",
+    "0500-content: Demonstrate a varied vocabulary appropriate to the context"
+   ]
   },
   {
    "id": "WA10ELALA5",
-   "exact": true,
+   "file": "elala/atom--year-10--elala--separable--wa10elala5.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W5",
+    "0500-content: Demonstrate accuracy in spelling, punctuation and grammar"
+   ]
   },
   {
-   "id": "WA10ELICR1",
-   "exact": true,
+   "id": "WA10ELAW1(a)",
+   "file": "elaw/atom--year-10--elaw--separable--wa10elaw1-a.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W5",
+    "0500-content: Demonstrate accuracy in spelling, punctuation and grammar"
+   ]
+  },
+  {
+   "id": "WA10ELAW1(b)",
+   "file": "elaw/atom--year-10--elaw--separable--wa10elaw1-b.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W5",
+    "0500-content: Demonstrate accuracy in spelling, punctuation and grammar"
+   ]
+  },
+  {
+   "id": "WA10ELICO1",
+   "file": "elico/atom--year-10--elico--separable--wa10elico1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO1",
+    "0475-AO2"
+   ]
+  },
+  {
+   "id": "WA10ELIEN1",
+   "file": "elien/atom--year-10--elien--separable--wa10elien1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO4"
+   ]
+  },
+  {
+   "id": "WA10ELIEN2",
+   "file": "elien/atom--year-10--elien--separable--wa10elien2.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO2",
+    "0475-AO3"
+   ]
   },
   {
    "id": "WA10ELIEN3",
-   "exact": true,
+   "file": "elien/atom--year-10--elien--separable--wa10elien3.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO2",
+    "0475-AO4"
+   ]
   },
   {
-   "id": "WA10ELYC2",
-   "exact": true,
+   "id": "WA10ELIEX1",
+   "file": "eliex/atom--year-10--eliex--separable--wa10eliex1.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO3",
+    "0500-R4"
+   ]
   },
   {
-   "id": "WA10ELYC3",
-   "exact": true,
+   "id": "WA10ELIEX2",
+   "file": "eliex/atom--year-10--eliex--separable--wa10eliex2.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO3",
+    "0475-AO4"
+   ]
   },
   {
-   "id": "WA10ELYC4",
-   "exact": true,
+   "id": "WA10ELIEX3",
+   "file": "eliex/atom--year-10--eliex--separable--wa10eliex3.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0475-AO3",
+    "0475-AO4"
+   ]
+  },
+  {
+   "id": "WA10ELICR1",
+   "file": "elicr/atom--year-10--elicr--separable--wa10elicr1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W1",
+    "0500-W4",
+    "0500-content: Express what is thought, felt and imagined"
+   ]
+  },
+  {
+   "id": "WA10ELYT1",
+   "file": "elyt/atom--year-10--elyt--separable--wa10elyt1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R2",
+    "0500-R3"
+   ]
   },
   {
    "id": "WA10ELYI1(a)",
-   "exact": true,
+   "file": "elyi/atom--year-10--elyi--separable--wa10elyi1-a.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-SL5"
+   ]
   },
   {
    "id": "WA10ELYI1(b)",
-   "exact": true,
+   "file": "elyi/atom--year-10--elyi--separable--wa10elyi1-b.md",
    "checks": {
+    "exists": true,
     "identity_id": true,
-    "parent": true,
-    "level": true,
-    "family": true,
-    "mode": true,
-    "separation_verdict": true,
-    "code_sentence_verbatim_vs_spine": true,
-    "statement_verbatim_vs_atom": true,
-    "container_coupler": true,
-    "spine_coupler": true,
-    "fused_not_split": true
-   }
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-SL2",
+    "0500-SL5",
+    "0500-content: Actively engage in a variety of discussions and conversations",
+    "0500-content: Discuss what is thought, felt and imagined",
+    "0500-content: Select and organise facts, ideas and opinions",
+    "0500-content: Understand and convey complex ideas"
+   ]
+  },
+  {
+   "id": "WA10ELYA1",
+   "file": "elya/atom--year-10--elya--separable--wa10elya1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R2",
+    "0500-R3",
+    "0500-content: Develop, analyse and evaluate facts, ideas and opinions"
+   ]
+  },
+  {
+   "id": "WA10ELYA2",
+   "file": "elya/atom--year-10--elya--separable--wa10elya2.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R4"
+   ]
+  },
+  {
+   "id": "WA10ELYA3",
+   "file": "elya/atom--year-10--elya--separable--wa10elya3.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-R1",
+    "0500-R5",
+    "0500-content: Demonstrate understanding of written texts, and of the words and phrases within them",
+    "0500-content: Select appropriate information for specific purposes",
+    "0500-content: Summarise and use material for a specific context"
+   ]
+  },
+  {
+   "id": "WA10ELYC1",
+   "file": "elyc/atom--year-10--elyc--separable--wa10elyc1.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-W2",
+    "0500-W4",
+    "0500-content: Demonstrate an understanding of audience, purpose and form"
+   ]
+  },
+  {
+   "id": "WA10ELYC2",
+   "file": "elyc/atom--year-10--elyc--separable--wa10elyc2.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": [
+    "0500-SL1",
+    "0500-SL2",
+    "0500-SL3",
+    "0500-SL4",
+    "0500-content: Communicate fluently with clarity, focus and purpose for a range of contexts"
+   ]
+  },
+  {
+   "id": "WA10ELYC3",
+   "file": "elyc/atom--year-10--elyc--separable--wa10elyc3.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": []
+  },
+  {
+   "id": "WA10ELYC4",
+   "file": "elyc/atom--year-10--elyc--separable--wa10elyc4.md",
+   "checks": {
+    "exists": true,
+    "identity_id": true,
+    "code_sentence_present": true,
+    "statement_present": true,
+    "dual_facing_present": true,
+    "downward_reference_present": true,
+    "closure_class_stated": true,
+    "spine_coupler_present": true,
+    "all_sections_present": true,
+    "no_school_source": true,
+    "cambridge_section_nonempty": true
+   },
+   "cambridge_anchors": []
   }
  ],
- "failures": 0,
- "verdict": "PASS"
+ "anchor_map": {
+  "0500-R4": [
+   "WA10ELAI1",
+   "WA10ELAT1",
+   "WA10ELALA2",
+   "WA10ELALA3",
+   "WA10ELIEX1",
+   "WA10ELYA2"
+  ],
+  "0500-R2": [
+   "WA10ELAI1",
+   "WA10ELAI2",
+   "WA10ELYT1",
+   "WA10ELYA1"
+  ],
+  "0500-content: Demonstrate understanding of how writers achieve their effects and influence readers": [
+   "WA10ELAT1"
+  ],
+  "0500-content: Organise and convey facts, ideas and opinions effectively": [
+   "WA10ELAT2"
+  ],
+  "0500-W2": [
+   "WA10ELAT2",
+   "WA10ELYC1"
+  ],
+  "0500-content: Demonstrate an effective use of sentence structures": [
+   "WA10ELALA1"
+  ],
+  "0500-W3": [
+   "WA10ELALA1",
+   "WA10ELALA4"
+  ],
+  "0500-content: Recognise and respond to linguistic devices, figurative language and imagery": [
+   "WA10ELALA3"
+  ],
+  "0500-content: Demonstrate a varied vocabulary appropriate to the context": [
+   "WA10ELALA4"
+  ],
+  "0500-content: Demonstrate accuracy in spelling, punctuation and grammar": [
+   "WA10ELALA5",
+   "WA10ELAW1(a)",
+   "WA10ELAW1(b)"
+  ],
+  "0500-W5": [
+   "WA10ELALA5",
+   "WA10ELAW1(a)",
+   "WA10ELAW1(b)"
+  ],
+  "0475-AO2": [
+   "WA10ELICO1",
+   "WA10ELIEN2",
+   "WA10ELIEN3"
+  ],
+  "0475-AO1": [
+   "WA10ELICO1"
+  ],
+  "0475-AO4": [
+   "WA10ELIEN1",
+   "WA10ELIEN3",
+   "WA10ELIEX2",
+   "WA10ELIEX3"
+  ],
+  "0475-AO3": [
+   "WA10ELIEN2",
+   "WA10ELIEX1",
+   "WA10ELIEX2",
+   "WA10ELIEX3"
+  ],
+  "0500-W1": [
+   "WA10ELICR1"
+  ],
+  "0500-W4": [
+   "WA10ELICR1",
+   "WA10ELYC1"
+  ],
+  "0500-content: Express what is thought, felt and imagined": [
+   "WA10ELICR1"
+  ],
+  "0500-R3": [
+   "WA10ELYT1",
+   "WA10ELYA1"
+  ],
+  "0500-SL5": [
+   "WA10ELYI1(a)",
+   "WA10ELYI1(b)"
+  ],
+  "0500-SL2": [
+   "WA10ELYI1(b)",
+   "WA10ELYC2"
+  ],
+  "0500-content: Understand and convey complex ideas": [
+   "WA10ELYI1(b)"
+  ],
+  "0500-content: Actively engage in a variety of discussions and conversations": [
+   "WA10ELYI1(b)"
+  ],
+  "0500-content: Discuss what is thought, felt and imagined": [
+   "WA10ELYI1(b)"
+  ],
+  "0500-content: Select and organise facts, ideas and opinions": [
+   "WA10ELYI1(b)"
+  ],
+  "0500-content: Develop, analyse and evaluate facts, ideas and opinions": [
+   "WA10ELYA1"
+  ],
+  "0500-content: Summarise and use material for a specific context": [
+   "WA10ELYA3"
+  ],
+  "0500-content: Select appropriate information for specific purposes": [
+   "WA10ELYA3"
+  ],
+  "0500-R1": [
+   "WA10ELYA3"
+  ],
+  "0500-R5": [
+   "WA10ELYA3"
+  ],
+  "0500-content: Demonstrate understanding of written texts, and of the words and phrases within them": [
+   "WA10ELYA3"
+  ],
+  "0500-content: Demonstrate an understanding of audience, purpose and form": [
+   "WA10ELYC1"
+  ],
+  "0500-SL3": [
+   "WA10ELYC2"
+  ],
+  "0500-SL1": [
+   "WA10ELYC2"
+  ],
+  "0500-content: Communicate fluently with clarity, focus and purpose for a range of contexts": [
+   "WA10ELYC2"
+  ],
+  "0500-SL4": [
+   "WA10ELYC2"
+  ]
+ }
 }

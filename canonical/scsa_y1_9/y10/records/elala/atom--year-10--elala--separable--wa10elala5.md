@@ -4,43 +4,44 @@ parent: "WA10ELALA5"
 level: "Year 10"
 family: "ELALA"
 mode: "written-artefact"
-mode_basis: "RECORDED"
+mode_basis: "REBUILD-2026-12-16"
 separation: "SEPARABLE"
-catalogue_source: "rebuild-atom-catalogue-sentence-components-2026-12-13.json (source atom S04)"
 chunk: "y10"
 year: 10
-source_atom: "atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s04.md"
-source_catalogue: "catalogue/rebuild-atom-catalogue-sentence-components-2026-12-13.json"
-container_id: "S.4"
-container_path: "files/skills-bank-components/components/S04-punctuation-rhythm-register-calibration.md (teaching goal files, held desk stock)"
-container_status: "held-outside-repo (senior bank module file of record)"
-bibliography: "NOT-YET-SUPPORTED"
+rebuild: "Year 10 Rebuild, 16 Dec 2026 (evening) — fresh atomic build under the owner's rebuild order; synthesis of the held SCSA curriculum and sample outline with the owner's own coded manuscript stock"
+serving_stock: "senior bank module S.4 (Punctuation Rhythm & Register Calibration), completed by the curriculum's own published examples — this rebuild record replaces the JOB 1 record, whose named narrowing (the code's ellipsis example absent from S.4) the synthesis closes"
+bibliography: "SCSA curriculum and sample outline (held); module S.4 (held desk stock); substrate residents as named in the downward reference; supersedes the JOB 1 record of this code (records/superseded/atom--year-10--elala--separable--wa10elala5.md)"
 record_path: "records/elala/atom--year-10--elala--separable--wa10elala5.md"
-staging_note: "Staged in the Year 10 check staging folder (JOB 1, 16 Dec 2026); not integrated into the atomic-estate repo."
 ---
 
 # WA10ELALA5
 
-Serving stock: senior bank module S.4 — Punctuation Rhythm & Register Calibration, carried by catalogue atom S04 · family ELALA · separation flag (sentence-components catalogue): SEPARABLE
+Serving stock: senior bank module S.4 — Punctuation Rhythm & Register Calibration, completed by the curriculum's published examples; this record supersedes the JOB 1 record of the same code (preserved under records/superseded/) · family ELALA · separation: SEPARABLE
 
-**Code sentence (spine).** Understand how authors use and experiment with punctuation. Ex: ellipses for tentativeness in speech; punctuation representing emotion.
+**Code sentence (curriculum, held verbatim).** Understand how authors use and experiment with punctuation. Ex: examining an author's use of ellipses to create tentativeness in a character's speech; reviewing the use of punctuation to represent emotions, such as the use of multiple exclamation marks or punctuation emojis.
 
-**Statement.** Calibrate written rhythm and register: a colon introduces formal evidence or amplification, a semicolon links two closely related independent clauses, an em-dash marks an emphatic interruption, and formal academic wording replaces slang throughout.
+**Statement.** Read punctuation as an author's instrument, across its whole Year 10 range: the structural marks calibrated for rhythm and register (colon, semicolon, em-dash — S.4's held core) and the expressive experiments the curriculum itself names — ellipses trailing a character's speech into tentativeness, multiplied exclamation marks and punctuation emojis carrying emotion — identifying each choice, the effect it is making, and the plainer pointing that was available and refused.
 
-**Characteristics.** Performance class: skill performance (punctuation and register in writing). Mode: written (print-productive). Grain: single component, three lanes (remedial / reinforcement / forward). Repertoire: the three named marks (colon, semicolon, em-dash), the slang-to-academic replacement set, and — held provisionally in the component file, with its home awaiting sign-off — capitalisation of 'I' and language names.
+**Synthesis.** The JOB 1 record carried this code on S.4 alone and stated its narrowing on its face: S.4 does not name the code's own example, ellipses for tentativeness. The rebuild keeps S.4's core (the three structural marks, rhythm and register calibration, the slang-to-academic replacement set) and completes the code's range from the curriculum's published elaborations — ellipses for tentativeness in speech, punctuation representing emotion — so the record now trains the whole operation the code names: punctuation as deliberate authorial choice, structural and expressive together. The Grade 10 course body cites this code within the manuscript's punctuation line (JOB 1 record's basis). TLO placement: Unit 1 lists this code among its Language links.
 
-**Load-bearing.** Carries: WA curriculum code WA10ELALA5, whole — the WA-code index (5 Dec 2026, §4) classes this code SERVED by S.4 in all three lanes, on this basis: S.4 trains punctuation as an author's instrument — colons, semicolons, em-dashes, punctuation for rhythm and register. **Named narrowing, carried from the index, not hidden:** S.4 is narrower than the code's full range — the code's own example, ellipses for tentativeness, is not named in S.4. The code is closed as covered on the index's SERVED class with this narrowing standing on the record's face. Rests on it: every punctuated, register-held paragraph in S05–S12 and the senior written components (per the source atom record).
+**Characteristics.** Performance class: skill performance (punctuation analysis and use, written). Mode: written (print-productive), text-receptive input. Grain: single component, three lanes (remedial / reinforcement / forward), as in the serving module. Repertoire: colon, semicolon, em-dash (structural set); ellipsis, multiplied exclamation, punctuation emoji (expressive set); the slang-to-academic replacement set.
 
-**Separation.** Separated — the structure statement stands clean of its Australian rendering; the worked repair's quoted exemplar line belongs to the Australian silo and forms no part of this record.
+**Load-bearing.** Carries: WA curriculum code WA10ELALA5, whole — the rebuild record trains the code's whole operation in one place, which is the piece the Year 10 check of this morning (JOB 1) recorded as missing for this code. Rests on it: every punctuated, register-held paragraph in the senior written components (the JOB 1 record's resting line, carried forward), and WA10ELAW1(b)'s spelling-effect judgements, which are this code's orthographic neighbour.
 
-**Voice: written artefact stands (the punctuated paragraph is the evidence); voice may carry the read-aloud pause check only.**
+**Separation.** Separated — the structure statement stands clean of any locale rendering; every worked text, example and drill named in the serving stock belongs to its own silo and forms no part of this record.
 
-**Bibliography.** NOT-YET-SUPPORTED — the source atom record carries no bibliography field for this atom.
+**Voice: written artefact stands (the punctuated paragraph and the analysis of an author's pointing are the evidence); voice may carry the read-aloud pause check only.**
+
+**Bibliography.** SCSA, WA Curriculum — English Year 10 (held verbatim) — the code and its two published examples. Senior bank module S.4 (teaching goal files, held desk stock) — the structural core. Substrate: Fowler (1926) and the bedrock punctuation class — see downward reference.
 
 **Couplers.**
-- Internal (inside the y10 chunk) — sibling divided atoms of parent WA10ELALA5: none
-- Cross-chunk coupler — target S04 · destination chunk: wa-catalogue-sentence-components · destination: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s04.md · relation: source atom record carrying this code's content
-- Cross-chunk coupler — target S.4 · destination chunk: senior-bank-modules · destination: files/skills-bank-components/components/S04-punctuation-rhythm-register-calibration.md (teaching goal files) · relation: serving module text for this code
 - Cross-chunk coupler — target WA10ELALA5 · destination chunk: canonical-spine · destination: canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json · relation: parent WA curriculum code carried by the WA load-bearing spine skeleton
+- Cross-chunk coupler — target S04 · destination chunk: wa-catalogue-sentence-components · destination: atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s04.md · relation: source atom record carrying the serving module's content
+- Cross-chunk coupler — target S.4 · destination chunk: senior-bank-modules · destination: files/skills-bank-components/components/S04-punctuation-rhythm-register-calibration.md (teaching goal files) · relation: serving module text for this code
+- Supersession coupler — target JOB 1 record WA10ELALA5 · destination: records/superseded/atom--year-10--elala--separable--wa10elala5.md (this chunk) · relation: earlier closure of this code, superseded by this rebuild record; preserved unaltered as history
 
-**Conversion.** No catalogue atom record stood under this code's own name (A11 crosswalk row: NO CATALOGUE RECORD). Staged in this check under the T-S2 pattern from the held source atom S04, whose content the WA-code index names as serving this code whole. Converted as held; the index's SERVED class, its basis and its named narrowing are carried on the record's face above.
+**Dual-facing — Cambridge carriage (anchored).** Anchors against the held Cambridge Years 7–12 census (JOB 3, 16 Dec 2026): Cambridge IGCSE First Language English 0500 — W5 ("make accurate use of spelling, punctuation and grammar") and the Writing content point "Demonstrate accuracy in spelling, punctuation and grammar." The anchor is genuine: understanding punctuation as an author's instrument is the knowledge that deliberate, accurate pointing (W5) is judged by. the Cambridge Lower Secondary 0861 framework is not held (Knowledge Bank 132, gated); no carriage is claimed against it
+
+**Verification — downward reference.** This closure resolves downward to: the held SCSA curriculum document itself (WA10ELALA5), named as reference; the held 0500 syllabus (Cambridge estate harvest) for the Cambridge anchors; substrate resident Fowler, *A Dictionary of Modern English Usage* (1926; Knowledge Bank 208), which attests punctuation usage; and the bedrock itself — Knowledge Bank 209, Bedrock Stratum 01, whose punctuation class (5 atoms distilled from the held authorities) attests the marks' settled functions beneath this record's expressive range. Closure class: CLOSED-VERIFIED.
+
+**Conversion.** Built fresh in the Year 10 Rebuild, 16 Dec 2026 (evening), under the owner's order to rebuild the Year 10 atomic layer rather than patch it: distilled in house words from the combined estate sources named in Synthesis — the held SCSA curriculum and sample outline, and the owner's own coded manuscript stock — with the substrate drawn on as named in the downward reference.
