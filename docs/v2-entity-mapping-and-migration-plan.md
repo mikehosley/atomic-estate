@@ -110,3 +110,48 @@ A repository-specific result is not marked **VERIFIED** unless the exact check h
 The repository tree was fetched recursively from the `main` commit recorded above. GitHub returned `truncated=false`, with 7,576 tree entries: 6,554 files and 1,022 directories. The file inventory contained 5,824 Markdown files, 729 JSON files, and one extensionless file. These are tree counts, not a semantic count of atoms, components, or records.
 
 The branch `v2-governance-mapping` was created from `main` for this work. This document is the first mapping artifact; it does not alter `main`.
+
+
+## 11. Phase 1 discovery addendum — verified repository structures
+
+**Inspection ref:** `v2-governance-mapping` at the time of this addendum. The findings below are based on GitHub directory and file reads; they are not claims that validators or build scripts were executed.
+
+### 11.1 Native record families confirmed
+
+- `atoms/` is not one homogeneous folder. Its visible subdivisions include year-level collections, Grade 10 and senior collections, Grade 11–12 collections, senior-examination records, and a deep-harvest area split by knowledge kind (grammar analysis, lexis, phonetics, reader sequence, rhetoric/composition, spelling/vocabulary, and usage/style).
+- The Markdown atom example at `atoms/grade-10/sentence-components/...` declares native frontmatter fields including `id`, `parent`, `level`, `family`, `mode`, `mode_basis`, `separation`, and `catalogue_source`. Its body also carries statement, characteristics, load-bearing relations, separation rationale, voice, and address. This is a native record form and must not be inferred from its filename alone.
+- A senior-examination atom uses a different identifier and parent convention (`INT-IELTS-EXAM1` / `INT-IELTS-EXAM`). This confirms that identity adapters must be family-aware; a single filename parser or generic ID fallback is unsafe.
+- `canonical/atoms/cambridge_k6/<FAMILY>/` contains JSON records named with the canonical `ATOM-<FAMILY>-<NNNNNN>` pattern. These records are governed by a separate JSON schema and ASB packet header. Markdown atom IDs and canonical JSON atom IDs are therefore not interchangeable by assumption.
+- `canonical/families/13_canonical_families.json` defines 13 canonical families. Family labels include house labels that are explicitly flagged in the data; the family name must not be treated as proof of a single official Cambridge strand.
+- `canonical/scsa_g10_12/` is split by grade (G10, G11, G12), with indexes, record areas, leftovers, and verification files. The SCSA standards layer is already substantially structured and should be mapped as versioned authority records rather than recreated.
+- `canonical/schemas/` includes the canonical atom schema, master schema controller schema/configuration, cross-tier key map, and living-file delivery-state schema. The canonical atom schema requires `atom_id` in its own format and a packet header with verification, rests-on, sequence, priority, and review-by fields.
+
+### 11.2 Containers and learner-delivery evidence
+
+- `containers/README.md` states that the container texts were migrated from live Google Docs and describes the Google Docs bank as the source rule. It distinguishes remedial container texts, Year 10 draft containers, IELTS intake parent records, and historical placement gaps.
+- `containers/manifest.json` contains 256 register entries: 248 remedial containers, 3 Year 10 completion containers marked DRAFT, and 5 IELTS intake parent records marked DRAFT. Its `files_written` value is 252. The 18 semester volumes report 246 live segments. These are different measures and must not be collapsed into one count.
+- The README's population sentence says 248 + 1 + 5 = 254, while the current manifest reports 248 + 3 + 5 = 256. The README and manifest are therefore not numerically aligned. This is a documented reconciliation issue, not permission to silently edit either source during discovery.
+- The manifest preserves two historical GAP descriptions for WA5ELAP2 and WA6ELAP2 and records their 16 December placement resolution. It also records a fold-back note for WA5ELAP2, WA6ELAP2, WA10ELYC3, and WA10ELYC4. Historical gap text and later resolution must both remain visible.
+- `canonical/schemas/living-file-delivery-state.schema.json` already defines an `ASB-DELIVERY-1` delivery/acknowledgement axis, separate from attainment. It specifies opaque learner and evidence references and prohibits names, learner free text, and learner content in that ledger. This is an existing part of Entity 5's adjacent evidence lifecycle and Entity 7's audit trail; it does **not** establish that a full assessment/OCR evidence register, rubric register, moderation register, or outcome register exists in this public repository.
+- The delivery schema describes an implementation at `ingestion/living_file.py`, but an `ingestion/` directory is not present in the inspected repository root. The referenced implementation is therefore not verified as repository-resident or executable from this checkout.
+
+### 11.3 Repository visibility boundary
+
+The inspected repository root contains `NOTICE`, `README.md`, `README.ar.md`, `atoms/`, `canonical/`, `catalogue/`, `containers/`, `docs/`, and `index/`. The root does not expose the referenced `hidden_files/`, `ingestion/`, or `estate-tools/` directories. References in documentation to local scripts or desk files must be treated as external provenance pointers until those artifacts are independently supplied or found in an accessible repository ref.
+
+### 11.4 Revised mapping implications
+
+1. Entity 1 (Curriculum Standard) has substantial existing standards, crosswalk, index, and verification substrate. The next task is to inventory authority/version/objective records and their exact mapping fields.
+2. Entity 2 (Canonical Atom) has at least two materially different native record families: Markdown instructional/skills atoms and canonical JSON ASB atoms. Their identifiers and schemas must remain distinct unless an explicit, evidenced crosswalk connects them.
+3. Entity 4 (Student-Facing Component) cannot be equated with Entity 3 (Teacher-Guide Atom) or with containers. The existing container register is a packaging/source structure; its contents need separate semantic classification before any component mapping.
+4. Entity 5 (Assessment & OCR Evidence) is partially adjacent to an existing delivery/acknowledgement schema, but the assessment/OCR, correction, rubric, judgement, moderation, and outcome registers remain unestablished in the inspected public tree.
+5. Entity 7 (Accreditation & Audit Record) can reuse packet verification hashes, delivery histories, schema/coverage verification reports, and commit provenance as evidence inputs, but no unified independent audit ledger or protected external chain-head was found in the inspected root.
+6. The public repository is not a complete executable checkout of every script referenced by its documentation. Implementation claims must distinguish repository-resident artifacts from external/local desk references.
+
+### 11.5 Immediate next discovery work
+
+- Build a type-aware inventory from the complete Git tree, grouping by native path family and extracting only declared native identifiers and schema versions.
+- Inspect representative canonical JSON atoms, SCSA objective records, crosswalk records, and tranche packages to identify actual fields and relation semantics.
+- Reconcile the container README/manifest count discrepancy as a finding; do not rewrite the source manifest or README until the owner approves a specific correction.
+- Search the complete accessible tree for assessment, OCR, rubric, moderation, teacher-guide, and lesson-assembly artifacts before declaring those registers absent.
+- Produce a native identity matrix and relation matrix before writing adapters or validators.
