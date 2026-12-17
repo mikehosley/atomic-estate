@@ -1,6 +1,6 @@
 {
   "method_id": "MTH-ENG-0005",
-  "record_version": "0.1.0",
+  "record_version": "0.1.1",
   "title": "Jigsaw expert-to-home-group peer teaching",
   "lifecycle_status": "proposed",
   "origin": {
@@ -9,8 +9,7 @@
     "citation": "Atomic Estate supplemental filing: The jigsaw method and its variants.",
     "uri": "https://github.com/mikehosley/atomic-estate/blob/v2-accretive-content-aggregation/canonical/supplemental/ielts-apparatus/APP-GRP-JIGSAW-jigsaw-method-and-variants.md",
     "acquired_at": "2026-12-17T00:00:00Z",
-    "rights_status": "licensed_internal",
-    "source_sha256": "ba06eee1ae569d4a750c80bc5f55a900bbd90a93"
+    "rights_status": "licensed_internal"
   },
   "evidence_assessment": {
     "type": "practice_report",
@@ -91,6 +90,13 @@
       "date": "2026-12-17",
       "actor": "AE2 Engagement engineering",
       "rationale": "Mapped an existing Atomic Estate asset by reference; no duplicate source filing created."
+    },
+    {
+      "version": "0.1.1",
+      "event": "revised",
+      "date": "2026-12-17",
+      "actor": "AE2 Engagement engineering",
+      "rationale": "Removed Git blob SHA-1 from the SHA-256 field; source Git blob identity remains in the source record with its algorithm explicitly named."
     }
   ],
   "relationships": [
