@@ -58,3 +58,29 @@ class PurgatoryPipelineTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_judged_restricted_is_excluded_and_source_is_unchanged(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources, out = root / "sources", root / "out"
+            sources.mkdir()
+            source = sources / "restricted.md"
+            original = b"Copyrighted instructional material."
+            source.write_bytes(original)
+            rights = root / "rights.json"
+            rights.write_text(json.dumps({"restricted.md": {
+                "status": "JUDGED_RESTRICTED", "judge_id": "judge-1",
+                "decision_id": "RIGHTS-3", "decided_at": "2026-12-17T00:00:00Z",
+                "rationale": "Permission denied", "evidence": ["case-3"]
+            }}), encoding="utf-8")
+            objectives = root / "objectives.json"
+            objectives.write_text(json.dumps([{"id": "OBJ-1", "title": "instructional material"}]), encoding="utf-8")
+            result = subprocess.run(
+                [sys.executable, str(SCRIPT), "--sources", str(sources),
+                 "--rights", str(rights), "--objectives", str(objectives),
+                 "--out", str(out)], capture_output=True, text=True, check=False)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            report = json.loads((out / "processing-report.json").read_text(encoding="utf-8"))
+            self.assertEqual(report["counts"]["excluded"], 1)
+            self.assertEqual(source.read_bytes(), original)
+            self.assertFalse(list((out / "supplemental").glob("*.md")) if (out / "supplemental").exists() else [])
