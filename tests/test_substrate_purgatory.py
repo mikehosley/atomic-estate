@@ -18,7 +18,7 @@ class PurgatoryPipelineTests(unittest.TestCase):
             (sources / "unreviewed.md").write_text("Unreviewed source text.", encoding="utf-8")
             (sources / "scan.pdf").write_bytes(b"%PDF-placeholder")
             rights = root / "rights.json"
-            rights.write_text(json.dumps({}), encoding="utf-8")
+            rights.write_text(json.dumps({"scan.pdf": {\n                "status": "JUDGED_APPROVED", "judge_id": "judge-1",\n                "decision_id": "RIGHTS-PDF-1", "decided_at": "2026-12-17T00:00:00Z",\n                "rationale": "Test fixture approval", "evidence": ["fixture"]\n            }}), encoding="utf-8")
             objectives = root / "objectives.json"
             objectives.write_text(json.dumps([{"id": "OBJ-1", "title": "Source text"}]), encoding="utf-8")
 
