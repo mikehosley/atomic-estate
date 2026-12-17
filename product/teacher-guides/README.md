@@ -28,7 +28,7 @@ A preamble marked draft remains draft. A preamble that says the lesson body is n
 | Grade | Curriculum lane | Preamble evidence currently accessible | Teacher-guide status |
 |---|---|---|---|
 | Kindergarten | Cambridge K–6 | No Kindergarten preamble located in the accessible repository or Library search. | BLOCKED — source required |
-| Grade 1 | Cambridge Stage 1 | Handover identifies 12 ELAP preambles for ATOM-ELAP-000001–000005, 000008–000012, 000021, 000022 in a local-only `PREAMBLES.md`; file not present in accessible repository or Library. | BLOCKED — retrieve source |
+| Grade 1 | Cambridge Stage 1 | Handover identifies 12 ELAP preambles for ATOM-ELAP-000001–000005, 000008–000012, 000021, 000022 in a local-only `PREAMBLES.md`; file not present in accessible repository or Library. These are ELAP identifiers, not Cambridge ELAI identifiers, so they are candidate source only and cannot be treated as Cambridge-aligned without an evidenced crosswalk. | BLOCKED — retrieve and crosswalk source |
 | Grade 2 | Cambridge Stage 2 | No grade-specific preamble corpus located in this pass. | SOURCE SEARCH REQUIRED |
 | Grade 3 | Cambridge Stage 3 | No grade-specific preamble corpus located in this pass. | SOURCE SEARCH REQUIRED |
 | Grade 4 | Cambridge Stage 4 | No grade-specific preamble corpus located in this pass. | SOURCE SEARCH REQUIRED |
