@@ -50,12 +50,20 @@ def register_volume(source: Path, relative: str, source_digest: str, blocks: lis
         "rights_conditions": decision.get("conditions", [])}
     }
     anchors, records = [], []
+    extraction_parts = []
+    cursor = 0
     for block in blocks:
         text = block["text"]
         text_hash = sha256(text.encode("utf-8"))
         sequence = int(block["sequence"])
         loc = dict(block.get("location", {}))
-        location = {"extraction_sequence": sequence}
+        separator = "\n\n" if extraction_parts else ""
+        cursor += len(separator.encode("utf-8"))
+        start_offset = cursor
+        end_offset = start_offset + len(text.encode("utf-8"))
+        extraction_parts.append(text)
+        cursor = end_offset
+        location = {"extraction_sequence": sequence, "char_offset_start": start_offset, "char_offset_end": end_offset}
         if "page" in loc:
             location.update({"page_start": loc["page"], "page_end": loc["page"]})
         if "section_path" in loc:
@@ -84,6 +92,12 @@ def register_volume(source: Path, relative: str, source_digest: str, blocks: lis
             "source_path": relative, "source_sha256": source_digest,
             "sequence": sequence, "location": loc, "extraction_method": block.get("extraction_method"),
             "text": text, "text_sha256": text_hash})
+    extraction_file = output_root / "extractions" / (substrate_id + ".txt")
+    extraction_file.parent.mkdir(parents=True, exist_ok=True)
+    extraction_file.write_text("\n\n".join(extraction_parts), encoding="utf-8")
+    extraction_uri = extraction_file.resolve().as_uri()
+    for anchor in anchors:
+        anchor["extraction_artifact_uri"] = extraction_uri
     return substrate, anchors, records
 
 def write_registry(output_root: Path, substrates: list[dict], anchors: list[dict], blocks: list[dict]) -> None:
