@@ -8,6 +8,7 @@ This folder contains practical materials for audiences who may see Atomic Estate
 2. [Presenter talk track](02-presenter-talk-track.md) — 30-second and 90-second explanations, answers to predictable questions and presenter discipline.
 3. [Audience bridge cards](03-audience-bridge-cards.md) — tailored transition questions for public authorities, NGOs/foundations, publishers, school groups, platforms and investors.
 4. [Follow-up and meeting pack](04-follow-up-and-meeting-pack.md) — invited follow-up note, first-meeting agenda, diligence checklist and proposal gate.
+5. [Confidentiality and funds gate](05-confidentiality-and-funds-gate.md) — NDA plus independently verified proof of funds before confidential disclosure or substantive commercial negotiation.
 
 ## Operating model
 
