@@ -5,26 +5,33 @@ This file records a time-stamped public-source check for the proposed distributi
 
 ## YouTube
 
-### Standard YPP availability
-YouTube's standard Partner Program availability page includes Cambodia. This is relevant to ad-revenue eligibility, but does not itself mean a particular channel is approved or eligible. Channel-level status, account country, policy standing, AdSense and thresholds still matter.
+### YouTube Partner Program (YPP) — US-Signed Channel Posture
 
-Source: https://support.google.com/youtube/answer/7101720
+**Proposed operating posture:** The channel is intended to be registered and operated through a United States-based channel/account structure, aligned with the US family operating entity that holds or is intended to hold the relevant likeness and voiceprint rights. This is an operating plan, not proof that YouTube has accepted the channel's country, the entity's authority, or any creator's YPP eligibility.
 
-### Expanded YPP
-The expanded YPP country list currently published by YouTube does not include Cambodia. The lower threshold tier should therefore not be assumed available to a channel based in Cambodia.
-
-For participating countries, YouTube's page describes early access at 500 subscribers, 3 valid public uploads in 90 days and either 3,000 qualified public watch hours in 12 months or 3 million qualified Shorts views in 90 days.
+**Country and account eligibility gate:** YouTube requires a channel to be based in a country/region where the relevant YPP tier is available, and requires an active AdSense for YouTube account and compliance with programme policies. A US family entity, US signature, US rights holder or US payment route does not by itself establish that a channel qualifies as US-based. Before relying on US eligibility, verify the actual channel country setting, the legally accurate operator/applicant, AdSense for YouTube account and payment/tax profile, authority to use the entity's rights, and YouTube Studio's Earn tab. Do not use a US setting or account details that misstate the real operator, residence or tax facts.
 
 Source: https://support.google.com/youtube/answer/13429240?hl=en
+Source: https://support.google.com/youtube/answer/72851
 
-### Standard ad/Premium revenue threshold and announced change
-Current standard eligibility material states 1,000 subscribers plus 4,000 qualified public watch hours in 12 months or 10 million qualified public Shorts views in 90 days.
+**Expanded YPP tier (United States is listed as an eligible country):**
+- **Entry threshold:** 500 subscribers, 3 valid public uploads in the past 90 days, plus either 3,000 qualified public watch hours in the preceding 365 days or 3 million qualified public Shorts views in the past 90 days.
+- **Feature access:** eligible channels accepted into the expanded tier may gain access to eligible fan-funding features and YouTube Shopping, subject to each feature's own requirements, country availability, policy compliance and account setup. Do not assume every feature is automatically enabled at the threshold.
 
-YouTube's published policy update says that, from 1 February 2027, new applicants seeking full ads/Premium revenue eligibility will need 1,000 subscribers plus 8,000 qualified watch hours in 365 days or 20 million qualified Shorts views in 90 days. Existing YPP partners are stated not to be affected by that entry-threshold change.
+**Standard YPP tier (ads and YouTube Premium revenue sharing):**
+- **Current threshold through 31 January 2027:** 1,000 subscribers plus either 4,000 qualified public watch hours in the preceding 365 days or 10 million qualified public Shorts views in the past 90 days.
+- **Announced threshold from 1 February 2027 for new applicants:** 1,000 subscribers plus either 8,000 qualified watch hours in the preceding 365 days or 20 million qualified public Shorts views in the past 90 days. YouTube states that creators already in YPP are not affected by this entry-threshold change.
 
-Source: https://support.google.com/youtube/answer/12843009?hl=en
+Sources:
+- https://support.google.com/youtube/answer/13429240?hl=en
+- https://support.google.com/youtube/answer/12843009?hl=en
+- https://support.google.com/youtube/answer/72851
 
-**Operational consequence:** do not build the pilot budget around YouTube ad revenue. Check the channel's own Earn tab immediately before relying on any monetisation feature. Cambodia being listed for standard YPP does not mean it is included in expanded YPP or every fan-funding/Shopping feature.
+**Direct storefront fee benchmark:** Gumroad currently publishes direct/profile-sale fees of 10% + US$0.50 per transaction, plus card processing (currently listed as 2.9% + US$0.30). Discover marketplace sales are listed at 30%. These are a fee benchmark only; seller-country onboarding, payout eligibility and the seller's tax obligations must be checked separately.
+
+Source: https://gumroad.com/help/article/66-gumroads-fees
+
+**Important caveats:** Eligibility thresholds determine when a channel may apply for or unlock specified features; they do not guarantee acceptance, feature availability, views, retention, conversion or revenue. Audience retention, watch-hour velocity, purchasing behaviour and net contribution remain unverified until measured in a live pilot. Recheck official terms and the channel's own Earn tab before launch and before any monetisation decision.
 
 ## Teachers Pay Teachers
 
