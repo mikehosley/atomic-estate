@@ -20,6 +20,10 @@ on:
       - ".github/workflows/atom-packet-audit.yml"
   workflow_dispatch:
 
+concurrency:
+  group: atom-estate-production-audit
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -58,8 +62,15 @@ jobs:
           git add index/rebuild-atom-address-index-2026-12-17.json index/atom-address-registry-2026-12-17.json index/senior-lesson-occurrence-registry-2026-12-17.json
           if ! git diff --cached --quiet; then
             git commit -m 'Rebuild canonical Atom indexes from complete estate'
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                exit 0
+              fi
+              git rebase --abort || true
+              git fetch origin main
+            done
+            echo 'Unable to persist generated registries after three retries' >&2
+            exit 1
           fi
       - name: Upload machine-readable audit and rebuilt index
         if: always()
