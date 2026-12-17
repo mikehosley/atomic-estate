@@ -332,3 +332,17 @@ For every grade, distinguish:
 A coverage map or completed Atom bank is not, by itself, a completed student book or teacher guide. Conversely, the existence of those production tasks is not grounds to reopen or rebuild the verified skill foundation.
 
 **Build order:** work one grade at a time, beginning with the earliest grade, and commit each grade's source-backed production record to this branch. Advance only when the current grade's evidence and defects are recorded. Do not merge to the default branch without explicit authorization.
+
+## 13. Teacher guides first — K–12 preamble-led production (17 December 2026)
+
+This section supersedes the earlier book-first production sequence in Sections 10 and 12.
+
+**Teacher guides are the first K–12 deliverable.** Build them grade by grade from Kindergarten through Grade 12, using the existing lesson preambles as the source. Student books follow; do not make completion of a student book a prerequisite for teacher-guide production.
+
+The preamble is the instructional source. Extract and arrange what it actually states: learner-facing purpose, instructional move, teacher opening sequence, modelling, prerequisite/retrieval, named standards/objectives, named skills, texts and rights, student production, and any gate or explicit gap. Preserve source wording where the extraction contract requires it. Do not invent missing teaching steps, timing, texts, objectives, examples, assessments or production evidence.
+
+The guide should be teacher-usable without exposing internal Atomic IDs or repository machinery. Keep a traceable teacher-side record and a separate student-facing projection. Link existing Atoms/Packets only when supported by source evidence; never create duplicate identities.
+
+**Build order is strict:** Kindergarten, Grade 1, Grade 2, Grade 3, Grade 4, Grade 5, Grade 6, Grade 7, Grade 8, Grade 9, Grade 10, Grade 11, Grade 12. Complete and verify each grade's available preamble-derived guide entries before advancing. If the grade's preambles are unavailable or not eligible for the independent Atomic product, mark the grade BLOCKED and report the exact missing source. Do not jump to a later grade for convenience.
+
+See [Atomic K–12 Teacher Guides](../teacher-guides/README.md) for the grade register and source evidence. The register is a status ledger, not a claim that all thirteen guides are complete.
