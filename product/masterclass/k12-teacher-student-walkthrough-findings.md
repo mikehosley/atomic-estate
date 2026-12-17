@@ -195,3 +195,8 @@ The next meaningful milestone is not another broad architecture document. It is 
 - Consolidated friction points logged: 20
 
 **Interpretation:** this is a completed desk-based simulation report, not a completed human-subject usability study.
+
+
+## Scope clarification — superseded as the primary requested test
+
+This document is a desk-based usability/workflow simulation only. It is not the requested business-process and longitudinal learning-progression test. The primary test specification is now `product/masterclass/k12-business-process-learning-progression-test.md`, which defines five synthetic teachers, five synthetic learners, 65 learner-grade records, school lifecycle events, parent reporting, administrative reporting and data-quality acceptance tests. Do not treat the earlier 20 usability friction points as the business-process friction register.
