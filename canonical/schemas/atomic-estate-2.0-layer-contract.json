@@ -217,16 +217,6 @@
       "id": "GAP-PUBLICATION-POLICY",
       "description": "GitHub rulesets and required review settings have not been configured or verified here.",
       "state": "GAP"
-    },
-    {
-      "id": "GAP-ATOM-ID-RECONCILIATION",
-      "description": "The packet specification, JSON schema and Markdown atom corpus use different visible ID conventions. Canonical ID authority and any legacy aliases must be reconciled without introducing a second knowledge identity.",
-      "state": "OPEN"
-    },
-    {
-      "id": "GAP-PACKET-HEADER-ENFORCEMENT",
-      "description": "The packet specification says every record carries packet_header, but the JSON schema does not require it. Population-wide presence and validation have not yet been established.",
-      "state": "OPEN"
     }
   ],
   "build_phases": [
@@ -237,8 +227,9 @@
         "entity_boundaries",
         "machine_readable_layer_contract",
         "foreign_key_validation",
-        "canonical_atom_id_reconciliation",
-        "packet_header_population_and_validation"
+        "catalogue_to_source_record_reconciliation",
+        "packet_envelope_release_gate",
+        "source_native_atom_validation"
       ]
     },
     {
@@ -279,6 +270,23 @@
         "exception_backlog_reporting",
         "outcome_evidence_reporting"
       ]
+    }
+  ],
+  "resolved_design_decisions": [
+    {
+      "id": "DECISION-SINGLE-ATOM-IDENTITY",
+      "description": "The authoritative catalogue ID is the single canonical Atom identity. Markdown source records use id; structured lexical-entry records use atom_id. These are serialization fields, not separate identities.",
+      "state": "ADOPTED"
+    },
+    {
+      "id": "DECISION-PACKET-ENVELOPE-SCOPE",
+      "description": "ASB-PACKET-1 is required for a record serialized/released as a packet. Source-native Atom records may remain in their native representation until packetization. Incomplete packet headers block packet release; they do not invalidate the source Atom.",
+      "state": "ADOPTED"
+    },
+    {
+      "id": "DECISION-LEXICAL-SCHEMA-SCOPE",
+      "description": "atomic_skills_bank_entry.schema.json governs structured lexical-entry records and its ATOM-prefixed atom_id namespace; it is not the schema for all Markdown Atom records.",
+      "state": "ADOPTED"
     }
   ]
 }
