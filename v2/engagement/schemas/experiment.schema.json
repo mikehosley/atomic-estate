@@ -1,0 +1,233 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/engagement/experiment.schema.json",
+  "title": "AE2 Engagement Experiment",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "experiment_id",
+    "method_id",
+    "method_version",
+    "status",
+    "question",
+    "audience",
+    "context",
+    "design",
+    "measures",
+    "results",
+    "limitations",
+    "audit_events"
+  ],
+  "properties": {
+    "experiment_id": {
+      "type": "string",
+      "pattern": "^EXP-ENG-[0-9]{4,}$"
+    },
+    "method_id": {
+      "type": "string",
+      "pattern": "^MTH-ENG-[0-9]{4,}$"
+    },
+    "method_version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "approved",
+        "running",
+        "completed",
+        "aborted",
+        "analysed"
+      ]
+    },
+    "question": {
+      "type": "string"
+    },
+    "audience": {
+      "type": "object",
+      "required": [
+        "segment",
+        "sample_size",
+        "sampling_method"
+      ],
+      "properties": {
+        "segment": {
+          "type": "string"
+        },
+        "sample_size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sampling_method": {
+          "type": "string"
+        }
+      }
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "medium",
+        "setting",
+        "period"
+      ],
+      "properties": {
+        "medium": {
+          "type": "string"
+        },
+        "setting": {
+          "type": "string"
+        },
+        "period": {
+          "type": "string"
+        }
+      }
+    },
+    "design": {
+      "type": "object",
+      "required": [
+        "design_type",
+        "baseline",
+        "comparison",
+        "confounders"
+      ],
+      "properties": {
+        "design_type": {
+          "enum": [
+            "randomized_controlled",
+            "matched_comparison",
+            "crossover",
+            "pre_post",
+            "observational",
+            "single_case",
+            "qualitative"
+          ]
+        },
+        "baseline": {
+          "type": "string"
+        },
+        "comparison": {
+          "type": "string"
+        },
+        "confounders": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "measures": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "outcome",
+          "instrument",
+          "operational_definition",
+          "collection_window"
+        ],
+        "properties": {
+          "outcome": {
+            "enum": [
+              "initial_attention",
+              "sustained_engagement",
+              "participation",
+              "completion",
+              "retention",
+              "knowledge_acquisition",
+              "retrieval_comprehension",
+              "application_transfer"
+            ]
+          },
+          "instrument": {
+            "type": "string"
+          },
+          "operational_definition": {
+            "type": "string"
+          },
+          "collection_window": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "result_id",
+          "recorded_at",
+          "measure",
+          "value_summary",
+          "denominator",
+          "interpretation",
+          "evidence_reference"
+        ],
+        "properties": {
+          "result_id": {
+            "type": "string"
+          },
+          "recorded_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "measure": {
+            "type": "string"
+          },
+          "value_summary": {
+            "type": "string"
+          },
+          "denominator": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "evidence_reference": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "audit_events": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "event",
+          "at",
+          "actor",
+          "previous_record_sha256"
+        ],
+        "properties": {
+          "event": {
+            "type": "string"
+          },
+          "at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "actor": {
+            "type": "string"
+          },
+          "previous_record_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

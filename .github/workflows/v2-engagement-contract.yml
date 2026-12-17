@@ -1,0 +1,20 @@
+name: Atomic Estate V2 Engagement contract
+on:
+  push:
+    branches: ["v2-engagement-knowledge-base"]
+    paths: ["v2/engagement/**", "tests/test_engagement_contract.py", ".github/workflows/v2-engagement-contract.yml"]
+  pull_request:
+    paths: ["v2/engagement/**", "tests/test_engagement_contract.py", ".github/workflows/v2-engagement-contract.yml"]
+permissions:
+  contents: read
+jobs:
+  engagement-contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m pip install jsonschema==4.23.0
+      - run: python -m py_compile v2/engagement/tools/validate_engagement.py tests/test_engagement_contract.py
+      - run: python -m unittest tests/test_engagement_contract.py -v
+      - run: python v2/engagement/tools/validate_engagement.py

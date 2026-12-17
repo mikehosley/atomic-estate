@@ -1,0 +1,94 @@
+{
+  "method_id": "MTH-ENG-0001",
+  "record_version": "0.1.0",
+  "title": "Retrieval before re-exposure",
+  "lifecycle_status": "proposed",
+  "origin": {
+    "source_id": "SRC-ENG-0001",
+    "source_type": "journal_article",
+    "citation": "Karpicke, J. D., & Roediger, H. L. (2008). The critical importance of retrieval for learning. Science, 319(5865), 966–968.",
+    "uri": "https://doi.org/10.1126/science.1152408",
+    "acquired_at": "2026-12-17T00:00:00Z",
+    "rights_status": "metadata_only"
+  },
+  "evidence_assessment": {
+    "type": "external_research",
+    "quality": "moderate",
+    "confidence": "moderate",
+    "basis": "Peer-reviewed experimental research supports retrieval practice; this record is a candidate method and does not claim local validation or transfer to every age, subject or medium."
+  },
+  "audience": {
+    "segments": [
+      "learners with initial exposure to target material",
+      "general audiences learning factual or conceptual material"
+    ],
+    "starting_point": "Learner has had an initial opportunity to encounter the target content.",
+    "exclusions": [
+      "Do not use as a substitute for initial explanation when the learner has no accessible model or prerequisite knowledge."
+    ]
+  },
+  "contexts": [
+    "classroom",
+    "online_learning",
+    "youtube_video",
+    "audio_voice",
+    "textbook",
+    "interactive_exercise"
+  ],
+  "problem": "Learners may mistake recognition during re-exposure for durable access to knowledge.",
+  "hypothesis": {
+    "statement": "A brief, low-stakes attempt to retrieve previously encountered material before showing it again will improve later retrieval compared with immediate re-exposure alone.",
+    "mechanism": "Retrieval practice requires the learner to reconstruct knowledge rather than merely recognize it.",
+    "expected_result": "Higher performance on a delayed, aligned retrieval measure than an appropriate re-exposure comparison."
+  },
+  "implementation": {
+    "steps": [
+      "Identify one clearly bounded learning target.",
+      "Provide an initial explanation or learning encounter.",
+      "After a planned interval, prompt unaided recall before revealing the answer.",
+      "Give corrective feedback and allow re-study.",
+      "Measure retrieval again after a pre-specified delay."
+    ],
+    "resources": [
+      "Short prompt or question set",
+      "Answer key or feedback",
+      "Delayed assessment instrument"
+    ],
+    "adaptation_rules": [
+      "For video, place a retrieval prompt at a natural pause and measure beyond views or watch time.",
+      "For classroom use, use individual think time before public response.",
+      "For audio, include a deliberate pause and a spoken recall cue.",
+      "Do not infer mastery from participation in the retrieval attempt."
+    ]
+  },
+  "measurement": {
+    "outcomes": [
+      "retrieval_comprehension",
+      "retention",
+      "application_transfer"
+    ],
+    "baseline_required": true,
+    "design_guidance": "Compare retrieval-before-re-exposure with a credible alternative. Match content, time-on-task and assessment difficulty. Pre-specify delay and scoring. Report sample size and missing data."
+  },
+  "limitations": [
+    "Effects depend on initial encoding, task design, feedback and retention interval.",
+    "Transfer to complex application must be measured separately.",
+    "Local performance is unknown until tested."
+  ],
+  "failure_conditions": [
+    "Target content was never meaningfully introduced.",
+    "Prompt difficulty creates unproductive guessing without feedback.",
+    "Assessment tests a different construct from the learning target."
+  ],
+  "history": [
+    {
+      "version": "0.1.0",
+      "event": "created",
+      "date": "2026-12-17",
+      "actor": "AE2 Engagement engineering",
+      "rationale": "Seed candidate from peer-reviewed external research; local testing not yet performed."
+    }
+  ],
+  "relationships": [],
+  "created_at": "2026-12-17T00:00:00Z"
+}

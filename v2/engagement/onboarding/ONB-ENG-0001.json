@@ -1,0 +1,78 @@
+{
+  "onboarding_id": "ONB-ENG-0001",
+  "record_version": "0.1.0",
+  "audience_segment": "New learners entering a short classroom or online learning sequence",
+  "entry_profile": {
+    "prior_knowledge": "Unknown until checked; do not assume a common starting point.",
+    "experience": "Mixed familiarity with the subject and learning environment.",
+    "access_conditions": [
+      "Language proficiency",
+      "Device/connectivity where online",
+      "Time available",
+      "Accessibility and confidence to participate"
+    ]
+  },
+  "objectives": [
+    "Make the purpose and first expected outcome understandable.",
+    "Identify prior knowledge and readiness.",
+    "Reduce avoidable participation barriers.",
+    "Move each learner into one meaningful first task."
+  ],
+  "expectations": [
+    "Explain what learners will do, why it matters and what successful participation looks like.",
+    "Make clear that initial errors are diagnostic, not punitive.",
+    "State the expected time and available help."
+  ],
+  "readiness_assessment": {
+    "instrument": "Two or three low-stakes diagnostic prompts plus an access check.",
+    "criteria": [
+      "Can identify or demonstrate prerequisite knowledge",
+      "Understands task instructions",
+      "Can access the required materials or channel"
+    ],
+    "decision_use": "Use results to provide a scaffold, alternative access route or extension; do not label learners permanently."
+  },
+  "barriers": [
+    {
+      "barrier": "Fear of public error",
+      "mitigation": "Offer private thinking time and low-stakes first responses."
+    },
+    {
+      "barrier": "Unclear relevance",
+      "mitigation": "Connect the first task to a concrete question or authentic use."
+    },
+    {
+      "barrier": "Language or access friction",
+      "mitigation": "Provide plain-language directions, model the first action and verify access before instruction begins."
+    }
+  ],
+  "confidence_and_relevance": [
+    "Show a short example of a successful first attempt.",
+    "Explain why the first activity matters.",
+    "Make support and help-seeking routes explicit."
+  ],
+  "first_meaningful_experience": {
+    "action": "Complete one short, achievable task that uses or reveals the target skill.",
+    "time_to_value_target": "Within the first 10 minutes, adjusted to context.",
+    "success_signal": "Learner can state or demonstrate what they attempted and what the next step is."
+  },
+  "effectiveness_measurement": {
+    "baseline": "Record entry readiness, access barriers and prior familiarity before orientation.",
+    "indicators": [
+      "Time to first meaningful action",
+      "Proportion able to begin without rescue",
+      "Readiness-to-task match",
+      "Participation by entry segment",
+      "Learner-reported clarity and confidence"
+    ],
+    "review_window": "First session and follow-up session; compare across cohorts.",
+    "feedback_route": "Anonymous exit prompt plus teacher/facilitator observation; aggregate results only."
+  },
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-17",
+      "change": "Initial onboarding pattern; requires pilot evidence and segment-specific adaptation."
+    }
+  ]
+}

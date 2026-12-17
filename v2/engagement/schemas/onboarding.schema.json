@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/engagement/onboarding.schema.json",
+  "title": "AE2 Audience Onboarding Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "onboarding_id",
+    "record_version",
+    "audience_segment",
+    "entry_profile",
+    "objectives",
+    "expectations",
+    "readiness_assessment",
+    "barriers",
+    "confidence_and_relevance",
+    "first_meaningful_experience",
+    "effectiveness_measurement",
+    "revision_history"
+  ],
+  "properties": {
+    "onboarding_id": {
+      "type": "string",
+      "pattern": "^ONB-ENG-[0-9]{4,}$"
+    },
+    "record_version": {
+      "type": "string"
+    },
+    "audience_segment": {
+      "type": "string"
+    },
+    "entry_profile": {
+      "type": "object",
+      "required": [
+        "prior_knowledge",
+        "experience",
+        "access_conditions"
+      ],
+      "properties": {
+        "prior_knowledge": {
+          "type": "string"
+        },
+        "experience": {
+          "type": "string"
+        },
+        "access_conditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "expectations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "readiness_assessment": {
+      "type": "object",
+      "required": [
+        "instrument",
+        "criteria",
+        "decision_use"
+      ],
+      "properties": {
+        "instrument": {
+          "type": "string"
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "decision_use": {
+          "type": "string"
+        }
+      }
+    },
+    "barriers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "barrier",
+          "mitigation"
+        ],
+        "properties": {
+          "barrier": {
+            "type": "string"
+          },
+          "mitigation": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "confidence_and_relevance": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "first_meaningful_experience": {
+      "type": "object",
+      "required": [
+        "action",
+        "time_to_value_target",
+        "success_signal"
+      ],
+      "properties": {
+        "action": {
+          "type": "string"
+        },
+        "time_to_value_target": {
+          "type": "string"
+        },
+        "success_signal": {
+          "type": "string"
+        }
+      }
+    },
+    "effectiveness_measurement": {
+      "type": "object",
+      "required": [
+        "baseline",
+        "indicators",
+        "review_window",
+        "feedback_route"
+      ],
+      "properties": {
+        "baseline": {
+          "type": "string"
+        },
+        "indicators": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_window": {
+          "type": "string"
+        },
+        "feedback_route": {
+          "type": "string"
+        }
+      }
+    },
+    "revision_history": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "version",
+          "date",
+          "change"
+        ],
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "change": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
