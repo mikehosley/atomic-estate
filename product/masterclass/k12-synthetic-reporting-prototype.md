@@ -102,3 +102,38 @@ These deliberately cautious examples demonstrate report logic when approved curr
 It does not establish curriculum coverage, learner mastery, intervention causation, real attendance patterns, deployed permissions, parent delivery, or teacher usability. It is a deterministic synthetic process fixture, not live school data.
 
 **Acceptance rule:** every displayed number must be reproducible from the linked event ledger. Unsupported academic claims are withheld.
+
+
+## 7. Event-derived snapshot implementation
+
+The executable projection is `scripts/reporting/build_k12_event_derived_report.py`. It consumes the existing event ledger; it does not create a second event store.
+
+Run:
+
+```bash
+python scripts/validation/validate_k12_synthetic_ledger.py
+python scripts/reporting/build_k12_event_derived_report.py --as-of 2039-12-31T23:59:59Z
+```
+
+The report requires an ISO-8601 `as_of` value with an explicit timezone. Events without `occurred_at` fail closed. Events later than the cut-off are excluded before any projection is calculated.
+
+The administrator projection carries every filtered event ID. Parent projections are grouped by opaque learner reference and carry only parent-relevant event IDs. The implementation asserts that:
+- administrator event IDs equal the filtered ledger event IDs;
+- parent event IDs are a subset of administrator event IDs; and
+- the union of parent learner partitions equals the parent projection event IDs.
+
+The synthetic fixture now includes deterministic `occurred_at` values solely to exercise cut-off behavior. These generated timestamps are test scaffolding, not historical school dates. The fixture's synthetic warning remains in force.
+
+Evidence coverage is counted separately:
+- delivered lesson occurrences;
+- attendance states;
+- attempted tasks with work-evidence references;
+- not-yet-attempted tasks;
+- submitted evidence still awaiting a qualifying review; and
+- evidence with an explicit reviewed state and loaded criteria.
+
+A review-required event is not treated as a completed review. Attainment remains null because this fixture has no loaded criteria or valid real-student judgement records. Parent and administrator release states remain locked. Missing work is represented as null, never 0% or a negative mastery flag.
+
+CI runs both the ledger validator and event-derived reporting tests, including earlier-cut-off exclusion, exact event-ID reconciliation, missing-work safeguards, timezone enforcement and fail-closed behavior for missing timestamps.
+
+**Limit:** This is a deterministic reporting prototype over synthetic data. It does not yet establish identity/guardian authorization, privacy controls in a deployed application, approved curriculum criteria, aggregation rules, or real parent delivery.
