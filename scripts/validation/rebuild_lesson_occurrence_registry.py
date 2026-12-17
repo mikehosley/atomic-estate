@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""Validate and index senior lesson occurrences separately from canonical Atoms."""
+import json,re,sys
+from collections import Counter,defaultdict
+from pathlib import Path
+import yaml
+ROOT=Path(__file__).resolve().parents[2]
+OCC_ROOT=ROOT/"canonical/scsa_g10_12"
+ATOM_ROOT=ROOT/"atoms"
+STRUCTURED=ROOT/"canonical/atoms/cambridge_k6"
+def fm(raw):
+ m=re.match(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)",raw,re.S)
+ if not m: raise ValueError("frontmatter_missing")
+ obj=yaml.safe_load(m.group(1))
+ if not isinstance(obj,dict): raise ValueError("frontmatter_not_mapping")
+ return obj
+def main():
+ atom_ids=set()
+ for p in ATOM_ROOT.rglob("*.md"):
+  try:
+   x=fm(p.read_text(encoding="utf-8"));aid=x.get("id") or x.get("atom_id")
+   if aid: atom_ids.add(str(aid))
+  except Exception: pass
+ for p in STRUCTURED.rglob("*.json"):
+  try:
+   x=json.loads(p.read_text(encoding="utf-8"))
+   if x.get("atom_id"): atom_ids.add(str(x["atom_id"]))
+  except Exception: pass
+ records=[];errors=[];seen=defaultdict(list);by_grade=Counter();by_kind=Counter();by_disposition=Counter()
+ files=sorted(p for p in OCC_ROOT.rglob("*.md") if "/records/" in p.as_posix())
+ for p in files:
+  rel=p.relative_to(ROOT).as_posix()
+  try:
+   x=fm(p.read_text(encoding="utf-8"))
+   occ=str(x.get("occ_id") or x.get("id") or "")
+   if not occ: raise ValueError("missing_occurrence_id")
+   if not x.get("anchor_id"): errors.append({"path":rel,"error":"missing_anchor_atom_id"})
+   elif str(x["anchor_id"]) not in atom_ids: errors.append({"path":rel,"error":"anchor_atom_reference_unresolved","anchor_id":x["anchor_id"]})
+   if x.get("id") and str(x["id"])!=occ: errors.append({"path":rel,"error":"id_occ_id_disagreement","id":x["id"],"occ_id":occ})
+   seen[occ].append(rel)
+   row={"occurrence_id":occ,"record_profile":"senior_lesson_occurrence","source_path":rel,
+        "grade":x.get("grade"),"lesson":x.get("lesson"),"semester":x.get("semester"),
+        "kind":x.get("kind") or x.get("type"),"disposition":x.get("disposition"),
+        "anchor_atom_id":str(x.get("anchor_id") or ""),"source_file":x.get("source_file"),
+        "source_catalogue":x.get("catalogue_source")}
+   records.append(row);by_grade[str(x.get("grade"))]+=1;by_kind[str(row["kind"])]+=1;by_disposition[str(x.get("disposition"))]+=1
+  except Exception as e: errors.append({"path":rel,"error":str(e)})
+ duplicates={k:v for k,v in seen.items() if len(v)>1}
+ for k,v in duplicates.items(): errors.append({"occurrence_id":k,"error":"duplicate_occurrence_id","paths":v})
+ if len(files)!=len(records): errors.append({"error":"unparsed_occurrence_file_count","files":len(files),"records":len(records)})
+ output={"registry":"Atomic Estate — Senior Lesson Occurrence Registry","assembled":"2026-12-17",
+  "identity_rule":"Occurrence IDs identify a lesson-specific appearance/assessment instance, not a canonical knowledge Atom. Each occurrence references its existing anchor_atom_id.",
+  "record_count":len(records),"unique_occurrence_ids":len(seen),"counts_by_grade":dict(sorted(by_grade.items())),
+  "counts_by_kind":dict(sorted(by_kind.items())),"counts_by_disposition":dict(sorted(by_disposition.items())),
+  "errors":errors,"records":sorted(records,key=lambda x:(str(x["grade"]),str(x["lesson"]),x["occurrence_id"]))}
+ if errors:
+  print(json.dumps({"status":"FAIL","record_count":len(records),"unique_occurrence_ids":len(seen),"error_count":len(errors),"errors":errors[:100]},indent=2));return 1
+ dest=ROOT/"index/senior-lesson-occurrence-registry-2026-12-17.json";dest.parent.mkdir(parents=True,exist_ok=True)
+ dest.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ print(json.dumps({"status":"PASS","record_count":len(records),"unique_occurrence_ids":len(seen),
+  "counts_by_grade":output["counts_by_grade"],"counts_by_kind":output["counts_by_kind"],
+  "counts_by_disposition":output["counts_by_disposition"],"output":dest.relative_to(ROOT).as_posix()},indent=2))
+ return 0
+if __name__=="__main__":sys.exit(main())
