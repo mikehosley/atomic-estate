@@ -46,8 +46,7 @@
           "READ_FRAMEWORKS",
           "READ_CROSSWALKS",
           "PROPOSE_ATOM_CHANGE",
-          "PROPOSE_MAPPING_CHANGE",
-          "READ_PRIVATE_RUNTIME"
+          "PROPOSE_MAPPING_CHANGE"
         ]
       }
     },
@@ -61,8 +60,7 @@
     "write_mode": {
       "enum": [
         "READ_ONLY",
-        "PROPOSAL_ONLY",
-        "HUMAN_APPROVED_WRITE"
+        "PROPOSAL_ONLY"
       ]
     },
     "approval_required": {
