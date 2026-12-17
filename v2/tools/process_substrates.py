@@ -62,7 +62,7 @@ def load_json(path: Path):
 
 
 def adjudication_error(decision: dict) -> str | None:
-    required = ("judge_id", "decision_id", "decided_at", "rationale", "evidence")
+    required = ("judge_id", "decision_id", "decided_at", "rationale", "evidence", "rights_status")
     missing = [field for field in required if not decision.get(field)]
     if missing:
         return "missing adjudication fields: " + ", ".join(missing)
