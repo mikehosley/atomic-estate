@@ -43,7 +43,7 @@ class PurgatoryPipelineTests(unittest.TestCase):
             unsupported = next(item for item in purgatory["items"] if item["path"] == "scan.odt")
             self.assertIn("unsupported format", unsupported["hold_reason"])
 
-    def test_image_only_pdf_is_held_when_extractor_returns_no_text(self):
+    def test_blank_pdf_is_held_when_extractor_returns_no_text(self):
         from pypdf import PdfWriter
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
