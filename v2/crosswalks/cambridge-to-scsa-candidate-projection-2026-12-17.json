@@ -33,7 +33,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAI1",
-        "year": 1
+        "year": 1,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -58,7 +61,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAI1",
-        "year": 1
+        "year": 1,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -83,7 +89,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAI1",
-        "year": 1
+        "year": 1,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -108,7 +117,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT1",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -133,7 +145,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT1",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -158,7 +173,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT1",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -183,7 +201,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT2",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -208,7 +229,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT2",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -233,7 +257,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT3",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -258,7 +285,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAT3",
-        "year": 1
+        "year": 1,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -283,7 +313,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA1",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -308,7 +341,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA1",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -333,7 +369,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA1",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -358,7 +397,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA2",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -383,7 +425,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA2",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -408,7 +453,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA2",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -433,7 +481,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA2",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -458,7 +509,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA3",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -483,7 +537,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA3",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -508,7 +565,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA4",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -531,7 +591,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA4",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -554,7 +617,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA5",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -579,7 +645,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA5",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -604,7 +673,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA5",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -629,7 +701,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA5",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -654,7 +729,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELALA5",
-        "year": 1
+        "year": 1,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -679,7 +757,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP3",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -702,7 +783,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP3",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -725,7 +809,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP3",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -748,7 +835,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP3",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -771,7 +861,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP4",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -797,7 +890,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP5",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -820,7 +916,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP5",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -843,7 +942,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP6",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -866,7 +968,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP6",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -889,7 +994,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP7",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -914,7 +1022,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELAP7",
-        "year": 1
+        "year": 1,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -939,7 +1050,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELICO1",
-        "year": 1
+        "year": 1,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -964,7 +1078,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELICO1",
-        "year": 1
+        "year": 1,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -989,7 +1106,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEN1",
-        "year": 1
+        "year": 1,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1014,7 +1134,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEN1",
-        "year": 1
+        "year": 1,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1039,7 +1162,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEN1",
-        "year": 1
+        "year": 1,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1064,7 +1190,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEX1",
-        "year": 1
+        "year": 1,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1087,7 +1216,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEX1",
-        "year": 1
+        "year": 1,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1110,7 +1242,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEX2",
-        "year": 1
+        "year": 1,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1135,7 +1270,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEX2",
-        "year": 1
+        "year": 1,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1160,7 +1298,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEX2",
-        "year": 1
+        "year": 1,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1185,7 +1326,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELIEX2",
-        "year": 1
+        "year": 1,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1210,7 +1354,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELICR1",
-        "year": 1
+        "year": 1,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1235,7 +1382,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELICR1",
-        "year": 1
+        "year": 1,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1260,7 +1410,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYT1",
-        "year": 1
+        "year": 1,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1283,7 +1436,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYT1",
-        "year": 1
+        "year": 1,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1306,7 +1462,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYI1",
-        "year": 1
+        "year": 1,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1329,7 +1488,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYI1",
-        "year": 1
+        "year": 1,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1352,7 +1514,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYI1",
-        "year": 1
+        "year": 1,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1375,7 +1540,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYI1",
-        "year": 1
+        "year": 1,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1398,7 +1566,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA1",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1423,7 +1594,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA1",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1448,7 +1622,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA2",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1474,7 +1651,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA2",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1500,7 +1680,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA2",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1526,7 +1709,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA3",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1552,7 +1738,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA3",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1578,7 +1767,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYA3",
-        "year": 1
+        "year": 1,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1604,7 +1796,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC1",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1629,7 +1824,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC1",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1654,7 +1852,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC1",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1679,7 +1880,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC1",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1704,7 +1908,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC1",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1729,7 +1936,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC2",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1754,7 +1964,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC2",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1779,7 +1992,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC2",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1804,7 +2020,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC2",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1829,7 +2048,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC3",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1854,7 +2076,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA1ELYC3",
-        "year": 1
+        "year": 1,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1879,7 +2104,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAI1",
-        "year": 2
+        "year": 2,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1905,7 +2133,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAI1",
-        "year": 2
+        "year": 2,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1931,7 +2162,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT1",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1954,7 +2188,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT1",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -1977,7 +2214,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT2",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2003,7 +2243,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT2",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2029,7 +2272,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT3",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2055,7 +2301,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT3",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2081,7 +2330,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAT3",
-        "year": 2
+        "year": 2,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2107,7 +2359,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA1",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2132,7 +2387,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA1",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2157,7 +2415,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA2",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2182,7 +2443,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA2",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2207,7 +2471,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA3",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2230,7 +2497,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA3",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2253,7 +2523,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA4",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2276,7 +2549,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA4",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2299,7 +2575,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELALA5",
-        "year": 2
+        "year": 2,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2324,7 +2603,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP1",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2349,7 +2631,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP2",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2372,7 +2657,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP2",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2395,7 +2683,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP2",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2418,7 +2709,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP2",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2441,7 +2735,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP3",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2464,7 +2761,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP3",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2487,7 +2787,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP4",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2512,7 +2815,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP4",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2537,7 +2843,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP4",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2562,7 +2871,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP4",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2587,7 +2899,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP5",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2610,7 +2925,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP5",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2633,7 +2951,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP5",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2656,7 +2977,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP6",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2679,7 +3003,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELAP6",
-        "year": 2
+        "year": 2,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2702,7 +3029,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELICO1",
-        "year": 2
+        "year": 2,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2727,7 +3057,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELIEN1",
-        "year": 2
+        "year": 2,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2752,7 +3085,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELIEN1",
-        "year": 2
+        "year": 2,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2777,7 +3113,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELIEN1",
-        "year": 2
+        "year": 2,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2802,7 +3141,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELIEX1",
-        "year": 2
+        "year": 2,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2825,7 +3167,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELIEX1",
-        "year": 2
+        "year": 2,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2848,7 +3193,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELIEX2",
-        "year": 2
+        "year": 2,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2871,7 +3219,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELICR1",
-        "year": 2
+        "year": 2,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2896,7 +3247,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELICR1",
-        "year": 2
+        "year": 2,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2921,7 +3275,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYT1",
-        "year": 2
+        "year": 2,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2944,7 +3301,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYT1",
-        "year": 2
+        "year": 2,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2967,7 +3327,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYI1",
-        "year": 2
+        "year": 2,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -2990,7 +3353,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYI1",
-        "year": 2
+        "year": 2,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3013,7 +3379,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYI1",
-        "year": 2
+        "year": 2,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3036,7 +3405,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA1",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3061,7 +3433,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA1",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3086,7 +3461,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA2",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3111,7 +3489,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA2",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3136,7 +3517,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA2",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3161,7 +3545,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA3",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3187,7 +3574,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA3",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3213,7 +3603,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYA3",
-        "year": 2
+        "year": 2,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3239,7 +3632,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC1",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3264,7 +3660,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC1",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3289,7 +3688,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC1",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3314,7 +3716,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC1",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3339,7 +3744,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC1",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3364,7 +3772,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC2",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3387,7 +3798,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC2",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3410,7 +3824,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC2",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3433,7 +3850,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA2ELYC3",
-        "year": 2
+        "year": 2,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3458,7 +3878,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAI1",
-        "year": 3
+        "year": 3,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3483,7 +3906,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAI1",
-        "year": 3
+        "year": 3,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3508,7 +3934,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAI1",
-        "year": 3
+        "year": 3,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3533,7 +3962,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAT1",
-        "year": 3
+        "year": 3,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3558,7 +3990,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAT1",
-        "year": 3
+        "year": 3,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3583,7 +4018,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAT2",
-        "year": 3
+        "year": 3,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3606,7 +4044,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAT3",
-        "year": 3
+        "year": 3,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3632,7 +4073,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAT3",
-        "year": 3
+        "year": 3,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3658,7 +4102,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA1",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3683,7 +4130,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA1",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3708,7 +4158,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA3",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3733,7 +4186,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA3",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3758,7 +4214,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA3",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3783,7 +4242,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA5",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3808,7 +4270,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA5",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3833,7 +4298,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA5",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3858,7 +4326,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA6",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3883,7 +4354,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA6",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3908,7 +4382,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELALA6",
-        "year": 3
+        "year": 3,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3933,7 +4410,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP1",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3956,7 +4436,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP1",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -3979,7 +4462,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP2",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4002,7 +4488,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP2",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4025,7 +4514,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP3",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4048,7 +4540,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP3",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4071,7 +4566,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP4",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4096,7 +4594,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP4",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4121,7 +4622,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELAP4",
-        "year": 3
+        "year": 3,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4146,7 +4650,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELICO1",
-        "year": 3
+        "year": 3,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4171,7 +4678,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELIEN1",
-        "year": 3
+        "year": 3,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4196,7 +4706,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELIEN1",
-        "year": 3
+        "year": 3,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4221,7 +4734,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELIEX1",
-        "year": 3
+        "year": 3,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4246,7 +4762,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELIEX1",
-        "year": 3
+        "year": 3,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4271,7 +4790,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELIEX1",
-        "year": 3
+        "year": 3,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4296,7 +4818,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELIEX2",
-        "year": 3
+        "year": 3,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4319,7 +4844,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELICR1",
-        "year": 3
+        "year": 3,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4342,7 +4870,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELICR1",
-        "year": 3
+        "year": 3,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4365,7 +4896,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELICR1",
-        "year": 3
+        "year": 3,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4388,7 +4922,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYT1",
-        "year": 3
+        "year": 3,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4413,7 +4950,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYT1",
-        "year": 3
+        "year": 3,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4438,7 +4978,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYI1",
-        "year": 3
+        "year": 3,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4461,7 +5004,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYI1",
-        "year": 3
+        "year": 3,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4484,7 +5030,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA1",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4507,7 +5056,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA1",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4530,7 +5082,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA1",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4553,7 +5108,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA2",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4578,7 +5136,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA2",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4603,7 +5164,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA3",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4629,7 +5193,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA3",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4655,7 +5222,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYA3",
-        "year": 3
+        "year": 3,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4681,7 +5251,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC1",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4704,7 +5277,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC1",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4727,7 +5303,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC1",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4750,7 +5329,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC1",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4773,7 +5355,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC1",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4796,7 +5381,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC2",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4819,7 +5407,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC2",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4842,7 +5433,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC2",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4865,7 +5459,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC3",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4890,7 +5487,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA3ELYC3",
-        "year": 3
+        "year": 3,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4915,7 +5515,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAI1",
-        "year": 4
+        "year": 4,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4940,7 +5543,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAI1",
-        "year": 4
+        "year": 4,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4965,7 +5571,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAI2",
-        "year": 4
+        "year": 4,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -4990,7 +5599,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAI2",
-        "year": 4
+        "year": 4,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5015,7 +5627,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAT1",
-        "year": 4
+        "year": 4,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5040,7 +5655,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAT1",
-        "year": 4
+        "year": 4,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5065,7 +5683,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAT2",
-        "year": 4
+        "year": 4,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5090,7 +5711,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAT2",
-        "year": 4
+        "year": 4,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5115,7 +5739,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAT3",
-        "year": 4
+        "year": 4,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5140,7 +5767,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAT3",
-        "year": 4
+        "year": 4,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5165,7 +5795,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA1",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5190,7 +5823,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA1",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5215,7 +5851,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA2",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5240,7 +5879,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA2",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5265,7 +5907,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA3",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5290,7 +5935,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA3",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5315,7 +5963,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA3",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5340,7 +5991,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA3",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5365,7 +6019,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA4",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5388,7 +6045,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA4",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5411,7 +6071,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA6",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5436,7 +6099,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA6",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5461,7 +6127,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA6",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5486,7 +6155,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA7",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5511,7 +6183,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELALA7",
-        "year": 4
+        "year": 4,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5536,7 +6211,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP1",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5559,7 +6237,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP1",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5582,7 +6263,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP1",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5605,7 +6289,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP2",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5630,7 +6317,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP2",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5655,7 +6345,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP2",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5680,7 +6373,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP2",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5705,7 +6401,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP2",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5730,7 +6429,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP3",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5753,7 +6455,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELAP3",
-        "year": 4
+        "year": 4,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5776,7 +6481,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELICO1",
-        "year": 4
+        "year": 4,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5801,7 +6509,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELIEN1",
-        "year": 4
+        "year": 4,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5824,7 +6535,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELIEN1",
-        "year": 4
+        "year": 4,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5847,7 +6561,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELIEX1",
-        "year": 4
+        "year": 4,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5872,7 +6589,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELIEX1",
-        "year": 4
+        "year": 4,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5897,7 +6617,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELIEX2",
-        "year": 4
+        "year": 4,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5922,7 +6645,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELIEX2",
-        "year": 4
+        "year": 4,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5947,7 +6673,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELICR1",
-        "year": 4
+        "year": 4,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5970,7 +6699,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELICR1",
-        "year": 4
+        "year": 4,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -5993,7 +6725,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYT1",
-        "year": 4
+        "year": 4,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6019,7 +6754,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYT1",
-        "year": 4
+        "year": 4,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6045,7 +6783,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYI1",
-        "year": 4
+        "year": 4,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6068,7 +6809,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYI1",
-        "year": 4
+        "year": 4,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6091,7 +6835,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYI1",
-        "year": 4
+        "year": 4,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6114,7 +6861,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYA1",
-        "year": 4
+        "year": 4,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6137,7 +6887,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYA1",
-        "year": 4
+        "year": 4,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6160,7 +6913,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYA2",
-        "year": 4
+        "year": 4,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6185,7 +6941,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYA3",
-        "year": 4
+        "year": 4,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6211,7 +6970,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYA3",
-        "year": 4
+        "year": 4,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6237,7 +6999,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC1",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6260,7 +7025,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC1",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6283,7 +7051,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC1",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6306,7 +7077,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC1",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6329,7 +7103,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC1",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6352,7 +7129,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC2",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6377,7 +7157,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC2",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6402,7 +7185,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC2",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6427,7 +7213,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA4ELYC3",
-        "year": 4
+        "year": 4,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6450,7 +7239,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAI1",
-        "year": 5
+        "year": 5,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6473,7 +7265,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAI1",
-        "year": 5
+        "year": 5,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6496,7 +7291,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAI2",
-        "year": 5
+        "year": 5,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6519,7 +7317,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAI2",
-        "year": 5
+        "year": 5,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6542,7 +7343,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAI2",
-        "year": 5
+        "year": 5,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6565,7 +7369,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAT1",
-        "year": 5
+        "year": 5,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6590,7 +7397,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAT1",
-        "year": 5
+        "year": 5,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6615,7 +7425,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAT2",
-        "year": 5
+        "year": 5,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6641,7 +7454,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAT2",
-        "year": 5
+        "year": 5,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6667,7 +7483,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA1",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6690,7 +7509,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA1",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6713,7 +7535,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA2",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6739,7 +7564,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA2",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6765,7 +7593,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA3",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6790,7 +7621,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA4",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6815,7 +7649,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA4",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6840,7 +7677,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA5",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6863,7 +7703,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA5",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6886,7 +7729,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELALA5",
-        "year": 5
+        "year": 5,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6909,7 +7755,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP1",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6934,7 +7783,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP1",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6959,7 +7811,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP2",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -6984,7 +7839,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP2",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7009,7 +7867,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP2",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7034,7 +7895,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP2",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7059,7 +7923,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP3",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7084,7 +7951,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP3",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7109,7 +7979,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELAP3",
-        "year": 5
+        "year": 5,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7134,7 +8007,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELICO1",
-        "year": 5
+        "year": 5,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7159,7 +8035,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELICO1",
-        "year": 5
+        "year": 5,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7184,7 +8063,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELIEN1",
-        "year": 5
+        "year": 5,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7207,7 +8089,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELIEN1",
-        "year": 5
+        "year": 5,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7230,7 +8115,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELIEX1",
-        "year": 5
+        "year": 5,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7253,7 +8141,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELIEX1",
-        "year": 5
+        "year": 5,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7276,7 +8167,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELIEX2",
-        "year": 5
+        "year": 5,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7299,7 +8193,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELIEX2",
-        "year": 5
+        "year": 5,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7322,7 +8219,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELICR1",
-        "year": 5
+        "year": 5,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7345,7 +8245,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELICR1",
-        "year": 5
+        "year": 5,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7368,7 +8271,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELICR1",
-        "year": 5
+        "year": 5,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7391,7 +8297,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYT1",
-        "year": 5
+        "year": 5,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7416,7 +8325,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYI1",
-        "year": 5
+        "year": 5,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7441,7 +8353,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYI1",
-        "year": 5
+        "year": 5,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7466,7 +8381,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYI1",
-        "year": 5
+        "year": 5,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7491,7 +8409,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA1",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7514,7 +8435,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA1",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7537,7 +8461,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA2",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7560,7 +8487,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA2",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7583,7 +8513,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA3",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7609,7 +8542,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA3",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7635,7 +8571,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYA3",
-        "year": 5
+        "year": 5,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7661,7 +8600,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC1",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7684,7 +8626,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC1",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7707,7 +8652,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC1",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7730,7 +8678,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC1",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7753,7 +8704,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC1",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7776,7 +8730,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC2",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7799,7 +8756,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC2",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7822,7 +8782,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA5ELYC3",
-        "year": 5
+        "year": 5,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7845,7 +8808,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAI1",
-        "year": 6
+        "year": 6,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7868,7 +8834,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAI1",
-        "year": 6
+        "year": 6,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7891,7 +8860,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAI1",
-        "year": 6
+        "year": 6,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7914,7 +8886,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAI2",
-        "year": 6
+        "year": 6,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7939,7 +8914,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAI2",
-        "year": 6
+        "year": 6,
+        "family": "ELAI",
+        "strand": "Language",
+        "sub_strand": "Language for interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7964,7 +8942,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAT1",
-        "year": 6
+        "year": 6,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -7989,7 +8970,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAT1",
-        "year": 6
+        "year": 6,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8014,7 +8998,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAT2",
-        "year": 6
+        "year": 6,
+        "family": "ELAT",
+        "strand": "Language",
+        "sub_strand": "Text structure, organisation and features"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8039,7 +9026,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA1",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8062,7 +9052,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA1",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8085,7 +9078,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA1",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8108,7 +9104,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA2",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8133,7 +9132,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA2",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8158,7 +9160,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA3",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8183,7 +9188,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA3",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8208,7 +9216,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA3",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8233,7 +9244,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA4",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8256,7 +9270,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA4",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8279,7 +9296,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA4",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8302,7 +9322,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA5",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8325,7 +9348,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA5",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8348,7 +9374,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELALA5",
-        "year": 6
+        "year": 6,
+        "family": "ELALA",
+        "strand": "Language",
+        "sub_strand": "Language for expressing and developing ideas"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8371,7 +9400,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAP1",
-        "year": 6
+        "year": 6,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8394,7 +9426,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAP1",
-        "year": 6
+        "year": 6,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8417,7 +9452,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAP1",
-        "year": 6
+        "year": 6,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8440,7 +9478,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAP2",
-        "year": 6
+        "year": 6,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8463,7 +9504,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAP2",
-        "year": 6
+        "year": 6,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8486,7 +9530,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELAP2",
-        "year": 6
+        "year": 6,
+        "family": "ELAP",
+        "strand": "Language",
+        "sub_strand": "Phonic and word knowledge"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8509,7 +9556,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELICO1",
-        "year": 6
+        "year": 6,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8534,7 +9584,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELICO1",
-        "year": 6
+        "year": 6,
+        "family": "ELICO",
+        "strand": "Literature",
+        "sub_strand": "Literature and contexts"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8559,7 +9612,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELIEN1",
-        "year": 6
+        "year": 6,
+        "family": "ELIEN",
+        "strand": "Literature",
+        "sub_strand": "Engaging with and responding to literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8584,7 +9640,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELIEX1",
-        "year": 6
+        "year": 6,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8609,7 +9668,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELIEX1",
-        "year": 6
+        "year": 6,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8634,7 +9696,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELIEX2",
-        "year": 6
+        "year": 6,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8657,7 +9722,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELIEX2",
-        "year": 6
+        "year": 6,
+        "family": "ELIEX",
+        "strand": "Literature",
+        "sub_strand": "Examining literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8680,7 +9748,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELICR1",
-        "year": 6
+        "year": 6,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8703,7 +9774,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELICR1",
-        "year": 6
+        "year": 6,
+        "family": "ELICR",
+        "strand": "Literature",
+        "sub_strand": "Creating literature"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8726,7 +9800,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYT1",
-        "year": 6
+        "year": 6,
+        "family": "ELYT",
+        "strand": "Literacy",
+        "sub_strand": "Texts in context"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8751,7 +9828,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYI1",
-        "year": 6
+        "year": 6,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8776,7 +9856,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYI1",
-        "year": 6
+        "year": 6,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8801,7 +9884,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYI1",
-        "year": 6
+        "year": 6,
+        "family": "ELYI",
+        "strand": "Literacy",
+        "sub_strand": "Interacting with others"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8826,7 +9912,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA1",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8849,7 +9938,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA1",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8872,7 +9964,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA2",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8895,7 +9990,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA2",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8918,7 +10016,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA3",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8944,7 +10045,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA3",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8970,7 +10074,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYA3",
-        "year": 6
+        "year": 6,
+        "family": "ELYA",
+        "strand": "Literacy",
+        "sub_strand": "Analysing, interpreting and evaluating"
       },
       "relationship_kind": "partial_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -8996,7 +10103,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC1",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -9019,7 +10129,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC1",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -9042,7 +10155,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC1",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -9065,7 +10181,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC1",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -9088,7 +10207,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC2",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -9111,7 +10233,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC2",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
@@ -9134,7 +10259,10 @@
       "target": {
         "framework_id": "SCSA-WA-Y1-12-SPINE",
         "external_code": "WA6ELYC3",
-        "year": 6
+        "year": 6,
+        "family": "ELYC",
+        "strand": "Literacy",
+        "sub_strand": "Creating texts"
       },
       "relationship_kind": "direct_correspondence_candidate",
       "mapping_status": "candidate_requires_directional_review",
