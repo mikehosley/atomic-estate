@@ -12,7 +12,8 @@
     "joint_type",
     "hook",
     "provenance",
-    "validation_status"
+    "validation_status",
+    "relationship_registry_version"
   ],
   "$defs": {
     "typedEndpoint": {
@@ -218,6 +219,10 @@
         "disputed",
         "deprecated"
       ]
+    },
+    "relationship_registry_version": {
+      "type": "string",
+      "minLength": 1
     }
   }
 }
