@@ -16,6 +16,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--output", type=Path, required=True)
     args = ap.parse_args()
+    output_path = args.output if args.output.is_absolute() else ROOT / args.output
     records, failures = [], []
     for path in sorted(ATOM_ROOT.rglob("*.md")):
         rel = path.relative_to(ROOT).as_posix()
