@@ -1,0 +1,104 @@
+{
+  "method_id": "MTH-ENG-0005",
+  "record_version": "0.1.0",
+  "title": "Jigsaw expert-to-home-group peer teaching",
+  "lifecycle_status": "proposed",
+  "origin": {
+    "source_id": "SRC-ENG-0005",
+    "source_type": "internal_asset",
+    "citation": "Atomic Estate supplemental filing: The jigsaw method and its variants.",
+    "uri": "https://github.com/mikehosley/atomic-estate/blob/v2-accretive-content-aggregation/canonical/supplemental/ielts-apparatus/APP-GRP-JIGSAW-jigsaw-method-and-variants.md",
+    "acquired_at": "2026-12-17T00:00:00Z",
+    "rights_status": "licensed_internal",
+    "source_sha256": "ba06eee1ae569d4a750c80bc5f55a900bbd90a93"
+  },
+  "evidence_assessment": {
+    "type": "practice_report",
+    "quality": "not_assessed",
+    "confidence": "not_assessed",
+    "basis": "This record references an existing internal method filing. No local comparison or validation result is attached; effectiveness must be tested for the specific class and task."
+  },
+  "audience": {
+    "segments": [
+      "classroom learners working with divisible content",
+      "mixed-readiness groups where peer explanation is appropriate"
+    ],
+    "starting_point": "Learners can access a bounded content segment and are able to participate in supported peer explanation.",
+    "exclusions": [
+      "Do not use when the material cannot be safely or coherently divided.",
+      "Do not rely on peer teaching as the only check for accuracy."
+    ]
+  },
+  "contexts": [
+    "classroom",
+    "online_learning",
+    "interactive_exercise"
+  ],
+  "problem": "Learners may remain passive when a teacher presents all content, while group tasks can conceal unequal participation and uncorrected misunderstanding.",
+  "hypothesis": {
+    "statement": "Assigning complementary content segments to expert groups, followed by peer teaching in home groups and an individual whole-topic check, will increase accountable participation and content reconstruction compared with an equivalent teacher-led lesson.",
+    "mechanism": "Positive interdependence is created by distributed information, rehearsal before teaching and individual accountability after group work.",
+    "expected_result": "Higher individual participation and comparable or improved individual comprehension, without excessive coordination cost."
+  },
+  "implementation": {
+    "steps": [
+      "Define a coherent topic that can be divided into complementary segments.",
+      "Form home groups and assign one segment to each member.",
+      "Form expert groups for learners holding the same segment.",
+      "Give expert groups time to understand, check and rehearse their explanations.",
+      "Return learners to home groups for peer teaching and questioning.",
+      "Teacher circulates and corrects material misunderstandings.",
+      "Close with an individual assessment covering the whole topic."
+    ],
+    "resources": [
+      "Segmented source material",
+      "Group assignment plan",
+      "Expert-group rehearsal prompts",
+      "Individual whole-topic assessment"
+    ],
+    "adaptation_rules": [
+      "Use the existing source filing for documented variants; do not silently collapse them into one method.",
+      "For online delivery, assign breakout rooms and provide a reliable return/reporting mechanism; test separately.",
+      "Do not infer online effectiveness from classroom results.",
+      "Preserve teacher verification and individual assessment."
+    ]
+  },
+  "measurement": {
+    "outcomes": [
+      "participation",
+      "sustained_engagement",
+      "knowledge_acquisition",
+      "retrieval_comprehension"
+    ],
+    "baseline_required": true,
+    "design_guidance": "Compare with an equivalent teacher-led or alternative collaborative lesson. Record group size, segment difficulty, prior knowledge, participation distribution, teacher interventions and individual whole-topic assessment. Separate perceived engagement from individual learning."
+  },
+  "limitations": [
+    "Requires content that can be divided without losing essential relationships.",
+    "Group status dynamics and language proficiency can distort participation.",
+    "Preparation and classroom management costs may exceed a simpler method."
+  ],
+  "failure_conditions": [
+    "Segments are unequal in difficulty or importance.",
+    "Learners teach inaccurate content without teacher correction.",
+    "A team product replaces individual evidence.",
+    "A group member dominates or another member is excluded."
+  ],
+  "history": [
+    {
+      "version": "0.1.0",
+      "event": "created",
+      "date": "2026-12-17",
+      "actor": "AE2 Engagement engineering",
+      "rationale": "Mapped an existing Atomic Estate asset by reference; no duplicate source filing created."
+    }
+  ],
+  "relationships": [
+    {
+      "relation": "derived_from",
+      "target_type": "existing_instructional_asset",
+      "target_id": "APP-GRP-JIGSAW"
+    }
+  ],
+  "created_at": "2026-12-17T00:00:00Z"
+}

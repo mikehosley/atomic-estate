@@ -1,6 +1,6 @@
 {
   "registry_id": "REG-ENG-METHODS-0001",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "status": "development",
   "records": [
     {
@@ -20,6 +20,18 @@
       "record_version": "0.1.0",
       "path": "v2/engagement/methods/MTH-ENG-0003.json",
       "lifecycle_status": "proposed"
+    },
+    {
+      "method_id": "MTH-ENG-0004",
+      "record_version": "0.1.0",
+      "path": "v2/engagement/methods/MTH-ENG-0004.json",
+      "lifecycle_status": "proposed"
+    },
+    {
+      "method_id": "MTH-ENG-0005",
+      "record_version": "0.1.0",
+      "path": "v2/engagement/methods/MTH-ENG-0005.json",
+      "lifecycle_status": "proposed"
     }
   ],
   "onboarding_records": [
@@ -32,7 +44,9 @@
   "sources": [
     "SRC-ENG-0001",
     "SRC-ENG-0002",
-    "SRC-ENG-0003"
+    "SRC-ENG-0003",
+    "SRC-ENG-0004",
+    "SRC-ENG-0005"
   ],
   "note": "Index only. Individual records are authoritative. Registry updates are append-only by version and must not erase superseded records."
 }

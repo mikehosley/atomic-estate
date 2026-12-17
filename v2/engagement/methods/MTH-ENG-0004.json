@@ -1,0 +1,97 @@
+{
+  "method_id": "MTH-ENG-0004",
+  "record_version": "0.1.0",
+  "title": "Promise-aligned video opening and early value delivery",
+  "lifecycle_status": "proposed",
+  "origin": {
+    "source_id": "SRC-ENG-0004",
+    "source_type": "website",
+    "citation": "YouTube Help. Measure key moments for audience retention.",
+    "uri": "https://support.google.com/youtube/answer/9314415",
+    "acquired_at": "2026-12-17T00:00:00Z",
+    "rights_status": "metadata_only"
+  },
+  "evidence_assessment": {
+    "type": "expert_guidance",
+    "quality": "moderate",
+    "confidence": "moderate",
+    "basis": "Official platform guidance identifies the first-30-second intro retention measure and recommends alignment between title/thumbnail expectations and the opening. This method is a testable production hypothesis, not a platform guarantee."
+  },
+  "audience": {
+    "segments": [
+      "new viewers arriving from search or recommendations",
+      "returning viewers familiar with the channel",
+      "educational audiences evaluating whether a video meets a stated learning need"
+    ],
+    "starting_point": "Viewer has selected a video based on its title, thumbnail, source or recommendation.",
+    "exclusions": [
+      "Do not use deceptive packaging or withhold essential context merely to manufacture suspense."
+    ]
+  },
+  "contexts": [
+    "youtube_video",
+    "video",
+    "general_audience"
+  ],
+  "problem": "A viewer may leave early when the opening does not confirm the expectation created by the title and thumbnail or delays the promised value.",
+  "hypothesis": {
+    "statement": "A truthful, audience-specific opening that confirms the promise and delivers an early useful insight will improve first-30-second retention and reduce early exits compared with a generic or delayed opening.",
+    "mechanism": "Expectation confirmation reduces mismatch and gives the viewer immediate evidence that the video is relevant.",
+    "expected_result": "Higher first-30-second retention and improved subsequent retention relative to comparable videos or a controlled opening variant; learning remains separately assessed."
+  },
+  "implementation": {
+    "steps": [
+      "Define the intended audience segment and the problem the video promises to address.",
+      "Write the title and thumbnail around the actual content, not an exaggerated promise.",
+      "Open by naming the audience problem or question in plain language.",
+      "Confirm what the viewer will get and why it matters.",
+      "Deliver one concrete insight, demonstration or story beat early.",
+      "Move into the main explanation without a long generic preamble.",
+      "Record a storyboard with promise, opening beat, first value delivery, progression, interaction opportunity and close."
+    ],
+    "resources": [
+      "Audience segment brief",
+      "Title/thumbnail promise statement",
+      "Storyboard or shot list",
+      "YouTube video-level retention report"
+    ],
+    "adaptation_rules": [
+      "Compare new and returning viewers separately where data supports it.",
+      "Use videos of similar length as comparison where possible.",
+      "Change one opening variable at a time when testing variants.",
+      "Use a distinct comprehension or transfer measure for educational videos.",
+      "Do not interpret spikes as positive without reviewing the underlying segment; they can indicate confusion or rewatching."
+    ]
+  },
+  "measurement": {
+    "outcomes": [
+      "initial_attention",
+      "sustained_engagement",
+      "completion"
+    ],
+    "baseline_required": true,
+    "design_guidance": "Pre-register the audience segment, opening variant, video length range, publication window and comparison set. Track first-30-second retention, retention curve, early dips and completion separately. Compare with similar-length prior videos or randomized variants where available. Views, watch time and retention do not prove learning."
+  },
+  "limitations": [
+    "Retention data is video-level and may be delayed or unavailable below platform thresholds.",
+    "Topic, traffic source, audience mix, length and promotion can confound comparisons.",
+    "The first 30 seconds are a platform reporting convention, not a universal cognitive boundary."
+  ],
+  "failure_conditions": [
+    "Title/thumbnail promise is misleading.",
+    "Opening delays the promised content with unrelated channel branding or generic preamble.",
+    "Comparison ignores audience mix or video length.",
+    "A retention improvement is reported as a learning gain without independent outcome evidence."
+  ],
+  "history": [
+    {
+      "version": "0.1.0",
+      "event": "created",
+      "date": "2026-12-17",
+      "actor": "AE2 Engagement engineering",
+      "rationale": "Seeded from official YouTube analytics guidance; local tests pending."
+    }
+  ],
+  "relationships": [],
+  "created_at": "2026-12-17T00:00:00Z"
+}

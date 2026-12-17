@@ -1,0 +1,12 @@
+{
+  "source_id": "SRC-ENG-0004",
+  "record_version": "1.0.0",
+  "source_type": "website",
+  "citation": "YouTube Help. Measure key moments for audience retention.",
+  "uri": "https://support.google.com/youtube/answer/9314415",
+  "published": "accessed 2026-12-17",
+  "rights_status": "metadata_only",
+  "evidence_summary": "Official platform documentation defines video-level retention reports, intro retention after 30 seconds, typical retention comparisons, top moments, spikes and dips. It cautions that spikes can indicate rewatching or sharing and may reflect unclear content.",
+  "limits": "Platform analytics describe viewer behavior, not comprehension or learning. Data availability has thresholds and processing delays.",
+  "acquisition_note": "Official YouTube Help metadata and guidance reviewed; no content copied."
+}

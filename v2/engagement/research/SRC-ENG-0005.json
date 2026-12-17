@@ -1,0 +1,14 @@
+{
+  "source_id": "SRC-ENG-0005",
+  "record_version": "1.0.0",
+  "source_type": "internal_asset",
+  "citation": "Atomic Estate supplemental filing: The jigsaw method and its variants.",
+  "uri": "https://github.com/mikehosley/atomic-estate/blob/v2-accretive-content-aggregation/canonical/supplemental/ielts-apparatus/APP-GRP-JIGSAW-jigsaw-method-and-variants.md",
+  "published": "2026-12-16",
+  "rights_status": "licensed_internal",
+  "source_blob_sha": "ba06eee1ae569d4a750c80bc5f55a900bbd90a93",
+  "hash_algorithm": "git_blob_sha1",
+  "evidence_summary": "Existing Atomic Estate supplemental record distills the jigsaw sequence, variants, interdependence, expert rehearsal and individual accountability. Reuse by reference; do not create a duplicate source filing.",
+  "limits": "Existing supplemental classification is preserved. Its placement is not evidence of universal effectiveness or curriculum coverage.",
+  "acquisition_note": "Read directly from the existing aggregation branch; reused by reference."
+}
