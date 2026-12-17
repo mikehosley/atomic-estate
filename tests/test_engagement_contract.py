@@ -30,4 +30,18 @@ class EngagementContractTests(unittest.TestCase):
             result=self.run_validator(root)
             self.assertEqual(result.returncode,2)
             self.assertIn("prohibited sensitive field",result.stdout)
+
+    def test_representative_delivery_scenarios(self):
+        methods_dir=ROOT/"v2/engagement/methods"
+        classroom=json.loads((methods_dir/"MTH-ENG-0005.json").read_text())
+        online=json.loads((methods_dir/"MTH-ENG-0003.json").read_text())
+        video=json.loads((methods_dir/"MTH-ENG-0004.json").read_text())
+        self.assertIn("classroom",classroom["contexts"])
+        self.assertIn("online_learning",online["contexts"])
+        self.assertIn("youtube_video",video["contexts"])
+        self.assertEqual(set(video["measurement"]["outcomes"]),{"initial_attention","sustained_engagement","completion"})
+        self.assertIn("do not prove learning",video["measurement"]["design_guidance"].lower())
+        self.assertNotIn("knowledge_acquisition",video["measurement"]["outcomes"])
+        self.assertNotIn("application_transfer",video["measurement"]["outcomes"])
+
 if __name__=="__main__": unittest.main()
