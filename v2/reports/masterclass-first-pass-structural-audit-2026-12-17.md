@@ -16,7 +16,7 @@ The most serious weakness is not simply missing content. It is the absence of a 
 - assessment evidence;
 - learner attainment and progression.
 
-The 273 SCSA spine codes and 714 senior items are currently different source populations, not comparable units. The senior lists are reported as verified inventories, while mapping the senior instructional stock to those lists remains a named gap.
+The 273 SCSA spine codes and 714 senior items are currently different source populations, not comparable units. The senior lists are reported as verified inventories, while mapping the senior instructional stock to those lists remains a named gap. There is also a scope-label conflict: the README calls the 273-code spine Years 1–12, but the A11 crosswalk's 273 rows are Years 1–10 (170 judged Years 1–6 plus 103 out-of-span Years 7–10). The senior Years 11–12 material is represented separately by the 714 course items. This must be reconciled before the estate advertises a single 273-code Years 1–12 spine.
 
 ## Top-to-bottom review
 
@@ -81,7 +81,7 @@ Strong:
 - The new directional projection produces 376 Cambridge-objective-to-SCSA candidate pairs: 209 from fully carried rows and 167 from partial rows. All remain candidates, not verified mappings.
 
 Thin:
-- The 273 spine rows are not 273 equivalent senior course standards.
+- The 273 spine rows are not 273 equivalent senior course standards. The README's Years 1–12 label conflicts with A11's explicit Years 1–10 row accounting; treat the senior Years 11–12 course items as a separate population until the owner resolves the naming.
 - The 714 senior items have no demonstrated common-demand decomposition or mapping to the 3,439 distinct atoms in the senior book.
 - The A11 bridge does not establish Cambridge Lower Secondary coverage; the framework is not held in the inspected estate.
 - Grade 6 and Grade 10 crossover checkpoints need explicit, independently evidenced progression profiles. They cannot be inferred from adjacent year labels.
@@ -172,6 +172,7 @@ Verdict: useful controls exist, but they do not yet govern the whole Masterclass
 | Priority | Gap | Why it matters | Required closure evidence |
 |---|---|---|---|
 | P0 | Common LDA denominator | No fair cross-framework coverage measure | LDA schema, decomposition rules, pilot and reproducibility |
+| P0 | 273 spine scope-label conflict | README labels the 273 codes Years 1–12; A11 accounts for Years 1–10 only | Reconcile code list, years and published label |
 | P0 | 714 senior item inventory | Cannot independently reproduce or compare the senior list | Seven course manifests, source anchors, count reconciliation |
 | P0 | Senior stock-to-standard mapping | 3,439 distinct atoms are not shown mapped to 714 items | Many-to-many LDA-to-atom-to-course matrix |
 | P0 | Assessment/evidence loop | Cannot claim learner competence from content presence | Assessment blueprint, rubrics, scored evidence path |
