@@ -26,6 +26,12 @@ def main():
    x=json.loads(p.read_text(encoding="utf-8"))
    if x.get("atom_id"): atom_ids.add(str(x["atom_id"]))
   except Exception: pass
+ for p in (ROOT/"canonical/scsa_y1_9/y10").rglob("*.md"):
+  if "records" in p.relative_to(ROOT/"canonical/scsa_y1_9/y10").parts:
+   try:
+    x=fm(p.read_text(encoding="utf-8"));aid=x.get("id") or x.get("atom_id")
+    if aid: atom_ids.add(str(aid))
+   except Exception: pass
  records=[];errors=[];seen=defaultdict(list);by_grade=Counter();by_kind=Counter();by_disposition=Counter();counts=Counter()
  files=sorted(p for p in OCC_ROOT.rglob("*.md") if "/records/" in p.as_posix())
  for p in files:
