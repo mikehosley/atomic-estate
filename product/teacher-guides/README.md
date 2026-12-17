@@ -150,3 +150,19 @@ Apply this opening routine to each class session, unless a verified lesson or sc
 The five-minute offset is an opening routine, not permission to invent a five-minute preamble or to compress the actual lesson sequence. The calendar supplies the class start time and scheduled period; the routine is positioned relative to that start. If the source preamble specifies a different mandatory opening or the school timetable/policy conflicts, flag the conflict for teacher review.
 
 The dashboard records the distinct events: class started, OCR task issued/attempted, attendance taken (including late arrivals), preamble delivered, and lesson sequence commenced. Attendance is not assessment evidence, and OCR task completion is not mastery evidence.
+
+
+## 8. Flexible daily opening — handout-led, teacher-paced
+
+This section clarifies and supersedes any wording above that could make the opening timings appear mandatory.
+
+The daily handout is made available at walk-in/arrival time. Students begin the handout when they arrive; OCR may be used to capture or process the work where useful. The handout's actual content and demands vary by day, so the opening is teacher-paced rather than a fixed timed protocol.
+
+The intended rhythm is:
+- students settle into the daily handout on arrival;
+- the teacher aims to complete attendance during the opening work period, often around the four-minute point;
+- the teacher aims to deliver the lesson preamble around five minutes after the class start, once the group is sufficiently settled.
+
+These are planning cues, not deadlines, service levels or compliance rules. The teacher adjusts to the handout, student arrival pattern, class needs and the lesson itself. Do not mark a teacher or student as late/non-compliant merely because attendance or the preamble occurs earlier or later. Do not delay a ready class solely to hit a timestamp.
+
+Record actual attendance and, where useful, actual preamble/lesson start times. The dashboard should not score adherence to the approximate four-/five-minute targets. The preamble remains the instructional anchor; the handout remains the daily walk-in activity. Neither is replaced by the timing suggestion.
