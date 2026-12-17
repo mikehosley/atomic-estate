@@ -1,7 +1,7 @@
 # Atomic Estate 2.0 — Underlying Estate Integrity Audit
 
 **Date:** 2026-12-17  
-**Status:** Initial audit findings; remediation in progress  
+**Status:** Superseded initial diagnosis; corrected contract and expanded validator in progress  
 **Scope:** Canonical Atom identity, ASB-PACKET-1 schema/spec alignment, repository population and validation enforcement.
 
 ## Executive finding
@@ -10,34 +10,27 @@ The repository contains a substantial Atom corpus, but the available contracts a
 
 The repository tree reports **368 Markdown files under `atoms/`**. The tree response was complete (not truncated). This is a file count, not a verified count of unique or valid canonical atoms.
 
-## Confirmed discrepancies
+## Corrected contract ruling
 
-### 1. Packet header is specified as universal but is not schema-required
+The initial audit overgeneralized the lexical-entry schema and packet format. Repository evidence establishes the following:
 
-- `docs/ASB-PACKET-FORMAT-SPEC-2026-12-16.md` states that every record carries `packet_header`.
-- `canonical/schemas/atomic_skills_bank_entry.schema.json` defines `packet_header` as a property but omits it from the top-level `required` list.
-- Therefore, schema validation can accept a record without the packet header. The written specification and schema enforcement disagree.
+1. `catalogue/rebuild-atom-catalogue-2026-12-13.md` identifies the remedial-bank catalogue as the authority for 273 original Atom records, with later amendments and separate senior/component catalogues.
+2. `catalogue/rebuild-atom-catalogue-sentence-components-2026-12-13.json` uses IDs such as `S01`; `catalogue/rebuild-atom-catalogue-deep-harvest-2026-12-15.json` uses IDs such as `DH01`. Source Markdown records carry the same values in `id`.
+3. `canonical/schemas/atomic_skills_bank_entry.schema.json` describes the structured lexical-entry record shape. Its `atom_id` pattern is scoped to that shape and is not a universal ID rule for every Markdown Atom.
+4. ASB-PACKET-1 is the packet envelope contract. It must be complete when an Atom is serialized/released as a packet. A source-native Atom is not invalid merely because it has not yet been packetized.
+5. No second Atom identity or Skill Node bridge is authorized. Packet references carry the existing catalogue ID unchanged.
 
-### 2. Canonical ID formats disagree
+The packet specification and machine-readable estate contract have been amended to state these boundaries. The lexical-entry schema has not been rewritten to force its ID pattern onto unrelated Markdown records.
 
-- The packet specification declares canonical Atom IDs in the form `ATOM-<FAMILY>-<NNNNNN>`.
-- The JSON schema requires an `atom_id` matching that form.
-- Inspected Markdown Atom files expose frontmatter `id` values such as `DH01` and `S01`.
-- These are not equivalent formats on their face. The repository must explicitly identify whether the Markdown IDs are legacy canonical IDs, catalogue-local IDs, or aliases to ATOM IDs. No silent inference or generated crosswalk is permitted.
+## Population-level findings and live exceptions
 
-### 3. Field-name mismatch between schema and Markdown corpus
+The deterministic CI audit now distinguishes source-native Atoms, canonical Y1–Y9 publication mirrors, catalogue references, dated index snapshots and packet release status. The source corpus contains 368 files with 368 unique IDs and no duplicate source IDs. Source-native Atom records are not packetized yet; this is a packet-release gap, not a reason to mass-edit their frontmatter.
 
-- The JSON schema requires `atom_id`.
-- Inspected Markdown Atom frontmatter uses `id`.
-- A parser/validator must not silently treat these as interchangeable without an explicit, tested migration or canonical-source rule.
+Thirty IELTS Atom records reference `ielts-distillation-2026-12-13.md`, which is not present in the repository tree. Their provenance is explicitly registered as `RESEARCH_REQUIRED` in `audits/2026-12-17-atom-source-provenance-exceptions.md`. This does not prove the source is absent from the wider Skills Bank or Library; it means the GitHub repository cannot presently verify it.
 
-### 4. Packet header schema does not fully encode the published specification
+The 13 Dec address index is a dated snapshot of 326 records and predates the 40 Deep Harvest records and two T-S4 spelling-rung records. A deterministic rebuild from all source-native Atom frontmatter is now part of CI.
 
-The JSON schema's packet header currently omits specification fields including `verification_by`/verifier information, verification basis text, `rests_on.doctrine`, sequence routing pointers, and `priority_basis`. The schema also models some fields with different requiredness/shape than the specification. A schema that is merely similar is not conformance.
-
-### 5. Integrity sweep implementation was not located in the current repository tree
-
-The Atom schema description references `estate-tools/validation/integrity_sweep.py`, but that path was not present in the complete recursive tree listing inspected. This is a documentation-to-repository mismatch. It may exist in another repository or private runtime; this audit does not assume it is absent from every environment.
+Five Y10 files under the Y1–Y9 publication tree are explicitly in a `superseded` directory and do not belong in the active Y1–Y9 mirror population. They are not counted as active mirrors and are not silently deleted.
 
 ## Evidence sample and coverage limitation
 
@@ -45,17 +38,17 @@ Two existing Markdown Atom files were read directly:
 - `atoms/deep-harvest/rhetoric-composition/atom--deep-harvest--rhetoric-composition--separable--dh01.md` — frontmatter uses `id: DH01`, with no packet header.
 - `atoms/grade-10/sentence-components/atom--grade-10--sentence-components--separable--s01.md` — frontmatter uses `id: S01`, with no packet header.
 
-A 368-file population-wide content scan did not complete in this audit pass. Consequently, this report does **not** claim that all 368 records lack packet headers or that all use legacy IDs. The file population count is confirmed; population-wide field counts remain open.
+The population scan has since run in CI. Its complete machine-readable report is published as a workflow artifact; the validator does not rewrite source content.
 
 ## Immediate remediation order
 
-1. **Freeze identity authority:** existing Atom ID remains the sole knowledge identity. Determine from the actual registry/catalogue and inbound references which existing identifier is canonical. Do not create a second identity namespace.
-2. **Publish a compatibility ruling:** explicitly define how Markdown frontmatter, catalogue IDs, packet IDs and any historical aliases resolve to that one Atom identity.
-3. **Reconcile packet contract:** align the JSON schema exactly to ASB-PACKET-1, including all required fields and types. Decide whether the packet header is mandatory for all records immediately or introduced through a measured migration gate. Do not make it required until corpus readiness is measured.
-4. **Build deterministic corpus validator:** scan all 368 Atom Markdown files; parse frontmatter; validate unique canonical IDs; verify packet-header conformance; recompute substance hashes; check all prerequisite and routing references resolve; check sequence uniqueness and review dates; emit machine-readable findings.
-5. **Run in report-only mode first:** capture exact totals and per-file exceptions. No automatic repairs to IDs, dependencies or source text.
-6. **Repair in controlled batches:** add missing headers and reconcile field names only after the compatibility ruling. Preserve source content and Git history.
-7. **Gate publication:** once the corpus passes, make validation a required CI check and prevent silent edits to published records.
+1. Preserve the single canonical catalogue ID and keep the dated address index synchronized with source records.
+2. Resolve the 30 IELTS source-provenance exceptions from the original source artifact.
+3. Finish and verify the expanded CI audit, including the 304 active Y1–Y9 mirror records and superseded-file exclusions.
+4. Validate narrative dependency statements and normalize only those relationships whose authority is explicit; no regex-derived foreign keys are published automatically.
+5. Build complete ASB-PACKET-1 envelopes from measured source hashes, verified substrates, explicit dependencies, sequence/routing evidence, priority basis and review dates. Unresolved fields block packet release.
+6. Independently recompute curriculum crosswalk claims and enforce mapping evidence.
+7. Gate production on private runtime, assessment, voice, delivery, access-control and publication controls.
 
 ## Proceeding immediately after the foundation
 
