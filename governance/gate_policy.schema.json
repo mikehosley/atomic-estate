@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/governance/gate_policy.schema.json",
+  "title": "Atomic Estate Gate Policy",
+  "description": "Machine-readable lifecycle gate policy. An APPROVED policy must define exactly 24 sourced gates across the six established lifecycle stages. Drafts may remain incomplete and cannot authorize release.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["policy_id", "policy_version", "status", "authority_ref", "expected_gate_count", "stages", "gates", "unresolved_inputs"],
+  "properties": {
+    "policy_id": {"const": "AE2-GATE-POLICY"},
+    "policy_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "status": {"enum": ["DRAFT", "IN_REVIEW", "APPROVED", "SUPERSEDED"]},
+    "authority_ref": {"type": "string", "minLength": 1},
+    "expected_gate_count": {"const": 24},
+    "stages": {
+      "type": "array", "minItems": 6, "maxItems": 6, "uniqueItems": true,
+      "items": {"enum": ["OCR_INGESTION", "INSTRUCTIONAL_CONTENT", "PHONICS", "VOICE_SYNTHESIS", "ASSESSMENT", "PUBLISHING"]}
+    },
+    "gates": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/gate"}
+    },
+    "unresolved_inputs": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  },
+  "$defs": {
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["gate_id", "stage", "name", "severity", "waivable", "policy_source_ref", "required_actor_role", "required_approval_role", "segregation_of_duties"],
+      "properties": {
+        "gate_id": {"type": "string", "pattern": "^AE2-GATE-[0-9]{3}$"},
+        "stage": {"enum": ["OCR_INGESTION", "INSTRUCTIONAL_CONTENT", "PHONICS", "VOICE_SYNTHESIS", "ASSESSMENT", "PUBLISHING"]},
+        "name": {"type": "string", "minLength": 1},
+        "severity": {"enum": ["CRITICAL", "HIGH", "MEDIUM", "LOW"]},
+        "waivable": {"type": "boolean"},
+        "policy_source_ref": {"type": "string", "minLength": 1},
+        "required_actor_role": {"type": "string", "minLength": 1},
+        "required_approval_role": {"type": "string", "minLength": 1},
+        "segregation_of_duties": {
+          "type": "object", "additionalProperties": false,
+          "required": ["must_be_distinct"],
+          "properties": {"must_be_distinct": {"const": true}}
+        },
+        "waiver_authority_role": {"type": "string", "minLength": 1}
+      },
+      "allOf": [
+        {"if": {"properties": {"waivable": {"const": true}}, "required": ["waivable"]}, "then": {"required": ["waiver_authority_role"]}},
+        {"if": {"properties": {"waivable": {"const": false}}, "required": ["waivable"]}, "then": {"not": {"required": ["waiver_authority_role"]}}}
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"status": {"const": "APPROVED"}}, "required": ["status"]},
+      "then": {
+        "properties": {"gates": {"minItems": 24, "maxItems": 24}, "unresolved_inputs": {"maxItems": 0}}
+      }
+    }
+  ]
+}
