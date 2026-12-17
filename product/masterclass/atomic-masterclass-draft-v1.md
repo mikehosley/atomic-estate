@@ -310,3 +310,25 @@ The placement boundary is:
 Lesson assembly may draw from the approved course book, existing Atoms/Packets and relevant Supplemental components. It must record material contributions, preserve teacher/student release boundaries, and distinguish approved content from draft, research, proposal and unverified source material. Supplemental presence alone does not authorize publication or student distribution.
 
 See [Supplemental Layer README](../../supplemental/README.md) for the placement contract and intake families. The README defines the layer; it does not claim that all source families have already been ingested, mapped, tested or verified.
+
+## 12. Product-scope correction and governing K–6 rule (17 December 2026)
+
+This section supersedes any conflicting product-scope language elsewhere in this draft.
+
+**Atomic K–12 is an independent product. It is not an AFIS product, school deliverable, or school-specific curriculum.** AFIS-labelled exports or manuscripts mentioned in earlier working notes are unreviewed source candidates only. Their labels, school-specific constraints, branding, assessment rules and administrative assumptions do not govern Atomic K–12. Reuse only material that is independently verified as relevant, rights-cleared, and consistent with the Atomic product.
+
+**Cambridge Primary English 0058 is the governing curriculum framework for the entire K–6 primary sequence.** Do not route K–6 production through SCSA as its governing curriculum. SCSA/WACE material belongs to its separately defined secondary crosswalk or source context and must not silently override Cambridge K–6.
+
+The existing Cambridge K–6 Atomic Skills Bank is the foundation and structural framework. Its canonical Atoms, Packets, mappings and verified source records are to be reused. The production task is to assemble grade-level student books, teacher guides and the Masterclass on top of that foundation—not to recreate the foundation or introduce duplicate identities.
+
+For every grade, distinguish:
+- existing verified foundation assets;
+- grade-level sequence and instructional assembly still to be built;
+- student-facing book content;
+- teacher-facing guide and delivery instructions;
+- interface projections;
+- actual validation evidence and remaining defects.
+
+A coverage map or completed Atom bank is not, by itself, a completed student book or teacher guide. Conversely, the existence of those production tasks is not grounds to reopen or rebuild the verified skill foundation.
+
+**Build order:** work one grade at a time, beginning with the earliest grade, and commit each grade's source-backed production record to this branch. Advance only when the current grade's evidence and defects are recorded. Do not merge to the default branch without explicit authorization.
