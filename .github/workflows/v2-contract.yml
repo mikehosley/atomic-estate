@@ -29,6 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Install pinned validation dependency
         run: python -m pip install -r v2/requirements-dev.txt
+      - name: Compile substrate processor
+        run: python -m py_compile v2/tools/process_substrates.py
       - name: Aggregate native atom and standard identities
         run: python v2/tools/build_native_entity_index.py
       - name: Validate V2 schemas, registry, and native identity index
