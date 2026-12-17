@@ -133,18 +133,27 @@ Every upload should pass:
 
 Do not publish identifiable students, student voice, marks, work or school details as promotional material without specific legal authority, safeguarding review and valid permissions. Prefer adult narration, animation, diagrams and synthetic examples.
 
-### 6.4 Monetisation reality
+### 6.4 Channel Jurisdiction & Revenue Sequence (US-Signed Channel)
 
-As of 17 December 2026, YouTube's official material describes standard ad-revenue eligibility as 1,000 subscribers plus either 4,000 valid public watch hours in the preceding 12 months or 10 million valid public Shorts views in 90 days. The expanded early-access YPP tier has lower thresholds in participating countries, but Cambodia does not appear on the current expanded-program country list. Cambodia does appear on YouTube's standard YPP availability list. Verify the channel's actual country setting and Earn tab before relying on any feature. [YouTube standard YPP availability](https://support.google.com/youtube/answer/7101720) · [Expanded YPP availability and thresholds](https://support.google.com/youtube/answer/13429240?hl=en)
+The intended operating model is a US-centred channel and rights structure. The channel is proposed to be registered and operated through a United States-based account structure, aligned with the US family operating entity that holds or is intended to hold the relevant likeness and voiceprint rights. This alignment is a planning assumption until the legal operator, rights chain, channel country setting, AdSense for YouTube account, payment/tax profile and YouTube eligibility are verified.
 
-YouTube has also published a change scheduled for 1 February 2027: new applicants seeking full ads/Premium revenue eligibility will need 1,000 subscribers and either 8,000 qualified watch hours in the prior 365 days or 20 million qualified Shorts views in 90 days. This is a forward-looking policy change and must be rechecked immediately before application. [YouTube YPP changes](https://support.google.com/youtube/answer/12843009?hl=en)
+**A US signature, US family entity or US rights holder does not by itself make a channel US-based or establish YPP eligibility.** YouTube's published requirements include being based in a country/region where the relevant YPP tier is available, linking an active AdSense for YouTube account and meeting programme policies. The account must accurately represent the real operator and relevant residence, entity and tax facts. No country setting or payment details should be selected merely to obtain a more favourable threshold. Confirm the actual channel's Earn tab and account configuration before relying on any monetisation feature.
 
-Therefore:
-- treat YouTube advertising as upside, not the pilot's business case;
-- do not buy views, subscribers or engagement;
-- use long-form lessons to build meaningful watch time and Shorts for discovery;
-- direct adult viewers to free learning resources and paid teacher products outside the platform, consistent with YouTube policies;
-- never assume Shopping, fan-funding or expanded YPP features are available in Cambodia simply because they are available elsewhere.
+Revenue and adoption should proceed in this order:
+
+1. **YouTube creates reach (proposed US-registered channel):** If the channel is genuinely eligible as a US-based channel and accepted into the expanded YPP, the early tier currently uses 500 subscribers, 3 valid public uploads in 90 days, and either 3,000 qualified public watch hours in 365 days or 3 million qualified public Shorts views in 90 days. Eligible fan-funding features and YouTube Shopping may then be available, subject to their own feature rules. The standard ads/Premium tier currently requires 1,000 subscribers and either 4,000 qualified public watch hours or 10 million qualified public Shorts views. For new applicants from 1 February 2027, YouTube has announced 8,000 qualified watch hours or 20 million qualified Shorts views, still with 1,000 subscribers. Treat the early tier as a possible bridge, not a guaranteed entitlement or revenue source.
+2. **Useful lessons create trust:** First teacher contact is always a complete, paper-first, zero-checkout lesson with a run sheet and substitute-teacher mode. The free experience must be genuinely useful without a registration wall.
+3. **Rights and payouts are coordinated, not presumed:** The intended US channel, direct-product storefront and future US institutional/district licensing are to be coordinated with the US family entity's documented rights boundary for synthesized voiceprint and likeness assets. Confirm chain of title, authority to license, contractual parties, tax treatment and payout routes separately. Common ownership or a shared US address does not automatically place every transaction under one jurisdiction or transfer rights between entities.
+4. **Separate products create the first controllable revenue tests:** Independent learner mini-units and teacher packs remain the primary measurable revenue experiments before YouTube ad-revenue scale is assumed. Gumroad's published direct/profile fee benchmark is 10% + US$0.50 per transaction, plus card processing currently listed at 2.9% + US$0.30; this does not establish seller-country onboarding or payout eligibility. Verify the seller entity, settlement route, fees, refunds and tax position before selecting a storefront.
+5. **Safeguards stay non-negotiable:** Parent reporting remains deferred until privacy, consent-scoped voice handling, school authorisation, guardian authority, access controls and audit requirements are established. No projected views, conversions or sales are treated as established revenue.
+
+**Policy sources (recheck before launch):**
+- Expanded YPP country list and thresholds: https://support.google.com/youtube/answer/13429240?hl=en
+- YPP requirements and country eligibility: https://support.google.com/youtube/answer/72851
+- Announced 1 February 2027 YPP changes: https://support.google.com/youtube/answer/12843009?hl=en
+- Gumroad published fees: https://gumroad.com/help/article/66-gumroads-fees
+
+**Commercial discipline:** no revenue forecast is authorised by this section. YouTube feature thresholds are eligibility gates, not a forecast of audience retention, watch-hour velocity, conversion or revenue. The pilot must measure actual results and net contribution.
 
 ## 7. Sales channels outside YouTube
 
