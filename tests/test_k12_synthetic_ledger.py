@@ -61,6 +61,20 @@ class SyntheticK12LedgerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "orphan occurrence"):
             validate_ledger(broken)
 
+    def test_not_yet_attempted_event_is_valid_without_work_evidence(self):
+        result = validate_ledger(self.fixture)
+        self.assertEqual(result["status"], "PASS")
+
+    def test_not_yet_attempted_event_cannot_claim_a_work_sample(self):
+        broken = self.mutated()
+        event = next(
+            e for e in broken["events"]
+            if e["event_type"] == "student_attempt" and e["attempt_status"] == "NOT_YET_ATTEMPTED"
+        )
+        event["evidence_ref"] = "SYN-FABRICATED-WORK"
+        with self.assertRaisesRegex(ValueError, "must not claim a work sample"):
+            validate_ledger(broken)
+
     def test_evidence_review_must_match_an_attempt(self):
         broken = self.mutated()
         review = next(e for e in broken["events"] if e["event_type"] == "evidence_review")
