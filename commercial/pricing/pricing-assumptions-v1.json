@@ -1,0 +1,27 @@
+{
+  "model_version": "1.0.0",
+  "currency": "USD",
+  "scenario_name": "illustrative single-cohort teaching package",
+  "status": "ILLUSTRATIVE_NOT_MARKET_VALIDATED",
+  "units": {
+    "atoms_selected": 12,
+    "atom_replacement_cost_usd": 2,
+    "atom_pricing_multiplier": 3,
+    "synthesis_hours": 2.5,
+    "synthesis_loaded_hourly_cost_usd": 30,
+    "synthesis_pricing_multiplier": 1,
+    "teacher_delivery_hours": 6,
+    "teacher_preparation_hours": 2,
+    "teacher_assessment_feedback_hours": 1.5,
+    "teacher_loaded_hourly_compensation_usd": 25,
+    "learners_in_cohort": 20,
+    "overhead_rate": 0.15,
+    "reseller_margin_rate": 0.2
+  },
+  "policy": {
+    "atom_multiplier_applies_only_to_atom_component": true,
+    "teacher_compensation_is_ring_fenced": true,
+    "synthesis_is_priced_as_work_not_as_finished_outcome": true,
+    "quarantined_or_unverified_atoms_are_not_eligible": true
+  }
+}
