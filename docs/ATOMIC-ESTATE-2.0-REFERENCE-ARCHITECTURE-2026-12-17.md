@@ -2,7 +2,7 @@
 
 **Issued:** 17 December 2026  
 **Status:** Architecture baseline — implementation in progress  
-**Authority:** Additive to the existing Atomic Skills Bank, ASB-PACKET-1 and ASB-DELIVERY-1. This document does not supersede existing canonical records or owner rulings.
+**Authority:** Subordinate to `architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md`. Where any statement here conflicts with that canonical architecture or an explicit owner ruling, the canonical architecture and owner ruling prevail. Existing Atom IDs are the sole canonical knowledge identities.
 
 ## 1. Purpose
 
@@ -14,13 +14,9 @@ The architecture must support English (including foundational Grades 1–6 and s
 
 The repository already has a canonical atom identity (ATOM-FAMILY-NNNNNN), atom records, couplers, family taxonomies, curriculum mappings, ASB-PACKET-1 verification headers, containers, crosswalks and senior lesson-occurrence records.
 
-The new skills-bank schema is additive. It is not a replacement for the existing canonical atom schema.
+Governance and integration schemas are additive. They do not replace or duplicate the existing canonical Atom schema.
 
-**Decision:** canonical atoms remain the source-of-truth knowledge units. Skill Nodes are a cross-domain integration envelope and registry identity that points to existing canonical atoms and other evidence-bearing records. A Skill Node must not silently duplicate or rewrite an atom's knowledge payload.
-
-The bridge retains both identifiers:
-- skill_id: stable cross-domain concept identity;
-- atom_id or source_record_ref: exact existing canonical record identity.
+**Decision:** existing canonical Atom records remain the sole source-of-truth knowledge units and the sole canonical knowledge identities. Governance, curriculum mappings, delivery assets, assessments, and integration records reference existing Atom IDs directly. No `skill_id`, Skill Node identity, or parallel knowledge registry is permitted. A governance envelope must not duplicate or rewrite an Atom's knowledge payload.
 
 Lesson occurrences remain separate, addressable instances that cite a canonical skill/atom and their lesson, course, semester and source address. A senior occurrence such as 1.1:STD:01 is not promoted to a new canonical atom merely because it appears in a lesson.
 
@@ -47,7 +43,7 @@ These entities have distinct identities and lifecycles:
 
 1. Source — edition or authoritative source object, with stable source reference and rights state.
 2. Atom — smallest teachable knowledge unit in the existing ASB model.
-3. Skill Node — cross-domain registry concept that references canonical knowledge records; it does not copy their payload.
+3. Governance and integration records — cross-cutting control records that reference canonical Atom IDs and evidence-bearing records; they do not create a second knowledge identity.
 4. Framework Standard — exact descriptor from a named framework and version.
 5. Mapping Assertion — evidence-backed relation between a knowledge record/skill and a framework standard.
 6. Block — constructed teachable unit with a construction manifest.
@@ -163,8 +159,8 @@ A readOnly schema annotation does not enforce immutability. The CI gate protects
 | ASB-PACKET-1 | Standing packet specification and packet headers on canonical atom records | REAL |
 | ASB-DELIVERY-1 | Delivery-state schema/specification present; learner ledger implementation is private-system work | SCHEMA REAL / PRIVATE IMPLEMENTATION NOT VERIFIED HERE |
 | A11 SCSA–Cambridge crosswalk | Structured crosswalk and human audit document present | REAL |
-| Skill Node v2 schema | Additive schema, validator, hash helper, fixture and CI workflow | REAL — INITIAL |
-| Skill Node ↔ existing atom bridge | No production bridge or migration registry yet | GAP |
+| Governance identity model | Atom-ID-only references; no parallel Skill Node identity | REQUIRED ALIGNMENT |
+| Governance ↔ Atom references | Direct references to existing Atom IDs; no parallel bridge identity | REQUIRED ALIGNMENT |
 | Normalized framework registry | Framework facts exist in controller/config and crosswalk artifacts; no unified registry contract yet | GAP |
 | K–12 Mathematics canonical content | No Mathematics canonical subtree or Math fixtures identified in this repository tree inspection | GAP / NOT YET VERIFIED |
 | Voice coaching private event contract | Controller describes voice; no complete isolated event/permission contract verified here | GAP |
@@ -177,10 +173,10 @@ Counts above are repository-reported or tree-inspected facts, not claims that ev
 ## 13. Build sequence
 
 ### Phase A — integration foundation
-Freeze entity boundaries and identifier rules; publish a machine-readable layer contract; add a bridge registry linking Skill Node IDs to existing atom IDs and source paths; add cross-reference and foreign-key validation; keep all existing canonical records unchanged.
+Freeze entity boundaries and identifier rules; publish machine-readable governance contracts that reference existing Atom IDs directly; add cross-reference and foreign-key validation; keep all existing canonical records unchanged.
 
 ### Phase B — reference conversions
-Convert one existing Cambridge K–6 atom into a Skill Node bridge entry. Convert one genuine SCSA/WACE Year 10 lesson occurrence while preserving its occurrence identity and marking unsupported dependency/separation fields honestly. Validate one exact mapping assertion against held SCSA source evidence. Do not invent a mathematical sample; establish the Math domain extension only after an actual source/framework record is available.
+Validate one existing Cambridge K–6 Atom reference and one genuine SCSA/WACE Year 10 lesson occurrence while preserving their existing identities. Validate one exact mapping assertion against held SCSA source evidence. Do not invent a mathematical sample; establish the Math domain extension only after an actual source/framework record is available.
 
 ### Phase C — subject and framework expansion
 Build the Mathematics domain extension and K–12 framework registry. Test mixed-framework nodes, partial mappings, unmapped records and crosswalk exceptions. Add framework-specific validation suites.
