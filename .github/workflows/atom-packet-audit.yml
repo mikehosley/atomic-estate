@@ -10,6 +10,8 @@ on:
       - "canonical/crosswalk/**"
       - "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
       - "canonical/scsa_y1_9/**"
+      - "canonical/schemas/**"
+      - "scripts/validation/validate_integration_contracts.py"
       - ".github/workflows/atom-packet-audit.yml"
   workflow_dispatch:
 
@@ -27,12 +29,14 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install YAML parser
-        run: python -m pip install --disable-pip-version-check PyYAML
+        run: python -m pip install --disable-pip-version-check PyYAML jsonschema
       - name: Run source, catalogue, and mirror integrity audit
         run: |
           python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
       - name: Validate A11 and Cambridge crosswalks
         run: python scripts/validation/validate_a11_cambridge_crosswalk.py
+      - name: Validate integration schemas and privacy fixtures
+        run: python scripts/validation/validate_integration_contracts.py
       - name: Rebuild complete Atom address index
         run: |
           python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json
