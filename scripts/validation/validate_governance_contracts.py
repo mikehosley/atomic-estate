@@ -72,8 +72,17 @@ def validate_gate_policy(policy, schema, label="gate policy"):
         if gate["required_actor_role"] == gate["required_approval_role"]:
             raise ValueError(f"{label}:{gate['gate_id']}: actor and approval roles must differ")
     if policy["status"] == "APPROVED":
+        expected_ids = {f"AE2-GATE-{number:03d}" for number in range(1, 25)}
+        actual_ids = set(gate_ids)
         if len(policy["gates"]) != 24:
             raise ValueError(f"{label}: APPROVED policy must contain exactly 24 gates")
+        if actual_ids != expected_ids:
+            missing = sorted(expected_ids - actual_ids)
+            unexpected = sorted(actual_ids - expected_ids)
+            raise ValueError(
+                f"{label}: APPROVED policy must contain the complete AE2-GATE-001..024 set; "
+                f"missing={missing}, unexpected={unexpected}"
+            )
         if policy["unresolved_inputs"]:
             raise ValueError(f"{label}: APPROVED policy cannot contain unresolved inputs")
         covered = {gate["stage"] for gate in policy["gates"]}
@@ -92,6 +101,44 @@ def main():
         pass
     else:
         raise AssertionError("incomplete 24-gate policy was accepted as APPROVED")
+
+    # Synthetic fixtures test the contract only; they are not production gate definitions.
+    fixture_stages = sorted({
+        "OCR_INGESTION", "INSTRUCTIONAL_CONTENT", "PHONICS",
+        "VOICE_SYNTHESIS", "ASSESSMENT", "PUBLISHING"
+    })
+    approved_fixture = dict(
+        gate_policy,
+        status="APPROVED",
+        unresolved_inputs=[],
+        gates=[
+            {
+                "gate_id": f"AE2-GATE-{number:03d}",
+                "stage": fixture_stages[(number - 1) % len(fixture_stages)],
+                "name": f"TEST FIXTURE {number:02d}",
+                "severity": "HIGH",
+                "waivable": False,
+                "policy_source_ref": "fixture-only:not-production-policy",
+                "required_actor_role": "fixture-actor",
+                "required_approval_role": "fixture-approver",
+                "segregation_of_duties": {"must_be_distinct": True}
+            }
+            for number in range(1, 25)
+        ]
+    )
+    validate_gate_policy(approved_fixture, schemas["gate_policy"], "positive-approved-policy-fixture")
+    misnumbered_fixture = dict(
+        approved_fixture,
+        gates=approved_fixture["gates"][:-1] + [
+            dict(approved_fixture["gates"][-1], gate_id="AE2-GATE-999")
+        ]
+    )
+    try:
+        validate_gate_policy(misnumbered_fixture, schemas["gate_policy"], "negative-misnumbered-policy-fixture")
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("misnumbered 24-gate policy was accepted as APPROVED")
 
     manifest = {
         "manifest_id": "gov-fixture-001", "schema_version": "AE2-GOV-MANIFEST-1",
@@ -146,6 +193,8 @@ def main():
         "status": "PASS", "schemas_checked": len(schemas),
         "gate_policy_draft_schema": "PASS",
         "incomplete_policy_approval_rejected": "PASS",
+        "approved_policy_exact_gate_id_set_fixture": "PASS",
+        "misnumbered_gate_id_policy_rejected": "PASS",
         "manifest_positive_fixture": "PASS",
         "parallel_skill_id_rejected": "PASS",
         "exception_positive_fixture": "PASS",
