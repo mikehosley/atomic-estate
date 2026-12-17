@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - "atoms/**/*.md"
+      - "governance/**"
+      - "scripts/validation/protocol_gate.py"
+      - "tests/test_protocol_gate.py"
       - "scripts/validation/audit_atom_packet_corpus.py"
       - "scripts/validation/rebuild_atom_address_index.py"
       - "scripts/validation/validate_a11_cambridge_crosswalk.py"
@@ -38,7 +41,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install YAML parser
-        run: python -m pip install --disable-pip-version-check PyYAML jsonschema
+        run: python -m pip install --disable-pip-version-check PyYAML jsonschema pytest
       - name: Run source, catalogue, and mirror integrity audit
         run: |
           python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
@@ -48,6 +51,10 @@ jobs:
         run: python scripts/validation/validate_canonical_atom_population.py
       - name: Validate integration schemas and privacy fixtures
         run: python scripts/validation/validate_integration_contracts.py
+      - name: Run protocol quarantine regression tests
+        run: python -m pytest tests/test_protocol_gate.py -v
+      - name: Enforce protocol quarantine gate before index rebuild
+        run: python scripts/validation/protocol_gate.py --source-root atoms --manifest governance/protocol_quarantine_manifest.json
       - name: Rebuild complete Atom address index
         run: |
           python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json
