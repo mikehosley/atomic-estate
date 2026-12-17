@@ -118,7 +118,8 @@ class PurgatoryPipelineTests(unittest.TestCase):
             source.write_bytes(original)
             decision = {"status": "JUDGED_RESTRICTED", "judge_id": "judge-1",
                         "decision_id": "RIGHTS-3", "decided_at": "2026-12-17T00:00:00Z",
-                        "rationale": "Permission denied", "evidence": ["case-3"]}
+                        "rationale": "Permission denied", "evidence": ["case-3"],
+                        "rights_status": "restricted"}
             out = self.run_pipeline(sources, {"restricted.md": decision}, root)
             report = json.loads((out / "processing-report.json").read_text(encoding="utf-8"))
             self.assertEqual(report["counts"]["excluded"], 1)
