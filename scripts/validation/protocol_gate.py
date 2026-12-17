@@ -99,6 +99,17 @@ def is_active_eligible(record: dict[str, Any],
     return True, "eligible"
 
 
+
+def assert_active_pool_purity(active_pool: list[dict[str, Any]],
+                              manifest_by_id: dict[str, Any]) -> None:
+    """Raise if any record fails the same eligibility predicate used by the gate."""
+    for record in active_pool:
+        eligible, reason = is_active_eligible(record, manifest_by_id)
+        if not eligible:
+            atom_id = record.get("id") or record.get("atom_id") or "<missing>"
+            raise AssertionError(f"Active-pool purity violation: {atom_id} ({reason})")
+
+
 def validate_inventory(records: list[dict[str, Any]],
                        manifest: dict[str, Any]) -> dict[str, Any]:
     metadata, by_id = manifest["metadata"], manifest["by_id"]
