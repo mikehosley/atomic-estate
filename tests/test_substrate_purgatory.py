@@ -82,6 +82,21 @@ class PurgatoryPipelineTests(unittest.TestCase):
             report = json.loads((out / "processing-report.json").read_text(encoding="utf-8"))
             self.assertEqual(report["counts"]["processed"], 0)
 
+    def test_approved_decision_cannot_claim_restricted_rights(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources = root / "sources"
+            sources.mkdir()
+            (sources / "restricted.md").write_text("Restricted material.", encoding="utf-8")
+            decision = {"status": "JUDGED_APPROVED", "judge_id": "judge-1",
+                        "decision_id": "RIGHTS-CONFLICT", "decided_at": "2026-12-17T00:00:00Z",
+                        "rationale": "Conflicting fixture", "evidence": ["fixture"],
+                        "rights_status": "restricted"}
+            out = self.run_pipeline(sources, {"restricted.md": decision}, root)
+            purgatory = json.loads((out / "PURGATORY.json").read_text(encoding="utf-8"))
+            self.assertEqual(purgatory["items"][0]["state"], "PURGATORY")
+            self.assertIn("cannot carry rights_status=restricted", purgatory["items"][0]["hold_reason"])
+
     def test_incomplete_adjudication_cannot_release_volume(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
