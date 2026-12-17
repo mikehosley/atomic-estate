@@ -9,6 +9,8 @@
 3. [Full business proposal](03-full-business-proposal.md) — operating model, distribution, products, revenue streams, pricing hypotheses, go-to-market, delivery, governance, risks and decision gates.
 4. [Assumptions and measurement model](04-assumptions-and-measurement.md) — unit economics, funnel definitions, test plan and metrics without invented forecasts.
 5. [Platform and policy research](05-platform-policy-research.md) — current platform facts and external source links.
+6. [YouTube brand architecture](06-youtube-brand-architecture.md) — master brand, series system, channel portfolio and brand governance.
+7. [YouTube operations runbook](07-youtube-operations-runbook.md) — roles, rights and production gates, upload, disclosure, safeguarding, security, monitoring and scale cadence.
 
 ## Commercial separation
 
