@@ -31,24 +31,30 @@ def canonical_hash(event):
     encoded = json.dumps(payload, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
     return hashlib.sha256(encoded).hexdigest()
 
-def validate_audit_file(path, schema):
+def validate_audit_events(events, schema, label="audit stream"):
     previous = ZERO_HASH
-    count = 0
+    for index, event in enumerate(events, 1):
+        validate(event, schema)
+        if event["previous_hash"] != previous:
+            raise ValueError(f"{label}:{index}: previous_hash does not match preceding event")
+        expected = canonical_hash(event)
+        if event["event_hash"] != expected:
+            raise ValueError(f"{label}:{index}: event_hash mismatch")
+        previous = event["event_hash"]
+    return len(events)
+
+def validate_audit_file(path, schema):
     if not path.exists():
-        return count
+        return 0
+    events = []
     for line_number, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if not raw.strip():
             raise ValueError(f"{path}:{line_number}: blank JSONL lines are not permitted")
-        event = json.loads(raw)
-        validate(event, schema)
-        if event["previous_hash"] != previous:
-            raise ValueError(f"{path}:{line_number}: previous_hash does not match preceding event")
-        expected = canonical_hash(event)
-        if event["event_hash"] != expected:
-            raise ValueError(f"{path}:{line_number}: event_hash mismatch")
-        previous = event["event_hash"]
-        count += 1
-    return count
+        try:
+            events.append(json.loads(raw))
+        except json.JSONDecodeError as exc:
+            raise ValueError(f"{path}:{line_number}: invalid JSON: {exc}") from exc
+    return validate_audit_events(events, schema, str(path))
 
 def main():
     schemas = {name: load_schema(path) for name, path in SCHEMAS.items()}
@@ -86,8 +92,12 @@ def main():
     if event["event_hash"] != canonical_hash(event):
         raise AssertionError("positive audit hash fixture failed")
     broken = dict(event, previous_hash="f" * 64)
-    if broken["previous_hash"] == ZERO_HASH:
-        raise AssertionError("negative chain fixture failed")
+    try:
+        validate_audit_events([broken], schemas["audit"], "negative-fixture")
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("broken previous_hash chain was accepted")
 
     audit_path = GOV / "audit.events.jsonl"
     audit_count = validate_audit_file(audit_path, schemas["audit"])
