@@ -48,7 +48,8 @@ def main():
    occurrence_key=f"{grade}:{occ}"
    anchor=str(x.get("anchor_id") or "")
    anchor_type=str(x.get("anchor_type") or "")
-   if not anchor or anchor=="NOT-YET-SUPPORTED": counts["anchor_not_yet_supported"]+=1
+   if not anchor: counts["anchor_missing"]+=1
+   elif anchor=="NOT-YET-SUPPORTED": counts["anchor_explicitly_not_yet_supported"]+=1
    elif anchor_type=="code" and anchor in spine_codes: counts["anchor_code_resolved"]+=1
    elif anchor_type=="atom" and anchor in atom_ids: counts["anchor_atom_resolved"]+=1
    elif anchor_type=="code": errors.append({"path":rel,"error":"anchor_code_reference_unresolved","anchor_id":anchor})
@@ -77,7 +78,7 @@ def main():
   print(json.dumps({"status":"FAIL","record_count":len(records),"unique_occurrence_ids":len(seen),"error_count":len(errors),"errors":errors[:100]},indent=2));return 1
  dest=ROOT/"index/senior-lesson-occurrence-registry-2026-12-17.json";dest.parent.mkdir(parents=True,exist_ok=True)
  dest.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- print(json.dumps({"status":"PASS_WITH_EXPLICIT_HOLDS" if counts["anchor_not_yet_supported"] else "PASS","record_count":len(records),"unique_occurrence_ids":len(seen),
+ print(json.dumps({"status":"PASS_WITH_EXPLICIT_HOLDS" if (counts["anchor_missing"] or counts["anchor_explicitly_not_yet_supported"]) else "PASS","record_count":len(records),"unique_occurrence_ids":len(seen),
   "anchor_resolution_counts":dict(counts),"counts_by_grade":output["counts_by_grade"],"counts_by_kind":output["counts_by_kind"],
   "counts_by_disposition":output["counts_by_disposition"],"output":dest.relative_to(ROOT).as_posix()},indent=2))
  return 0
