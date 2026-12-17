@@ -312,7 +312,7 @@
   "production_readiness": {
     "status": "REPOSITORY_INTEGRITY_PASS_RELEASE_HOLD",
     "assessed_on": "2026-12-17",
-    "verified_ci_run": "https://github.com/mikehosley/atomic-estate/actions/runs/50026870643",
+    "verified_ci_run": "https://github.com/mikehosley/atomic-estate/actions/runs/50027085466",
     "verified_populations": {
       "source_native_markdown_atoms": 368,
       "structured_lexical_json_atoms": 627,
