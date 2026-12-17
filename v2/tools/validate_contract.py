@@ -30,6 +30,7 @@ SCHEMA_FILES = [
     "edge.schema.json",
     "manifest.schema.json",
     "native-entity-index.schema.json",
+    "curriculum_standard.schema.json",
 ]
 
 DATA_DIRS = {
