@@ -36,7 +36,8 @@ The source binary is never consumed or rewritten by extraction. An atom is a rec
 
 The initially approved endpoint set is `atom`, `standard`, `scope`, `substrate`, and `manifest`. Repository discovery establishes additional authoritative registers that must remain distinct. To avoid a future graph migration, the implementation schema provides explicit extension endpoint types:
 
-- `teacher_guide_atom`
+- `canonical_atom` (preserves existing native Skills Bank atom IDs)
+- `native_standard` (preserves authority-native standard codes)
 - `student_component`
 - `assessment_evidence`
 - `audit_record`
