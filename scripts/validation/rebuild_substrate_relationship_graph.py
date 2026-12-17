@@ -105,6 +105,9 @@ def main():
         elif row.get("anchor_resolution")=="RESOLVED" and atype=="atom":
             if aid not in atom_ids: raise ValueError(f"resolved Atom anchor absent: {oid} -> {aid}")
             edge(src,"ANCHORED_TO_ATOM",{"node_type":"ATOM","node_id":aid},"VERIFIED",[path])
+        elif row.get("anchor_resolution")=="OPEN_EXCEPTION" and atype=="none":
+            edge(src,"ANCHOR_NOT_DECLARED",None,"VERIFIED",[path],
+                 {"anchor_type":"none","meaning":"source explicitly records no anchor"})
         elif row.get("anchor_resolution")=="OPEN_EXCEPTION":
             edge(src,"HAS_UNRESOLVED_ANCHOR",None,"OPEN",[path],
                  {"anchor_type":atype,"grade":row.get("grade"),"lesson":row.get("lesson")},
@@ -212,8 +215,12 @@ def main():
             raise ValueError(f"missing edge source: {e['edge_id']}")
         if e["to"] is not None and (e["to"]["node_type"],e["to"]["node_id"]) not in node_set:
             raise ValueError(f"missing edge target: {e['edge_id']}")
-        if e["to"] is None and (e["state"]!="OPEN" or not e.get("unresolved_target_ref")):
-            raise ValueError(f"uncontrolled dangling edge: {e['edge_id']}")
+        if e["to"] is None:
+            if e["relation_type"]=="ANCHOR_NOT_DECLARED":
+                if e["state"]!="VERIFIED" or e.get("unresolved_target_ref"):
+                    raise ValueError(f"invalid explicit no-anchor state: {e['edge_id']}")
+            elif e["state"]!="OPEN" or not e.get("unresolved_target_ref"):
+                raise ValueError(f"uncontrolled dangling edge: {e['edge_id']}")
     OUTPUT.write_text(json.dumps(graph,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"status":"PASS_WITH_EXPLICIT_OPEN_RELATIONSHIPS" if state_counts["OPEN"] else "PASS",
          "nodes":len(nodes),"edges":len(edges),
