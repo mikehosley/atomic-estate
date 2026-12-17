@@ -173,6 +173,8 @@ Track:
 
 Set numeric targets after observing representative teachers using a working prototype. Do not invent baseline conversion rates before testing.
 
+**Integration architecture:** See [End-to-End Instructional Production Architecture v1](end-to-end-instructional-production-architecture-v1.md) for the shared source/OCR, Atom/Packet, curriculum mapping, lesson assembly, teacher delivery and governed-improvement contract. This charter defines the teacher-adoption acceptance requirements; the integration architecture defines how those requirements converge on the canonical substrate.
+
 ## 9. Engineering sequence
 
 1. Map the existing lesson-generation, OCR-intake and teacher-facing artifact paths already held in the repository.
