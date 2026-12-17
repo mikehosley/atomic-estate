@@ -166,3 +166,16 @@ The intended rhythm is:
 These are planning cues, not deadlines, service levels or compliance rules. The teacher adjusts to the handout, student arrival pattern, class needs and the lesson itself. Do not mark a teacher or student as late/non-compliant merely because attendance or the preamble occurs earlier or later. Do not delay a ready class solely to hit a timestamp.
 
 Record actual attendance and, where useful, actual preamble/lesson start times. The dashboard should not score adherence to the approximate four-/five-minute targets. The preamble remains the instructional anchor; the handout remains the daily walk-in activity. Neither is replaced by the timing suggestion.
+
+
+## 9. Minute-zero cold start
+
+Clarification to the flexible daily opening: **Minute 0 begins with quiet reading or an OCR-driven cold start.** This is the student's immediate, low-friction entry into learning as they arrive.
+
+- The teacher makes the day's handout or reading available at walk-in time.
+- Students begin quiet reading, or work through the OCR-driven cold-start activity when that is the appropriate format for the day's material.
+- The choice is responsive to the actual handout and lesson; it is not a requirement to run both activities.
+- Attendance is taken during this opening period when practical.
+- The teacher aims to deliver the preamble around minute five, but adjusts to the class and material.
+
+The cold start should be ready for students to begin with minimal explanation. It must be drawn from the day's approved source material; do not invent assessment content or treat OCR extraction as validation of student answers. This remains an aspiration and teacher-managed routine, not a rigid timed rule.
