@@ -5,6 +5,7 @@ on:
     paths:
       - "atoms/**/*.md"
       - "scripts/validation/audit_atom_packet_corpus.py"
+      - "scripts/validation/rebuild_atom_address_index.py"
       - ".github/workflows/atom-packet-audit.yml"
   workflow_dispatch:
 
