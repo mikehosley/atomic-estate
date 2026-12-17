@@ -103,3 +103,57 @@ An object with `NOT_ASSESSED`, missing locator, or missing parent relationship m
 - Rights clearance: **not established**.
 
 **Review conclusion:** The structural separation hypothesis is credible for all three records, but the available repository evidence is not sufficient to complete a faithful split. The correct next step is source recovery and lane/probe reconciliation, not manufacturing replacement records from summary statements. This review is not a classroom-release approval.
+
+
+---
+
+## 7. Source-recovery addendum — mailbox evidence located (17 December 2026)
+
+The earlier review's missing-material list is superseded in part by recovered dated source copies. Gmail contains the complete five-part AFIS Skills Bank Master re-cut dated 25 November 2026. The relevant skill sections are present in:
+- **S03:** Skills Bank Master, chunk 1 of 5.
+- **S06:** Skills Bank Master, chunk 2 of 5.
+- **S10:** Skills Bank Master, chunk 3 of 5.
+
+Each section contains a skill definition, diagnostic trigger, instructional rule, worked repair, three-tier drill sequence (remedial / reinforcement / forward), learner directions, self-checks and loop wiring. Thus the complete lane tasks and tiered practice are recoverable for all three skills from the dated email exports. This changes the blocker from “not found” to “canonicality, source reconciliation and rights verification.”
+
+### S03 — recovered content and qualification
+
+The Master provides the 4–8 exact-word rule, grammatical integration, and all three tiers. Its forward tier uses two lines attributed to the held Kirrali set text, with page locators 9 and 31. The 25 November email thread also contains a separate S03 workbook production draft, explicitly marked “not yet placed in the workbook,” plus a correction fixing an ungrammatical reinforcement frame and normalising a loop-wiring label. The publisher's subsequent instruction says the existing S.1–S.12 tiered sets are already in the Master and that the separate Drills workbook was not supplied because its tiered sets duplicate the Master. Therefore:
+- the Master section is the dated source copy for the existing tiered set;
+- the separate email S03 draft is an alternative production draft, not proof of workbook placement or acceptance;
+- the correction applies to that email draft, not automatically to the Master;
+- the exact Kirrali work title, edition and rights basis still need verification.
+
+### S06 — recovered content and qualification
+
+The Master provides the skill definition, diagnostic, device-to-audience causal frame, worked examples and all three tiers. Its drill prompts use invented speakers and scenarios. The definition-level worked repair refers to Pearson's speech to Whitlam and historical legislative reforms, but the exact speech citation, transcript/recording, date and rights basis are not established by the recovered section. The recovered content is sufficient to reconstruct the intended instructional progression; it does not clear the named historical speech as a reproducible exemplar.
+
+### S10 — recovered content and qualification
+
+The Master provides the skill definition, connector set, worked repair and all three tiers. The tiered practice uses explicitly invented texts and scenarios, so those drills do not require reproducing the named prose or song. The definition-level worked repair names Harrison's Kirrali prose and an Archie Roach song about the Stolen Generations. The exact prose title/edition and song/recording/lyric version and rights basis remain unverified. The source's 5-minute drill protocol refers to four disconnected paragraph pairings; the full three-tier sequence expands beyond that brief protocol and should be checked for alignment when constructing the split.
+
+### Cross-cutting source authority and placement status
+
+The email thread records the publisher's explicit correction that the S.2–S.12 tiered sets already exist in the Master, and that the Master chunks are dated copies for supply while the live Google Docs remain canonical. It also records that the separate Drills workbook was not supplied because its tiered sets duplicate the Master's. The source recovery therefore does **not** establish that these email exports are the latest live canonical version or that any particular alternative draft was inserted.
+
+### Revised blocker classification
+
+| Evidence item | S03 | S06 | S10 |
+|---|---|---|---|
+| Complete skill definition | Located in Master chunk 1 | Located in Master chunk 2 | Located in Master chunk 3 |
+| Remedial / reinforcement / forward tasks | Located in Master chunk 1 | Located in Master chunk 2 | Located in Master chunk 3 |
+| Learner directions and self-checks | Located | Located | Located |
+| Dated email draft / correction history | Separate alternative S03 draft and correction located; not placed | No separate alternative draft established in this pass | No separate alternative draft established in this pass |
+| Exact original named source and edition | Kirrali text, pp. 9 and 31; title/edition unresolved | Pearson/Whitlam speech source; exact citation unresolved | Harrison/Kirrali prose and Archie Roach song; exact editions unresolved |
+| Rights status | `NOT_ASSESSED` | `NOT_ASSESSED` | `NOT_ASSESSED` |
+| Live canonical read-back / workbook placement | Not verified | Not verified | Not verified |
+
+### Revised next steps
+
+1. Compare the three recovered Master sections with the immutable Atom records line by line and capture exact wording, task counts, tier progression, diagnostic triggers, loop wiring and any contradictions.
+2. Recover the canonical live Skills Bank document or obtain an explicit publisher read-back confirming that the 25 November re-cut remains controlling.
+3. Identify the exact Kirrali work and edition; the Pearson/Whitlam speech source; and the Harrison prose work plus Archie Roach song/recording. Preserve bibliographic provenance without copying protected text into the repository.
+4. Review the complete drill text pedagogically and technically before extraction. Do not treat the three-tier content as automatically correct merely because it exists.
+5. Only then draft example-free core skill atoms and separately linked exemplar metadata. Any exemplar with unresolved rights or missing source locators remains blocked from classroom assembly.
+
+**Disposition remains unchanged:** S03, S06 and S10 source Atoms remain hash-identical and quarantined; no replacement Atom, exemplar object, manifest change, index rebuild or classroom-release approval has been made. The earlier missing-content blocker is narrowed, not cleared.
