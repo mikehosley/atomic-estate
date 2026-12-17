@@ -11,6 +11,8 @@ on:
       - "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
       - "canonical/scsa_y1_9/**"
       - "canonical/schemas/**"
+      - "canonical/atoms/cambridge_k6/**"
+      - "scripts/validation/validate_canonical_atom_population.py"
       - "scripts/validation/validate_integration_contracts.py"
       - ".github/workflows/atom-packet-audit.yml"
   workflow_dispatch:
@@ -35,6 +37,8 @@ jobs:
           python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
       - name: Validate A11 and Cambridge crosswalks
         run: python scripts/validation/validate_a11_cambridge_crosswalk.py
+      - name: Validate complete canonical Atom population and ASB-PACKET-1
+        run: python scripts/validation/validate_canonical_atom_population.py
       - name: Validate integration schemas and privacy fixtures
         run: python scripts/validation/validate_integration_contracts.py
       - name: Rebuild complete Atom address index
