@@ -54,6 +54,10 @@ def atom_payload(root: Path, row: dict) -> dict:
         data = read_json(path)
         props = data.get("core_lexical_properties", {})
         header = data.get("packet_header", {})
+        stage = data.get("cambridge_k6_mapping", {}).get("stage")
+        if stage and not base["level"]:
+            base["level"] = stage
+        base["source_metadata"] = {"cambridge_stage": stage}
         base["source_statement"] = props.get("verified_definition")
         base["substance"] = {
             "target_lexical_unit": data.get("target_lexical_unit"),
@@ -113,7 +117,7 @@ def build(root: Path) -> dict:
         payload = atom_payload(root, row)
         if not payload["source_exists"]:
             missing_atoms.append(row["source_path"])
-        key = (row.get("level") or "LEVEL_UNSPECIFIED", row.get("family") or "FAMILY_UNSPECIFIED")
+        key = (payload.get("level") or "LEVEL_UNSPECIFIED", payload.get("family") or "FAMILY_UNSPECIFIED")
         groups[key].append(payload)
     container_rows = container_index.get("files", [])
     containers = [container_payload(root, row) for row in container_rows]
