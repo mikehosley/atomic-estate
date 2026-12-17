@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/native-entity-index.schema.json",
+  "title": "Native Entity Adapter Index",
+  "description": "Explicit read-only address index for existing native Skills Bank atoms and authority-native curriculum identifiers. It does not re-key source records.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "index_version",
+    "source_commit",
+    "generated_at",
+    "canonical_atom_ids",
+    "native_standard_ids"
+  ],
+  "properties": {
+    "index_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "canonical_atom_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "native_standard_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}
