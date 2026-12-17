@@ -92,6 +92,12 @@ python v2/tools/process_substrates.py \
 ## Outputs
 
 - `PURGATORY.json`: held volumes, unsupported formats, and technical holds, with hashes and reasons.
+- `substrates/sha256/`: content-addressed source snapshots copied without modifying the original source files.
+- `registry/substrates.json`: immutable substrate records with source hashes, rights-decision references, and snapshot URIs.
+- `registry/anchors.json`: stable anchor IDs bound to a substrate ID and source SHA-256, with extraction sequence and format-specific coordinates.
+- `registry/extracted-blocks.json`: recoverable extracted text and its SHA-256, keyed by anchor ID.
+
+A successful extraction is not yet a semantic instructional atom. Anchors identify extracted source blocks; atomization is a later stage. The snapshot directory is the preserved source copy for this build, and the registry records are build outputs rather than mutable source files.
 - `processing-report.json`: complete inventory and processing counts.
 - `supplemental/<objective-id>.md`: rights-cleared candidate excerpts grouped by suggested objective, retaining source hash, excerpt hash, adjudication ID, judge, and conditions.
 - `unmatched-review.json`: count of blocks needing alignment review. Unmatched content is retained, never discarded due to a weak match.
