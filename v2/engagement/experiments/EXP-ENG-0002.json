@@ -1,0 +1,65 @@
+{
+  "experiment_id": "EXP-ENG-0002",
+  "method_id": "MTH-ENG-0005",
+  "method_version": "0.1.1",
+  "status": "planned",
+  "question": "Does a structured jigsaw sequence improve the distribution of accountable participation without reducing individual comprehension compared with an equivalent teacher-led lesson?",
+  "audience": {
+    "segment": "Secondary classroom learners completing a divisible English or humanities topic",
+    "sample_size": 10,
+    "sampling_method": "One intact class as a feasibility pilot; record actual attendance and analysed denominator before interpreting results."
+  },
+  "context": {
+    "medium": "classroom",
+    "setting": "Single-class bounded lesson with teacher oversight and individual assessment",
+    "period": "One baseline lesson and one intervention lesson, followed by an individual delayed check within seven days."
+  },
+  "design": {
+    "design_type": "pre_post",
+    "baseline": "Record participation distribution and individual whole-topic comprehension on an equivalent teacher-led lesson before the jigsaw lesson.",
+    "comparison": "Compare individual participation opportunities and equivalent individual comprehension checks across the baseline and jigsaw lessons.",
+    "confounders": [
+      "Topic and segment difficulty",
+      "Prior knowledge",
+      "Attendance and class composition",
+      "Group size and peer dynamics",
+      "Teacher prompts and time on task",
+      "Language proficiency and confidence"
+    ]
+  },
+  "measures": [
+    {
+      "outcome": "participation",
+      "instrument": "Teacher observation tally by learner code; aggregate only",
+      "operational_definition": "Count of learners making at least one substantive contribution and distribution of contributions across groups; no names stored in repository.",
+      "collection_window": "During both baseline and intervention lessons."
+    },
+    {
+      "outcome": "knowledge_acquisition",
+      "instrument": "Parallel individual whole-topic assessment",
+      "operational_definition": "Score on a pre-specified rubric covering all essential topic segments; report denominator and rubric version.",
+      "collection_window": "Immediately after each lesson."
+    },
+    {
+      "outcome": "retrieval_comprehension",
+      "instrument": "Short delayed individual retrieval check",
+      "operational_definition": "Proportion of target concepts accurately retrieved and explained using a locked scoring guide.",
+      "collection_window": "Within seven days after the intervention lesson."
+    }
+  ],
+  "results": [],
+  "limitations": [
+    "Feasibility pilot only; one intact class cannot establish general effectiveness.",
+    "Pre/post comparison is vulnerable to topic and order effects.",
+    "Do not store learner names, raw student work or identifiable audio/video in GitHub.",
+    "Teacher observation requires a clear coding guide and, where practical, a second observer."
+  ],
+  "audit_events": [
+    {
+      "event": "planned",
+      "at": "2026-12-17T00:00:00Z",
+      "actor": "AE2 Engagement engineering",
+      "previous_record_sha256": null
+    }
+  ]
+}
