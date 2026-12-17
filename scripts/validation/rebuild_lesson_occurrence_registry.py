@@ -15,18 +15,23 @@ def fm(raw):
  if not isinstance(obj,dict): raise ValueError("frontmatter_not_mapping")
  return obj
 def main():
- atom_ids=set()
+ atom_ids=set();errors=[];source_scan=Counter()
  for p in ATOM_ROOT.rglob("*.md"):
   try:
    x=fm(p.read_text(encoding="utf-8"));aid=x.get("id") or x.get("atom_id")
-   if aid: atom_ids.add(str(aid))
-  except Exception: pass
+   if not aid: raise ValueError("missing_atom_id")
+   atom_ids.add(str(aid));source_scan["markdown_files_validated"]+=1
+  except Exception as e:
+   errors.append({"path":p.relative_to(ROOT).as_posix(),"error":"source_atom_scan_failed","detail":str(e)})
  for p in STRUCTURED.rglob("*.json"):
   try:
    x=json.loads(p.read_text(encoding="utf-8"))
-   if x.get("atom_id"): atom_ids.add(str(x["atom_id"]))
-  except Exception: pass
- records=[];errors=[];seen=defaultdict(list);by_grade=Counter();by_kind=Counter();by_disposition=Counter();counts=Counter()
+   if not isinstance(x,dict): raise ValueError("structured_atom_not_object")
+   if not x.get("atom_id"): raise ValueError("missing_atom_id")
+   atom_ids.add(str(x["atom_id"]));source_scan["structured_files_validated"]+=1
+  except Exception as e:
+   errors.append({"path":p.relative_to(ROOT).as_posix(),"error":"structured_atom_scan_failed","detail":str(e)})
+ records=[];seen=defaultdict(list);by_grade=Counter();by_kind=Counter();by_disposition=Counter();counts=Counter()
  files=sorted(p for p in OCC_ROOT.rglob("*.md") if "/records/" in p.as_posix())
  for p in files:
   rel=p.relative_to(ROOT).as_posix()
@@ -56,15 +61,15 @@ def main():
  if len(files)!=len(records): errors.append({"error":"unparsed_occurrence_file_count","files":len(files),"records":len(records)})
  output={"registry":"Atomic Estate — Senior Lesson Occurrence Registry","assembled":"2026-12-17",
   "identity_rule":"Occurrence keys are grade-scoped lesson-instance identifiers, not canonical knowledge Atom IDs. Each occurrence references an existing anchor Atom when supported; explicit NOT-YET-SUPPORTED anchors remain open exceptions and are never promoted into Atom identities.",
-  "record_count":len(records),"unique_occurrence_ids":len(seen),"anchor_resolution_counts":dict(counts),"counts_by_grade":dict(sorted(by_grade.items())),
+  "record_count":len(records),"unique_occurrence_keys":len(seen),"source_scan_counts":dict(source_scan),"anchor_resolution_counts":dict(counts),"counts_by_grade":dict(sorted(by_grade.items())),
   "counts_by_kind":dict(sorted(by_kind.items())),"counts_by_disposition":dict(sorted(by_disposition.items())),
   "errors":errors,"records":sorted(records,key=lambda x:(str(x["grade"]),str(x["lesson"]),x["occurrence_id"]))}
  if errors:
-  print(json.dumps({"status":"FAIL","record_count":len(records),"unique_occurrence_ids":len(seen),"error_count":len(errors),"errors":errors[:100]},indent=2));return 1
+  print(json.dumps({"status":"FAIL","record_count":len(records),"unique_occurrence_keys":len(seen),"source_scan_counts":dict(source_scan),"error_count":len(errors),"errors":errors[:100]},indent=2));return 1
  dest=ROOT/"index/senior-lesson-occurrence-registry-2026-12-17.json";dest.parent.mkdir(parents=True,exist_ok=True)
  dest.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- print(json.dumps({"status":"PASS_WITH_EXPLICIT_HOLDS" if counts["anchor_not_yet_supported"] else "PASS","record_count":len(records),"unique_occurrence_ids":len(seen),
-  "anchor_resolution_counts":dict(counts),"counts_by_grade":output["counts_by_grade"],"counts_by_kind":output["counts_by_kind"],
+ print(json.dumps({"status":"PASS_WITH_EXPLICIT_HOLDS" if counts["anchor_not_yet_supported"] else "PASS","record_count":len(records),"unique_occurrence_keys":len(seen),
+  "source_scan_counts":dict(source_scan),"anchor_resolution_counts":dict(counts),"counts_by_grade":output["counts_by_grade"],"counts_by_kind":output["counts_by_kind"],
   "counts_by_disposition":output["counts_by_disposition"],"output":dest.relative_to(ROOT).as_posix()},indent=2))
  return 0
 if __name__=="__main__":sys.exit(main())
