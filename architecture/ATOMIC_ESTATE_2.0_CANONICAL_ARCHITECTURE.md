@@ -136,6 +136,7 @@ The following machine-readable contracts now exist:
 - `canonical/schemas/agent-access-policy.schema.json` — public-read/proposal-only default; no private-runtime scope or direct-write mode.
 - `canonical/schemas/delivery-asset.schema.json` — versioned video, YouTube, lesson, handout, teacher-guide and SaaS assets.
 - `canonical/schemas/localization-overlay.schema.json` — locale overlays that reference existing Atom IDs.
+- `canonical/schemas/lesson-occurrence.schema.json` — grade-scoped lesson occurrence records with typed Atom/code anchors, separate from Atom identity.
 
 The schema test suite checks Draft 2020-12 validity, positive fixtures, and negative privacy/authority fixtures. These schemas are contracts, not proof of runtime enforcement. Consent services, evidence vault controls, retention/deletion execution, identity/access management, publisher rights checks, platform withdrawal, audit-log integrity and private runtime isolation still require implementation and operational verification.
 
