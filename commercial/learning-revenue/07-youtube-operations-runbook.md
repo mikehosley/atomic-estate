@@ -142,6 +142,20 @@ One clear idea, readable at phone size, matched to actual content, using approve
 ### Channel and playlist assignment
 Every video is assigned to the channel whose charter matches its primary audience, purpose, language/market and safeguarding profile. Record the channel ID in the video register before production. Do not cross-post by default; assess rights, audience fit, duplication and platform-policy implications for each distribution. Within each channel, every published video belongs to an approved playlist or has a documented reason not to. Playlists organise content inside a channel; they do not replace a needed channel boundary.
 
+## 5A. Multi-channel portfolio operations
+
+The publishing operation may manage multiple channels under the portfolio architecture. Each channel must have its own charter, accountable operator, editorial owner, audience definition, safeguarding profile, brand status and channel register entry.
+
+A central production factory may supply multiple channels, but distribution is channel-specific:
+- assign a channel ID at brief intake;
+- validate that the content fits that channel's charter and audience;
+- apply the channel's approved brand, metadata and audience settings;
+- record any cross-post or localisation as a separate distribution decision;
+- keep channel-level analytics separate while allowing portfolio-level aggregation;
+- review duplicate uploads, audience overlap, moderation load and channel health.
+
+Do not use one channel's approval as approval for another channel. Do not share credentials or assume the same operator across channels. A central publishing team may administer several channels only with explicit role-based access and documented authority.
+
 ## 6. Channel access, security and continuity
 
 - Use an organisation-controlled Google account arrangement appropriate to the actual legal operator.
@@ -200,7 +214,7 @@ Maintain structured records, preferably in a spreadsheet or database:
 
 1. **Channel register:** Channel ID, public name, URL, legal operator, owner, country setting, account admins, status and review date.
 2. **Brand register:** master/series identity, owner, clearance, handles, assets and status.
-3. **Video register:** Video ID, lesson/source IDs, script and asset versions, playlist, audience, disclosure, approvals, URL, publication date and status.
+3. **Video register:** Video ID, channel ID, lesson/source IDs, script and asset versions, playlist, audience, disclosure, approvals, URL, publication date and status.
 4. **Rights register:** creator-to-parent instrument, parent-to-subsidiary licence, asset permissions, scope, term, territory, sublicensing and termination status.
 5. **Production register:** roles, dates, versions, costs, blockers and defects.
 6. **Incident/correction register:** severity, report, decision, action, owner and closure evidence.
