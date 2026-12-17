@@ -31,6 +31,7 @@ SCHEMA_FILES = [
     "manifest.schema.json",
     "native-entity-index.schema.json",
     "curriculum_standard.schema.json",
+    "curriculum-overlay.schema.json",
 ]
 
 DATA_DIRS = {
@@ -38,6 +39,7 @@ DATA_DIRS = {
     "anchor": ("anchors", "anchor_id"),
     "atom": ("atoms", "atom_id"),
     "standard": ("standards", "standard_id"),
+    "overlay": ("overlays", "relationship_id"),
     "scope": ("scopes", "scope_id"),
     "manifest": ("manifests", "manifest_id"),
     "edge": ("edges", "edge_id"),
@@ -187,6 +189,7 @@ def validate_data(schemas: dict[str, dict], registry: dict, data_root: Path, err
         "edges": schemas.get("edge.schema.json"),
         "manifests": schemas.get("manifest.schema.json"),
         "standards": schemas.get("curriculum_standard.schema.json"),
+        "overlays": schemas.get("curriculum-overlay.schema.json"),
     }
     for folder_name, schema in schema_for.items():
         folder = data_root / folder_name
