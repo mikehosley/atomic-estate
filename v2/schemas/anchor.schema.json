@@ -149,6 +149,10 @@
     "created_at": {
       "type": "string",
       "format": "date-time"
+    },
+    "extraction_artifact_uri": {
+      "type": "string",
+      "format": "uri"
     }
   }
 }
