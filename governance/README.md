@@ -12,6 +12,7 @@
 - `exceptions/*.yaml`: exception instances, each validated against the exception schema.
 - `gate_policy.schema.json`: machine-readable policy contract for the 24 lifecycle gates.
 - `gate_policy.yaml`: deliberately incomplete DRAFT registry; it is not release authority.
+- `release_blockers.schema.json` and `release_blockers.yaml`: evidence-linked inventory of production-release blockers documented in the canonical architecture; the register keeps release status at HOLD.
 - `audit.events.jsonl`: optional append-only event stream, validated line-by-line when present.
 
 No `skill_id`, `skill_ids`, Skill Node identity, or parallel knowledge registry is defined by these contracts.
@@ -32,6 +33,12 @@ This is tamper-evidence, not authorization. It does not prove that an actor was 
 `governance-contract-audit.yml` runs on relevant pushes, pull requests and manual dispatch. It has read-only repository permissions and does not replace or modify the existing Atom packet audit workflow.
 
 The validator checks JSON Schema Draft 2020-12 validity, positive fixtures, rejection of a parallel `skill_ids` manifest field, exception YAML, and audit-chain integrity.
+
+## Production release blocker register
+
+The release blocker register records only blockers already stated in the canonical architecture, with source locators and next actions. It currently tracks the documented IELTS provenance exceptions, Year 10 same-ID conflicts, unsupported senior lesson anchors, private-runtime and data-governance controls, repository protection/publication approval verification, and rights/quality review of released assets.
+
+The validator rejects duplicate blocker IDs, source references that diverge from the declared authority, and any attempt to change the register's release status away from HOLD. A blocker marked VERIFIED is not, by itself, a release authorization. The register does not invent owners, deadlines, acceptance criteria, or completion evidence.
 
 ## Deliberately not asserted yet
 
