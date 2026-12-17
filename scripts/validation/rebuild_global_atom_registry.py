@@ -43,6 +43,7 @@ def main():
  output={"registry":"Atomic Estate — Global Canonical Atom Address Registry","assembled":"2026-12-17",
   "identity_rule":"One canonical Atom ID per knowledge unit across source-native and structured record profiles. Serialization profile is metadata, not a second identity.",
   "record_count":len(records),"unique_atom_ids":len(seen),
+  "physical_record_counts":{"source_native_markdown":sum(1 for x in records if x["record_profile"]=="source_native_markdown"),"canonical_scsa_y1_y9_mirror_markdown":len(mirror_paths),"structured_lexical_json":sum(1 for x in records if x["record_profile"]=="structured_lexical_json")},
   "counts_by_profile":{k:sum(1 for x in records if x["record_profile"]==k) for k in ("source_native_markdown","structured_lexical_json")},
   "errors":errors,"records":sorted(records,key=lambda x:x["atom_id"])}
  if errors:
@@ -50,6 +51,6 @@ def main():
  dest=ROOT/"index/atom-address-registry-2026-12-17.json";dest.parent.mkdir(parents=True,exist_ok=True)
  dest.write_text(json.dumps(output,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(json.dumps({"status":"PASS","record_count":len(records),"unique_atom_ids":len(seen),
-  "counts_by_profile":output["counts_by_profile"],"output":dest.relative_to(ROOT).as_posix()},indent=2))
+  "counts_by_profile":output["counts_by_profile"],"physical_record_counts":output["physical_record_counts"],"mirror_links_verified":sum(len(x.get("mirror_paths",[])) for x in records),"output":dest.relative_to(ROOT).as_posix()},indent=2))
  return 0
 if __name__=="__main__":sys.exit(main())
