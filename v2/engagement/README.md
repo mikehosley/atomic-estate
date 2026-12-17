@@ -3,6 +3,10 @@
 **Status:** Development; isolated branch  
 **Authority:** Engagement silo owns engagement methods and engagement evidence only. It does not own curriculum standards, voice-processing records, or objective learning-outcome judgements.
 
+## Governing charter
+
+The silo is governed by [AE2-ENG-CHARTER-001 v1.0.0](governance/AE2-ENG-CHARTER-001.md), subordinate to AE2-GOV-001. The charter defines scope, authority, evidence rules, lifecycle, measurement, experimentation, security boundaries, and acceptance criteria.
+
 ## Operating model
 
 The silo is an evidence-producing system, not a tips library:
