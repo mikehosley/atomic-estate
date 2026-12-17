@@ -50,6 +50,14 @@ Each run must carry an explicit profile manifest with:
 
 A profile that is not configured or whose rights disposition is unresolved may be inventoried, but cannot be used to publish an alignment claim.
 
+### 2.4 Directional governance transition
+
+The existing canonical configuration `canonical/schemas/master-schema-controller-config.json` records a 15 December 2026 owner ruling in which SCSA is described as the proof/quarry estate and its lessons are applied to Cambridge. The current 17 December 2026 work instruction explicitly requests Cambridge overlay logic and extraction to SCSA.
+
+For this workstream, the current instruction is treated as a newer, scoped directional decision: Cambridge 0058 evidence and instructional records may be extracted, classified and proposed for SCSA-facing alignment. This does not silently rewrite the 15 December configuration or imply that every Cambridge record maps to SCSA. The earlier ruling remains preserved as historical governance evidence; any estate-wide change to the master authority configuration requires a separately versioned decision.
+
+Oxford remains an independent standards/objective authority in the Masterclass and is not folded into either Cambridge or SCSA.
+
 ## 3. Overlay semantics
 
 The overlay has three distinct relationship classes:
