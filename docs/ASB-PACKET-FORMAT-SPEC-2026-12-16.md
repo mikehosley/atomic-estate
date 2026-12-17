@@ -23,9 +23,14 @@ receiver verify it arrived true.
 
 The unit of record is the **atom**: the smallest sensible teachable sense.
 
-- Canonical address (atom ID): `ATOM-<FAMILY>-<NNNNNN>`, matching
-  `^ATOM-[A-Z]{3,6}-[0-9]{6}$`. The ordinal is zero-padded to six digits and
-  is stable for the life of the record.
+- Canonical address (atom ID): the stable ID assigned by the authoritative
+  Atom catalogue. Existing IDs (including `DH01`, `S01`, and the established
+  remedial-bank IDs) remain canonical and are not renamed, prefixed, or
+  duplicated. `ATOM-<FAMILY>-<NNNNNN>` is a valid lexical-entry namespace
+  where that namespace is already assigned; it is not a universal rewrite
+  rule for the estate. A packet carries the Atom's existing ID unchanged.
+  Filenames, lesson occurrences, delivery events, and assessment events are
+  not Atom identities.
 - **Family codes** (the address's routing prefix):
 
   | Code | Family |
@@ -52,7 +57,15 @@ The unit of record is the **atom**: the smallest sensible teachable sense.
 
 ## 2. The header (ASB-PACKET-1)
 
-Every record carries a `packet_header` object:
+Every record serialized as an **ASB-PACKET-1 packet** carries a
+`packet_header` object. The packet header is the transport/verification
+metadata for an existing Atom; it does not create a second identity. The
+canonical Atom store may retain its source-native representation (including
+Markdown frontmatter) until packetization. At packet creation, the envelope
+must carry the exact canonical Atom ID and the complete header below. A
+record without a complete header is not a valid ASB-PACKET-1 packet and must
+remain explicitly `PRE_PACKET`; it must not be silently represented as
+production packet stock.
 
 ```json
 "packet_header": {
@@ -200,7 +213,34 @@ Entries are completed **by measurement, never by fabrication**; where an
 entry's measurement basis differs from the register's original basis, the
 method is stated on the entry's face.
 
-## 7. What this specification is not
+## 7. Identity, source records, and packetization
+
+The estate has one canonical Atom identity, governed by its authoritative
+catalogue and reconciled indexes. Source-native Atom records are not required
+to adopt the lexical-entry JSON field name `atom_id`; for example, the
+Markdown Atom profile uses `id`. When a record is packetized, the packet
+header's identity reference must equal that source record's `id` exactly.
+No alias, generated UUID, prefixed surrogate, or second Skill Node identity
+may be introduced to bridge representations.
+
+`canonical/schemas/atomic_skills_bank_entry.schema.json` is the schema for
+the structured lexical-entry record shape. Its `atom_id` pattern is scoped to
+that lexical-entry namespace and must not be used to invalidate or rewrite
+catalogued Markdown Atom IDs. The schema is not, by itself, a schema for all
+Markdown Atom files. Each source-native profile must be validated against its
+own structural rules, while all profiles reconcile to the same canonical
+Atom ID registry.
+
+Packetization is a governed transformation, not a mass frontmatter edit.
+Verification hashes, substrate locators, prerequisite edges, routing
+pointers, priority classifications, review dates, and reviewer identities
+must be measured or evidenced from authoritative sources. They must never be
+fabricated from prose or filled with guessed defaults. Missing values remain
+explicit exceptions and block packet release. A packet may be released only
+after its identity, payload hash, downward provenance, dependencies, sequence
+and priority have passed deterministic checks.
+
+## 8. What this specification is not
 
 This specification publishes the *shape* of the block, not the concrete.
 The bank itself — its records, its substrate bodies, and its working
