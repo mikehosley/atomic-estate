@@ -14,6 +14,7 @@ The rights register is keyed by source-relative path. Every release or exclusion
 - `decided_at`: timestamp
 - `rationale`: reasoned decision
 - `evidence`: rights evidence or evidence reference
+- `rights_status`: explicit classification: `public_domain`, `open_license`, `licensed_internal`, or `restricted`; it must agree with the adjudication status
 
 Conditional approval additionally requires a non-empty `conditions` array. The conditions are carried into each supplemental candidate for downstream enforcement and human review. This first version does not interpret arbitrary license conditions; if conditions cannot be operationalized, keep the volume in Purgatory pending a more specific rule.
 
@@ -27,7 +28,8 @@ Example:
     "decision_id": "RIGHTS-2026-0001",
     "decided_at": "2026-12-17T08:00:00Z",
     "rationale": "Verified public-domain status in the applicable jurisdiction.",
-    "evidence": ["evidence/public-domain-record-a.pdf"]
+    "evidence": ["evidence/public-domain-record-a.pdf"],
+    "rights_status": "public_domain"
   },
   "volume-b.html": {
     "status": "JUDGED_CONDITIONAL",
@@ -36,7 +38,8 @@ Example:
     "decided_at": "2026-12-17T08:05:00Z",
     "rationale": "Written license permits internal educational adaptation.",
     "evidence": ["evidence/license-b.pdf"],
-    "conditions": ["internal educational use only", "retain attribution"]
+    "conditions": ["internal educational use only", "retain attribution"],
+    "rights_status": "licensed_internal"
   },
   "volume-c.pdf": {
     "status": "PURGATORY",
@@ -48,7 +51,8 @@ Example:
     "decision_id": "RIGHTS-2026-0003",
     "decided_at": "2026-12-17T08:10:00Z",
     "rationale": "No permission for reproduction or adaptation.",
-    "evidence": ["evidence/rights-review-d.pdf"]
+    "evidence": ["evidence/rights-review-d.pdf"],
+    "rights_status": "restricted"
   }
 }
 ```
