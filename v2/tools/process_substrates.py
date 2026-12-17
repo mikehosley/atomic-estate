@@ -34,7 +34,7 @@ def normalize(text: str) -> str:
 def extract(path: Path) -> list[dict]:
     text = normalize(path.read_text(encoding="utf-8"))
     if path.suffix.lower() in {".html", ".htm"}:
-        text = re.sub(r"(?is)<(script|style).*?>.*?</\\1>", " ", text)
+        text = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", text)
         text = re.sub(r"(?s)<[^>]+>", "\n", text)
         text = (text.replace("&nbsp;", " ").replace("&amp;", "&")
                     .replace("&lt;", "<").replace("&gt;", ">"))
