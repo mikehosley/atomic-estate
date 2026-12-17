@@ -26,6 +26,8 @@
         "entity_type": {
           "enum": [
             "atom",
+            "canonical_atom",
+            "native_standard",
             "standard",
             "scope",
             "substrate",
