@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/schemas/delivery-asset.schema.json",
+  "title": "Atomic Estate Delivery Asset",
+  "type": "object",
+  "additionalProperties": false,
+  "description": "Versioned distribution asset linked to canonical Atom IDs. Publication is gated by rights, human review and provenance. Views/engagement do not imply mastery.",
+  "required": [
+    "asset_id",
+    "asset_type",
+    "version",
+    "atom_ids",
+    "title",
+    "locale",
+    "rights_ref",
+    "source_refs",
+    "created_at",
+    "release_state"
+  ],
+  "properties": {
+    "asset_id": {
+      "type": "string"
+    },
+    "asset_type": {
+      "enum": [
+        "VIDEO",
+        "YOUTUBE_VIDEO",
+        "LESSON_PACKAGE",
+        "HANDOUT",
+        "TEACHER_GUIDE",
+        "SAAS_MODULE",
+        "AUDIO_LEARNING_ASSET"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "atom_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "title": {
+      "type": "string"
+    },
+    "locale": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$"
+    },
+    "description": {
+      "type": "string"
+    },
+    "platform_asset_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "public_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "rights_ref": {
+      "type": "string"
+    },
+    "source_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "credits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "transcript_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "caption_track_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "localization_overlay_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "review_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewed_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "release_state": {
+      "enum": [
+        "DRAFT",
+        "RIGHTS_HOLD",
+        "IN_REVIEW",
+        "APPROVED",
+        "PUBLISHED",
+        "WITHDRAWN"
+      ]
+    },
+    "engagement_metrics_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Separate analytics pointer; never interpreted as learning outcome."
+    }
+  }
+}
