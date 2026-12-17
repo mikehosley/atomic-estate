@@ -53,7 +53,28 @@ def main():
                 if ident in ids: errors.append(f"{path}: duplicate registry entry {ident}")
                 ids.add(ident)
                 target=args.root.parent.parent/item["path"] if item.get("path","").startswith("v2/") else None
-                if target is None or not target.is_file(): errors.append(f"{path}: missing method target {item.get('path')}")
+                if target is None or not target.is_file():
+                    errors.append(f"{path}: missing method target {item.get('path')}")
+                else:
+                    target_record=load(target)
+                    if target_record.get("method_id") != item.get("method_id"):
+                        errors.append(f"{path}: method identity mismatch for {item.get('path')}")
+                    if target_record.get("record_version") != item.get("record_version"):
+                        errors.append(f"{path}: method version mismatch for {item.get('path')}")
+            experiment_ids=set()
+            for item in reg.get("experiments",[]):
+                ident=item.get("experiment_id")
+                if ident in experiment_ids: errors.append(f"{path}: duplicate experiment registry identity {ident}")
+                experiment_ids.add(ident)
+                target=args.root.parent.parent/item["path"] if item.get("path","").startswith("v2/") else None
+                if target is None or not target.is_file():
+                    errors.append(f"{path}: missing experiment target {item.get('path')}")
+                else:
+                    target_record=load(target)
+                    if target_record.get("experiment_id") != ident:
+                        errors.append(f"{path}: experiment identity mismatch for {item.get('path')}")
+                    if target_record.get("method_id") != item.get("method_id"):
+                        errors.append(f"{path}: experiment method mismatch for {item.get('path')}")
         except Exception as exc: errors.append(f"{path}: invalid registry: {exc}")
     if errors:
         print("\n".join("FAIL: "+e for e in errors)); return 2
