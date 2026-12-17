@@ -19,6 +19,10 @@ class SubstrateAnchorRegistryTests(unittest.TestCase):
                 "judge_id": "reviewer-1", "rights_status": "licensed_internal"}
             out = root / "build"
             substrate, anchors, records = register_volume(source, "lesson.md", digest, blocks, decision, out)
+            write_registry(out, [substrate], anchors, records)
+            from validate_substrate_registry import validate
+            schema_root = Path(__file__).resolve().parents[1] / "v2" / "schemas"
+            self.assertEqual(validate(out, schema_root), [])
             self.assertEqual(source.read_bytes(), original)
             snapshot = Path(substrate["storage_uri"].replace("file://", ""))
             self.assertTrue(snapshot.exists())
