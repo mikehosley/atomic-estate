@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   inventory:
@@ -30,6 +30,15 @@ jobs:
       - name: Rebuild complete Atom address index
         run: |
           python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json
+      - name: Commit refreshed canonical Atom address index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index/rebuild-atom-address-index-2026-12-17.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Rebuild canonical Atom address index from source corpus'
+            git push
+          fi
       - name: Upload machine-readable audit and rebuilt index
         if: always()
         uses: actions/upload-artifact@v4
