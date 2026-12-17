@@ -186,6 +186,7 @@ def validate_data(schemas: dict[str, dict], registry: dict, data_root: Path, err
         "atoms": schemas.get("instructional_atom.schema.json"),
         "edges": schemas.get("edge.schema.json"),
         "manifests": schemas.get("manifest.schema.json"),
+        "standards": schemas.get("curriculum_standard.schema.json"),
     }
     for folder_name, schema in schema_for.items():
         folder = data_root / folder_name
