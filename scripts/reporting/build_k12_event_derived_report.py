@@ -118,9 +118,10 @@ def build_report(data: dict[str, Any], as_of: str) -> dict[str, Any]:
     if parent_union != parent_ids:
         raise ValueError("parent learner partitions do not reconcile to parent projection IDs")
 
+    is_synthetic = bool(events) and all(e.get("synthetic") is True for e in events)
     return {
         "dataset_id": data.get("dataset_id"),
-        "synthetic": True,
+        "synthetic": is_synthetic,
         "as_of": cutoff.isoformat().replace("+00:00", "Z"),
         "filtered_event_count": len(filtered),
         "filtered_event_ids": sorted(filtered_ids),
