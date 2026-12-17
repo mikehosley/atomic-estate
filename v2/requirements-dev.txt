@@ -1,1 +1,1 @@
-jsonschema==4.23.0
+jsonschema==4.23.0\npypdf==5.1.0\npython-docx==1.1.2\nopenpyxl==3.1.5\npython-pptx==1.0.2\nPillow==11.0.0\npytesseract==0.3.13\n
