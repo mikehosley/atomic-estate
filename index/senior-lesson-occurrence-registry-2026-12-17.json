@@ -1,7 +1,7 @@
 {
   "registry": "Atomic Estate — Senior Lesson Occurrence Registry",
   "assembled": "2026-12-17",
-  "identity_rule": "Occurrence keys are grade-scoped lesson-instance identifiers, not canonical knowledge Atom IDs. Each occurrence references an existing anchor Atom when supported; explicit NOT-YET-SUPPORTED anchors remain open exceptions and are never promoted into Atom identities.",
+  "identity_rule": "Occurrence keys are grade-scoped lesson-instance identifiers, not canonical knowledge Atom IDs. Anchor references are typed: code anchors resolve against the SCSA spine; atom anchors resolve against the canonical Atom registry. Explicit NOT-YET-SUPPORTED anchors remain open exceptions and are never promoted into Atom identities.",
   "record_count": 4771,
   "unique_occurrence_ids": 4771,
   "anchor_resolution_counts": {
