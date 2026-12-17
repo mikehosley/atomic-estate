@@ -44,7 +44,7 @@ def main() -> int:
     by_id = defaultdict(list)
     source_files = sorted(ATOM_ROOT.rglob("*.md")) if ATOM_ROOT.exists() else []
     catalogue_files = {p.name: p for p in CATALOGUE_ROOT.iterdir() if p.is_file()} if CATALOGUE_ROOT.exists() else {}
-    catalogue_json = {}
+    catalogue_json = defaultdict(list)
     for name, path in catalogue_files.items():
         if path.suffix.lower() == ".json":
             try:
@@ -79,7 +79,8 @@ def main() -> int:
             errors.append({"path": rel, "error": "required_frontmatter_gaps", "fields": missing})
         source_ref = meta.get("catalogue_source")
         if source_ref:
-            if Path(str(source_ref)).name not in catalogue_files:
+            source_name = Path(str(source_ref).split(" — ", 1)[0]).name
+            if source_name not in catalogue_files:
                 counts["unresolved_catalogue_source"] += 1
                 warnings.append({"path": rel, "error": "catalogue_source_not_in_repository",
                                  "catalogue_source": source_ref,
@@ -151,8 +152,13 @@ def main() -> int:
 
     # Canonical Y1-9 copies are a separate publication surface; report counts
     # without treating a matching ID across source and mirror as a duplicate.
-    mirror_files = sorted(p for p in CANONICAL_ROOT.rglob("*.md")
-                          if "/records/" in p.relative_to(CANONICAL_ROOT).as_posix()) if CANONICAL_ROOT.exists() else []
+    mirror_files = sorted(
+        p for p in CANONICAL_ROOT.rglob("*.md")
+        if p.relative_to(CANONICAL_ROOT).parts
+        and p.relative_to(CANONICAL_ROOT).parts[0] in {f"y{i}" for i in range(1, 10)}
+        and "records" in p.relative_to(CANONICAL_ROOT).parts
+        and "superseded" not in p.relative_to(CANONICAL_ROOT).parts
+    ) if CANONICAL_ROOT.exists() else []
     mirror_ids = defaultdict(list)
     for path in mirror_files:
         try:
