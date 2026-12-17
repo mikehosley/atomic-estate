@@ -109,6 +109,25 @@ def main():
     gate_policy = yaml.safe_load((GOV / "gate_policy.yaml").read_text(encoding="utf-8"))
     release_blockers = yaml.safe_load((GOV / "release_blockers.yaml").read_text(encoding="utf-8"))
     validate_release_blockers(release_blockers, schemas["release_blockers"], "governance/release_blockers.yaml")
+    unsubstantiated_verified_fixture = dict(
+        release_blockers,
+        blockers=[dict(release_blockers["blockers"][0], status="VERIFIED")]
+    )
+    try:
+        validate_release_blockers(unsubstantiated_verified_fixture, schemas["release_blockers"], "negative-unsubstantiated-verification-fixture")
+    except ValidationError:
+        pass
+    else:
+        raise AssertionError("VERIFIED blocker without resolution evidence was accepted")
+    evidence_backed_verified_fixture = dict(
+        release_blockers,
+        blockers=[dict(
+            release_blockers["blockers"][0],
+            status="VERIFIED",
+            resolution_evidence_refs=["fixture-only:verification-evidence"]
+        )]
+    )
+    validate_release_blockers(evidence_backed_verified_fixture, schemas["release_blockers"], "positive-evidence-backed-verification-fixture")
     duplicate_blocker_fixture = dict(
         release_blockers,
         blockers=release_blockers["blockers"] + [dict(release_blockers["blockers"][0])]
@@ -226,6 +245,8 @@ def main():
         "status": "PASS", "schemas_checked": len(schemas),
         "release_blocker_register": "PASS",
         "duplicate_release_blocker_rejected": "PASS",
+        "verified_blocker_requires_resolution_evidence": "PASS",
+        "evidence_backed_verification_fixture": "PASS",
         "release_promotion_without_authority_rejected": "PASS",
         "gate_policy_draft_schema": "PASS",
         "incomplete_policy_approval_rejected": "PASS",
