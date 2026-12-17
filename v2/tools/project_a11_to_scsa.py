@@ -152,7 +152,7 @@ def main() -> int:
     source = json.loads(args.source.read_text(encoding="utf-8"))
     result = project(source, args.source.as_posix(), args.source_blob_sha)
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    args.out.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result["metadata"], ensure_ascii=False, indent=2))
     return 0
 
