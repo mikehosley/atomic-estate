@@ -16,18 +16,18 @@ def canonical_hash(node: dict) -> str:
     canonical = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
     return "sha256:" + hashlib.sha256(canonical).hexdigest()
 
-def published_immutability_check(base_ref: str) -> list[str]:
+def published_immutability_check(base_ref: str, root: Path = ROOT) -> list[str]:
     """Reject modification or deletion of any node published in base_ref."""
     errors=[]
     try:
         names=subprocess.run(["git","ls-tree","-r","--name-only",base_ref,"skills-bank/nodes/"],
-                             cwd=ROOT,text=True,capture_output=True,check=True).stdout.splitlines()
+                             cwd=root,text=True,capture_output=True,check=True).stdout.splitlines()
     except subprocess.CalledProcessError as exc:
         return [f"cannot inspect base ref {base_ref}: {exc.stderr.strip()}"]
     for name in names:
         if not name.endswith((".yaml",".yml")):
             continue
-        prior=subprocess.run(["git","show",f"{base_ref}:{name}"],cwd=ROOT,text=True,capture_output=True)
+        prior=subprocess.run(["git","show",f"{base_ref}:{name}"],cwd=root,text=True,capture_output=True)
         if prior.returncode:
             continue
         try:
@@ -36,7 +36,7 @@ def published_immutability_check(base_ref: str) -> list[str]:
             continue
         if not isinstance(old,dict) or old.get("status")!="read_only_published":
             continue
-        current=ROOT/name
+        current=root/name
         if not current.exists():
             errors.append(f"{name}: published node deletion is prohibited; create a superseding node instead")
         elif current.read_text(encoding="utf-8") != prior.stdout:
