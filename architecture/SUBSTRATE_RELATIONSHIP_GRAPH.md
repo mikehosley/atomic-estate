@@ -32,11 +32,11 @@ No new Atom IDs are minted. Lesson keys, framework codes, source paths and graph
 - A11 crosswalk relationships preserve verified, partial and nearest-only distinctions. Nearest-only is explicitly not coverage.
 - ASB-PACKET-1 prerequisites and remedial, reinforcement and advancement routes become typed edges.
 - Atom and lesson occurrence records connect to their source documents.
-- Unresolved anchors and missing declared targets remain explicit OPEN edges with null targets and retained unresolved reference strings.
+- Explicitly absent anchors (`anchor_type: none`) are recorded as `ANCHOR_NOT_DECLARED`, a source-verified absence rather than an unresolved relationship. `NOT-YET-SUPPORTED` anchors and missing declared targets remain explicit OPEN edges with null targets and retained unresolved reference strings.
 
 ## No forced completeness
 
-An OPEN edge is not automatically an error. It records a known source object, typed relationship, evidence, and unresolved target without fabricating a target node.
+An OPEN edge is not automatically an error. It records a known source object, typed relationship, evidence, and unresolved target without fabricating a target node. Explicit absence is different: `ANCHOR_NOT_DECLARED` records that the source intentionally supplies no anchor, and is not counted as an open relationship.
 
 Lesson placement is independent of curriculum alignment. An occurrence can be correctly located in a grade, semester and lesson while its Atom or standard anchor remains open. These dimensions must never be collapsed into one completeness score.
 
