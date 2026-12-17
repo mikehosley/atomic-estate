@@ -179,3 +179,10 @@ Clarification to the flexible daily opening: **Minute 0 begins with quiet readin
 - The teacher aims to deliver the preamble around minute five, but adjusts to the class and material.
 
 The cold start should be ready for students to begin with minimal explanation. It must be drawn from the day's approved source material; do not invent assessment content or treat OCR extraction as validation of student answers. This remains an aspiration and teacher-managed routine, not a rigid timed rule.
+
+
+## 10. K–12 contour and walkthrough standard
+
+The complete cross-grade contour and common lesson contract are maintained in `product/teacher-guides/atomic-k12-contours.md`. It applies to Kindergarten and every grade through Grade 12. The grade register in this README remains the source-status register; the contour document does not upgrade a grade's source or production status.
+
+The teacher walkthrough simulation protocol is maintained in `product/masterclass/teacher-walkthrough-simulation.md`. Every grade must receive its own recorded walkthrough outcome. Synthetic structural tests do not certify curriculum or lesson content.
