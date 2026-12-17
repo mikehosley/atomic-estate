@@ -76,11 +76,15 @@ def main() -> int:
         "parse_failures": [],
         "records": sorted(records, key=lambda x: str(x["id"]))
     }
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    try:
+        output_label = output_path.relative_to(ROOT).as_posix()
+    except ValueError:
+        output_label = str(output_path)
     print(json.dumps({"records": len(records), "unique_ids": len(set(ids)),
                       "by_source": output["counts"]["by_source"],
-                      "output": args.output.relative_to(ROOT).as_posix()}, ensure_ascii=False, indent=2))
+                      "output": output_label}, ensure_ascii=False, indent=2))
     return 0
 
 if __name__ == "__main__":
