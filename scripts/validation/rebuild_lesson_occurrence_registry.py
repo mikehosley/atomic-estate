@@ -69,7 +69,7 @@ def main():
  for k,v in duplicates.items(): errors.append({"occurrence_id":k,"error":"duplicate_occurrence_id","paths":v})
  if len(files)!=len(records): errors.append({"error":"unparsed_occurrence_file_count","files":len(files),"records":len(records)})
  output={"registry":"Atomic Estate — Senior Lesson Occurrence Registry","assembled":"2026-12-17",
-  "identity_rule":"Occurrence keys are grade-scoped lesson-instance identifiers, not canonical knowledge Atom IDs. Each occurrence references an existing anchor Atom when supported; explicit NOT-YET-SUPPORTED anchors remain open exceptions and are never promoted into Atom identities.",
+  "identity_rule":"Occurrence keys are grade-scoped lesson-instance identifiers, not canonical knowledge Atom IDs. Anchor references are typed: code anchors resolve against the SCSA spine; atom anchors resolve against the canonical Atom registry. Explicit NOT-YET-SUPPORTED anchors remain open exceptions and are never promoted into Atom identities.",
   "record_count":len(records),"unique_occurrence_ids":len(seen),"anchor_resolution_counts":dict(counts),"counts_by_grade":dict(sorted(by_grade.items())),
   "counts_by_kind":dict(sorted(by_kind.items())),"counts_by_disposition":dict(sorted(by_disposition.items())),
   "errors":errors,"records":sorted(records,key=lambda x:(str(x["grade"]),str(x["lesson"]),x["occurrence_id"]))}
