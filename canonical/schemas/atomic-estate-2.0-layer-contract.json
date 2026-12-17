@@ -312,7 +312,7 @@
   "production_readiness": {
     "status": "REPOSITORY_INTEGRITY_PASS_RELEASE_HOLD",
     "assessed_on": "2026-12-17",
-    "verified_ci_run": "https://github.com/mikehosley/atomic-estate/actions/runs/50024629646",
+    "verified_ci_run": "https://github.com/mikehosley/atomic-estate/actions/runs/50026870643",
     "verified_populations": {
       "source_native_markdown_atoms": 368,
       "structured_lexical_json_atoms": 627,
@@ -326,7 +326,9 @@
       "wa_spine_rows": 273,
       "crosswalk_atom_records": 326,
       "crosswalk_container_records": 256,
-      "cambridge_objectives": 581
+      "cambridge_objectives": 581,
+      "senior_occurrence_anchor_explicitly_not_yet_supported": 4431,
+      "senior_occurrence_anchor_missing": 0
     },
     "passing_gates": [
       "source_native_integrity",
@@ -339,7 +341,8 @@
       "privacy_and_agent_authority_negative_fixtures",
       "deterministic_address_index_rebuild",
       "canonical_y1_y9_mirror_pointer_integrity",
-      "senior_occurrence_identity_and_typed_anchor_inventory"
+      "senior_occurrence_identity_and_typed_anchor_inventory",
+      "lesson_occurrence_schema_and_4771_record_validation"
     ],
     "blocking_gates": [
       "PROV-IELTS-001",
