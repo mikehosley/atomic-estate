@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/governance/audit_event.schema.json",
+  "title": "Atomic Estate Governance Audit Event",
+  "description": "Append-only audit event. event_hash is SHA-256 of canonical JSON for the event with event_hash omitted; previous_hash links to the prior event hash. The first event uses 64 zeroes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "occurred_at", "actor_ref", "action", "target_atom_ids", "details", "previous_hash", "event_hash"],
+  "properties": {
+    "event_id": {"type": "string", "minLength": 1},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "actor_ref": {"type": "string", "minLength": 1},
+    "action": {"type": "string", "minLength": 1},
+    "target_atom_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^ATOM-[A-Z]{3,6}-[0-9]{6}$"}
+    },
+    "details": {"type": "object"},
+    "previous_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "event_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
