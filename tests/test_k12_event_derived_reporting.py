@@ -47,6 +47,16 @@ class EventDerivedReportingTests(unittest.TestCase):
         self.assertEqual(report["safeguards"]["synthetic_attainment_judgements"], 0)
         self.assertEqual(report["safeguards"]["parent_reports_released"], 0)
 
+    def test_synthetic_flag_is_derived_from_event_provenance(self):
+        report = build_report(self.fixture, "2039-12-31T23:59:59Z")
+        self.assertTrue(report["synthetic"])
+        real_like = json.loads(json.dumps(self.fixture))
+        for event in real_like["events"]:
+            event["synthetic"] = False
+        real_report = build_report(real_like, "2039-12-31T23:59:59Z")
+        self.assertFalse(real_report["synthetic"])
+        self.assertEqual(real_report["parent"]["release_status"], "NOT_RELEASED")
+
     def test_as_of_requires_timezone(self):
         with self.assertRaises(ValueError):
             parse_as_of("2026-01-01T12:00:00")
