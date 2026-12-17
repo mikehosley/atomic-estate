@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/governance/manifest.schema.json",
+  "title": "Atomic Estate Governance Manifest",
+  "description": "Cross-cutting governance manifest. Knowledge references must use existing canonical Atom IDs; this schema does not define a parallel knowledge identity.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["manifest_id", "schema_version", "created_at", "atom_ids", "source_refs", "status"],
+  "properties": {
+    "manifest_id": {"type": "string", "minLength": 1},
+    "schema_version": {"const": "AE2-GOV-MANIFEST-1"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "atom_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^ATOM-[A-Z]{3,6}-[0-9]{6}$"}
+    },
+    "source_refs": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "status": {"enum": ["DRAFT", "IN_REVIEW", "APPROVED", "SUPERSEDED"]},
+    "notes": {"type": "string"}
+  }
+}
