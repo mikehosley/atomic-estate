@@ -163,3 +163,10 @@ For each grade report:
 10. outcome and reviewer.
 
 The overall K–12 report must list all thirteen grade outcomes. No blank grade may be silently treated as passed.
+
+
+## 9. Completed synthetic walkthrough findings
+
+The first desk-based five-teacher / five-student K–12 simulation is recorded in `product/masterclass/k12-teacher-student-walkthrough-findings.md`.
+
+It covers five teacher archetypes and five student archetypes across Kindergarten and Grades 1–12, with 65 teacher-profile/grade passes, 65 student-profile/grade passes and thirteen grade-level handoff reviews. It is explicitly a synthetic, document-based simulation: no real people or live interface were tested, and no grade was certified as content-valid. The findings file contains the grade-by-grade outcomes, twenty friction points and prioritized correction order.
