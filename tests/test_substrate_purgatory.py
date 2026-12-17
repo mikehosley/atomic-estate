@@ -42,6 +42,29 @@ class PurgatoryPipelineTests(unittest.TestCase):
             unsupported = next(item for item in purgatory["items"] if item["path"] == "scan.odt")
             self.assertIn("unsupported format", unsupported["hold_reason"])
 
+    def test_image_only_pdf_is_held_when_extractor_returns_no_text(self):
+        from pypdf import PdfWriter
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources = root / "sources"
+            sources.mkdir()
+            pdf_path = sources / "scan.pdf"
+            writer = PdfWriter()
+            writer.add_blank_page(width=612, height=792)
+            with pdf_path.open("wb") as handle:
+                writer.write(handle)
+            decision = {"status": "JUDGED_APPROVED", "judge_id": "judge-1",
+                        "decision_id": "RIGHTS-SCAN-1", "decided_at": "2026-12-17T00:00:00Z",
+                        "rationale": "Fixture approval only", "evidence": ["fixture"]}
+            out = self.run_pipeline(sources, {"scan.pdf": decision}, root)
+            purgatory = json.loads((out / "PURGATORY.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(purgatory["items"]), 1)
+            self.assertEqual(purgatory["items"][0]["state"], "PURGATORY")
+            self.assertIn("no instructional text", purgatory["items"][0]["hold_reason"])
+            report = json.loads((out / "processing-report.json").read_text(encoding="utf-8"))
+            self.assertEqual(report["counts"]["processed"], 0)
+            self.assertEqual(report["counts"]["purgatory"], 1)
+
     def test_incomplete_adjudication_cannot_release_volume(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
