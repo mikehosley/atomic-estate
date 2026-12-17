@@ -2,7 +2,7 @@
 
 **Assessment date:** 2026-12-17  
 **Repository:** `mikehosley/atomic-estate`, branch `main`  
-**Latest complete CI gate:** [Run 50026870643](https://github.com/mikehosley/atomic-estate/actions/runs/50026870643)  
+**Latest complete CI gate:** [Run 50027085466](https://github.com/mikehosley/atomic-estate/actions/runs/50027085466)  
 **Disposition:** **Repository integrity pipeline PASS; learner-facing production release HOLD.**
 
 ## 1. Verified repository gates
