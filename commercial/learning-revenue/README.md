@@ -1,0 +1,25 @@
+# Learning Distribution and Revenue Workstream
+
+**Status:** Strategy and product proposal draft; not approved for launch. All commercial assumptions require testing. This workstream is separate from the US$150,000 Motherlode transaction and its NDA/proof-of-funds gate.
+
+## Contents
+
+1. [Onboarding rationale](01-onboarding-rationale.md) — why each audience enters, what value they receive first, and how trust is earned.
+2. [Experience wireframes](02-experience-wireframes.md) — text wireframes for public discovery, learner/teacher onboarding, lesson access, checkout, and institutional onboarding.
+3. [Full business proposal](03-full-business-proposal.md) — operating model, distribution, products, revenue streams, pricing hypotheses, go-to-market, delivery, governance, risks and decision gates.
+4. [Assumptions and measurement model](04-assumptions-and-measurement.md) — unit economics, funnel definitions, test plan and metrics without invented forecasts.
+5. [Platform and policy research](05-platform-policy-research.md) — current platform facts and external source links.
+
+## Commercial separation
+
+- **Motherlode sale:** one defined complete non-exclusive downloadable corpus, US$150,000 rack, up to 30% discretionary discount, minimum US$105,000. Existing NDA and verified proof-of-funds gate applies before confidential diligence.
+- **Learning products and distribution:** separate transactions for individual lessons, lesson sequences, teacher packs, school/institution licences, marketplace sales, sponsorship and video-channel revenue. They do not convey ownership of or rights to the complete Motherlode.
+- No automatic rights to reproduce, redistribute, adapt, translate, bundle or resell repository content are created by purchasing a lesson product. Product rights must be explicit and cleared.
+
+## Design principle
+
+**Free discovery and useful teaching value first; paid depth, convenience, scale and service second.** Do not place essential learning behind an exploitative paywall. Price by product and market, not by extracting learner data.
+
+## Evidence discipline
+
+No revenue forecast, conversion rate, audience size, customer count or price point in this workstream is represented as proven. Proposed prices are experiments. Revenue begins only after products exist, rights are cleared, payment and tax routes work, and customers actually pay.
