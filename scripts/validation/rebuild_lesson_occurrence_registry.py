@@ -4,11 +4,13 @@ import json,re,sys
 from collections import Counter,defaultdict
 from pathlib import Path
 import yaml
+from jsonschema import Draft202012Validator
 ROOT=Path(__file__).resolve().parents[2]
 OCC_ROOT=ROOT/"canonical/scsa_g10_12"
 ATOM_ROOT=ROOT/"atoms"
 STRUCTURED=ROOT/"canonical/atoms/cambridge_k6"
 SPINE=ROOT/"canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
+SCHEMA=ROOT/"canonical/schemas/lesson-occurrence.schema.json"
 def fm(raw):
  m=re.match(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)",raw,re.S)
  if not m: raise ValueError("frontmatter_missing")
@@ -36,6 +38,9 @@ def main():
     x=fm(p.read_text(encoding="utf-8"));aid=x.get("id") or x.get("atom_id")
     if aid: atom_ids.add(str(aid))
    except Exception: pass
+ schema=json.loads(SCHEMA.read_text(encoding="utf-8"))
+ Draft202012Validator.check_schema(schema)
+ validator=Draft202012Validator(schema)
  records=[];errors=[];seen=defaultdict(list);by_grade=Counter();by_kind=Counter();by_disposition=Counter();counts=Counter()
  files=sorted(p for p in OCC_ROOT.rglob("*.md") if "/records/" in p.as_posix())
  for p in files:
@@ -58,12 +63,14 @@ def main():
    if x.get("id") and str(x["id"])!=occ: errors.append({"path":rel,"error":"id_occ_id_disagreement","id":x["id"],"occ_id":occ})
    seen[occurrence_key].append(rel)
    row={"occurrence_key":occurrence_key,"occurrence_id":occ,"record_profile":"senior_lesson_occurrence","source_path":rel,
-        "grade":grade,"lesson":x.get("lesson"),"semester":x.get("semester"),
-        "kind":x.get("kind") or x.get("type"),"disposition":x.get("disposition"),
+        "grade":grade,"lesson":str(x.get("lesson") or ""),"semester":x.get("semester"),
+        "kind":str(x.get("kind") or x.get("type") or ""),"disposition":str(x.get("disposition") or ""),
         "anchor_id":anchor if anchor and anchor!="NOT-YET-SUPPORTED" else None,
         "anchor_type":anchor_type,
         "anchor_resolution":"RESOLVED" if ((anchor_type=="atom" and anchor in atom_ids) or (anchor_type=="code" and anchor in spine_codes)) else "OPEN_EXCEPTION",
         "source_file":x.get("source_file"),"source_catalogue":x.get("catalogue_source")}
+   for err in validator.iter_errors(row):
+    errors.append({"path":rel,"error":"occurrence_schema_validation_error","detail":err.message})
    records.append(row);by_grade[grade]+=1;by_kind[str(row["kind"])]+=1;by_disposition[str(x.get("disposition"))]+=1
   except Exception as e: errors.append({"path":rel,"error":str(e)})
  duplicates={k:v for k,v in seen.items() if len(v)>1}
