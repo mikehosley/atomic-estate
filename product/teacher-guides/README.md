@@ -63,3 +63,76 @@ Do not collapse these states into a single "complete" label.
 ## 5. Immediate next step
 
 Start at Kindergarten. Retrieve its Cambridge-aligned preamble source. Once its exact source is available, manufacture and verify one teacher-guide entry per lesson before moving to Grade 1. Do not jump to a later grade merely because its source is easier to access. Grade 12 M12/M13 preambles are now recorded as available source candidates for their turn in the grade sequence.
+
+
+## 6. Living teacher guide and student-progress dashboard
+
+The teacher guide is also the teacher's living classroom record. It joins the lesson's stable instructional identity to calendar delivery and to evidence of what individual students actually demonstrate. It is not merely a static PDF or a lesson checklist.
+
+### 6.1 Three separate layers
+
+1. **Instructional anchor — preamble:** defines the lesson's intent, objectives where stated, teaching sequence, resources, expected student production, prerequisites and explicit gaps.
+2. **Calendar function — schedule:** binds that lesson to a scheduled occurrence (date, class/group, period, start time, allocated duration, term/week and relevant assessment window). Calendar changes do not rewrite the preamble or create a new lesson identity.
+3. **Progress record — evidence:** records student attempts, work samples, teacher observations, feedback, assessment results and follow-up actions against the lesson and the relevant existing Atom/Packet references.
+
+The teacher-guide view renders these layers together for the scheduled class. They remain separate records underneath. The same lesson can be taught to multiple groups, repeated, or rescheduled without changing its instructional identity.
+
+### 6.2 What the dashboard shows
+
+For each class and student, the teacher can see:
+- lessons scheduled, delivered, deferred or not yet taught;
+- participation and attempts, distinguished from successful performance;
+- the learning objective or skill being evidenced;
+- current evidence status and its source;
+- strengths, misconceptions and unresolved prerequisite gaps;
+- feedback already given and the next instructional action;
+- reassessment or follow-up due;
+- progress over time, including changes after intervention.
+
+The class view supports planning and triage; the individual view supports a student's learning record. The interface must make it easy to move from a dashboard indicator to the actual work or observation that supports it.
+
+### 6.3 Evidence states — never infer mastery from activity
+
+Keep these concepts distinct:
+- **NOT OBSERVED:** no evidence has been collected.
+- **NOT YET ATTEMPTED:** the student has not attempted the relevant task.
+- **ATTEMPTED:** work or performance exists, but the evidence has not yet been judged.
+- **DEVELOPING:** evidence shows partial or inconsistent performance against stated criteria.
+- **DEMONSTRATED:** a teacher-reviewed performance meets the stated success criteria in the recorded context.
+- **REVIEW REQUIRED:** evidence is ambiguous, conflicting, incomplete or awaiting review.
+
+These are evidence states, not permanent labels about a student. A completed lesson, opened handout, attendance mark, video view or submitted blank response is not proof of mastery. Do not calculate a mastery percentage unless the underlying criteria, evidence coverage and aggregation method are explicit and defensible.
+
+### 6.4 Progress-event record
+
+Use the existing canonical lesson/Atom/Packet identities. Do not create a second skill identity or duplicate metadata model. A progress event should capture, as applicable:
+- learner reference held in the protected student system;
+- class/group and teacher context;
+- stable lesson reference and scheduled calendar occurrence;
+- existing Atom/Packet reference(s), where supported;
+- evidence type (work sample, observation, oral response, quiz/task, self-assessment);
+- evidence locator in protected storage, not a public repository path;
+- task, rubric or success-criteria version;
+- observed result and evidence state;
+- teacher feedback and next action;
+- event time, reviewer and review state;
+- correction/supersession link where a record is amended.
+
+Record only fields that have a real instructional purpose. Preserve the distinction between teacher observation, student self-report and scored assessment. Keep an auditable history: corrections should supersede or annotate prior records rather than silently erase the basis of an earlier decision.
+
+### 6.5 Privacy and access
+
+Identifiable student records, work samples, grades, sensitive notes and learner-level progress must not be committed to this public/product source repository. The repository stores the product specification, schemas, synthetic test fixtures and non-identifying aggregate examples only. Operational learner records belong in an appropriately secured data store with role-based access, retention rules, export/correction processes and applicable consent and safeguarding controls.
+
+Teachers see only learners and classes they are authorized to teach. Students see only their own released work, feedback and progress. Parent/guardian access, where applicable, must be separately authorized and configured. Do not expose one student's work or status to another student.
+
+### 6.6 Operational rules
+
+- A scheduled lesson is not a delivered lesson; a delivered lesson is not evidence of learning.
+- A student can have multiple evidence events for the same objective over time.
+- An intervention or reassessment adds evidence; it does not rewrite the original lesson.
+- Calendar rescheduling changes the occurrence, not the lesson or its existing evidence.
+- If a preamble does not specify a measurable outcome or success criterion, show that as a design/evidence gap; do not fabricate a score.
+- Dashboard summaries must link back to their underlying evidence and show when evidence is missing or stale.
+- Teachers retain professional judgment; automated summaries are decision support, not autonomous grading or student diagnosis.
+
