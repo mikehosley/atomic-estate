@@ -114,5 +114,7 @@ A separate proposal covers teacher and learner onboarding, public video distribu
 - [Full business proposal](commercial/learning-revenue/03-full-business-proposal.md)
 - [Assumptions and measurement](commercial/learning-revenue/04-assumptions-and-measurement.md)
 - [Platform policy research](commercial/learning-revenue/05-platform-policy-research.md)
+- [Atomic English production system](commercial/learning-revenue/08-atomic-english-production-system.md)
+- [Distribution portfolio architecture](commercial/learning-revenue/09-distribution-portfolio-architecture.md)
 
 This workstream is a staged proposal, not an approved launch or revenue forecast. It does not grant additional content rights.
