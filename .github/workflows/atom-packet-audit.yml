@@ -6,6 +6,10 @@ on:
       - "atoms/**/*.md"
       - "scripts/validation/audit_atom_packet_corpus.py"
       - "scripts/validation/rebuild_atom_address_index.py"
+      - "scripts/validation/validate_a11_cambridge_crosswalk.py"
+      - "canonical/crosswalk/**"
+      - "canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
+      - "canonical/scsa_y1_9/**"
       - ".github/workflows/atom-packet-audit.yml"
   workflow_dispatch:
 
@@ -27,6 +31,8 @@ jobs:
       - name: Run source, catalogue, and mirror integrity audit
         run: |
           python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
+      - name: Validate A11 and Cambridge crosswalks
+        run: python scripts/validation/validate_a11_cambridge_crosswalk.py
       - name: Rebuild complete Atom address index
         run: |
           python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json
