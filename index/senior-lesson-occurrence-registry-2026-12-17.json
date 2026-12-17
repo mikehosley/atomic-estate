@@ -6,7 +6,7 @@
   "unique_occurrence_ids": 4771,
   "anchor_resolution_counts": {
     "anchor_code_resolved": 340,
-    "anchor_not_yet_supported": 4431
+    "anchor_explicitly_not_yet_supported": 4431
   },
   "counts_by_grade": {
     "G10": 375,
