@@ -2,28 +2,26 @@
 
 **Product:** Independent Atomic K–12  
 **Curriculum lane:** Western Australian / SCSA Year 10 English; separate course  
-**Status:** SOURCE REVIEW REQUIRED
+**Status:** FIRST-PASS PREAMBLE EXTRACTION — 94 SEMESTER 1 BLOCKS LOCATED
 
 ## Source evidence
 
-The accessible consolidated course export contains teacher instructions, but the inspected export does not contain lesson preamble blocks.
+The accessible consolidated Grade 10 Semester 1 manuscript contains 94 lesson preamble headings:
+- Unit 1: Lessons 1.1–1.25 (25)
+- Unit 2: Lessons 2.1–2.24 (24)
+- Unit 3: Lessons 3.6–3.25 (20)
+- Unit 4: Lessons 4.1–4.25 (25)
 
-## Production control
+The inspected manuscript does not contain preamble headings for Unit 3 Lessons 3.1–3.5. The Semester 1 extraction manifest records the source SHA-256 and this gap. Semester 2 is not included in this pass.
 
-Retrieve the authoritative Grade 10 lesson preambles and approved book/course source. Preserve Grade 10 as a separate course. Retain the documented 1.5-hour examination constraint where applicable; do not manufacture lesson preambles from general teacher instructions.
+Each located preamble contains a Forward, curriculum standards, teacher opening alignment and repository evidence. Some lessons also name set texts, Skills Bank items, handout zones and explicit completion gates. These fields must be preserved lesson by lesson; do not homogenise away differences.
 
-Every lesson guide must be an extraction and arrangement of that lesson's actual preamble. Preserve exact source wording where required, identify source title/version/locator, keep source-derived instructions separate from implementation notes, and record rights/provenance and curriculum evidence. Missing fields remain explicitly missing; do not invent objectives, texts, examples, model answers, timing, assessments or skill mappings.
+## First-pass teacher-guide approach
+
+Follow each actual preamble, rather than imposing a generic schedule. Many lessons state four minutes of silent reading, one minute of Zone A retrieval, a two-minute spoken framing from minute five, a short model and a D1 evidence/outline gate. These are lesson-specific where stated, not universal hard timings.
+
+The manuscript's handout batches are explicitly marked **DRAFT — NOT FOR PRINTING OR STUDENT DISTRIBUTION**, pending source verification and resolution of open items. Preserve unknown-word protocol, quotation constraints, named Skills Bank references, text/rights flags and handout verification status.
 
 ## Release gate
 
-This grade is not certified for classroom delivery until each intended lesson has:
-1. an eligible, versioned source preamble;
-2. a source-faithful teacher-guide entry;
-3. verified curriculum mapping where claimed;
-4. reviewed texts, rights and provenance;
-5. a student-facing handout or projection appropriate to the lesson;
-6. explicit observable evidence and success criteria;
-7. independent source-to-guide checking; and
-8. a successful teacher/student walkthrough using the actual materials.
-
-A located draft preamble is not a completed lesson. A completed lesson is not proof of learner mastery.
+The 94 preambles are not 94 finished lessons. The lesson body, actual daily handout, text permissions, source quotations and outstanding verification items must be checked before classroom release. Retain the documented 1.5-hour examination constraint where applicable; do not manufacture additional lesson preambles from general teacher instructions.
