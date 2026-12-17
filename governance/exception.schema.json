@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/governance/exception.schema.json",
+  "title": "Atomic Estate Governance Exception",
+  "description": "Durable exception/quarantine record. Any affected knowledge records are referenced by existing Atom IDs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["exception_id", "source_ref", "locator", "exception_class", "evidence_checked", "reason", "owner_ref", "next_action", "status", "review_date"],
+  "properties": {
+    "exception_id": {"type": "string", "pattern": "^EXC-[A-Z0-9-]+$"},
+    "source_ref": {"type": "string", "minLength": 1},
+    "locator": {"type": "string", "minLength": 1},
+    "affected_atom_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^ATOM-[A-Z]{3,6}-[0-9]{6}$"}
+    },
+    "exception_class": {"type": "string", "minLength": 1},
+    "evidence_checked": {"type": "array", "items": {"type": "string"}},
+    "reason": {"type": "string", "minLength": 1},
+    "owner_ref": {"type": "string", "minLength": 1},
+    "next_action": {"type": "string", "minLength": 1},
+    "status": {"enum": ["OPEN", "RESEARCH_REQUIRED", "RIGHTS_HOLD", "CONFLICT", "QUARANTINED", "RESOLVED", "SUPERSEDED"]},
+    "review_date": {"type": "string", "format": "date"}
+  }
+}
