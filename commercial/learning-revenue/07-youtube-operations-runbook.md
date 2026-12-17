@@ -139,8 +139,8 @@ Use a consistent structure: accurate summary; learning outcome; intended audienc
 ### Thumbnail
 One clear idea, readable at phone size, matched to actual content, using approved brand assets. No fabricated results, false urgency or misleading human likeness. Maintain series identity without making every thumbnail identical.
 
-### Playlist
-Every published video belongs to an approved playlist or has a documented reason not to. Playlists are the primary organisation method for the initial one-channel portfolio.
+### Channel and playlist assignment
+Every video is assigned to the channel whose charter matches its primary audience, purpose, language/market and safeguarding profile. Record the channel ID in the video register before production. Do not cross-post by default; assess rights, audience fit, duplication and platform-policy implications for each distribution. Within each channel, every published video belongs to an approved playlist or has a documented reason not to. Playlists organise content inside a channel; they do not replace a needed channel boundary.
 
 ## 6. Channel access, security and continuity
 
