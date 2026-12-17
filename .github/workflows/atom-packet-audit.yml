@@ -15,6 +15,8 @@ on:
       - "scripts/validation/validate_canonical_atom_population.py"
       - "scripts/validation/rebuild_global_atom_registry.py"
       - "scripts/validation/rebuild_lesson_occurrence_registry.py"
+      - "scripts/validation/rebuild_substrate_relationship_graph.py"
+      - "canonical/schemas/substrate-relationship-graph.schema.json"
       - "canonical/scsa_g10_12/**"
       - "scripts/validation/validate_integration_contracts.py"
       - ".github/workflows/atom-packet-audit.yml"
@@ -55,11 +57,13 @@ jobs:
         run: python scripts/validation/rebuild_global_atom_registry.py
       - name: Rebuild senior lesson occurrence registry
         run: python scripts/validation/rebuild_lesson_occurrence_registry.py
-      - name: Commit refreshed canonical Atom address index and global registry
+      - name: Rebuild typed substrate relationship graph
+        run: python scripts/validation/rebuild_substrate_relationship_graph.py
+      - name: Commit refreshed canonical Atom address index, registries, and substrate graph
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index/rebuild-atom-address-index-2026-12-17.json index/atom-address-registry-2026-12-17.json index/senior-lesson-occurrence-registry-2026-12-17.json
+          git add index/rebuild-atom-address-index-2026-12-17.json index/atom-address-registry-2026-12-17.json index/senior-lesson-occurrence-registry-2026-12-17.json index/substrate-relationship-graph-2026-12-17.json
           if ! git diff --cached --quiet; then
             git commit -m 'Rebuild canonical Atom indexes from complete estate'
             for attempt in 1 2 3; do
@@ -82,4 +86,5 @@ jobs:
             index/rebuild-atom-address-index-2026-12-17.json
             index/atom-address-registry-2026-12-17.json
             index/senior-lesson-occurrence-registry-2026-12-17.json
+            index/substrate-relationship-graph-2026-12-17.json
           if-no-files-found: warn
