@@ -75,7 +75,7 @@
             "type": "string",
             "enum": [
               "atom",
-              "teacher_guide_atom",
+              "canonical_atom",
               "student_component",
               "assessment_evidence"
             ]
