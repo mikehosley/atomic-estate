@@ -47,7 +47,10 @@ def project(source: dict, source_path: str, source_blob_sha: str) -> dict:
                 "target": {
                     "framework_id": "SCSA-WA-Y1-12-SPINE",
                     "external_code": row["scsa_code"],
-                    "year": row.get("year")
+                    "year": row.get("year"),
+                    "family": row.get("family"),
+                    "strand": row.get("strand"),
+                    "sub_strand": row.get("sub_strand")
                 },
                 "relationship_kind": (
                     "direct_correspondence_candidate"
@@ -103,7 +106,7 @@ def project(source: dict, source_path: str, source_blob_sha: str) -> dict:
 
     return {
         "metadata": {
-            "projection_id": "CAMBRIDGE-0058-TO-SCSA-WA-A11-PROJECTION",
+            "projection_id": "CAMBRIDGE-0058-TO-SCSA-WA-A11-PROJECTION-2026-12-17",
             "status": "CANDIDATE_PROJECTION_NOT_VERIFIED",
             "original_crosswalk_direction": "SCSA-WA-to-Cambridge-Primary-0058",
             "projection_direction": "Cambridge-Primary-0058-to-SCSA-WA",
