@@ -37,7 +37,7 @@ def extract(path: Path) -> list[dict]:
     raw = path.read_text(encoding="utf-8")
     text = normalize(raw)
     if suffix in {".html", ".htm"}:
-        text = re.sub(r"(?is)<(script|style).*?>.*?</\\1>", " ", text)
+        text = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", text)
         text = re.sub(r"(?s)<[^>]+>", "\n", text)
         text = (text.replace("&nbsp;", " ").replace("&amp;", "&")
                     .replace("&lt;", "<").replace("&gt;", ">"))
