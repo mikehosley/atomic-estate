@@ -124,3 +124,39 @@ The architecture is considered coherent only when:
 - provenance and rights survive every transformation;
 - unknowns remain explicit and recoverable;
 - deterministic checks validate actual estate records, not only sample fixtures or a parallel schema.
+
+
+## 11. Implemented production contracts and verified gates (2026-12-17)
+
+The following machine-readable contracts now exist:
+
+- `canonical/schemas/assessment-event.schema.json` — objective assessment evidence.
+- `canonical/schemas/objective-outcome-observation.schema.json` — independent objective outcome measurement.
+- `canonical/schemas/voice-coaching-event.schema.json` — consent-authorized, restricted voice-coaching events.
+- `canonical/schemas/agent-access-policy.schema.json` — public-read/proposal-only default; no private-runtime scope or direct-write mode.
+- `canonical/schemas/delivery-asset.schema.json` — versioned video, YouTube, lesson, handout, teacher-guide and SaaS assets.
+- `canonical/schemas/localization-overlay.schema.json` — locale overlays that reference existing Atom IDs.
+
+The schema test suite checks Draft 2020-12 validity, positive fixtures, and negative privacy/authority fixtures. These schemas are contracts, not proof of runtime enforcement. Consent services, evidence vault controls, retention/deletion execution, identity/access management, publisher rights checks, platform withdrawal, audit-log integrity and private runtime isolation still require implementation and operational verification.
+
+The production CI workflow now includes:
+- source-native Atom inventory and catalogue/mirror reconciliation;
+- A11/T-S1 and Cambridge 0058 crosswalk validation against the source spine and framework base;
+- full canonical Cambridge K–6 Atom population and ASB-PACKET-1 validation;
+- integration schema and privacy fixture tests;
+- deterministic rebuild and persistence of the source-native Atom address index.
+
+The source-native address index was rebuilt from 368 Markdown Atom records and committed at
+`index/rebuild-atom-address-index-2026-12-17.json`. The earlier 326-row snapshot is retained as historical evidence and is no longer the current address index.
+
+The first independent A11/Cambridge recomputation established:
+- 273/273 WA spine rows resolve; 273/273 source sentences match exactly; all 273 carry the recorded verification statement.
+- 326/326 crosswalk Atom file references resolve and match their source frontmatter IDs.
+- 326/326 Atom parent references resolve to a WA spine code, S.1–S.21 sentence component or IELTS intake parent.
+- 256/256 container file references resolve. Five IELTS intake parent containers intentionally have no SCSA code and remain standard-neutral; they are explicit exceptions, not missing mappings.
+- All 1,191 Cambridge objective references in the A11 atom/spine/container surfaces resolve against the 581-objective framework base.
+- The 581-objective coverage map's declared classes and stage counts reproduce exactly from its evidence arrays; zero evidence-class mismatches.
+
+These results validate structural integrity and declared crosswalk accounting. They do not independently prove that every semantic curriculum judgment is pedagogically correct or that the original Cambridge/SCSA source documents are rights-cleared for every proposed distribution use.
+
+**Release status remains HOLD** until the 30 IELTS provenance exceptions are resolved, the full 627-record canonical packet audit passes, and private runtime, agent authorization, publication controls and distribution operations are tested in their actual environments.
