@@ -1,8 +1,4 @@
-"""Format-aware extraction adapters that preserve stable source coordinates.
-
-Optional libraries are imported only for their corresponding formats. OCR requires
-both pytesseract and a system Tesseract installation; otherwise images are held.
-"""
+"""Format-aware extraction adapters with source-location metadata."""
 from __future__ import annotations
 
 import re
@@ -33,6 +29,7 @@ class _HTMLText(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.blocks, self.current, self.heading = [], [], []
         self.skip = 0
+        self.in_heading = False
 
     def handle_starttag(self, tag, attrs):
         if tag in {"script", "style", "noscript"}:
@@ -42,12 +39,13 @@ class _HTMLText(HTMLParser):
         if re.fullmatch(r"h[1-6]", tag):
             self._flush()
             self.heading.append("")
+            self.in_heading = True
 
     def handle_endtag(self, tag):
         if tag in {"script", "style", "noscript"} and self.skip:
             self.skip -= 1
         if re.fullmatch(r"h[1-6]", tag):
-            self._flush()
+            self.in_heading = False
             if self.heading:
                 heading = self.heading.pop().strip()
                 if heading:
@@ -58,7 +56,7 @@ class _HTMLText(HTMLParser):
     def handle_data(self, data):
         if self.skip:
             return
-        if self.heading:
+        if self.in_heading and self.heading:
             self.heading[-1] += data
         else:
             self.current.append(data)
@@ -74,21 +72,53 @@ class _HTMLText(HTMLParser):
         self._flush()
 
 
+def _extract_text_file(path: Path, suffix: str) -> list[dict]:
+    text = _norm(path.read_text(encoding="utf-8"))
+    blocks = []
+    if suffix == ".md":
+        headings, current, paragraph_index = [], [], 0
+
+        def flush_markdown():
+            nonlocal paragraph_index, current
+            paragraph = "\n".join(current).strip()
+            if paragraph:
+                paragraph_index += 1
+                blocks.append(_block(paragraph, len(blocks) + 1,
+                                     section=list(headings), paragraph=paragraph_index,
+                                     method="markdown-block"))
+            current = []
+
+        for line in text.splitlines():
+            match = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
+            if match:
+                flush_markdown()
+                level, heading = len(match.group(1)), match.group(2).strip()
+                headings[:] = headings[:level - 1]
+                headings.append(heading)
+            elif not line.strip():
+                flush_markdown()
+            else:
+                current.append(line)
+        flush_markdown()
+    else:
+        for i, paragraph in enumerate(re.split(r"\n\s*\n", text), 1):
+            if paragraph.strip():
+                blocks.append(_block(paragraph, len(blocks) + 1,
+                                     paragraph=i, method="utf8-paragraph"))
+    return blocks
+
+
 def extract_blocks(path: Path) -> list[dict]:
     suffix = path.suffix.lower()
     blocks = []
 
     if suffix in {".txt", ".md", ".rst"}:
-        text = _norm(path.read_text(encoding="utf-8"))
-        for i, paragraph in enumerate(re.split(r"\n\s*\n", text), 1):
-            if paragraph.strip():
-                blocks.append(_block(paragraph, len(blocks) + 1,
-                                     paragraph=i, method="utf8-paragraph"))
-        return blocks
+        return _extract_text_file(path, suffix)
 
     if suffix in {".html", ".htm"}:
         parser = _HTMLText()
         parser.feed(path.read_text(encoding="utf-8"))
+        parser.close()
         for text, headings in parser.blocks:
             blocks.append(_block(text, len(blocks) + 1,
                                  section=headings, method="html-dom-block"))
@@ -110,15 +140,17 @@ def extract_blocks(path: Path) -> list[dict]:
         doc = Document(str(path))
         for i, para in enumerate(doc.paragraphs, 1):
             if para.text.strip():
+                style = para.style.name if para.style else ""
                 blocks.append(_block(para.text, len(blocks) + 1, paragraph=i,
-                                     section=[para.style.name] if para.style else [],
+                                     section=[style] if style else [],
                                      method="python-docx-paragraph"))
         for ti, table in enumerate(doc.tables):
             for ri, row in enumerate(table.rows):
                 for ci, cell in enumerate(row.cells):
                     if cell.text.strip():
                         blocks.append(_block(cell.text, len(blocks) + 1, table=ti,
-                                             row=ri, column=ci, method="python-docx-table-cell"))
+                                             row=ri, column=ci,
+                                             method="python-docx-table-cell"))
         return blocks
 
     if suffix in {".xlsx", ".xlsm"}:
