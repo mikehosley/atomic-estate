@@ -1,0 +1,64 @@
+{
+  "experiment_id": "EXP-ENG-0001",
+  "method_id": "MTH-ENG-0004",
+  "method_version": "0.1.0",
+  "status": "planned",
+  "question": "For a defined educational video audience, does a promise-aligned opening with early value delivery improve first-30-second retention compared with the channel's current opening pattern?",
+  "audience": {
+    "segment": "New viewers arriving from search or recommendation to short educational videos",
+    "sample_size": 6,
+    "sampling_method": "Target minimum of six comparable published videos across matched topics; this is a planned video sample, not learner count."
+  },
+  "context": {
+    "medium": "youtube_video",
+    "setting": "Channel-level matched-video pilot; no learner-level data required",
+    "period": "Pre-register before publishing; compare the first 28 days after each publication, subject to analytics availability."
+  },
+  "design": {
+    "design_type": "matched_comparison",
+    "baseline": "Historical videos matched on topic family, duration band, traffic source mix and audience type; capture baseline retention before testing.",
+    "comparison": "Compare videos using the current opening pattern with videos using the promise-aligned opening; change opening structure only where practical.",
+    "confounders": [
+      "Topic demand and seasonality",
+      "Traffic source and promotion",
+      "Video duration and production quality",
+      "New versus returning audience mix",
+      "Publication timing"
+    ]
+  },
+  "measures": [
+    {
+      "outcome": "initial_attention",
+      "instrument": "YouTube Studio video-level audience-retention report",
+      "operational_definition": "Percentage of viewers still watching at 0:30, reported with view denominator and analytics availability.",
+      "collection_window": "Days 1-28 after publication."
+    },
+    {
+      "outcome": "sustained_engagement",
+      "instrument": "YouTube Studio audience-retention curve",
+      "operational_definition": "Retention at pre-specified checkpoints after 0:30; compare like-for-like duration bands.",
+      "collection_window": "Days 1-28 after publication."
+    },
+    {
+      "outcome": "completion",
+      "instrument": "YouTube Studio average percentage viewed and completion proxy",
+      "operational_definition": "Average percentage viewed; do not label as learning or full completion unless video length and metric definition support it.",
+      "collection_window": "Days 1-28 after publication."
+    }
+  ],
+  "results": [],
+  "limitations": [
+    "No experiment has run; no outcomes are asserted.",
+    "Matched videos do not eliminate confounding.",
+    "Retention analytics do not establish comprehension, learning or transfer.",
+    "A minimum of six videos is exploratory and not sufficient by itself for a strong causal claim."
+  ],
+  "audit_events": [
+    {
+      "event": "planned",
+      "at": "2026-12-17T00:00:00Z",
+      "actor": "AE2 Engagement engineering",
+      "previous_record_sha256": null
+    }
+  ]
+}
