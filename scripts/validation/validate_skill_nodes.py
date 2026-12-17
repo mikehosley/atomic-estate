@@ -1,52 +1,93 @@
 #!/usr/bin/env python3
-"""Validate v2 atomic skill YAML nodes and their immutable content hashes."""
+"""Validate Atomic Skill Node v2 documents and protect published records."""
 from __future__ import annotations
-import hashlib, json, sys
+import argparse, hashlib, json, subprocess, sys
 from pathlib import Path
 import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[2]
 SCHEMA_PATH = ROOT / "skills-bank/schemas/skill_node.schema.json"
-NODE_ROOT = ROOT / "skills-bank"
-schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
-validator = Draft202012Validator(schema, format_checker=FormatChecker())
-files = sorted(p for p in NODE_ROOT.rglob("*.yaml") if "/schemas/" not in p.as_posix())
-files += sorted(p for p in NODE_ROOT.rglob("*.yml") if "/schemas/" not in p.as_posix())
-if not files:
-    print("No skill-node YAML files found; schema check only.")
-    sys.exit(0)
-failed = False
-seen = set()
-for path in files:
+NODE_ROOT = ROOT / "skills-bank/nodes"
+
+def canonical_hash(node: dict) -> str:
+    payload = dict(node)
+    payload.pop("content_hash", None)
+    canonical = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return "sha256:" + hashlib.sha256(canonical).hexdigest()
+
+def published_immutability_check(base_ref: str) -> list[str]:
+    """Reject modification or deletion of any node published in base_ref."""
+    errors=[]
     try:
-        node = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if not isinstance(node, dict):
-            raise ValueError("document root must be a mapping")
-        errors = sorted(validator.iter_errors(node), key=lambda e: list(map(str, e.absolute_path)))
-        if errors:
-            failed = True
-            for err in errors:
-                loc = ".".join(map(str, err.absolute_path)) or "<root>"
-                print(f"FAIL {path}:{loc}: {err.message}")
+        names=subprocess.run(["git","ls-tree","-r","--name-only",base_ref,"skills-bank/nodes/"],
+                             cwd=ROOT,text=True,capture_output=True,check=True).stdout.splitlines()
+    except subprocess.CalledProcessError as exc:
+        return [f"cannot inspect base ref {base_ref}: {exc.stderr.strip()}"]
+    for name in names:
+        if not name.endswith((".yaml",".yml")):
             continue
-        sid = node["skill_id"]
-        if sid in seen:
-            failed = True
-            print(f"FAIL {path}: duplicate skill_id {sid}")
+        prior=subprocess.run(["git","show",f"{base_ref}:{name}"],cwd=ROOT,text=True,capture_output=True)
+        if prior.returncode:
             continue
-        seen.add(sid)
-        supplied = node["content_hash"]
-        unhashed = dict(node)
-        unhashed.pop("content_hash")
-        canonical = json.dumps(unhashed, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")
-        actual = "sha256:" + hashlib.sha256(canonical).hexdigest()
-        if supplied != actual:
-            failed = True
-            print(f"FAIL {path}: content_hash mismatch; expected {actual}")
-        else:
-            print(f"PASS {path} ({sid})")
-    except Exception as exc:
-        failed = True
-        print(f"FAIL {path}: {exc}")
-sys.exit(1 if failed else 0)
+        try:
+            old=yaml.safe_load(prior.stdout)
+        except yaml.YAMLError:
+            continue
+        if not isinstance(old,dict) or old.get("status")!="read_only_published":
+            continue
+        current=ROOT/name
+        if not current.exists():
+            errors.append(f"{name}: published node deletion is prohibited; create a superseding node instead")
+        elif current.read_text(encoding="utf-8") != prior.stdout:
+            errors.append(f"{name}: published node is immutable; create a new superseding skill_id and retain this record")
+    return errors
+
+def main() -> int:
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--base-ref", help="Git ref to compare against for published-node immutability")
+    args=parser.parse_args()
+    schema=json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+    validator=Draft202012Validator(schema,format_checker=FormatChecker())
+    files=sorted(list(NODE_ROOT.rglob("*.yaml"))+list(NODE_ROOT.rglob("*.yml"))) if NODE_ROOT.exists() else []
+    failed=False
+    seen=set()
+    if not files:
+        print("FAIL: no node YAML files found under skills-bank/nodes/")
+        failed=True
+    for path in files:
+        try:
+            node=yaml.safe_load(path.read_text(encoding="utf-8"))
+            if not isinstance(node,dict):
+                raise ValueError("document root must be a mapping")
+            errors=sorted(validator.iter_errors(node),key=lambda e:list(map(str,e.absolute_path)))
+            if errors:
+                failed=True
+                for err in errors:
+                    loc=".".join(map(str,err.absolute_path)) or "<root>"
+                    print(f"FAIL {path.relative_to(ROOT)}:{loc}: {err.message}")
+                continue
+            sid=node["skill_id"]
+            if sid in seen:
+                failed=True
+                print(f"FAIL {path.relative_to(ROOT)}: duplicate skill_id {sid}")
+                continue
+            seen.add(sid)
+            expected=canonical_hash(node)
+            if node["content_hash"]!=expected:
+                failed=True
+                print(f"FAIL {path.relative_to(ROOT)}: content_hash mismatch; expected {expected}")
+            else:
+                print(f"PASS {path.relative_to(ROOT)} ({sid})")
+        except Exception as exc:
+            failed=True
+            print(f"FAIL {path.relative_to(ROOT)}: {exc}")
+    if args.base_ref:
+        immutability_errors=published_immutability_check(args.base_ref)
+        for error in immutability_errors:
+            print("FAIL IMMUTABILITY: "+error)
+        failed=failed or bool(immutability_errors)
+    return 1 if failed else 0
+
+if __name__=="__main__":
+    sys.exit(main())
