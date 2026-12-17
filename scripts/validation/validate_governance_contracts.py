@@ -16,6 +16,7 @@ SCHEMAS = {
     "manifest": GOV / "manifest.schema.json",
     "audit": GOV / "audit_event.schema.json",
     "exception": GOV / "exception.schema.json",
+    "gate_policy": GOV / "gate_policy.schema.json",
 }
 
 def load_schema(path):
@@ -56,8 +57,42 @@ def validate_audit_file(path, schema):
             raise ValueError(f"{path}:{line_number}: invalid JSON: {exc}") from exc
     return validate_audit_events(events, schema, str(path))
 
+def validate_gate_policy(policy, schema, label="gate policy"):
+    validate(policy, schema)
+    gate_ids = [gate["gate_id"] for gate in policy["gates"]]
+    if len(gate_ids) != len(set(gate_ids)):
+        raise ValueError(f"{label}: duplicate gate_id")
+    expected_stages = {
+        "OCR_INGESTION", "INSTRUCTIONAL_CONTENT", "PHONICS",
+        "VOICE_SYNTHESIS", "ASSESSMENT", "PUBLISHING"
+    }
+    if set(policy["stages"]) != expected_stages:
+        raise ValueError(f"{label}: stage set does not match the six established lifecycle stages")
+    for gate in policy["gates"]:
+        if gate["required_actor_role"] == gate["required_approval_role"]:
+            raise ValueError(f"{label}:{gate['gate_id']}: actor and approval roles must differ")
+    if policy["status"] == "APPROVED":
+        if len(policy["gates"]) != 24:
+            raise ValueError(f"{label}: APPROVED policy must contain exactly 24 gates")
+        if policy["unresolved_inputs"]:
+            raise ValueError(f"{label}: APPROVED policy cannot contain unresolved inputs")
+        covered = {gate["stage"] for gate in policy["gates"]}
+        if covered != expected_stages:
+            raise ValueError(f"{label}: APPROVED policy must cover all six stages")
+    return True
+
 def main():
     schemas = {name: load_schema(path) for name, path in SCHEMAS.items()}
+    gate_policy = yaml.safe_load((GOV / "gate_policy.yaml").read_text(encoding="utf-8"))
+    validate_gate_policy(gate_policy, schemas["gate_policy"], "governance/gate_policy.yaml")
+    invalid_approved_policy = dict(gate_policy, status="APPROVED")
+    try:
+        validate_gate_policy(invalid_approved_policy, schemas["gate_policy"], "negative-approved-policy-fixture")
+    except (ValidationError, ValueError):
+        pass
+    else:
+        raise AssertionError("incomplete 24-gate policy was accepted as APPROVED")
+
     manifest = {
         "manifest_id": "gov-fixture-001", "schema_version": "AE2-GOV-MANIFEST-1",
         "created_at": "2026-12-17T00:00:00Z", "lineage": {"atom_ids": ["ATOM-ENG-000001"]},
@@ -109,6 +144,8 @@ def main():
 
     print(json.dumps({
         "status": "PASS", "schemas_checked": len(schemas),
+        "gate_policy_draft_schema": "PASS",
+        "incomplete_policy_approval_rejected": "PASS",
         "manifest_positive_fixture": "PASS",
         "parallel_skill_id_rejected": "PASS",
         "exception_positive_fixture": "PASS",
