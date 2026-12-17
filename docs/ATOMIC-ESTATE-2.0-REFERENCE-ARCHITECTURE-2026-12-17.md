@@ -18,7 +18,7 @@ Governance and integration schemas are additive. They do not replace or duplicat
 
 **Decision:** existing canonical Atom records remain the sole source-of-truth knowledge units and the sole canonical knowledge identities. Governance, curriculum mappings, delivery assets, assessments, and integration records reference existing Atom IDs directly. No `skill_id`, Skill Node identity, or parallel knowledge registry is permitted. A governance envelope must not duplicate or rewrite an Atom's knowledge payload.
 
-Lesson occurrences remain separate, addressable instances that cite a canonical skill/atom and their lesson, course, semester and source address. A senior occurrence such as 1.1:STD:01 is not promoted to a new canonical atom merely because it appears in a lesson.
+Lesson occurrences remain separate, addressable instances that cite an existing canonical Atom ID and their lesson, course, semester and source address. A senior occurrence such as 1.1:STD:01 is not promoted to a new canonical atom merely because it appears in a lesson.
 
 ## 3. Layers and ownership
 
