@@ -1,0 +1,310 @@
+{
+  "registry_id": "relationships-v2",
+  "version": "2.0.0-dev.1",
+  "status": "development",
+  "direction_convention": "Read every edge as source joint_type target.",
+  "symmetric_storage": "For symmetric relationships, store one edge with source.id lexicographically less than target.id after normalizing entity_type:id.",
+  "cycle_check": "Directed acyclic graph validation applies only to rows with cycle_check=true, grouped by joint_type and entity namespace.",
+  "relationships": [
+    {
+      "joint_type": "derived_from",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "substrate"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "satisfies_standard",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "belongs_to_scope",
+      "source_types": [
+        "atom",
+        "standard"
+      ],
+      "target_types": [
+        "scope"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "contains",
+      "source_types": [
+        "scope"
+      ],
+      "target_types": [
+        "standard",
+        "scope"
+      ],
+      "symmetric": false,
+      "cycle_check": true,
+      "origin": "core"
+    },
+    {
+      "joint_type": "includes",
+      "source_types": [
+        "manifest"
+      ],
+      "target_types": [
+        "atom"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "prerequisite_for",
+      "source_types": [
+        "atom",
+        "standard"
+      ],
+      "target_types": [
+        "atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": true,
+      "origin": "core"
+    },
+    {
+      "joint_type": "progresses_to",
+      "source_types": [
+        "atom",
+        "standard"
+      ],
+      "target_types": [
+        "atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": true,
+      "origin": "core"
+    },
+    {
+      "joint_type": "rationale_for",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "illustrates",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "assesses",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "scaffolds",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "atom"
+      ],
+      "symmetric": false,
+      "cycle_check": true,
+      "origin": "core"
+    },
+    {
+      "joint_type": "differentiates",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "atom"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "contrasts_with",
+      "source_types": [
+        "atom"
+      ],
+      "target_types": [
+        "atom"
+      ],
+      "symmetric": true,
+      "cycle_check": false,
+      "origin": "core"
+    },
+    {
+      "joint_type": "maps_to",
+      "source_types": [
+        "atom",
+        "teacher_guide_atom",
+        "student_component"
+      ],
+      "target_types": [
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "teaches",
+      "source_types": [
+        "teacher_guide_atom"
+      ],
+      "target_types": [
+        "atom"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "models",
+      "source_types": [
+        "teacher_guide_atom"
+      ],
+      "target_types": [
+        "atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "prompts",
+      "source_types": [
+        "teacher_guide_atom"
+      ],
+      "target_types": [
+        "atom",
+        "student_component"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "renders_or_practises",
+      "source_types": [
+        "student_component"
+      ],
+      "target_types": [
+        "atom",
+        "teacher_guide_atom"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "selects_and_orders",
+      "source_types": [
+        "manifest"
+      ],
+      "target_types": [
+        "teacher_guide_atom",
+        "student_component",
+        "assessment_evidence"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "observes_or_records",
+      "source_types": [
+        "assessment_evidence"
+      ],
+      "target_types": [
+        "manifest",
+        "student_component",
+        "teacher_guide_atom",
+        "standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "attests_to",
+      "source_types": [
+        "audit_record"
+      ],
+      "target_types": [
+        "atom",
+        "standard",
+        "scope",
+        "substrate",
+        "manifest",
+        "teacher_guide_atom",
+        "student_component",
+        "assessment_evidence"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "derived_from",
+      "source_types": [
+        "teacher_guide_atom",
+        "student_component",
+        "assessment_evidence"
+      ],
+      "target_types": [
+        "substrate"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "seven_entity_extension"
+    }
+  ],
+  "validation_requirements": [
+    "Each edge joint_type must match exactly one registry row.",
+    "The source and target entity_type values must be members of that row's permitted source_types and target_types.",
+    "Each endpoint ID must resolve in the registry for its declared entity_type.",
+    "Symmetric edges must use canonical endpoint ordering and may not have a reverse duplicate.",
+    "DAG checks are performed independently for each joint_type marked cycle_check=true.",
+    "Registry changes are versioned; old edges retain the registry version used when they were validated."
+  ]
+}
