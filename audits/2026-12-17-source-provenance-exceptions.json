@@ -1,0 +1,49 @@
+{
+  "register": "Atomic Estate source provenance exceptions",
+  "date": "2026-12-17",
+  "status": "OPEN — PRODUCTION HOLD",
+  "rule": "Do not replace or infer missing provenance. Preserve Atom records and source-native IDs. Release only after the original distillation source or an authoritative replacement provenance record is restored and verified.",
+  "exceptions": [
+    {
+      "id": "PROV-IELTS-001",
+      "source_reference": "ielts-distillation-2026-12-13.md",
+      "source_file_present": false,
+      "affected_atom_count": 30,
+      "affected_atom_paths": [
+        "atoms/senior-examination/exam/atom--senior-examination--exam--separable--int-ielts-exam1.md",
+        "atoms/senior-examination/exam/atom--senior-examination--exam--separable--int-ielts-exam2.md",
+        "atoms/senior-examination/exam/atom--senior-examination--exam--separable--int-ielts-exam3.md",
+        "atoms/senior-examination/exam/atom--senior-examination--exam--separable--int-ielts-exam4.md",
+        "atoms/senior-examination/exam/atom--senior-examination--exam--separable--int-ielts-exam5.md",
+        "atoms/senior-examination/list/atom--senior-examination--list--separable--int-ielts-list1.md",
+        "atoms/senior-examination/list/atom--senior-examination--list--separable--int-ielts-list2.md",
+        "atoms/senior-examination/list/atom--senior-examination--list--separable--int-ielts-list3.md",
+        "atoms/senior-examination/list/atom--senior-examination--list--separable--int-ielts-list4.md",
+        "atoms/senior-examination/list/atom--senior-examination--list--separable--int-ielts-list5.md",
+        "atoms/senior-examination/list/atom--senior-examination--list--separable--int-ielts-list6.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read1.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read2.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read3.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read4.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read5.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read6.md",
+        "atoms/senior-examination/read/atom--senior-examination--read--separable--int-ielts-read7.md",
+        "atoms/senior-examination/speak/atom--senior-examination--speak--separable--int-ielts-speak1.md",
+        "atoms/senior-examination/speak/atom--senior-examination--speak--separable--int-ielts-speak2.md",
+        "atoms/senior-examination/speak/atom--senior-examination--speak--separable--int-ielts-speak3.md",
+        "atoms/senior-examination/speak/atom--senior-examination--speak--separable--int-ielts-speak4.md",
+        "atoms/senior-examination/speak/atom--senior-examination--speak--separable--int-ielts-speak5.md",
+        "atoms/senior-examination/speak/atom--senior-examination--speak--separable--int-ielts-speak6.md",
+        "atoms/senior-examination/writ/atom--senior-examination--writ--separable--int-ielts-writ1.md",
+        "atoms/senior-examination/writ/atom--senior-examination--writ--separable--int-ielts-writ2.md",
+        "atoms/senior-examination/writ/atom--senior-examination--writ--separable--int-ielts-writ3.md",
+        "atoms/senior-examination/writ/atom--senior-examination--writ--separable--int-ielts-writ4.md",
+        "atoms/senior-examination/writ/atom--senior-examination--writ--separable--int-ielts-writ5.md",
+        "atoms/senior-examination/writ/atom--senior-examination--writ--separable--int-ielts-writ6.md"
+      ],
+      "impact": "30 senior-examination Atoms have a catalogue_source pointer to a source file absent from the repository.",
+      "required_resolution": "Restore the exact source artifact from its authoritative location, verify its checksum and provenance, or create a governed supersession record naming the actual replacement source. Do not change catalogue_source to a guessed filename.",
+      "release_gate": "All 30 records resolve to the same verified provenance chain; source content hash and rights status are recorded."
+    }
+  ]
+}
