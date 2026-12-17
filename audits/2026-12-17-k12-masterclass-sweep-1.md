@@ -3,11 +3,11 @@
 **Opened:** 17 December 2026  
 **Repository baseline:** `main` at `d619d00954de5addf8edc0610900aad26902ebf9`  
 **Status:** ACTIVE — baseline established; full pedagogical audit not yet complete  
-**Purpose:** Inspect and strengthen the existing K–12 English-learning estate. This is a quality sweep, not a greenfield build.
+**Purpose:** Inspect and strengthen the existing K–12 English-learning estate using only Atomic Estate's own knowledge base and matured Skills Bank. This is a quality sweep, not a greenfield build.
 
 ## 1. Governing instruction
 
-Audit Kindergarten through Grade/Year 12 as one continuous learning progression. Do not limit the sweep to Cambridge K–6, WA Years 1–12, or the existing senior Grade 10–12 work in isolation.
+Audit Kindergarten through Grade/Year 12 as one continuous learning progression. Do not limit the sweep to any one existing band or collection. The only admissible evidence and instructional content are those already held in Atomic Estate's own knowledge base and matured Skills Bank.
 
 Preserve the existing Atom and Packet architecture, canonical identities, source material, crosswalks, registries and schemas. Reuse existing assets. Do not create a parallel skill identity, duplicate metadata model, or new architecture merely to make the audit easier.
 
@@ -21,10 +21,10 @@ The sweep covers:
 - Years 1–6: early literacy through upper-primary literacy and language.
 - Years 7–9: lower-secondary transition and increasing disciplinary, analytical and compositional demands.
 - Years 10–12: senior English, advanced composition, interpretation, rhetoric, examination and post-school readiness.
-- All existing Cambridge Primary English (0058) K–6 mappings and all relevant Western Australian English curriculum material, including the SCSA senior years.
-- Existing atoms, packets, containers, lesson occurrences, course/lesson assemblies, skills-bank entries, supplemental pages, assessment assets and teacher-guide material where present.
+- Existing K–12 knowledge-base and Skills Bank assets, including mature Atoms, Packets, blocks, containers, sequences, lesson/course assemblies, supplemental material, assessments and teacher-guide assets where present.
+- Framework mappings and source references only where they are already represented inside the estate. These are internal records to inspect, not invitations to fetch or import outside material.
 
-The audit is English-language education K–12. It does not assume that a single jurisdiction's framework exhausts the full educational standard. Framework editions and source-rights status must be recorded as evidence, not guessed.
+**Corpus boundary:** No web research, external curriculum downloads, external standards comparison, new third-party source acquisition or externally generated instructional content during this sweep. Do not fill a perceived gap from outside the estate. If the internal corpus does not contain enough evidence, mark the item VERIFY and identify the exact internal record or evidence needed.
 
 ## 3. Audit dimensions
 
@@ -58,6 +58,7 @@ Each finding records: grade(s), strand/skill, relevant existing IDs and paths, e
 ## 5. Evidence rules
 
 - Inspect the repository's current canonical records and their linked source/lesson/container assets before proposing changes.
+- Use only the estate's own knowledge base and matured Skills Bank as evidence and content. Existing internalized framework maps may be read as part of the corpus; do not consult external framework sources or web resources to supplement them.
 - Recompute structural counts from actual files; do not copy declared totals without verification.
 - Keep **framework coverage**, **Atom presence**, **lesson instruction**, **assessment evidence**, and **teacher-guide support** as distinct evidence layers.
 - Do not equate nearest-objective references, supplemental carriage, partial mapping or out-of-span records with direct coverage.
@@ -111,7 +112,7 @@ The sweep is complete only when:
 
 - Every grade K–12 has been examined across all applicable strands and audit dimensions.
 - Every known framework objective/code is classified using explicit evidence and honest coverage semantics.
-- Every grade transition has been checked for prerequisite and progression integrity.
+- Every grade transition has been checked for prerequisite and progression integrity using only internal corpus evidence.
 - All material findings have a severity, owner/action, repair or accepted rationale, and validation result.
 - Representative lessons can be followed end-to-end by a teacher and assessed against observable mastery.
 - Structural validators pass and no known integrity exception is silently hidden.
@@ -121,4 +122,4 @@ A successful structural CI run is necessary but is not a pedagogical masterclass
 
 ## 9. First operational deliverable
 
-Build a K–12 audit ledger from the actual repository populations, using existing IDs and source paths. Begin with the Kindergarten–Year 2 foundation pass, then proceed in order. The ledger must distinguish existing verified assets from declared-but-unverified claims and genuine deficiencies. Do not mass-edit instructional content before the evidence pass is complete.
+Build a K–12 audit ledger from the actual repository populations, using existing IDs and source paths. Begin with the earliest internally represented band and proceed in order. The ledger must distinguish existing verified assets from declared-but-unverified claims and genuine deficiencies. Do not mass-edit instructional content before the evidence pass is complete. No missing grade, strand or skill may be populated from outside the knowledge base during this sweep.
