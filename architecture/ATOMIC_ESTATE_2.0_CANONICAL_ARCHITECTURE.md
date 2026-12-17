@@ -139,6 +139,8 @@ The following machine-readable contracts now exist:
 
 The schema test suite checks Draft 2020-12 validity, positive fixtures, and negative privacy/authority fixtures. These schemas are contracts, not proof of runtime enforcement. Consent services, evidence vault controls, retention/deletion execution, identity/access management, publisher rights checks, platform withdrawal, audit-log integrity and private runtime isolation still require implementation and operational verification.
 
+The 4,771 senior lesson occurrences are indexed separately at `index/senior-lesson-occurrence-registry-2026-12-17.json`. Occurrence keys are grade-scoped and never become Atom IDs. The current pass resolves 340 SCSA code anchors; 4,431 explicit `NOT-YET-SUPPORTED` anchors remain held. No placeholder was converted into an Atom identity.
+
 The production CI workflow now includes:
 - source-native Atom inventory and catalogue/mirror reconciliation;
 - A11/T-S1 and Cambridge 0058 crosswalk validation against the source spine and framework base;
@@ -147,7 +149,7 @@ The production CI workflow now includes:
 - deterministic rebuild and persistence of the source-native Atom address index.
 
 The source-native address index was rebuilt from 368 Markdown Atom records and committed at
-`index/rebuild-atom-address-index-2026-12-17.json`. A single global registry was then built and committed at `index/atom-address-registry-2026-12-17.json`: 995 unique Atom IDs across 368 source-native Markdown records and 627 structured lexical JSON records. Profile is registry metadata; it is not a second identity. The earlier 326-row snapshot is retained as historical evidence.
+`index/rebuild-atom-address-index-2026-12-17.json`. A single global registry was then built and committed at `index/atom-address-registry-2026-12-17.json`: 1,022 unique Atom IDs across 368 source-native Markdown records, 27 new Year 10 canonical records and 627 structured lexical JSON records. The 275 Y1–9 Markdown files are verified mirrors and do not create new identities. Two same-ID Year 10 rebuild pairs are held for governed supersession. Profile is registry metadata; it is not a second identity. The earlier 326-row snapshot is retained as historical evidence.
 
 The first independent A11/Cambridge recomputation established:
 - 273/273 WA spine rows resolve; 273/273 source sentences match exactly; all 273 carry the recorded verification statement.
@@ -159,4 +161,4 @@ The first independent A11/Cambridge recomputation established:
 
 These results validate structural integrity and declared crosswalk accounting. They do not independently prove that every semantic curriculum judgment is pedagogically correct or that the original Cambridge/SCSA source documents are rights-cleared for every proposed distribution use.
 
-**Production release status remains HOLD.** The complete 627-record canonical packet audit, global 995-ID uniqueness audit, A11/Cambridge structural audit and integration-schema fixture suite all pass in GitHub Actions run [50024629646](https://github.com/mikehosley/atomic-estate/actions/runs/50024629646). Remaining release blockers are the 30 IELTS provenance exceptions; implementation and operational testing of private learner/voice runtimes, consent, retention/deletion, evidence vault, agent authorization and audit sinks; verification of repository branch protection and publication approvals; and rights/quality review of actual video, YouTube, SaaS and localized assets. A successful CI run certifies the tested repository contracts, not the operation of external services.
+**Production release status remains HOLD.** The complete 627-record canonical packet audit, global 995-ID uniqueness audit, A11/Cambridge structural audit and integration-schema fixture suite all pass in GitHub Actions run [50024629646](https://github.com/mikehosley/atomic-estate/actions/runs/50024629646). Remaining release blockers are the 30 IELTS provenance exceptions, two Year 10 same-ID content conflicts, and 4,431 senior lesson occurrences with unsupported anchor references; implementation and operational testing of private learner/voice runtimes, consent, retention/deletion, evidence vault, agent authorization and audit sinks; verification of repository branch protection and publication approvals; and rights/quality review of actual video, YouTube, SaaS and localized assets. A successful CI run certifies the tested repository contracts, not the operation of external services.
