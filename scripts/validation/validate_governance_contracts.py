@@ -60,7 +60,7 @@ def main():
     schemas = {name: load_schema(path) for name, path in SCHEMAS.items()}
     manifest = {
         "manifest_id": "gov-fixture-001", "schema_version": "AE2-GOV-MANIFEST-1",
-        "created_at": "2026-12-17T00:00:00Z", "atom_ids": ["ATOM-ENG-000001"],
+        "created_at": "2026-12-17T00:00:00Z", "lineage": {"atom_ids": ["ATOM-ENG-000001"]},
         "source_refs": ["source-fixture-001"], "status": "DRAFT"
     }
     validate(manifest, schemas["manifest"])
