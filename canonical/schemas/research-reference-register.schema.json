@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/canonical/schemas/research-reference-register.schema.json",
+  "title": "Atomic Estate Research Reference Register",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["register_id", "version", "status", "references"],
+  "properties": {
+    "register_id": {"const": "AE2-RESEARCH-REFERENCES"},
+    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "status": {"enum": ["ACTIVE", "FROZEN"]},
+    "references": {
+      "type": "array",
+      "items": {"$ref": "research-reference.schema.json"}
+    }
+  }
+}

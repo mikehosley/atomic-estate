@@ -1,0 +1,36 @@
+name: Independent Substrate Boundary Audit
+
+on:
+  push:
+    paths:
+      - "architecture/decisions/ADR-AE2-002-independent-substrate-and-research-separation.md"
+      - "docs/INDEPENDENT-SUBSTRATE-AUTHORING-STANDARD.md"
+      - "canonical/schemas/research-reference*.json"
+      - "research/**"
+      - "scripts/validation/validate_independent_substrate.py"
+      - ".github/workflows/independent-substrate-audit.yml"
+  pull_request:
+    paths:
+      - "architecture/decisions/ADR-AE2-002-independent-substrate-and-research-separation.md"
+      - "docs/INDEPENDENT-SUBSTRATE-AUTHORING-STANDARD.md"
+      - "canonical/schemas/research-reference*.json"
+      - "research/**"
+      - "scripts/validation/validate_independent_substrate.py"
+      - ".github/workflows/independent-substrate-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-independent-substrate-boundary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validator
+        run: python -m pip install --disable-pip-version-check jsonschema
+      - name: Validate research register and separation fixtures
+        run: python scripts/validation/validate_independent_substrate.py
