@@ -9,7 +9,7 @@ from pptx import Presentation
 from pptx.util import Inches
 from pypdf import PdfWriter
 
-from substrate_extractors import extract_blocks
+import sys\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / "v2" / "tools"))\nfrom substrate_extractors import extract_blocks
 
 
 class OfficeAndPdfExtractorTests(unittest.TestCase):
