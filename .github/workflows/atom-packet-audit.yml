@@ -13,6 +13,7 @@ on:
       - "canonical/schemas/**"
       - "canonical/atoms/cambridge_k6/**"
       - "scripts/validation/validate_canonical_atom_population.py"
+      - "scripts/validation/rebuild_global_atom_registry.py"
       - "scripts/validation/validate_integration_contracts.py"
       - ".github/workflows/atom-packet-audit.yml"
   workflow_dispatch:
@@ -44,15 +45,17 @@ jobs:
       - name: Rebuild complete Atom address index
         run: |
           python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json
-      - name: Commit refreshed canonical Atom address index
+      - name: Rebuild global canonical Atom registry
+        run: python scripts/validation/rebuild_global_atom_registry.py
+      - name: Commit refreshed canonical Atom address index and global registry
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git fetch origin main
           git reset --hard origin/main
-          git add index/rebuild-atom-address-index-2026-12-17.json
+          git add index/rebuild-atom-address-index-2026-12-17.json index/atom-address-registry-2026-12-17.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Rebuild canonical Atom address index from source corpus'
+            git commit -m 'Rebuild canonical Atom indexes from complete estate'
             git push
           fi
       - name: Upload machine-readable audit and rebuilt index
@@ -63,4 +66,5 @@ jobs:
           path: |
             atom-packet-corpus-audit.json
             index/rebuild-atom-address-index-2026-12-17.json
+            index/atom-address-registry-2026-12-17.json
           if-no-files-found: warn
