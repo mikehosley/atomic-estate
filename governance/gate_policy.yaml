@@ -1,0 +1,22 @@
+# Draft only. This file does not authorize release or gate waivers.
+policy_id: AE2-GATE-POLICY
+policy_version: 0.1.0
+status: DRAFT
+authority_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+expected_gate_count: 24
+stages:
+  - OCR_INGESTION
+  - INSTRUCTIONAL_CONTENT
+  - PHONICS
+  - VOICE_SYNTHESIS
+  - ASSESSMENT
+  - PUBLISHING
+gates: []
+unresolved_inputs:
+  - "Authoritative source defining the 24 individual gate IDs, names, and pass criteria."
+  - "Approved severity assignment for every gate."
+  - "Explicit waivability and unwaivable-gate classification for every gate."
+  - "Required actor and approval role pair for every gate."
+  - "Waiver authority role and evidence requirements for each waivable gate."
+  - "Approved actor identity source and role-assignment authority."
+  - "Authoritative definition of whether each gate applies to every asset class or only specified classes."
