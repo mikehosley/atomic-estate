@@ -1,0 +1,43 @@
+name: K–12 Synthetic Ledger Validation
+
+on:
+  push:
+    branches:
+      - product/atomic-masterclass-draft-v1
+    paths:
+      - "product/masterclass/fixtures/k12-business-process-synthetic-ledger-v1.json"
+      - "scripts/validation/validate_k12_synthetic_ledger.py"
+      - "tests/test_k12_synthetic_ledger.py"
+      - ".github/workflows/k12-synthetic-ledger.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "product/masterclass/fixtures/k12-business-process-synthetic-ledger-v1.json"
+      - "scripts/validation/validate_k12_synthetic_ledger.py"
+      - "tests/test_k12_synthetic_ledger.py"
+      - ".github/workflows/k12-synthetic-ledger.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate event ledger and reporting safeguards
+        run: python scripts/validation/validate_k12_synthetic_ledger.py --json-out k12-synthetic-ledger-validation.json
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -p "test_k12_synthetic_ledger.py" -v
+      - name: Upload validation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k12-synthetic-ledger-validation
+          path: k12-synthetic-ledger-validation.json
+          if-no-files-found: warn

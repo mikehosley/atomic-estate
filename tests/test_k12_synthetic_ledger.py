@@ -1,0 +1,50 @@
+"""Regression tests for the synthetic K–12 event ledger validator."""
+import json
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts" / "validation"))
+from validate_k12_synthetic_ledger import DEFAULT_FIXTURE, validate_ledger
+
+
+class SyntheticK12LedgerTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.fixture = json.loads(DEFAULT_FIXTURE.read_text(encoding="utf-8"))
+
+    def test_fixture_reconciles_and_remains_unjudged(self):
+        result = validate_ledger(self.fixture)
+        self.assertEqual(result["status"], "PASS")
+        self.assertEqual(result["learners"], 5)
+        self.assertEqual(result["teachers"], 5)
+        self.assertEqual(len(result["grades"]), 13)
+        self.assertEqual(result["learner_grade_records"], 65)
+        self.assertEqual(result["event_records"], 1009)
+        self.assertEqual(result["attainment_judgements"], 0)
+        self.assertEqual(result["parent_reports_released"], 0)
+
+    def test_non_synthetic_event_is_rejected(self):
+        broken = json.loads(json.dumps(self.fixture))
+        broken["events"][0]["synthetic"] = False
+        with self.assertRaises(ValueError):
+            validate_ledger(broken)
+
+    def test_mastery_claim_in_fixture_is_rejected(self):
+        broken = json.loads(json.dumps(self.fixture))
+        review = next(e for e in broken["events"] if e["event_type"] == "evidence_review")
+        review["judgement"] = "DEMONSTRATED"
+        with self.assertRaises(ValueError):
+            validate_ledger(broken)
+
+    def test_released_parent_report_is_rejected(self):
+        broken = json.loads(json.dumps(self.fixture))
+        report = next(e for e in broken["events"] if e["event_type"] == "parent_report_cycle")
+        report["release_status"] = "RELEASED"
+        with self.assertRaises(ValueError):
+            validate_ledger(broken)
+
+
+if __name__ == "__main__":
+    unittest.main()
