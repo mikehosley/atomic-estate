@@ -39,7 +39,8 @@ class PurgatoryPipelineTests(unittest.TestCase):
             held = {item["path"]: item["state"] for item in purgatory["items"]}
             self.assertEqual(held["unreviewed.md"], "PURGATORY")
             self.assertEqual(held["scan.odt"], "ADAPTER_REQUIRED")
-            self.assertIn("unsupported format", purgatory["items"][1]["hold_reason"])
+            unsupported = next(item for item in purgatory["items"] if item["path"] == "scan.odt")
+            self.assertIn("unsupported format", unsupported["hold_reason"])
 
     def test_incomplete_adjudication_cannot_release_volume(self):
         with tempfile.TemporaryDirectory() as tmp:
