@@ -1,0 +1,32 @@
+{
+  "register": "Atomic Estate Year 10 Atom identity/supersession exceptions",
+  "date": "2026-12-17",
+  "status": "OPEN — OWNER GOVERNANCE REQUIRED",
+  "rule": "One canonical Atom ID remains one identity. Conflicting content records with the same ID must not be silently merged or counted as separate Atoms. Preserve both until a governed supersession decision identifies the authoritative record and historical record state.",
+  "conflicts": [
+    {
+      "id": "ATOM-CONFLICT-WA10ELAW1-A",
+      "atom_id": "WA10ELAW1(a)",
+      "existing_record": "atoms/year-10/elaw/atom--year-10--elaw--separable--wa10elaw1-a.md",
+      "rebuild_record": "canonical/scsa_y1_9/y10/records/elaw/atom--year-10--elaw--separable--wa10elaw1-a.md",
+      "rebuild_note": "Year 10 rebuild note says this rebuild record replaces the JOB 1 record of this part.",
+      "state": "CONFLICT_PENDING_SUPERSESSION_GOVERNANCE"
+    },
+    {
+      "id": "ATOM-CONFLICT-WA10ELAW1-B",
+      "atom_id": "WA10ELAW1(b)",
+      "existing_record": "atoms/year-10/elaw/atom--year-10--elaw--separable--wa10elaw1-b.md",
+      "rebuild_record": "canonical/scsa_y1_9/y10/records/elaw/atom--year-10--elaw--separable--wa10elaw1-b.md",
+      "rebuild_note": "Year 10 rebuild note says this rebuild record replaces the JOB 1 record of this part.",
+      "state": "CONFLICT_PENDING_SUPERSESSION_GOVERNANCE"
+    }
+  ],
+  "historical_files_without_frontmatter": [
+    "canonical/scsa_y1_9/y10/records/superseded/atom--year-10--elala--separable--wa10elala5.md",
+    "canonical/scsa_y1_9/y10/records/superseded/atom--year-10--elaw--separable--wa10elaw1-a.md",
+    "canonical/scsa_y1_9/y10/records/superseded/atom--year-10--elaw--separable--wa10elaw1-b.md",
+    "canonical/scsa_y1_9/y10/records/superseded/atom--year-10--elyc--separable--wa10elyc3.md",
+    "canonical/scsa_y1_9/y10/records/superseded/atom--year-10--elyc--separable--wa10elyc4.md"
+  ],
+  "required_resolution": "Confirm the authoritative Year 10 record for each same-ID pair; issue explicit supersession records with prior hash, replacement hash, effective date, provenance, reviewer and source linkage. Do not delete either file or alter the shared Atom ID."
+}
