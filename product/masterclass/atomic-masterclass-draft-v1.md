@@ -346,3 +346,53 @@ The guide should be teacher-usable without exposing internal Atomic IDs or repos
 **Build order is strict:** Kindergarten, Grade 1, Grade 2, Grade 3, Grade 4, Grade 5, Grade 6, Grade 7, Grade 8, Grade 9, Grade 10, Grade 11, Grade 12. Complete and verify each grade's available preamble-derived guide entries before advancing. If the grade's preambles are unavailable or not eligible for the independent Atomic product, mark the grade BLOCKED and report the exact missing source. Do not jump to a later grade for convenience.
 
 See [Atomic K–12 Teacher Guides](../teacher-guides/README.md) for the grade register and source evidence. The register is a status ledger, not a claim that all thirteen guides are complete.
+
+
+## 14. Living teacher guide, calendar and learner-progress record
+
+The teacher guide is a **living classroom workspace and student-progress dashboard**, not simply a static set of lesson plans. It combines three distinct layers without collapsing their identities:
+
+- **Preamble / instructional layer:** the lesson's stable instructional anchor. It supplies the intent, objectives where stated, teaching sequence, resources, prerequisite gates and expected student production.
+- **Calendar / scheduling layer:** the scheduled occurrence of that lesson for a particular class or group. It supplies the date, period, start time, allocated duration, term/week and assessment-window context. Rescheduling changes the occurrence, never the lesson's instructional identity.
+- **Progress / evidence layer:** dated records of what each student attempted and demonstrated, linked to the lesson and existing canonical Atom/Packet references where supported.
+
+The teacher dashboard should provide both a class overview and an individual learner view. It should show planned/delivered/deferred lessons, attempts, evidence status, strengths, misconceptions, prerequisite gaps, feedback, interventions, reassessment and the next teaching action. Every summary must be traceable to the underlying evidence.
+
+### 14.1 Evidence states
+
+Use explicit states rather than an ungrounded percentage or a simplistic completed/not-completed flag:
+
+- **NOT OBSERVED** — no evidence collected.
+- **NOT YET ATTEMPTED** — student has not attempted the relevant task.
+- **ATTEMPTED** — work/performance exists but has not been judged.
+- **DEVELOPING** — partial or inconsistent performance against stated criteria.
+- **DEMONSTRATED** — teacher-reviewed performance meets the stated criteria in the recorded context.
+- **REVIEW REQUIRED** — evidence is ambiguous, conflicting, incomplete or awaiting review.
+
+Attendance, lesson delivery, handout access, video views and task submission alone do not establish mastery. If the source does not define an observable outcome or success criterion, the dashboard reports an evidence-design gap rather than inventing a score. Multiple evidence events can accumulate over time; intervention and reassessment add evidence without rewriting the original lesson.
+
+### 14.2 Progress-event contract
+
+Reuse existing lesson, Atom and Packet identities. Do not create a second skill identity or duplicate metadata model. A progress event may record:
+- protected learner reference, class/group and teacher context;
+- stable lesson reference and calendar occurrence;
+- relevant existing Atom/Packet reference(s), only where evidence supports the link;
+- evidence type and protected evidence locator;
+- task/rubric/success-criteria version;
+- observed result, evidence state and teacher feedback;
+- next action, intervention or reassessment;
+- event timestamp, reviewer and review status;
+- correction/supersession reference if amended.
+
+Keep teacher observation, student self-assessment and scored assessment distinguishable. Maintain an auditable history; do not silently overwrite earlier evidence or judgments.
+
+### 14.3 Privacy boundary
+
+The GitHub product repository contains schemas, interface specifications, synthetic fixtures and non-identifying examples only. It must never contain identifiable student records, grades, private work samples or sensitive learner notes. Actual progress data belongs in a secured operational data store with role-based access, retention and correction controls, and applicable consent/safeguarding processes. Teachers see only authorized classes; students see only their own released work and feedback. Parent/guardian access, if applicable, is separately authorized.
+
+### 14.4 Teacher workflow
+
+For each scheduled class, the teacher opens the lesson guide, sees the preamble-derived plan and calendar context, records what was actually taught, then attaches or records evidence against the relevant learning intent/skill. The dashboard updates only from recorded evidence and clearly identifies missing, stale or unreviewed evidence. It recommends next actions as decision support; it does not autonomously diagnose students or assign unsupported grades.
+
+The product contract is therefore: **preamble defines the lesson; calendar schedules the lesson; classroom evidence updates the learner record.** These layers can be joined in the teacher interface but remain separately traceable and independently correctable.
+
