@@ -12,7 +12,7 @@ Teacher use: follow the lesson-specific preamble, not a generic schedule. The do
 
 ## Boundary and next production gate
 
-94 Semester 1 preambles have been extracted locally; the committed first-pass index records the range and gaps. Do not release any lesson until the relevant handout batch, text rights, source quotations and open verification items are resolved. Semester 2 source still needed.
+94 Semester 1 preambles have been inspected and indexed. Semester 2 has 84 preambles and lesson bodies reported present/verified in the status reconciliation, but the canonical document is not readable here and the 84 daily handouts are reported 0/84. Do not recreate the Semester 2 bodies; audit them only when the source is accessible. Do not release any lesson until the relevant handout batch, text rights, source quotations and open verification items are resolved.
 
 ## Common reporting safeguard
 
