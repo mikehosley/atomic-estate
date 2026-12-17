@@ -1,7 +1,7 @@
 schema_version: 2.0.0
 skill_id: ENG-G3-PHON-014
 status: draft
-content_hash: sha256:22b0305c1c88bb7160d11a397b0fca78ba481abbdac0e2315d8e0fc2b6e0a721
+content_hash: sha256:fe2a386b0319ec7bcf071eca452bbadb5db4f71fe4721284eb2a1536647356e4
 identity:
   title: Phoneme awareness
   subject: English
