@@ -103,6 +103,21 @@ def main():
     declared_classes=m["metadata"]["counts"]
     if dict(actual_classes)!=declared_classes: fail(errors,"coverage_map_class_totals_mismatch",actual=dict(actual_classes),declared=declared_classes)
     if class_mismatches: fail(errors,"coverage_map_evidence_class_mismatch",records=class_mismatches)
+    canonical_files=sorted((ROOT/"canonical/atoms/cambridge_k6").rglob("*.json"))
+    canonical_ids=set()
+    for pth in canonical_files:
+        try:
+            record=json.loads(pth.read_text(encoding="utf-8"))
+            if record.get("atom_id"): canonical_ids.add(str(record["atom_id"]))
+        except Exception as exc:
+            fail(errors,"canonical_atom_file_parse_error",path=pth.relative_to(ROOT).as_posix(),detail=str(exc))
+    missing_evidence_ids=set()
+    for objective in m.get("objectives",[]):
+        evidence=objective.get("evidence",{})
+        for field in ("canonical_records","supplemental_records"):
+            for ref in evidence.get(field,[]):
+                if str(ref) not in canonical_ids: missing_evidence_ids.add(str(ref))
+    if missing_evidence_ids: fail(errors,"coverage_map_atom_evidence_unresolved",atom_ids=sorted(missing_evidence_ids))
     declared_stages=m["metadata"].get("per_stage",{})
     normalized={k:dict(v) for k,v in actual_stages.items()}
     if normalized!=declared_stages: fail(errors,"coverage_map_stage_totals_mismatch",actual=normalized,declared=declared_stages)
@@ -116,6 +131,8 @@ def main():
         "container_records":len(containers),"container_files_resolved":len(containers)-len(bad_containers),
         "framework_objectives":len(objectives),"crosswalk_objective_refs":len(code_refs),
         "coverage_map_objectives":len(m.get("objectives",[])),"coverage_map_evidence_class_mismatches":len(class_mismatches),
+        "canonical_atom_files":len(canonical_files),"canonical_atom_ids":len(canonical_ids),
+        "coverage_map_evidence_atom_ids_resolved":sum(len(x.get("evidence",{}).get("canonical_records",[]))+len(x.get("evidence",{}).get("supplemental_records",[])) for x in m.get("objectives",[]))-len(missing_evidence_ids),
         "distinct_spine_coverage_objectives":coverage_distinct}}
     print(json.dumps(result,ensure_ascii=False,indent=2))
     return 1 if errors else 0
