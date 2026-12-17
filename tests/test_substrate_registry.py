@@ -28,6 +28,13 @@ class SubstrateAnchorRegistryTests(unittest.TestCase):
             self.assertEqual(anchors[0]["location"]["extraction_sequence"], 1)
             self.assertNotIn("page_start", anchors[0]["location"])
             self.assertEqual(records[0]["anchor_id"], anchors[0]["anchor_id"])
+            extraction_path = Path(anchors[0]["extraction_artifact_uri"].replace("file://", ""))
+            extracted_text = extraction_path.read_bytes()
+            start = anchors[0]["location"]["char_offset_start"]
+            end = anchors[0]["location"]["char_offset_end"]
+            reconstructed = extracted_text[start:end].decode("utf-8")
+            self.assertEqual(reconstructed, records[0]["text"])
+            self.assertEqual(hashlib.sha256(reconstructed.encode("utf-8")).hexdigest(), anchors[0]["text_sha256"])
 
     def test_stable_ids_and_snapshot_deduplication(self):
         with tempfile.TemporaryDirectory() as tmp:
