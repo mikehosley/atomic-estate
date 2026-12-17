@@ -220,3 +220,8 @@ Representative files directly read on `v2-governance-mapping` include:
 - `containers/manifest.json` and a representative container record
 
 The inventory is a measured discovery artifact, not an executed validation report. No repository files were rewritten by this inventory.
+
+
+### D-05 — Year 10 chunk under the `scsa_y1_9` directory
+
+The recursive tree contains `canonical/scsa_y1_9/y10/` with 42 files, alongside y1 through y9. The directory name implies a Years 1–9 scope, while the presence of a y10 chunk implies either a wider scope, a misplaced chunk, or a legacy naming boundary. The chunk's own index and source records must determine its intended authority and scope; do not relocate or rename it during discovery.
