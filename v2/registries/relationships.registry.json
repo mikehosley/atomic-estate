@@ -282,20 +282,6 @@
       "origin": "seven_entity_extension"
     },
     {
-      "joint_type": "derived_from",
-      "source_types": [
-        "atom",
-        "student_component",
-        "assessment_evidence"
-      ],
-      "target_types": [
-        "substrate"
-      ],
-      "symmetric": false,
-      "cycle_check": false,
-      "origin": "seven_entity_extension"
-    },
-    {
       "joint_type": "satisfies_standard",
       "source_types": [
         "canonical_atom"
