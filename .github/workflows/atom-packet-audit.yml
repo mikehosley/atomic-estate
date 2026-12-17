@@ -28,7 +28,7 @@ jobs:
           python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
       - name: Rebuild complete Atom address index
         run: |
-          python scripts/validation/rebuild_atom_address_index.py --output atom-address-index-2026-12-17.json
+          python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json
       - name: Upload machine-readable audit and rebuilt index
         if: always()
         uses: actions/upload-artifact@v4
@@ -36,5 +36,5 @@ jobs:
           name: atom-estate-production-audit
           path: |
             atom-packet-corpus-audit.json
-            atom-address-index-2026-12-17.json
+            index/rebuild-atom-address-index-2026-12-17.json
           if-no-files-found: warn
