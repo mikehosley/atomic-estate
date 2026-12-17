@@ -1,0 +1,61 @@
+# Evidence-linked production blockers. This register does not authorize release.
+register_id: AE2-RELEASE-BLOCKERS
+register_version: 0.1.0
+status: ACTIVE
+authority_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+release_status: HOLD
+blockers:
+  - blocker_id: AE2-REL-001
+    category: CONTENT_PROVENANCE
+    description: 30 IELTS provenance exceptions remain unresolved.
+    status: OPEN
+    release_effect: HOLD
+    source_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+    source_locator: "Section 11, line 165"
+    count: 30
+    count_unit: IELTS provenance exceptions
+    next_action: Resolve the documented IELTS provenance exceptions with source-backed evidence and recorded disposition.
+  - blocker_id: AE2-REL-002
+    category: CONTENT_PROVENANCE
+    description: Two Year 10 same-ID content conflicts remain unresolved.
+    status: OPEN
+    release_effect: HOLD
+    source_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+    source_locator: "Section 11, line 165"
+    count: 2
+    count_unit: Year 10 same-ID content conflicts
+    next_action: Reconcile each conflict through governed supersession or another evidence-backed disposition without changing canonical identity by inference.
+  - blocker_id: AE2-REL-003
+    category: CURRICULUM_ANCHORS
+    description: 4,431 senior lesson occurrences retain unsupported anchor references.
+    status: OPEN
+    release_effect: HOLD
+    source_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+    source_locator: "Section 11, lines 143 and 165"
+    count: 4431
+    count_unit: senior lesson occurrences with NOT-YET-SUPPORTED anchors
+    next_action: Resolve each occurrence against authoritative framework evidence; keep unsupported occurrences held and do not create placeholder Atom identities.
+  - blocker_id: AE2-REL-004
+    category: PRIVATE_RUNTIME
+    description: Private learner and voice runtimes, consent, retention and deletion, evidence vault controls, agent authorization, and audit sinks still require implementation and operational verification.
+    status: OPEN
+    release_effect: HOLD
+    source_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+    source_locator: "Section 11, lines 141 and 165"
+    next_action: Implement the documented private-runtime and data-governance controls, then verify their operation with evidence; repository schemas alone are insufficient.
+  - blocker_id: AE2-REL-005
+    category: GOVERNANCE_ENFORCEMENT
+    description: Repository branch protection and publication approvals remain unverified.
+    status: OPEN
+    release_effect: HOLD
+    source_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+    source_locator: "Section 11, line 165"
+    next_action: Inspect actual repository protection settings and publication approval controls, then record verifiable evidence of enforcement.
+  - blocker_id: AE2-REL-006
+    category: RIGHTS_AND_QUALITY
+    description: Rights and quality review remains outstanding for actual video, YouTube, SaaS, and localized assets.
+    status: OPEN
+    release_effect: HOLD
+    source_ref: architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md
+    source_locator: "Section 11, line 165"
+    next_action: Complete asset-specific rights and quality review and retain the supporting decisions and evidence.
