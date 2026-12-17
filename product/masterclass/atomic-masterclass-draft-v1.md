@@ -444,3 +444,8 @@ The common Kindergarten–Grade 12 contour, lesson contract, progression dimensi
 The teacher walkthrough simulation protocol is specified in `product/masterclass/teacher-walkthrough-simulation.md`. It must be run for every grade. A structural simulation using synthetic fixtures is not a content-validity pass. Grade-level outcomes remain separate; no grade inherits another grade's pass.
 
 The minute-zero opening is common across the sequence: quiet reading or an OCR-driven cold start, selected for the day's material. Attendance and the preamble follow flexibly; approximate timing is not a compliance target.
+
+
+## 19. Business process and longitudinal learning progression test
+
+The primary test for generating parent-reporting and administrative-reporting data is specified in `product/masterclass/k12-business-process-learning-progression-test.md`. It supersedes the earlier navigation-focused simulation as the main test objective. It defines five synthetic teachers, five synthetic learners followed through all thirteen grades, the full school lifecycle, event/data requirements, parent and administrative report products, acceptance tests and a business-process friction register.
