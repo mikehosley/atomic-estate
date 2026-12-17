@@ -63,3 +63,15 @@ The repository README reports Cambridge Primary English 0058 coverage and SCSA K
 ## Next increment
 
 Add an approved lesson-source adapter for the held preamble/body records, a rights register with evidence references, then generate the first fully sourced script/storyboard packet from one complete lesson. Only after human instructional and rights review should a lesson enter video production.
+
+## Repository read-back audit (2026-12-18)
+
+A fresh recursive tree and registry read-back established:
+
+- Registry records: 4,771.
+- Distinct grade/lesson packet groups: 558 (G10: 183; G11: 200; G12: 175).
+- Occurrence source files present: 4,771 of 4,771.
+- Senior occurrence Markdown files in the tree: 4,777.
+- Files under the referenced `pipeline/` source directory: 0.
+
+The last point is a hard source gap: the occurrence records name preamble and body JSON paths, but those targets are not present in the current repository tree. The builder therefore should report the affected packets as blocked. The 558 lesson groups are packet shells, not 558 finished lessons or videos.
