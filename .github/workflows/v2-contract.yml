@@ -32,7 +32,7 @@ jobs:
       - name: Install pinned validation dependency
         run: python -m pip install -r v2/requirements-dev.txt
       - name: Compile substrate adapters and processor
-        run: python -m py_compile v2/tools/substrate_extractors.py v2/tools/process_substrates.py
+        run: python -m py_compile v2/tools/substrate_extractors.py v2/tools/substrate_registry.py v2/tools/process_substrates.py
       - name: Run substrate pipeline regression tests
         run: python -m unittest discover -s tests -p "test_*.py" -v
       - name: Aggregate native atom and standard identities
