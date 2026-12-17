@@ -5,8 +5,7 @@
   "status": "architecture_baseline_in_progress",
   "authority": "Additive to ASB-PACKET-1, ASB-DELIVERY-1 and existing canonical atom schemas.",
   "identity_rules": {
-    "canonical_atom_id": "ATOM-<FAMILY>-<NNNNNN>",
-    "skill_node_id": "Stable cross-domain concept registry ID; never substitutes for an existing atom_id.",
+    "canonical_atom_id": "Existing canonical Atom ID only; no parallel skill_node_id or concept registry identity.",
     "lesson_occurrence_id": "Stable occurrence identity scoped to source course/lesson occurrence; not a canonical atom ID.",
     "framework_standard_id": "Composite reference of framework_id, framework_version and standard_code.",
     "display_titles_are_keys": false
@@ -28,12 +27,11 @@
       "id": "L1",
       "name": "knowledge",
       "owns": [
-        "atoms",
-        "skill_concepts",
+        "canonical_atoms",
         "domain_payloads",
-        "prerequisites"
+        "prerequisite_relationships"
       ],
-      "state": "REAL_WITH_GAP_SKILL_BRIDGE"
+      "state": "REAL_WITH_IDENTITY_AND_VALIDATION_AUDIT"
     },
     {
       "id": "L2",
@@ -191,11 +189,6 @@
   ],
   "current_gaps": [
     {
-      "id": "GAP-SKILL-BRIDGE",
-      "description": "No production bridge registry links Skill Node IDs to canonical atom IDs and source paths.",
-      "state": "GAP"
-    },
-    {
       "id": "GAP-FRAMEWORK-REGISTRY",
       "description": "Framework/version facts exist across controller and crosswalk artifacts but are not normalized into a unified registry contract.",
       "state": "GAP"
@@ -224,6 +217,16 @@
       "id": "GAP-PUBLICATION-POLICY",
       "description": "GitHub rulesets and required review settings have not been configured or verified here.",
       "state": "GAP"
+    },
+    {
+      "id": "GAP-ATOM-ID-RECONCILIATION",
+      "description": "The packet specification, JSON schema and Markdown atom corpus use different visible ID conventions. Canonical ID authority and any legacy aliases must be reconciled without introducing a second knowledge identity.",
+      "state": "OPEN"
+    },
+    {
+      "id": "GAP-PACKET-HEADER-ENFORCEMENT",
+      "description": "The packet specification says every record carries packet_header, but the JSON schema does not require it. Population-wide presence and validation have not yet been established.",
+      "state": "OPEN"
     }
   ],
   "build_phases": [
@@ -233,8 +236,9 @@
       "deliverables": [
         "entity_boundaries",
         "machine_readable_layer_contract",
-        "skill_atom_bridge_registry",
-        "foreign_key_validation"
+        "foreign_key_validation",
+        "canonical_atom_id_reconciliation",
+        "packet_header_population_and_validation"
       ]
     },
     {
