@@ -1,7 +1,7 @@
 # Follow-up and Meeting Pack
-## A deliberate transition after someone has seen the material
+## Internal workflow after a viewer independently requests further contact
 
-This pack is for the presenter or authorised representative. Use it only when the viewer has invited a follow-up or agreed to a meeting.
+This pack is for an authorised representative. Use only when the viewer has invited follow-up. It is not a public handout. Follow the [Transition Protocol](00-transition-protocol.md): NDA first, proof of funds second, opportunity discussion later.
 
 ---
 
@@ -11,36 +11,58 @@ This pack is for the presenter or authorised representative. Use it only when th
 
 Thank you for taking the time to hear about Atomic Estate.
 
-As discussed, the project organises English teaching resources into small teachable components, mapped and assembled through a documented structure. The repository shows both the work already completed and the gaps that remain.
-
 You indicated interest in: **[insert the viewer's own stated interest]**.
 
-A useful next step would be a short working discussion to establish the intended use, the rights or services required, the relevant curriculum or programme context, and the evidence you would need before considering any formal arrangement.
+The appropriate next step, if you wish to proceed, is to identify the correct legal entities and authorised representatives for an appropriately scoped NDA. No confidential information or tailored commercial opportunity is being offered at this stage.
 
-For clarity, the reference price of US$150,000 applies only to the defined complete non-exclusive downloadable motherlode copy. A discretionary discount of up to 30% may be considered with approval; the price cannot fall below US$105,000 under that rule. Country programmes, sponsorship, distribution, integration, implementation and investment are separate matters requiring separate scope and terms.
+After the NDA is executed, we would ask for current, independently verifiable evidence of financial capacity or formally committed funding relevant to the proposed transaction. If that gate is satisfied, we can establish the intended use, authority, rights, scope and procurement route, and decide whether controlled diligence is warranted.
 
-There is no assumption of a purchase or commitment. The purpose of the next conversation is to determine whether there is a genuine fit.
+There is no assumption of a purchase, partnership or commitment. The purpose is to establish whether a genuine and properly funded opportunity exists.
 
 Regards,  
 [Authorised representative]
 
 ---
 
-## First meeting agenda (30–45 minutes)
+## Stage 1 meeting — pre-NDA (15–20 minutes)
 
-1. **Purpose and mandate (5 min):** What responsibility is the organisation trying to fulfil?
-2. **Intended use (10 min):** Internal review, teaching, publishing, distribution, country programme, sponsorship, technology integration or investment?
-3. **Scope and rights (10 min):** Users, territories, term, copy, adaptation, redistribution, exclusivity and derivative use.
-4. **Evidence and constraints (10 min):** Curriculum fit, source/provenance, teacher evaluation, safeguarding, privacy, procurement and implementation.
-5. **Next step (5 min):** No action, further review, bounded evaluation, due diligence or proposal request.
+This is an identity, mandate and process conversation only. Do not show confidential files or samples.
 
-## Information to obtain before a formal proposal
+1. **Identity and role:** What is the legal organisation and what is the viewer's role?
+2. **Reason for interest:** What did they see that prompted a request to continue?
+3. **Mandate:** What responsibility does their organisation hold?
+4. **Correct parties:** Which legal entities and authorised signatories would need to be named in an NDA?
+5. **Next step:** If both sides wish to proceed, agree the NDA process. Stop there.
+
+Do not discuss detailed rights, tailored pricing, implementation commitments or a specific opportunity before the gates pass.
+
+## Stage 2 — NDA execution
+
+Confirm:
+- correct legal names, registration/jurisdiction and contracting entities;
+- authority of each signatory;
+- permitted purpose and named recipient groups;
+- confidentiality period, exclusions and permitted disclosures;
+- handling, storage, return/destruction and remedies;
+- legal review and execution evidence.
+
+An NDA is not a licence, purchase agreement, exclusivity grant or proof of funds.
+
+## Stage 3 — proof-of-funds verification
+
+Request evidence proportionate to the transaction being explored. Acceptable forms may include bank-issued confirmation, a suitably redacted statement, committed financing, approved budget, executed grant, official appropriation or a documented and enforceable parent/funder commitment.
+
+Verify independently. Record evidence type, date, verifier, entity attribution, amount/currency sufficiency for the proposed scope and outcome. Do not retain or circulate unnecessary raw financial information. No passwords, credentials, one-time codes or account access.
+
+If evidence is absent, stale, unrelated, conditional in a way that defeats availability, or unverifiable, stop. Do not open the confidential diligence room.
+
+## Stage 4 — qualification after both gates pass
 
 ### Buyer and authority
 - Legal organisation name and jurisdiction.
 - Mandate and relevant business or programme unit.
 - Named decision-maker and procurement authority.
-- Budget owner and procurement route, if known and voluntarily disclosed.
+- Budget owner and procurement route, if known.
 
 ### Intended use
 - Internal use, teaching, publishing, distribution, platform integration, sponsorship or investment.
@@ -63,11 +85,23 @@ Regards,
 - Audio, learner work and personal-data restrictions.
 - Independent review requirements.
 
+## Stage 5 — controlled diligence and opportunity definition
+
+Only release material required for the agreed purpose, to named recipients, with version control and access records where practical. Keep a disclosure log.
+
+Define a real opportunity only after fit is evidenced. The complete downloadable Motherlode reference price (US$150,000 rack; up to 30% discretionary discount, US$105,000 floor) applies only to that defined non-exclusive download. Do not use it as a substitute price for country deployment, institutional access, sponsored access, distribution, integration, support or equity. Those require separate scope, rights analysis and approval.
+
 ## Proposal gate
 
-Do not issue a priced proposal until the organisation's intended transaction is clear. The complete downloadable motherlode reference price must not be used as a substitute price for country deployment, institutional access, sponsored access, distribution, integration, support or equity.
+Do not issue a priced proposal until:
+- the legal counterparty and authority are verified;
+- the NDA and proof-of-funds gates are complete;
+- intended use, scope, rights and territory are clear;
+- delivery obligations and acceptance criteria are defined;
+- relevant risks and evidence limits are stated;
+- internal approval is documented.
 
-A proposal must state: exact deliverables, rights granted, rights excluded, territory, term, price, discount (if any), payment schedule, delivery conditions, responsibilities, support obligations, evidence limits, privacy/safeguarding terms and approval authority.
+A proposal must state exact deliverables, rights granted, rights excluded, territory, term, price, discount (if any), payment schedule, delivery conditions, responsibilities, support obligations, evidence limits, privacy/safeguarding terms and approval authority.
 
 ## Internal record after every interaction
 
@@ -78,7 +112,9 @@ Record:
 - questions asked and answers given;
 - claims or commitments made by the presenter;
 - follow-up permission and route;
+- NDA status and entity;
+- proof-of-funds verification outcome (not unnecessary raw financial documents);
 - unresolved diligence questions;
-- stage classification from the Audience Bridge Cards.
+- disclosure approvals and stage classification.
 
 Keep facts separate from interpretation. Do not convert views, attendance, introductions or polite interest into pipeline value.
