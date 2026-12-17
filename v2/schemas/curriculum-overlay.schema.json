@@ -160,14 +160,13 @@
       "additionalProperties": false,
       "required": [
         "entity_type",
-        "id",
-        "framework_id",
-        "external_code"
+        "id"
       ],
       "properties": {
         "entity_type": {
           "enum": [
             "standard",
+            "native_standard",
             "canonical_atom",
             "atom"
           ]
@@ -184,7 +183,30 @@
           "type": "string",
           "minLength": 1
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "entity_type": {
+                "enum": [
+                  "standard",
+                  "native_standard"
+                ]
+              }
+            },
+            "required": [
+              "entity_type"
+            ]
+          },
+          "then": {
+            "required": [
+              "framework_id",
+              "external_code"
+            ]
+          }
+        }
+      ]
     }
   },
   "allOf": [
