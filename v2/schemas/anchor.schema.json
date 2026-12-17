@@ -1,0 +1,152 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/anchor.schema.json",
+  "title": "Substrate Anchor",
+  "description": "Precise, version-bound coordinate pointer into an immutable substrate snapshot and a pinned extraction artifact.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "anchor_id",
+    "substrate_id",
+    "substrate_sha256",
+    "location",
+    "offset_basis",
+    "extraction_method",
+    "extractor_artifact"
+  ],
+  "properties": {
+    "anchor_id": {
+      "type": "string",
+      "pattern": "^anc_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "substrate_id": {
+      "type": "string",
+      "pattern": "^sub_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "substrate_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "page_start",
+        "page_end",
+        "extraction_sequence"
+      ],
+      "properties": {
+        "page_start": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "page_end": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "section_path": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "heading": {
+          "type": "string"
+        },
+        "paragraph_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "table": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "table_index": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "row_index": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "col_index": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "footnote_ref": {
+          "type": "string"
+        },
+        "char_offset_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "char_offset_end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "bbox_coordinate_system": {
+          "type": "string",
+          "enum": [
+            "pdf_points_top_left",
+            "pdf_points_bottom_left",
+            "normalized_0_1"
+          ]
+        },
+        "extraction_sequence": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "offset_basis": {
+      "type": "string",
+      "const": "normalized_utf8_v1"
+    },
+    "extraction_method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "extractor_artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tool",
+        "version",
+        "artifact_uri"
+      ],
+      "properties": {
+        "tool": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_uri": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
