@@ -33,7 +33,8 @@ class PurgatoryPipelineTests(unittest.TestCase):
             (sources / "scan.odt").write_bytes(b"%PDF-placeholder")
             approved = {"status": "JUDGED_APPROVED", "judge_id": "judge-1",
                         "decision_id": "RIGHTS-PDF-1", "decided_at": "2026-12-17T00:00:00Z",
-                        "rationale": "Test fixture approval", "evidence": ["fixture"]}
+                        "rationale": "Test fixture approval", "evidence": ["fixture"],
+                        "rights_status": "licensed_internal"}
             out = self.run_pipeline(sources, {"scan.odt": approved}, root)
             purgatory = json.loads((out / "PURGATORY.json").read_text(encoding="utf-8"))
             held = {item["path"]: item["state"] for item in purgatory["items"]}
