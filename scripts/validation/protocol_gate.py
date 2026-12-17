@@ -23,7 +23,7 @@ REQUIRED_SOURCE_FIELDS = ("id", "parent", "level", "family", "mode",
 
 
 def git_blob_sha1(data: bytes) -> str:
-    header = f"blob {len(data)}\\0".encode("ascii")
+    header = f"blob {len(data)}\0".encode("ascii")
     return hashlib.sha1(header + data).hexdigest()
 
 
@@ -56,7 +56,7 @@ def load_manifest(path: Path) -> dict[str, Any]:
 def read_source_record(path: Path) -> tuple[dict[str, Any], bytes]:
     data = path.read_bytes()
     text = data.decode("utf-8")
-    match = re.match(r"\\A---\\s*\\n(.*?)\\n---\\s*(?:\\n|\\Z)", text, re.S)
+    match = re.match(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)", text, re.S)
     if not match:
         raise ValueError(f"{path}: missing/unparseable YAML frontmatter")
     meta = yaml.safe_load(match.group(1))
