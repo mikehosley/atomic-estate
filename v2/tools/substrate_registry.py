@@ -58,9 +58,9 @@ def register_volume(source: Path, relative: str, source_digest: str, blocks: lis
         sequence = int(block["sequence"])
         loc = dict(block.get("location", {}))
         separator = "\n\n" if extraction_parts else ""
-        cursor += len(separator.encode("utf-8"))
+        cursor += len(separator)
         start_offset = cursor
-        end_offset = start_offset + len(text.encode("utf-8"))
+        end_offset = start_offset + len(text)
         extraction_parts.append(text)
         cursor = end_offset
         location = {"extraction_sequence": sequence, "char_offset_start": start_offset, "char_offset_end": end_offset}
