@@ -316,7 +316,13 @@
     "verified_populations": {
       "source_native_markdown_atoms": 368,
       "structured_lexical_json_atoms": 627,
-      "global_unique_atom_ids": 995,
+      "canonical_scsa_y10_atoms": 27,
+      "canonical_scsa_y1_y9_mirror_records": 275,
+      "global_unique_atom_ids": 1022,
+      "year10_same_id_conflicts": 2,
+      "senior_lesson_occurrences": 4771,
+      "senior_occurrence_anchor_code_resolved": 340,
+      "senior_occurrence_anchor_not_yet_supported": 4431,
       "wa_spine_rows": 273,
       "crosswalk_atom_records": 326,
       "crosswalk_container_records": 256,
@@ -331,7 +337,9 @@
       "a11_cambridge_crosswalk_structural_integrity",
       "integration_schema_fixtures",
       "privacy_and_agent_authority_negative_fixtures",
-      "deterministic_address_index_rebuild"
+      "deterministic_address_index_rebuild",
+      "canonical_y1_y9_mirror_pointer_integrity",
+      "senior_occurrence_identity_and_typed_anchor_inventory"
     ],
     "blocking_gates": [
       "PROV-IELTS-001",
@@ -340,8 +348,10 @@
       "agent_gateway_authorization_enforcement",
       "branch_protection_and_required_review_verification",
       "delivery_asset_rights_and_publication_validation",
-      "operational_backup_monitoring_and_incident_controls"
+      "operational_backup_monitoring_and_incident_controls",
+      "YEAR10_ATOM_SUPERSESSION_CONFLICTS_2",
+      "SENIOR_OCCURRENCE_ANCHOR_HOLDS_4431"
     ],
-    "release_rule": "Repository CI success authorizes controlled development only. Do not release the complete estate, ingest learner data, capture voice, or launch commercial services until every blocking gate is resolved and independently tested."
+    "release_rule": "Repository CI success authorizes controlled development only. Do not release the complete estate, ingest learner data, capture voice, or launch commercial services until provenance, same-ID supersession, senior occurrence anchor mapping, private runtime, agent authorization, publication, rights and operational controls are resolved and independently tested."
   }
 }
