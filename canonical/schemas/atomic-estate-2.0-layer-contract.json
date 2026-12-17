@@ -1,0 +1,280 @@
+{
+  "contract_id": "atomic-estate-2.0-layer-contract",
+  "version": "1.0.0",
+  "issued": "2026-12-17",
+  "status": "architecture_baseline_in_progress",
+  "authority": "Additive to ASB-PACKET-1, ASB-DELIVERY-1 and existing canonical atom schemas.",
+  "identity_rules": {
+    "canonical_atom_id": "ATOM-<FAMILY>-<NNNNNN>",
+    "skill_node_id": "Stable cross-domain concept registry ID; never substitutes for an existing atom_id.",
+    "lesson_occurrence_id": "Stable occurrence identity scoped to source course/lesson occurrence; not a canonical atom ID.",
+    "framework_standard_id": "Composite reference of framework_id, framework_version and standard_code.",
+    "display_titles_are_keys": false
+  },
+  "layers": [
+    {
+      "id": "L0",
+      "name": "source_and_rights",
+      "owns": [
+        "source_refs",
+        "edition",
+        "locator",
+        "rights_status",
+        "source_hash"
+      ],
+      "state": "REAL"
+    },
+    {
+      "id": "L1",
+      "name": "knowledge",
+      "owns": [
+        "atoms",
+        "skill_concepts",
+        "domain_payloads",
+        "prerequisites"
+      ],
+      "state": "REAL_WITH_GAP_SKILL_BRIDGE"
+    },
+    {
+      "id": "L2",
+      "name": "curriculum",
+      "owns": [
+        "framework_registry",
+        "standards",
+        "mapping_assertions",
+        "mapping_evidence"
+      ],
+      "state": "PARTIAL"
+    },
+    {
+      "id": "L3",
+      "name": "composition",
+      "owns": [
+        "blocks",
+        "compounds",
+        "composites",
+        "containers",
+        "lesson_occurrences"
+      ],
+      "state": "REAL_WITH_SENIOR_OCCURRENCE_LIMITS"
+    },
+    {
+      "id": "L4",
+      "name": "delivery",
+      "owns": [
+        "delivery_packages",
+        "delivery_events",
+        "acknowledgement_state"
+      ],
+      "state": "SCHEMA_REAL"
+    },
+    {
+      "id": "L5",
+      "name": "assessment_and_attainment",
+      "owns": [
+        "rubrics",
+        "assessment_events",
+        "attainment_state"
+      ],
+      "state": "PRIVATE_RUNTIME_NOT_VERIFIED"
+    },
+    {
+      "id": "L6",
+      "name": "coaching_modalities",
+      "owns": [
+        "permissioned_profile_refs",
+        "coaching_rubrics",
+        "coaching_events"
+      ],
+      "state": "GAP"
+    },
+    {
+      "id": "L7",
+      "name": "outcomes_and_evaluation",
+      "owns": [
+        "outcome_definitions",
+        "baselines",
+        "comparators",
+        "observations",
+        "evaluation_reports"
+      ],
+      "state": "GAP"
+    },
+    {
+      "id": "L8",
+      "name": "agent_and_integration",
+      "owns": [
+        "read_scopes",
+        "adapter_contracts",
+        "validation",
+        "audit_logs"
+      ],
+      "state": "PARTIAL"
+    },
+    {
+      "id": "L9",
+      "name": "distribution_and_commercial_access",
+      "owns": [
+        "packages",
+        "licenses",
+        "entitlements",
+        "release_state"
+      ],
+      "state": "PARTIAL"
+    }
+  ],
+  "separation_invariants": [
+    "delivery_acknowledgement_is_not_mastery",
+    "voice_coaching_score_is_not_general_skill_mastery",
+    "engagement_metric_is_not_learning_outcome",
+    "curriculum_mapping_is_not_framework_equivalence",
+    "lesson_occurrence_is_not_canonical_atom",
+    "agent_access_metadata_is_not_enforced_authorization",
+    "opaque_reference_is_not_automatically_privacy_safe"
+  ],
+  "mapping_assertion": {
+    "required": [
+      "framework_id",
+      "framework_version",
+      "subject",
+      "grade_or_stage",
+      "standard_code",
+      "exact_descriptor",
+      "relation",
+      "verification_state",
+      "evidence_ref",
+      "verified_on"
+    ],
+    "relations": [
+      "covers",
+      "partially_covers",
+      "supports",
+      "prerequisite_for",
+      "not_mapped"
+    ],
+    "verification_states": [
+      "verified",
+      "provisional",
+      "rejected",
+      "unmapped"
+    ]
+  },
+  "private_data_boundary": {
+    "public_repository_allowed": [
+      "canonical_knowledge",
+      "schemas",
+      "public_framework_refs",
+      "non_sensitive_fixtures",
+      "provenance_and_audit"
+    ],
+    "private_system_only": [
+      "learner_identity_tokens",
+      "living_files",
+      "delivery_ledgers",
+      "attainment",
+      "assessment_evidence",
+      "voice_recordings",
+      "voiceprints",
+      "coaching_events",
+      "identifiable_student_records"
+    ],
+    "rule": "No raw learner data, recordings, voiceprints or identity-bearing records in the public repository."
+  },
+  "exception_states": [
+    "OPEN",
+    "RESEARCH_REQUIRED",
+    "RIGHTS_HOLD",
+    "CONFLICT",
+    "QUARANTINED",
+    "RESOLVED",
+    "SUPERSEDED"
+  ],
+  "current_gaps": [
+    {
+      "id": "GAP-SKILL-BRIDGE",
+      "description": "No production bridge registry links Skill Node IDs to canonical atom IDs and source paths.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-FRAMEWORK-REGISTRY",
+      "description": "Framework/version facts exist across controller and crosswalk artifacts but are not normalized into a unified registry contract.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-MATH-DOMAIN",
+      "description": "No Mathematics canonical content or Math fixtures identified in the inspected repository tree.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-VOICE-EVENT",
+      "description": "No complete isolated voice-coaching permission and event contract verified in this pass.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-OUTCOME-EVENT",
+      "description": "No complete independent objective-outcome measurement contract verified in this pass.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-AGENT-ENFORCEMENT",
+      "description": "read_only metadata does not enforce authorization; external enforcement remains required.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-PUBLICATION-POLICY",
+      "description": "GitHub rulesets and required review settings have not been configured or verified here.",
+      "state": "GAP"
+    }
+  ],
+  "build_phases": [
+    {
+      "phase": "A",
+      "name": "integration_foundation",
+      "deliverables": [
+        "entity_boundaries",
+        "machine_readable_layer_contract",
+        "skill_atom_bridge_registry",
+        "foreign_key_validation"
+      ]
+    },
+    {
+      "phase": "B",
+      "name": "reference_conversions",
+      "deliverables": [
+        "cambridge_atom_bridge_fixture",
+        "scsa_senior_occurrence_bridge_fixture",
+        "evidence_backed_mapping_assertion"
+      ]
+    },
+    {
+      "phase": "C",
+      "name": "subject_and_framework_expansion",
+      "deliverables": [
+        "mathematics_domain_extension",
+        "k12_framework_registry",
+        "crosswalk_validation"
+      ]
+    },
+    {
+      "phase": "D",
+      "name": "private_runtime_separation",
+      "deliverables": [
+        "delivery_event_contract",
+        "attainment_event_contract",
+        "voice_event_contract",
+        "objective_outcome_contract",
+        "access_and_retention_controls"
+      ]
+    },
+    {
+      "phase": "E",
+      "name": "controlled_scale",
+      "deliverables": [
+        "representative_validation",
+        "coverage_and_integrity_metrics",
+        "exception_backlog_reporting",
+        "outcome_evidence_reporting"
+      ]
+    }
+  ]
+}
