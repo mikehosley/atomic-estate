@@ -6,7 +6,9 @@ on:
       - "atoms/**/*.md"
       - "governance/**"
       - "scripts/validation/protocol_gate.py"
+      - "scripts/assembly/assemble_lesson.py"
       - "tests/test_protocol_gate.py"
+      - "tests/test_lesson_assembly.py"
       - "scripts/validation/audit_atom_packet_corpus.py"
       - "scripts/validation/rebuild_atom_address_index.py"
       - "scripts/validation/validate_a11_cambridge_crosswalk.py"
@@ -51,8 +53,8 @@ jobs:
         run: python scripts/validation/validate_canonical_atom_population.py
       - name: Validate integration schemas and privacy fixtures
         run: python scripts/validation/validate_integration_contracts.py
-      - name: Run protocol quarantine regression tests
-        run: python -m pytest tests/test_protocol_gate.py -v
+      - name: Run protocol quarantine and lesson assembly regression tests
+        run: python -m pytest tests/test_protocol_gate.py tests/test_lesson_assembly.py -v
       - name: Enforce protocol quarantine gate before index rebuild
         run: python scripts/validation/protocol_gate.py --source-root atoms --manifest governance/protocol_quarantine_manifest.json
       - name: Rebuild complete Atom address index
