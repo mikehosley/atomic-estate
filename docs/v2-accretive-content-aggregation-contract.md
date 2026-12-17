@@ -115,3 +115,15 @@ No synthetic record is represented as a real teacher-guide extraction. The first
 - Record test commands, exact inputs, commit SHA, counts, and failures.
 - Do not label a test VERIFIED unless it has actually run against the stated inputs.
 - Merge only after owner review and successful vertical-slice acceptance.
+
+## 12. First accretive aggregation pass
+
+The first machine-generated native identity index is intentionally non-destructive:
+
+- It reads the 627-file Cambridge K–6 canonical JSON atom register under `canonical/atoms/cambridge_k6/` (the count is measured at run time, not hard-coded).
+- It reads the WA load-bearing spine and Cambridge 0058 framework base as authoritative native-standard sources.
+- It records native atom IDs and namespaced standard IDs without changing their source records.
+- It hashes every source file included in the index and pins the source commit.
+- CI retains the generated index as a workflow artifact; the generated file is not committed back into the source estate by automation.
+
+The first pass does not yet index Markdown atom families, senior lesson occurrences, teacher-guide source volumes, or learner assessment evidence. Those require their own native adapters and must be added as separate, attributable passes. The current index is a measured first tranche, not a claim of complete estate coverage.
