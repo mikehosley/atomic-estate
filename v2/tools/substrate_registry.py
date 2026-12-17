@@ -33,7 +33,7 @@ def register_volume(source: Path, relative: str, source_digest: str, blocks: lis
     substrate_id = stable_id("sub", source_digest + ":" + relative)
     publication_id = stable_id("pub", relative)
     now = datetime.now(timezone.utc).isoformat()
-    rights_status = decision.get("rights_status", "licensed_internal")
+    rights_status = decision.get("rights_status")
     if rights_status not in {"public_domain", "open_license", "licensed_internal", "restricted"}:
         raise ValueError("rights_status must be an explicit recognized registry value")
     page_count = max([int(b.get("location", {}).get("page", 1)) for b in blocks] or [1])
