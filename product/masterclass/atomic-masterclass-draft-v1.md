@@ -413,3 +413,16 @@ The five-minute offset is relative to the calendar's scheduled class start. It d
 
 The teacher dashboard records separate events for class start, OCR task issue/attempt, attendance (including late arrivals), preamble delivery and lesson commencement. Attendance remains administrative participation data, not evidence of mastery; completion of the OCR task is an attempt, not proof of mastery. Late arrivals should be recorded accurately and given access to the preamble/instructions they missed.
 
+
+
+## 16. Flexible daily opening — handout-led, not a hard timetable rule
+
+This section supersedes any earlier wording that reads as a mandatory T+0/T+4/T+5 protocol.
+
+A daily handout is provided at walk-in/arrival time. Students begin it as they arrive. Handout content and workload vary from day to day, so the teacher manages the opening responsively.
+
+The aspiration is to take attendance during the opening work period (often around minute four) and deliver the preamble around minute five, allowing the class to settle and accounting for stragglers. These are approximate planning cues only—not hard deadlines, mandatory sequence gates, teacher performance measures or student compliance rules.
+
+The teacher adjusts timing to the handout, arrivals, class needs and lesson requirements. Do not hold a ready class just to meet a timestamp. Do not label a session deficient because attendance or the preamble happened earlier or later. Record actual attendance and actual lesson timing where useful; do not calculate a punctuality score from the four-/five-minute aspiration.
+
+The daily handout is the walk-in task; OCR is a method for capturing/processing its content when useful. The preamble remains the instructional anchor and is delivered when the teacher judges the class is ready. Calendar time provides context, not a rigid script for the first five minutes.
