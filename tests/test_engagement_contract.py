@@ -31,6 +31,19 @@ class EngagementContractTests(unittest.TestCase):
             self.assertEqual(result.returncode,2)
             self.assertIn("prohibited sensitive field",result.stdout)
 
+    def test_pre_registered_experiments_validate_and_remain_planned(self):
+        result=self.run_validator(ROOT/"v2/engagement")
+        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+        exp_dir=ROOT/"v2/engagement/experiments"
+        youtube=json.loads((exp_dir/"EXP-ENG-0001.json").read_text())
+        classroom=json.loads((exp_dir/"EXP-ENG-0002.json").read_text())
+        self.assertEqual(youtube["status"],"planned")
+        self.assertEqual(classroom["status"],"planned")
+        self.assertEqual(youtube["results"],[])
+        self.assertEqual(classroom["results"],[])
+        self.assertEqual(youtube["method_id"],"MTH-ENG-0004")
+        self.assertEqual(classroom["method_id"],"MTH-ENG-0005")
+
     def test_representative_delivery_scenarios(self):
         methods_dir=ROOT/"v2/engagement/methods"
         classroom=json.loads((methods_dir/"MTH-ENG-0005.json").read_text())
