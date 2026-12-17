@@ -435,3 +435,12 @@ At minute zero, the class begins with **quiet reading or an OCR-driven cold star
 The teacher selects the appropriate mode for that day's material; both are not required. The cold start should be low-friction and require minimal initial explanation. It uses approved source material and may use OCR to capture or process the material; OCR does not validate answers or establish mastery.
 
 Attendance is taken during this opening work period when practical. The teacher aims to deliver the preamble around minute five, with timing adjusted to arrivals, handout demands and classroom conditions. These are flexible operating cues, not hard rules or performance targets.
+
+
+## 18. K–12 contour and teacher walkthrough
+
+The common Kindergarten–Grade 12 contour, lesson contract, progression dimensions, transition gates and grade-by-grade source controls are specified in `product/teacher-guides/atomic-k12-contours.md`.
+
+The teacher walkthrough simulation protocol is specified in `product/masterclass/teacher-walkthrough-simulation.md`. It must be run for every grade. A structural simulation using synthetic fixtures is not a content-validity pass. Grade-level outcomes remain separate; no grade inherits another grade's pass.
+
+The minute-zero opening is common across the sequence: quiet reading or an OCR-driven cold start, selected for the day's material. Attendance and the preamble follow flexibly; approximate timing is not a compliance target.
