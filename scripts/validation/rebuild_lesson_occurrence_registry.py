@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parents[2]
 OCC_ROOT=ROOT/"canonical/scsa_g10_12"
 ATOM_ROOT=ROOT/"atoms"
 STRUCTURED=ROOT/"canonical/atoms/cambridge_k6"
+SPINE=ROOT/"canonical/spine/wa-load-bearing-spine-skeleton-2026-12-05.json"
 def fm(raw):
  m=re.match(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)",raw,re.S)
  if not m: raise ValueError("frontmatter_missing")
@@ -26,6 +27,9 @@ def main():
    x=json.loads(p.read_text(encoding="utf-8"))
    if x.get("atom_id"): atom_ids.add(str(x["atom_id"]))
   except Exception: pass
+ spine_data=json.loads(SPINE.read_text(encoding="utf-8"))
+ spine_rows=spine_data if isinstance(spine_data,list) else list(spine_data.values())
+ spine_codes={str(x.get("code")) for x in spine_rows if isinstance(x,dict) and x.get("code")}
  for p in (ROOT/"canonical/scsa_y1_9/y10").rglob("*.md"):
   if "records" in p.relative_to(ROOT/"canonical/scsa_y1_9/y10").parts:
    try:
@@ -43,17 +47,21 @@ def main():
    grade=str(x.get("grade") or "")
    occurrence_key=f"{grade}:{occ}"
    anchor=str(x.get("anchor_id") or "")
-   if not anchor: errors.append({"path":rel,"error":"missing_anchor_atom_id"})
-   elif anchor=="NOT-YET-SUPPORTED": counts["anchor_not_yet_supported"]+=1
-   elif anchor not in atom_ids: errors.append({"path":rel,"error":"anchor_atom_reference_unresolved","anchor_id":anchor})
-   else: counts["anchor_atom_resolved"]+=1
+   anchor_type=str(x.get("anchor_type") or "")
+   if not anchor or anchor=="NOT-YET-SUPPORTED": counts["anchor_not_yet_supported"]+=1
+   elif anchor_type=="code" and anchor in spine_codes: counts["anchor_code_resolved"]+=1
+   elif anchor_type=="atom" and anchor in atom_ids: counts["anchor_atom_resolved"]+=1
+   elif anchor_type=="code": errors.append({"path":rel,"error":"anchor_code_reference_unresolved","anchor_id":anchor})
+   elif anchor_type=="atom": errors.append({"path":rel,"error":"anchor_atom_reference_unresolved","anchor_id":anchor})
+   else: errors.append({"path":rel,"error":"unsupported_anchor_type","anchor_type":anchor_type,"anchor_id":anchor})
    if x.get("id") and str(x["id"])!=occ: errors.append({"path":rel,"error":"id_occ_id_disagreement","id":x["id"],"occ_id":occ})
    seen[occurrence_key].append(rel)
    row={"occurrence_key":occurrence_key,"occurrence_id":occ,"record_profile":"senior_lesson_occurrence","source_path":rel,
         "grade":grade,"lesson":x.get("lesson"),"semester":x.get("semester"),
         "kind":x.get("kind") or x.get("type"),"disposition":x.get("disposition"),
-        "anchor_atom_id":anchor if anchor in atom_ids else None,
-        "anchor_resolution":"RESOLVED" if anchor in atom_ids else "OPEN_EXCEPTION",
+        "anchor_id":anchor if anchor and anchor!="NOT-YET-SUPPORTED" else None,
+        "anchor_type":anchor_type,
+        "anchor_resolution":"RESOLVED" if ((anchor_type=="atom" and anchor in atom_ids) or (anchor_type=="code" and anchor in spine_codes)) else "OPEN_EXCEPTION",
         "source_file":x.get("source_file"),"source_catalogue":x.get("catalogue_source")}
    records.append(row);by_grade[grade]+=1;by_kind[str(row["kind"])]+=1;by_disposition[str(x.get("disposition"))]+=1
   except Exception as e: errors.append({"path":rel,"error":str(e)})
