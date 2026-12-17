@@ -52,7 +52,7 @@ def main():
    grade=str(x.get("grade") or "")
    occurrence_key=f"{grade}:{occ}"
    anchor=str(x.get("anchor_id") or "")
-   anchor_type=str(x.get("anchor_type") or "")
+   anchor_type=str(x.get("anchor_type") or "none")
    if not anchor: counts["anchor_missing"]+=1
    elif anchor=="NOT-YET-SUPPORTED": counts["anchor_explicitly_not_yet_supported"]+=1
    elif anchor_type=="code" and anchor in spine_codes: counts["anchor_code_resolved"]+=1
