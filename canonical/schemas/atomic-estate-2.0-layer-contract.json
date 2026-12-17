@@ -308,5 +308,40 @@
       "description": "Video, YouTube, SaaS and localization assets have their own asset/overlay IDs and reference existing Atom IDs; localization never creates a second Atom.",
       "state": "ADOPTED"
     }
-  ]
+  ],
+  "production_readiness": {
+    "status": "REPOSITORY_INTEGRITY_PASS_RELEASE_HOLD",
+    "assessed_on": "2026-12-17",
+    "verified_ci_run": "https://github.com/mikehosley/atomic-estate/actions/runs/50024629646",
+    "verified_populations": {
+      "source_native_markdown_atoms": 368,
+      "structured_lexical_json_atoms": 627,
+      "global_unique_atom_ids": 995,
+      "wa_spine_rows": 273,
+      "crosswalk_atom_records": 326,
+      "crosswalk_container_records": 256,
+      "cambridge_objectives": 581
+    },
+    "passing_gates": [
+      "source_native_integrity",
+      "global_atom_identity_uniqueness",
+      "canonical_atom_schema_and_packet_integrity",
+      "packet_substance_hashes",
+      "packet_dependency_and_routing_references",
+      "a11_cambridge_crosswalk_structural_integrity",
+      "integration_schema_fixtures",
+      "privacy_and_agent_authority_negative_fixtures",
+      "deterministic_address_index_rebuild"
+    ],
+    "blocking_gates": [
+      "PROV-IELTS-001",
+      "private_assessment_runtime_verification",
+      "voice_consent_vault_retention_and_deletion_runtime",
+      "agent_gateway_authorization_enforcement",
+      "branch_protection_and_required_review_verification",
+      "delivery_asset_rights_and_publication_validation",
+      "operational_backup_monitoring_and_incident_controls"
+    ],
+    "release_rule": "Repository CI success authorizes controlled development only. Do not release the complete estate, ingest learner data, capture voice, or launch commercial services until every blocking gate is resolved and independently tested."
+  }
 }
