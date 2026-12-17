@@ -161,6 +161,11 @@ def main() -> int:
 
         try:
             blocks = extract(path)
+            if not blocks:
+                raise ValueError(
+                    "extractor returned no instructional text; empty or image-only sources "
+                    "require a verified OCR/layout adapter and human review"
+                )
         except Exception as exc:
             entry.update({"state": "PURGATORY", "hold_reason": "extraction failure: " + str(exc)})
             purgatory.append(entry)
