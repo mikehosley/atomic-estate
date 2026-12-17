@@ -1,6 +1,6 @@
 {
   "registry_id": "REG-ENG-METHODS-0001",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "status": "development",
   "records": [
     {
@@ -48,5 +48,21 @@
     "SRC-ENG-0004",
     "SRC-ENG-0005"
   ],
-  "note": "Index only. Individual records are authoritative. Registry updates are append-only by version and must not erase superseded records."
+  "note": "Index only. Individual records are authoritative. Registry updates are append-only by version and must not erase superseded records.",
+  "experiments": [
+    {
+      "experiment_id": "EXP-ENG-0001",
+      "method_id": "MTH-ENG-0004",
+      "method_version": "0.1.0",
+      "path": "v2/engagement/experiments/EXP-ENG-0001.json",
+      "status": "planned"
+    },
+    {
+      "experiment_id": "EXP-ENG-0002",
+      "method_id": "MTH-ENG-0005",
+      "method_version": "0.1.1",
+      "path": "v2/engagement/experiments/EXP-ENG-0002.json",
+      "status": "planned"
+    }
+  ]
 }
