@@ -426,3 +426,12 @@ The aspiration is to take attendance during the opening work period (often aroun
 The teacher adjusts timing to the handout, arrivals, class needs and lesson requirements. Do not hold a ready class just to meet a timestamp. Do not label a session deficient because attendance or the preamble happened earlier or later. Record actual attendance and actual lesson timing where useful; do not calculate a punctuality score from the four-/five-minute aspiration.
 
 The daily handout is the walk-in task; OCR is a method for capturing/processing its content when useful. The preamble remains the instructional anchor and is delivered when the teacher judges the class is ready. Calendar time provides context, not a rigid script for the first five minutes.
+
+
+## 17. Minute-zero cold start: quiet reading or OCR-driven
+
+At minute zero, the class begins with **quiet reading or an OCR-driven cold start**. The day's reading/handout is available at walk-in time so students can start independently as they arrive.
+
+The teacher selects the appropriate mode for that day's material; both are not required. The cold start should be low-friction and require minimal initial explanation. It uses approved source material and may use OCR to capture or process the material; OCR does not validate answers or establish mastery.
+
+Attendance is taken during this opening work period when practical. The teacher aims to deliver the preamble around minute five, with timing adjusted to arrivals, handout demands and classroom conditions. These are flexible operating cues, not hard rules or performance targets.
