@@ -1,7 +1,7 @@
-import sys, unittest
+import sys, unittest, subprocess, tempfile
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from validate_skill_nodes import canonical_hash
+from validate_skill_nodes import canonical_hash, published_immutability_check
 
 VALID={
  "schema_version":"2.0.0","skill_id":"ENG-G3-PHON-014","status":"draft","content_hash":"",
@@ -26,6 +26,23 @@ class SkillNodeTests(unittest.TestCase):
         schema=json.loads((Path(__file__).resolve().parents[3]/"skills-bank/schemas/skill_node.schema.json").read_text())
         node=dict(VALID); node["content_hash"]=canonical_hash(node)
         self.assertEqual([],list(Draft202012Validator(schema).iter_errors(node)))
+    def test_published_node_immutability_rejects_edit_and_delete(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            subprocess.run(["git","init","-q"],cwd=root,check=True)
+            subprocess.run(["git","config","user.email","ci@example.invalid"],cwd=root,check=True)
+            subprocess.run(["git","config","user.name","CI Test"],cwd=root,check=True)
+            node_path=root/"skills-bank/nodes/published.yaml"
+            node_path.parent.mkdir(parents=True)
+            node_path.write_text("status: read_only_published\\nskill_id: ENG-G3-PHON-014\\n",encoding="utf-8")
+            subprocess.run(["git","add","."],cwd=root,check=True)
+            subprocess.run(["git","commit","-qm","publish fixture"],cwd=root,check=True)
+            base=subprocess.run(["git","rev-parse","HEAD"],cwd=root,text=True,capture_output=True,check=True).stdout.strip()
+            self.assertEqual([],published_immutability_check(base,root))
+            node_path.write_text("status: read_only_published\\nskill_id: ENG-G3-PHON-014\\ntitle: edited\\n",encoding="utf-8")
+            self.assertTrue(published_immutability_check(base,root))
+            node_path.unlink()
+            self.assertTrue(published_immutability_check(base,root))
     def test_schema_rejects_unknown_root_field(self):
         import json
         from jsonschema import Draft202012Validator
