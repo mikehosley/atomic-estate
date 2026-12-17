@@ -27,7 +27,7 @@ def main():
     m=json.loads(MAP.read_text(encoding="utf-8"))
     b=json.loads(BASE.read_text(encoding="utf-8"))
     s=json.loads(SPINE.read_text(encoding="utf-8"))
-    spine={x["code"]:x for x in s.values() if isinstance(x,dict) and x.get("code")}
+    spine={x["code"]:x for x in (s if isinstance(s,list) else s.values()) if isinstance(x,dict) and x.get("code")}
     objectives={x["code"]:x for x in b.get("objectives",[])}
     rows=a.get("spine_rows",[]); atoms=a.get("atom_records",[]); containers=a.get("container_records",[])
     if len(rows)!=273 or len(rows)!=a["metadata"]["counts"]["rows_total"]:
