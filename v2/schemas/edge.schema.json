@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/edge.schema.json",
+  "title": "Typed Instructional Edge",
+  "description": "One independently validated, directed relationship between two typed entities. Endpoint existence and relationship compatibility are checked by the graph validator.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "edge_id",
+    "source",
+    "target",
+    "joint_type",
+    "hook",
+    "provenance",
+    "validation_status"
+  ],
+  "$defs": {
+    "typedEndpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity_type",
+        "id"
+      ],
+      "properties": {
+        "entity_type": {
+          "enum": [
+            "atom",
+            "standard",
+            "scope",
+            "substrate",
+            "manifest",
+            "teacher_guide_atom",
+            "student_component",
+            "assessment_evidence",
+            "audit_record"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "entity_type": {
+                "const": "atom"
+              }
+            },
+            "required": [
+              "entity_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "pattern": "^atm_[0-9A-HJKMNP-TV-Z]{26}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "entity_type": {
+                "const": "standard"
+              }
+            },
+            "required": [
+              "entity_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "pattern": "^std_[0-9A-HJKMNP-TV-Z]{26}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "entity_type": {
+                "const": "scope"
+              }
+            },
+            "required": [
+              "entity_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "pattern": "^scp_[0-9A-HJKMNP-TV-Z]{26}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "entity_type": {
+                "const": "substrate"
+              }
+            },
+            "required": [
+              "entity_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "pattern": "^sub_[0-9A-HJKMNP-TV-Z]{26}$"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "entity_type": {
+                "const": "manifest"
+              }
+            },
+            "required": [
+              "entity_type"
+            ]
+          },
+          "then": {
+            "properties": {
+              "id": {
+                "pattern": "^mnf_[0-9A-HJKMNP-TV-Z]{26}$"
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "edge_id": {
+      "type": "string",
+      "pattern": "^edg_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "source": {
+      "$ref": "#/$defs/typedEndpoint"
+    },
+    "target": {
+      "$ref": "#/$defs/typedEndpoint"
+    },
+    "joint_type": {
+      "type": "string",
+      "enum": [
+        "derived_from",
+        "satisfies_standard",
+        "belongs_to_scope",
+        "contains",
+        "includes",
+        "prerequisite_for",
+        "progresses_to",
+        "rationale_for",
+        "illustrates",
+        "assesses",
+        "scaffolds",
+        "differentiates",
+        "contrasts_with",
+        "maps_to",
+        "teaches",
+        "models",
+        "prompts",
+        "renders_or_practises",
+        "selects_and_orders",
+        "observes_or_records",
+        "attests_to"
+      ]
+    },
+    "hook": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "conditions"
+      ],
+      "properties": {
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conditions": {
+          "type": "object",
+          "additionalProperties": {
+            "type": [
+              "string",
+              "number",
+              "boolean"
+            ]
+          }
+        },
+        "strength": {
+          "type": "string"
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Edge-specific provenance; schema permits native evidence fields to evolve while graph validation requires an attributable source.",
+      "minProperties": 1
+    },
+    "validation_status": {
+      "type": "string",
+      "enum": [
+        "provisional",
+        "verified",
+        "disputed",
+        "deprecated"
+      ]
+    }
+  }
+}
