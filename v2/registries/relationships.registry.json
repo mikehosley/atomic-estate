@@ -297,6 +297,71 @@
       "symmetric": false,
       "cycle_check": false,
       "origin": "seven_entity_extension"
+    },
+    {
+      "joint_type": "satisfies_standard",
+      "source_types": [
+        "canonical_atom"
+      ],
+      "target_types": [
+        "native_standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "legacy_native_adapter"
+    },
+    {
+      "joint_type": "belongs_to_scope",
+      "source_types": [
+        "canonical_atom",
+        "native_standard"
+      ],
+      "target_types": [
+        "scope"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "legacy_native_adapter"
+    },
+    {
+      "joint_type": "prerequisite_for",
+      "source_types": [
+        "canonical_atom",
+        "native_standard"
+      ],
+      "target_types": [
+        "canonical_atom",
+        "native_standard"
+      ],
+      "symmetric": false,
+      "cycle_check": true,
+      "origin": "legacy_native_adapter"
+    },
+    {
+      "joint_type": "progresses_to",
+      "source_types": [
+        "canonical_atom",
+        "native_standard"
+      ],
+      "target_types": [
+        "canonical_atom",
+        "native_standard"
+      ],
+      "symmetric": false,
+      "cycle_check": true,
+      "origin": "legacy_native_adapter"
+    },
+    {
+      "joint_type": "maps_to",
+      "source_types": [
+        "canonical_atom"
+      ],
+      "target_types": [
+        "native_standard"
+      ],
+      "symmetric": false,
+      "cycle_check": false,
+      "origin": "legacy_native_adapter"
     }
   ],
   "validation_requirements": [
