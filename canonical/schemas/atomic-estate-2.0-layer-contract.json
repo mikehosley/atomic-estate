@@ -84,7 +84,7 @@
         "coaching_rubrics",
         "coaching_events"
       ],
-      "state": "GAP"
+      "state": "SCHEMA_DEFINED_RUNTIME_UNVERIFIED"
     },
     {
       "id": "L7",
@@ -96,7 +96,7 @@
         "observations",
         "evaluation_reports"
       ],
-      "state": "GAP"
+      "state": "SCHEMA_DEFINED_DEFINITIONS_AND_RUNTIME_GAP"
     },
     {
       "id": "L8",
@@ -107,7 +107,7 @@
         "validation",
         "audit_logs"
       ],
-      "state": "PARTIAL"
+      "state": "POLICY_SCHEMA_DEFINED_ENFORCEMENT_GAP"
     },
     {
       "id": "L9",
@@ -118,7 +118,7 @@
         "entitlements",
         "release_state"
       ],
-      "state": "PARTIAL"
+      "state": "ASSET_AND_LOCALIZATION_SCHEMAS_DEFINED_RUNTIME_GAP"
     }
   ],
   "separation_invariants": [
@@ -199,16 +199,6 @@
       "state": "GAP"
     },
     {
-      "id": "GAP-VOICE-EVENT",
-      "description": "No complete isolated voice-coaching permission and event contract verified in this pass.",
-      "state": "GAP"
-    },
-    {
-      "id": "GAP-OUTCOME-EVENT",
-      "description": "No complete independent objective-outcome measurement contract verified in this pass.",
-      "state": "GAP"
-    },
-    {
       "id": "GAP-AGENT-ENFORCEMENT",
       "description": "read_only metadata does not enforce authorization; external enforcement remains required.",
       "state": "GAP"
@@ -216,6 +206,21 @@
     {
       "id": "GAP-PUBLICATION-POLICY",
       "description": "GitHub rulesets and required review settings have not been configured or verified here.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-VOICE-RUNTIME",
+      "description": "Voice coaching event schema exists; consent service, restricted evidence vault, retention/deletion enforcement and access audit runtime remain unverified.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-OUTCOME-BASELINES",
+      "description": "Objective outcome observation schema exists; governed outcome definitions, baseline/comparator registries and private runtime are not yet verified.",
+      "state": "GAP"
+    },
+    {
+      "id": "GAP-DELIVERY-ASSET-RUNTIME",
+      "description": "Delivery asset and localization overlay schemas exist; publisher, rights validation, localization review and withdrawal runtime are not yet verified.",
       "state": "GAP"
     }
   ],
@@ -286,6 +291,21 @@
     {
       "id": "DECISION-LEXICAL-SCHEMA-SCOPE",
       "description": "atomic_skills_bank_entry.schema.json governs structured lexical-entry records and its ATOM-prefixed atom_id namespace; it is not the schema for all Markdown Atom records.",
+      "state": "ADOPTED"
+    },
+    {
+      "id": "DECISION-SEPARATE-EVIDENCE-EVENTS",
+      "description": "Objective assessment events, objective outcome observations and voice-coaching events use separate contracts and remain separate measurement tracks; none mutates canonical Atom identity.",
+      "state": "ADOPTED"
+    },
+    {
+      "id": "DECISION-AGENT-PROPOSAL-ONLY",
+      "description": "Agent policy contract permits public reads and proposals only; private runtime reads and direct canonical writes are not authorized by the base policy.",
+      "state": "ADOPTED"
+    },
+    {
+      "id": "DECISION-DELIVERY-ASSET-AND-LOCALE-IDENTITY",
+      "description": "Video, YouTube, SaaS and localization assets have their own asset/overlay IDs and reference existing Atom IDs; localization never creates a second Atom.",
       "state": "ADOPTED"
     }
   ]
