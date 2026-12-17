@@ -17,26 +17,30 @@ The overlay is not a merger of curricula. It is a controlled relationship layer 
 
 Declare Cambridge Primary English 0058 as a **foundational/progression overlay profile**, not as the default secondary qualification for Grades 10–12.
 
-The known inventory baseline is retained as a historical measurement:
-- 581 official Cambridge 0058 objectives in the framework inventory (Stage 1–6 counts are 90, 99, 102, 106, 92 and 92);
-- 358 objectives recorded as verified coverage;
-- 96 supplemental;
-- 18 partial;
-- 109 not covered.
+The latest public README and rebuilt objective map report:
+- 627 Cambridge K–6 instructional atom records in 13 families (README, 16 December 2026);
+- 581 official Cambridge 0058 objectives (Stage 1–6 counts: 90, 99, 102, 106, 92 and 92);
+- 458 objectives with covered-verified status;
+- 123 objectives with carried-supplemental status;
+- 0 objectives reported as covered-partial and 0 reported as not covered in the rebuilt map.
 
-A separate canonical configuration records 180 K–6 atom records as verified against Cambridge Primary English 0058 v2.1 under the A3 verification pass. These are different denominators: 581 is the official objective universe; 180 is the bank's instructional-atom population. Verification of an atom's Cambridge identity/objective code does not mean that the full 581-objective universe is covered.
+The earlier 358 / 96 / 18 / 109 position is a superseded 15 December snapshot. The A3 verification pass covered the original 180-atom baseline; it is not the total current bank population.
 
-These categories and denominators are not interchangeable and must not be collapsed into a single "covered" count. Every future report must identify its source snapshot, date, profile version, denominator and verification method. The baseline is not proof that the active extraction branch contains 581 fully imported, source-anchored standard records; that must be confirmed by a fresh registry audit.
+**Reconciliation finding:** the rebuilt coverage-map metadata describes 587 canonical records standing after its Round Two integration, while the current README reports 627 K–6 records. The 40-record difference is unresolved in the inspected artifacts. The objective map accounts for all 581 objective codes, but its record denominator must be reconciled against the 627-record README before the coverage result is accepted as a complete current-bank audit. Do not silently choose one denominator.
+
+The 458 and 123 classes are distinct: supplemental carriage is not primary verified coverage. The 581 objective universe is not the same denominator as the atom population. Every future report must identify its source snapshot, date, profile version, denominator and verification method.
 
 Cambridge IGCSE 0500, 0510 and AS/A Level 9093 remain separate optional profiles. They must not be silently inferred from Primary 0058 or mixed into its ledger.
 
 ### 2.2 SCSA profiles
 
-SCSA remains the canonical destination for secondary course alignment:
-- Year 10: the applicable Western Australian Curriculum: English profile/version;
-- Years 11–12: the actual selected course and version, maintained separately (ATAR, General, Foundation, EAL/D, Literature, or another applicable course).
+The inspected public estate exposes distinct SCSA layers:
+- a 273-code Years 1–12 spine (the A11 crosswalk rows are Years 1–10; the latest README reports the spine at 273/273 verified);
+- 714 senior SCSA items across seven Years 11–12 courses, held as separate course lists;
+- a 326-record atom catalogue and 254/256 container-register population in the 15 December enrichment register (counts and definitions must be kept distinct);
+- the earlier SCSA enrichment register states that `canonical/scsa_g10_12/` was a freeze-marker-only location and that G10–12 placement was still a deliberate, separately governed operation. Recheck the live tree before asserting that placement has since occurred.
 
-Do not create a universal Years 11–12 English profile. Do not treat the existence of canonical SCSA G10–12 records as proof that every current course/version is configured.
+The 273-code spine is not the 714-item senior-course list. Each Years 11–12 course remains a separate profile (ATAR, General, Foundation, EAL/D, Literature, or other actual course). Do not create a universal senior English profile or infer that a verified spine means the senior lists have been mapped to the senior instructional stock; the latest README identifies that mapping as a GAP.
 
 ### 2.3 Profile state
 
@@ -210,17 +214,35 @@ A run is accepted only if:
 
 A failed gate blocks publication of the affected profile or relationship set, not the entire estate. Valid unaffected work remains accretive and separately releasable.
 
-## 9. First execution sequence
+## 9. First execution sequence and current execution record
 
-1. Audit the existing Cambridge 0058 record population and reproduce the baseline counts from native records.
-2. Audit the existing SCSA G10–12 canonical records by course/profile, identity, source and verification status.
-3. Confirm whether the Grade 6 and Grade 10 crossover artefacts already exist; inventory them before creating replacements.
-4. Inspect representative Cambridge and SCSA records and their native source anchors; define adapters from observed fields, not guessed schemas.
-5. Run a read-only extraction pilot on one Cambridge source and one SCSA source, including at least one table and one OCR-sensitive page.
-6. Produce candidate relationships only; do not auto-verify.
-7. Human-review a small Grade 6 / Grade 10 crossover sample and one senior-course sample.
-8. Run completeness, provenance, identity, directionality and deterministic-repeat tests.
-9. Expand to the full eligible corpus only after the pilot gates pass.
+Completed on the active branch:
+1. Inspected the Cambridge A3 objective-verification report, the 581-objective framework base/map, the 13-family register, and representative canonical atoms.
+2. Inspected the SCSA 273-row A11 crosswalk and its source metadata.
+3. Created a read-only directional projection from the existing A11 evidence into Cambridge-to-SCSA candidate pairs.
+4. Added the projection script, output register, relationship schema, validator registration and regression tests.
+
+**Projection result (17 December 2026):**
+- 273 source SCSA spine rows inspected;
+- 376 Cambridge-objective → SCSA-code candidate pairs generated (376 unique pairs);
+- 209 pairs originate in A11 rows marked fully carried;
+- 167 pairs originate in A11 rows marked partial;
+- 14 nearest-objective references retained as orientation only, never coverage;
+- 117 SCSA rows remain without a Cambridge 0058 coverage candidate: 14 no-fit within the primary span and 103 out-of-span Years 7–10.
+
+The generated file is `v2/crosswalks/cambridge-to-scsa-candidate-projection-2026-12-17.json`. Its candidates are explicitly `candidate_requires_directional_review`; the original A11 crosswalk remains untouched. The projection does not reverse-verify or auto-promote any relationship. The official objective and SCSA sentence text is not duplicated in the projection; each pair points to its original A11 row index and Git blob SHA.
+
+Still required:
+1. Reconcile the 627 README atom count against the 587 records described by the rebuilt coverage-map metadata.
+2. Reconcile and locate the current SCSA source/index files and verify the 273 spine records against their native source anchors.
+3. Confirm the current placement state of `canonical/scsa_g10_12/`; do not assume it contains the 714 senior course items.
+4. Confirm the Grade 6 and Grade 10 crossover artefacts and their direction before generating replacements.
+5. Build a separate course-aware extraction path for the 714 senior SCSA items; Cambridge Primary 0058 must not be stretched beyond Stage 6.
+6. Human-review candidate pairs, especially the 167 partial relationships and any stage-offset cases.
+7. Add a deterministic rerun test against the exact source blob and compare generated output hashes.
+8. Run the repository test suite and contract validator. No CI workflow run is currently recorded for this branch.
+
+Do not scale to senior courses or publish verified reverse-direction mappings until these gates pass.
 
 ## 10. Explicit non-goals
 
