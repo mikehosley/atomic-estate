@@ -22,7 +22,11 @@ The latest complete GitHub Actions run passed all configured jobs and steps.
 | Packet substance hashes | 627/627 verified |
 | Sequence slot collisions | 0 |
 | Packet/schema/reference errors | 0 |
-| Global Atom registry | 995 records; 995 unique IDs |
+| Global Atom registry | 1,022 unique IDs across 368 source-native, 27 new Year 10, and 627 structured records |
+| Canonical Y1–9 mirror links | 275/275 resolve to their source Atom IDs |
+| Year 10 canonical records | 29 active; 2 same-ID conflicts held |
+| Senior lesson occurrences | 4,771 unique grade-scoped occurrences |
+| Occurrence anchors | 340 SCSA code anchors resolve; 4,431 explicitly remain NOT-YET-SUPPORTED |
 | A11/T-S1 spine rows | 273/273 resolve |
 | WA spine sentence fidelity | 273/273 exact matches |
 | Crosswalk Atom files and IDs | 326/326 resolve and match frontmatter |
@@ -35,9 +39,15 @@ The latest complete GitHub Actions run passed all configured jobs and steps.
 | Positive integration fixtures | 6/6 pass |
 | Privacy/authority negative fixtures | 3/3 rejected as intended |
 
-The 995-ID registry is `index/atom-address-registry-2026-12-17.json`. It unifies source-native Markdown and structured lexical JSON under one canonical Atom ID rule; the profile label describes serialization only. The 368-row source-native address index remains separately available at `index/rebuild-atom-address-index-2026-12-17.json`.
+The 1,022-ID registry is `index/atom-address-registry-2026-12-17.json`. It unifies source-native Markdown, new Year 10 canonical records and structured lexical JSON under one canonical Atom ID rule; the profile label describes serialization only. The 275 Y1–9 Markdown files are verified mirrors, not new identities. The 368-row source-native address index remains separately available at `index/rebuild-atom-address-index-2026-12-17.json`. Senior lesson occurrences have a separate registry at `index/senior-lesson-occurrence-registry-2026-12-17.json`; they are not Atoms.
 
 ## 2. Open production holds
+
+### ATOM-CONFLICT-WA10ELAW1-A/B — Year 10 same-ID record conflicts
+
+Two Year 10 records share IDs with earlier source-native records: `WA10ELAW1(a)` and `WA10ELAW1(b)`. The newer Year 10 rebuild records say they replace the JOB 1 records, but no governed supersession decision has yet been recorded. Both versions are preserved and each ID is represented once in the global registry with a conflict hold. See `audits/2026-12-17-year10-atom-identity-conflicts.json`.
+
+**Required action:** confirm the authoritative replacement and record prior/replacement hashes, provenance, reviewer and effective date. Do not delete or silently overwrite either version.
 
 ### PROV-IELTS-001 — missing source provenance
 
@@ -72,6 +82,10 @@ The GitHub rulesets endpoint exposed no configured rulesets. The branch-protecti
 
 Asset and localization schemas now exist. Actual YouTube/video/SaaS inventories, source rights, credits, caption/transcript quality, human localization review, release approval, withdrawal and analytics separation have not been audited end-to-end. Engagement metrics must not be treated as evidence of learning.
 
+### Senior lesson occurrence anchor hold
+
+The 4,771 senior lesson occurrence records have 4,771 unique grade-scoped occurrence keys. Only 340 currently resolve to SCSA code anchors. The other 4,431 explicitly carry `NOT-YET-SUPPORTED` anchor values (including all Grade 11 and Grade 12 occurrences and a subset of Grade 10). They remain preserved in the occurrence registry but cannot be treated as mapped Atom-level learning events until their anchor/source relationship is supplied and validated. Occurrence IDs remain separate from canonical Atom IDs.
+
 ## 3. Scope boundaries
 
 - The 368 source-native Atoms remain source-native and are not packetized merely to satisfy a header requirement. The 627 structured canonical records are packetized and passed the full packet audit.
@@ -80,8 +94,8 @@ Asset and localization schemas now exist. Actual YouTube/video/SaaS inventories,
 
 ## 4. Release decision
 
-**Approved:** use of the repository's validated source and canonical knowledge structures for continued controlled development, with the 30 IELTS records visibly held for provenance.
+**Approved:** use of the repository's validated source and canonical knowledge structures for continued controlled development, with the 30 IELTS provenance exceptions, two Year 10 identity conflicts, and 4,431 unsupported senior occurrence anchors visibly held.
 
 **Not approved:** unrestricted publication of the entire estate, learner-data ingestion, voice capture, commercial SaaS launch, or claims of end-to-end production security.
 
-Release can move from HOLD only after the provenance exception is resolved and the private runtime, authorization, publication, rights and operational controls above are implemented and independently tested.
+Release can move from HOLD only after the IELTS provenance exceptions, Year 10 identity conflicts and senior occurrence anchor holds are resolved; and the private runtime, authorization, publication, rights and operational controls above are implemented and independently tested.
