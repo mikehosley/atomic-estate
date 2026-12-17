@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/schemas/localization-overlay.schema.json",
+  "title": "Atomic Estate Localization Overlay",
+  "type": "object",
+  "additionalProperties": false,
+  "description": "Locale-specific rendering and terminology overlay. It references, and never duplicates or renames, canonical Atom identities.",
+  "required": [
+    "overlay_id",
+    "atom_ids",
+    "source_locale",
+    "target_locale",
+    "version",
+    "translation_refs",
+    "review_state",
+    "created_at"
+  ],
+  "properties": {
+    "overlay_id": {
+      "type": "string"
+    },
+    "atom_ids": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_locale": {
+      "type": "string"
+    },
+    "target_locale": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "translation_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "terminology_glossary_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_state": {
+      "enum": [
+        "DRAFT",
+        "MACHINE_DRAFT",
+        "HUMAN_REVIEWED",
+        "APPROVED",
+        "REJECTED"
+      ]
+    },
+    "reviewed_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rights_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
