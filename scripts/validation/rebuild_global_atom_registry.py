@@ -27,6 +27,17 @@ def main():
         "catalogue_source":meta.get("catalogue_source")}
    seen[aid].append(rel);records.append(row);source_rows[aid]=row
   except Exception as e: errors.append({"path":rel,"error":str(e)})
+ y10_paths=sorted(p for p in (MIRRORS/"y10").rglob("*.md") if "records" in p.relative_to(MIRRORS/"y10").parts)
+ for p in y10_paths:
+  rel=p.relative_to(ROOT).as_posix()
+  try:
+   meta=fm(p.read_text(encoding="utf-8"));aid=str(meta.get("id") or meta.get("atom_id") or "")
+   if not aid: raise ValueError("missing_atom_id")
+   row={"atom_id":aid,"record_profile":"canonical_scsa_y10_markdown","source_path":rel,
+        "level":meta.get("level"),"family":meta.get("family"),"mode":meta.get("mode"),
+        "mode_basis":meta.get("mode_basis"),"separation":meta.get("separation")}
+   seen[aid].append(rel);records.append(row)
+  except Exception as e: errors.append({"path":rel,"error":str(e)})
  mirror_paths=sorted(p for p in MIRRORS.rglob("*.md")
   if p.relative_to(MIRRORS).parts
   and p.relative_to(MIRRORS).parts[0] in {f"y{i}" for i in range(1,10)}
@@ -74,9 +85,9 @@ def main():
  output={"registry":"Atomic Estate — Global Canonical Atom Address Registry","assembled":"2026-12-17",
   "identity_rule":"One canonical Atom ID per knowledge unit. Source-native and structured profiles are canonical records; canonical/scsa_y1_9 files are mirrors and add paths, not new identities. Lesson occurrences have a separate registry.",
   "record_count":len(records),"unique_atom_ids":len(seen),
-  "physical_record_counts":{"source_native_markdown":sum(1 for x in records if x["record_profile"]=="source_native_markdown"),"canonical_scsa_y1_y9_mirror_markdown":len(mirror_paths),"structured_lexical_json":sum(1 for x in records if x["record_profile"]=="structured_lexical_json")},
+  "physical_record_counts":{"source_native_markdown":sum(1 for x in records if x["record_profile"]=="source_native_markdown"),"canonical_scsa_y10_markdown":len(y10_paths),"canonical_scsa_y1_y9_mirror_markdown":len(mirror_paths),"structured_lexical_json":sum(1 for x in records if x["record_profile"]=="structured_lexical_json")},
   "mirror_links_verified":mirror_links_verified,
-  "counts_by_profile":{k:sum(1 for x in records if x["record_profile"]==k) for k in ("source_native_markdown","structured_lexical_json")},
+  "counts_by_profile":{k:sum(1 for x in records if x["record_profile"]==k) for k in ("source_native_markdown","canonical_scsa_y10_markdown","structured_lexical_json")},
   "errors":errors,"records":sorted(records,key=lambda x:x["atom_id"])}
  if errors:
   print(json.dumps({"status":"FAIL","record_count":len(records),"unique_ids":len(seen),"mirror_links_verified":mirror_links_verified,"error_count":len(errors),"errors":errors[:100]},indent=2));return 1
