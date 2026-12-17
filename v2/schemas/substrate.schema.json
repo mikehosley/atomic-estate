@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/substrate.schema.json",
+  "title": "Instructional Substrate",
+  "description": "Immutable registry record for one physical source-file snapshot. Logical publication identity is separate from snapshot identity.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "substrate_id",
+    "publication_id",
+    "title",
+    "source_type",
+    "edition_label",
+    "sha256",
+    "storage_uri",
+    "media_type",
+    "page_count",
+    "rights_status",
+    "ingested_at"
+  ],
+  "properties": {
+    "substrate_id": {
+      "type": "string",
+      "pattern": "^sub_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "publication_id": {
+      "type": "string",
+      "pattern": "^pub_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "teacher_guide",
+        "curriculum_standard",
+        "textbook",
+        "public_domain_text",
+        "rubric_pack",
+        "other"
+      ]
+    },
+    "publisher_or_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "edition_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "supersedes_substrate_id": {
+      "type": "string",
+      "pattern": "^sub_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "storage_uri": {
+      "type": "string",
+      "format": "uri"
+    },
+    "media_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "page_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "public_domain",
+        "open_license",
+        "licensed_internal",
+        "restricted"
+      ]
+    },
+    "ingested_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_metadata": {
+      "type": "object"
+    }
+  }
+}
