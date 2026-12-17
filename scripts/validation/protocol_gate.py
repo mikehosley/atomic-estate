@@ -113,9 +113,44 @@ def assert_active_pool_purity(active_pool: list[dict[str, Any]],
 def validate_inventory(records: list[dict[str, Any]],
                        manifest: dict[str, Any]) -> dict[str, Any]:
     metadata, by_id = manifest["metadata"], manifest["by_id"]
-    source_by_id = {str(r["id"]): r for r in records}
-    fused_by_id = {str(r["id"]): r for r in records if r["separation"] in FUSED}
     violations: list[str] = []
+    source_by_id: dict[str, dict[str, Any]] = {}
+    for record in records:
+        atom_id = str(record.get("id", ""))
+        if not atom_id:
+            violations.append("inventory_record_missing_id")
+            continue
+        if atom_id in source_by_id:
+            violations.append(f"duplicate_inventory_atom_id:{atom_id}")
+        source_by_id[atom_id] = record
+
+        # Every inventory row must still identify the exact source file and bytes
+        # from which it was collected. This catches in-memory ID/metadata tampering.
+        source_path_value = record.get("_source_path")
+        expected_blob = record.get("_source_git_blob_sha1")
+        if not isinstance(source_path_value, str) or not source_path_value:
+            violations.append(f"inventory_source_path_missing:{atom_id}")
+            continue
+        source_path = Path(source_path_value)
+        if not source_path.is_file():
+            violations.append(f"inventory_source_file_missing:{atom_id}:{source_path_value}")
+            continue
+        try:
+            source_meta, source_bytes = read_source_record(source_path)
+            if str(source_meta.get("id")) != atom_id:
+                violations.append(f"inventory_source_id_mismatch:{atom_id}:{source_meta.get('id')}")
+            if git_blob_sha1(source_bytes) != expected_blob:
+                violations.append(f"inventory_source_hash_mismatch:{atom_id}")
+            for field in REQUIRED_SOURCE_FIELDS:
+                if record.get(field) != source_meta.get(field):
+                    violations.append(f"inventory_source_metadata_mismatch:{atom_id}:{field}")
+        except Exception as exc:
+            violations.append(f"inventory_source_read_error:{atom_id}:{exc}")
+
+    fused_by_id = {
+        atom_id: record for atom_id, record in source_by_id.items()
+        if record.get("separation") in FUSED
+    }
 
     expected_total = metadata.get("baseline_total_records")
     if expected_total != len(records):
