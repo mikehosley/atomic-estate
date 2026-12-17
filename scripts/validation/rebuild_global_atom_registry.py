@@ -33,7 +33,7 @@ def main():
    if not aid: raise ValueError("missing_atom_id")
    h=obj.get("packet_header",{})
    row={"atom_id":str(aid),"record_profile":"structured_lexical_json","source_path":rel,
-        "family":obj.get("linguistic_container_type"),"target_lexical_unit":obj.get("target_lexical_unit"),
+        "family":p.parent.name,"linguistic_container_type":obj.get("linguistic_container_type"),"target_lexical_unit":obj.get("target_lexical_unit"),
         "packet_format":h.get("format") if isinstance(h,dict) else None,
         "substance_sha256":h.get("verification",{}).get("substance_sha256") if isinstance(h,dict) else None}
    seen[str(aid)].append(rel);records.append(row)
