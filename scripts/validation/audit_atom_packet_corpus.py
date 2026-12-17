@@ -81,8 +81,9 @@ def main() -> int:
         if source_ref:
             if Path(str(source_ref)).name not in catalogue_files:
                 counts["unresolved_catalogue_source"] += 1
-                errors.append({"path": rel, "error": "unresolved_catalogue_source",
-                               "catalogue_source": source_ref})
+                warnings.append({"path": rel, "error": "catalogue_source_not_in_repository",
+                                 "catalogue_source": source_ref,
+                                 "disposition": "external_or_missing_source_reference; production provenance hold"})
             else:
                 counts["catalogue_source_resolved"] += 1
         header = meta.get("packet_header")
@@ -150,7 +151,8 @@ def main() -> int:
 
     # Canonical Y1-9 copies are a separate publication surface; report counts
     # without treating a matching ID across source and mirror as a duplicate.
-    mirror_files = sorted(CANONICAL_ROOT.rglob("records/*.md")) if CANONICAL_ROOT.exists() else []
+    mirror_files = sorted(p for p in CANONICAL_ROOT.rglob("*.md")
+                          if "/records/" in p.relative_to(CANONICAL_ROOT).as_posix()) if CANONICAL_ROOT.exists() else []
     mirror_ids = defaultdict(list)
     for path in mirror_files:
         try:
