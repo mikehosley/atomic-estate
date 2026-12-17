@@ -292,3 +292,21 @@ The following project sources are available in the current working Library/repos
 ---
 
 **Draft conclusion:** The masterclass is a book-led instructional product over the existing Atomic Estate. Its quality will be measured by faithful delivery of the existing academic content, reliable atomic traceability, usable teacher and student interfaces, and honest evidence of what is complete and what remains unresolved.
+
+
+## 10. Supplemental source layer
+
+The repository's `supplemental/` layer is the active source pool for every useful project component that is not itself an approved lesson but can contribute to making lessons. This includes blueprints, teaching methods, preambles, handout and workbook patterns, Skills Bank support, assessment guidance, curriculum crosswalks, OCR/source extracts, research, examples, quality reviews, usability findings, production notes and collaborator handoffs.
+
+A component does not need to be a finished lesson to be retained or used. If it has instructional or production value but needs repair, preserve it in Supplemental, label its status and defect, and use only the parts supported by evidence. Do not discard useful material merely because it is incomplete.
+
+The placement boundary is:
+- approved lesson content remains in its canonical course/book location;
+- non-lesson lesson-building material is filed in Supplemental;
+- canonical Atoms and Packets keep their existing identities and contracts;
+- Supplemental components reference existing Atom IDs only when the instructional evidence supports the relationship;
+- third-party material retains source, attribution, rights and access boundaries.
+
+Lesson assembly may draw from the approved course book, existing Atoms/Packets and relevant Supplemental components. It must record material contributions, preserve teacher/student release boundaries, and distinguish approved content from draft, research, proposal and unverified source material. Supplemental presence alone does not authorize publication or student distribution.
+
+See [Supplemental Layer README](../../supplemental/README.md) for the placement contract and intake families. The README defines the layer; it does not claim that all source families have already been ingested, mapped, tested or verified.
