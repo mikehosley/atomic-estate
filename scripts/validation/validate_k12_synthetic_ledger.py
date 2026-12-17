@@ -91,10 +91,17 @@ def validate_ledger(data: dict[str, Any]) -> dict[str, Any]:
     attempts_by_evidence: dict[str, dict[str, Any]] = {}
     for event in by_type.get("student_attempt", []):
         evidence_ref = event.get("evidence_ref")
-        if not evidence_ref or evidence_ref in attempts_by_evidence:
-            errors.append(f"student attempt evidence references must be present and unique: {event.get('event_id')}")
+        attempt_status = event.get("attempt_status")
+        if attempt_status == "ATTEMPTED":
+            if not evidence_ref or evidence_ref in attempts_by_evidence:
+                errors.append(f"attempted work evidence references must be present and unique: {event.get('event_id')}")
+            else:
+                attempts_by_evidence[evidence_ref] = event
+        elif attempt_status == "NOT_YET_ATTEMPTED":
+            if evidence_ref is not None:
+                errors.append(f"not-yet-attempted event must not claim a work sample: {event.get('event_id')}")
         else:
-            attempts_by_evidence[evidence_ref] = event
+            errors.append(f"unknown student attempt status: {event.get('event_id')}")
 
     for event in events:
         occurrence_ref = event.get("occurrence_ref")
