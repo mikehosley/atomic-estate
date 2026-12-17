@@ -1,0 +1,12 @@
+{
+  "source_id": "SRC-ENG-0006",
+  "record_version": "1.0.0",
+  "source_type": "journal_article",
+  "citation": "Freeman, S. et al. (2014). Active learning increases student performance in science, engineering, and mathematics. PNAS, 111(23), 8410–8415. https://doi.org/10.1073/pnas.1319030111",
+  "uri": "https://pubmed.ncbi.nlm.nih.gov/24821756/",
+  "published": "2014-06-10",
+  "rights_status": "metadata_only",
+  "evidence_summary": "Meta-analysis of 225 undergraduate STEM studies found higher examination performance under active learning than traditional lecturing, with variation by discipline and outcome.",
+  "limits": "Population and subject scope is undergraduate STEM; do not assume identical effects in secondary EAL classrooms, online courses or public video audiences.",
+  "acquisition_note": "PubMed record and abstract metadata reviewed; no full text copied."
+}
