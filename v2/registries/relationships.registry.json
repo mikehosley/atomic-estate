@@ -175,7 +175,6 @@
       "joint_type": "maps_to",
       "source_types": [
         "atom",
-        "atom",
         "student_component"
       ],
       "target_types": [
@@ -229,7 +228,6 @@
         "student_component"
       ],
       "target_types": [
-        "atom",
         "atom"
       ],
       "symmetric": false,
@@ -276,7 +274,6 @@
         "scope",
         "substrate",
         "manifest",
-        "atom",
         "student_component",
         "assessment_evidence"
       ],
