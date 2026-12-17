@@ -2,7 +2,7 @@
 
 **Assessment date:** 2026-12-17  
 **Repository:** `mikehosley/atomic-estate`, branch `main`  
-**Latest complete CI gate:** [Run 50024629646](https://github.com/mikehosley/atomic-estate/actions/runs/50024629646)  
+**Latest complete CI gate:** [Run 50026870643](https://github.com/mikehosley/atomic-estate/actions/runs/50026870643)  
 **Disposition:** **Repository integrity pipeline PASS; learner-facing production release HOLD.**
 
 ## 1. Verified repository gates
@@ -35,9 +35,10 @@ The latest complete GitHub Actions run passed all configured jobs and steps.
 | Cambridge framework base | 581 unique objectives |
 | A11 objective references | 1,191/1,191 resolve |
 | Coverage-map evidence classes | 581/581 reproduce; 0 mismatches |
-| Integration schemas | 6/6 valid |
-| Positive integration fixtures | 6/6 pass |
+| Integration schemas | 7/7 valid |
+| Positive integration fixtures | 7/7 pass |
 | Privacy/authority negative fixtures | 3/3 rejected as intended |
+| Occurrence identity negative fixture | 1/1 rejected as intended |
 
 The 1,022-ID registry is `index/atom-address-registry-2026-12-17.json`. It unifies source-native Markdown, new Year 10 canonical records and structured lexical JSON under one canonical Atom ID rule; the profile label describes serialization only. The 275 Y1–9 Markdown files are verified mirrors, not new identities. The 368-row source-native address index remains separately available at `index/rebuild-atom-address-index-2026-12-17.json`. Senior lesson occurrences have a separate registry at `index/senior-lesson-occurrence-registry-2026-12-17.json`; they are not Atoms.
 
@@ -84,7 +85,7 @@ Asset and localization schemas now exist. Actual YouTube/video/SaaS inventories,
 
 ### Senior lesson occurrence anchor hold
 
-The 4,771 senior lesson occurrence records have 4,771 unique grade-scoped occurrence keys. Only 340 currently resolve to SCSA code anchors. The other 4,431 explicitly carry `NOT-YET-SUPPORTED` anchor values (including all Grade 11 and Grade 12 occurrences and a subset of Grade 10). They remain preserved in the occurrence registry but cannot be treated as mapped Atom-level learning events until their anchor/source relationship is supplied and validated. Occurrence IDs remain separate from canonical Atom IDs.
+The 4,771 senior lesson occurrence records have 4,771 unique grade-scoped occurrence keys. Only 340 currently resolve to SCSA code anchors. The other 4,431 explicitly carry `NOT-YET-SUPPORTED` anchor values (all Grade 11 and Grade 12 occurrences plus 35 Grade 10 occurrences). They remain preserved in the occurrence registry but cannot be treated as mapped Atom-level learning events until their anchor/source relationship is supplied and validated. Occurrence IDs remain separate from canonical Atom IDs.
 
 ## 3. Scope boundaries
 
