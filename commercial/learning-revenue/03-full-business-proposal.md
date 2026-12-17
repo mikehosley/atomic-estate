@@ -9,11 +9,11 @@
 
 ## 1. Executive proposal
 
-Build a modest, evidence-led learning distribution business around Atomic Estate's teachable content, with YouTube serving primarily as a public discovery and trust channel and separate sales channels carrying paid lesson products and institutional arrangements.
+Build a scalable English-learning publishing and distribution system around Atomic Estate's atomized knowledge base. The production system should transform verified atoms, blocks, containers, curriculum relationships and lesson specifications into multiple audience-specific products and distribution experiences. YouTube is one important public distribution surface among several—not the business itself and not a single-channel constraint.
 
 The business should not depend on YouTube advertising revenue. Video is the top-of-funnel educational product: it demonstrates teaching quality, helps learners and teachers discover the work, and directs interested adults to free lessons or paid products hosted elsewhere. Revenue can then come from direct lesson packs, teacher resources, school licences, publisher/distributor arrangements, sponsorship and—when eligible—platform monetisation.
 
-**Recommendation:** launch a 90-day validation pilot, not a full platform build. Publish a small, high-quality set of videos and complete free lessons; test a small paid catalogue through a seller/payment route that is legally and operationally available; measure actual use, teacher value, purchase behaviour, refunds and delivery burden. Expand only when evidence supports it.
+**Recommendation:** build the production and distribution architecture in layers. Start with verified source-to-product traceability, repeatable content manufacturing, audience/channel segmentation, quality gates and measurable delivery. Validate products and markets in controlled releases, but design the system for a portfolio of channels, formats, languages, curricula, customers and institutional routes from the outset. Do not mistake a prudent first release for a small ambition.
 
 ## 2. Strategic rationale
 
@@ -95,7 +95,9 @@ Potentially include a catalogue licence, distribution commission, territory-spec
 
 Do not add the Motherlode sale to this revenue table as though it were a routine lesson product. It remains a separate high-value corpus transaction.
 
-## 6. YouTube strategy
+## 6. YouTube as one distribution surface
+
+YouTube is a discovery, teaching and audience-development platform within a broader publishing network. It is not the sole public outlet, not the production system, and not the default home for every audience. Channel boundaries are determined by audience, learning purpose, language, curriculum, safeguarding, rights and operational capacity. See the portfolio architecture and production-system specifications in documents 06, 08 and 09.
 
 ### 6.1 Role of YouTube
 
