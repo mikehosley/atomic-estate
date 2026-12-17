@@ -65,12 +65,7 @@
       "minLength": 1
     },
     "consent_state": {
-      "enum": [
-        "AUTHORIZED",
-        "WITHDRAWN",
-        "EXPIRED",
-        "NOT_AUTHORIZED"
-      ]
+      "const": "AUTHORIZED"
     },
     "purpose": {
       "enum": [
