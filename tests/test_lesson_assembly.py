@@ -38,8 +38,12 @@ def test_quarantined_request_fails_without_packet(real_inventory_and_manifest):
 
 def test_active_only_request_emits_provenanced_draft_packet(real_inventory_and_manifest):
     inventory, manifest = real_inventory_and_manifest
+    active_ids = [
+        record["id"] for record in inventory
+        if record["separation"] not in {"FUSED-EXEMPLAR", "FUSED-STATEMENT"}
+    ][:2]
     packet = assemble_lesson_packet(
-        ["WA1ELAP1", "WA1ELAP2"], inventory, manifest, "TEST-ACTIVE"
+        active_ids, inventory, manifest, "TEST-ACTIVE"
     )
     telemetry = packet["gate_telemetry"]
     assert packet["packet_status"] == "DRAFT_NOT_FOR_CLASSROOM_RELEASE"
@@ -49,7 +53,7 @@ def test_active_only_request_emits_provenanced_draft_packet(real_inventory_and_m
     assert telemetry["active_eligible_count"] == 354
     assert telemetry["quarantined_count"] == 14
     assert set(telemetry["excluded_ids"]) == set(manifest["by_id"])
-    assert packet["selected_atom_ids"] == ["WA1ELAP1", "WA1ELAP2"]
+    assert packet["selected_atom_ids"] == active_ids
     for item in packet["atoms"]:
         assert item["provenance"]["source_path"]
         assert len(item["provenance"]["source_git_blob_sha1"]) == 40
