@@ -10,6 +10,8 @@
 - `audit_event.schema.json`: append-only event envelope; `target_atom_ids` points directly to existing Atom IDs.
 - `exception.schema.json`: durable exception/quarantine record; `affected_atom_ids` points directly to existing Atom IDs.
 - `exceptions/*.yaml`: exception instances, each validated against the exception schema.
+- `gate_policy.schema.json`: machine-readable policy contract for the 24 lifecycle gates.
+- `gate_policy.yaml`: deliberately incomplete DRAFT registry; it is not release authority.
 - `audit.events.jsonl`: optional append-only event stream, validated line-by-line when present.
 
 No `skill_id`, `skill_ids`, Skill Node identity, or parallel knowledge registry is defined by these contracts.
@@ -33,4 +35,4 @@ The validator checks JSON Schema Draft 2020-12 validity, positive fixtures, reje
 
 ## Deliberately not asserted yet
 
-The repository's canonical architecture identifies broader lifecycle gates, but this initial contract does not invent the missing detailed policy for the proposed 24-gate matrix, unwaivable gate classes, exception-waiver authority, or segregation-of-duties actor roles. Those rules require explicit policy fields and evidence before CI can enforce them. Schema validation alone is not semantic approval or release authorization.
+The repository establishes 24 gates across six stages but does not yet supply authoritative per-gate definitions, severity assignments, waivability, pass criteria, or actor/approval role pairs. `gate_policy.yaml` therefore remains DRAFT with zero fabricated gate definitions. CI validates its structure and rejects promotion to APPROVED unless exactly 24 sourced gates cover all six stages, have unique IDs and distinct actor/approval roles, and have no unresolved inputs. Each waivable gate must identify a waiver-authority role; unwaivable gates cannot declare one. Runtime identity-level SoD enforcement still requires a trusted actor-to-role source and event fields. Schema validation alone is not semantic approval or release authorization.
