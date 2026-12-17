@@ -8,6 +8,8 @@ on:
       - "product/masterclass/fixtures/k12-business-process-synthetic-ledger-v1.json"
       - "scripts/validation/validate_k12_synthetic_ledger.py"
       - "tests/test_k12_synthetic_ledger.py"
+      - "scripts/reporting/build_k12_event_derived_report.py"
+      - "tests/test_k12_event_derived_reporting.py"
       - ".github/workflows/k12-synthetic-ledger.yml"
   pull_request:
     branches:
@@ -32,12 +34,18 @@ jobs:
           python-version: "3.12"
       - name: Validate event ledger and reporting safeguards
         run: python scripts/validation/validate_k12_synthetic_ledger.py --json-out k12-synthetic-ledger-validation.json
-      - name: Run regression tests
-        run: python -m unittest discover -s tests -p "test_k12_synthetic_ledger.py" -v
+      - name: Build deterministic event-derived report
+        run: python scripts/reporting/build_k12_event_derived_report.py --as-of 2039-12-31T23:59:59Z --json-out k12-event-derived-report.json
+      - name: Run ledger and reporting regression tests
+        run: |
+          python -m unittest discover -s tests -p "test_k12_synthetic_ledger.py" -v
+          python -m unittest discover -s tests -p "test_k12_event_derived_reporting.py" -v
       - name: Upload validation report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: k12-synthetic-ledger-validation
-          path: k12-synthetic-ledger-validation.json
+          path: |
+            k12-synthetic-ledger-validation.json
+            k12-event-derived-report.json
           if-no-files-found: warn
