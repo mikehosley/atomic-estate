@@ -29,6 +29,7 @@ SCHEMA_FILES = [
     "instructional_atom.schema.json",
     "edge.schema.json",
     "manifest.schema.json",
+    "native-entity-index.schema.json",
 ]
 
 DATA_DIRS = {
@@ -60,6 +61,8 @@ def load_native_index(errors: list[str]) -> dict[str, set[str]]:
         return {"canonical_atom": set(), "native_standard": set()}
     try:
         data = load_json(NATIVE_INDEX_PATH)
+        index_schema = load_json(SCHEMA_DIR / "native-entity-index.schema.json")
+        Draft202012Validator(index_schema, format_checker=FormatChecker()).validate(data)
         return {
             "canonical_atom": set(data.get("canonical_atom_ids", [])),
             "native_standard": set(data.get("native_standard_ids", [])),
