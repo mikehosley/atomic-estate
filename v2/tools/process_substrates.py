@@ -66,6 +66,14 @@ def adjudication_error(decision: dict) -> str | None:
     missing = [field for field in required if not decision.get(field)]
     if missing:
         return "missing adjudication fields: " + ", ".join(missing)
+    rights_status = decision.get("rights_status")
+    allowed_rights = {"public_domain", "open_license", "licensed_internal", "restricted"}
+    if rights_status not in allowed_rights:
+        return "rights_status must be one of: " + ", ".join(sorted(allowed_rights))
+    if decision.get("status") == "JUDGED_RESTRICTED" and rights_status != "restricted":
+        return "restricted adjudication requires rights_status=restricted"
+    if decision.get("status") in APPROVED and rights_status == "restricted":
+        return "approved adjudication cannot carry rights_status=restricted"
     if decision.get("status") == "JUDGED_CONDITIONAL" and not decision.get("conditions"):
         return "conditional approval requires explicit conditions"
     return None
