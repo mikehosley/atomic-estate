@@ -32,7 +32,6 @@
             "scope",
             "substrate",
             "manifest",
-            "teacher_guide_atom",
             "student_component",
             "assessment_evidence",
             "audit_record"
