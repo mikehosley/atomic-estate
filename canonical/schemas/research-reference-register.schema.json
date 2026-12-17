@@ -4,14 +4,32 @@
   "title": "Atomic Estate Research Reference Register",
   "type": "object",
   "additionalProperties": false,
-  "required": ["register_id", "version", "status", "references"],
+  "required": [
+    "register_id",
+    "version",
+    "status",
+    "references"
+  ],
   "properties": {
-    "register_id": {"const": "AE2-RESEARCH-REFERENCES"},
-    "version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
-    "status": {"enum": ["ACTIVE", "FROZEN"]},
+    "register_id": {
+      "const": "AE2-RESEARCH-REFERENCES"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "FROZEN"
+      ]
+    },
     "references": {
       "type": "array",
-      "items": {"$ref": "research-reference.schema.json"}
+      "items": {
+        "type": "object",
+        "description": "Validated separately against research-reference.schema.json by the deterministic register validator."
+      }
     }
   }
 }

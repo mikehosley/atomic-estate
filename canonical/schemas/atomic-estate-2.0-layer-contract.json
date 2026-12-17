@@ -128,7 +128,11 @@
     "curriculum_mapping_is_not_framework_equivalence",
     "lesson_occurrence_is_not_canonical_atom",
     "agent_access_metadata_is_not_enforced_authorization",
-    "opaque_reference_is_not_automatically_privacy_safe"
+    "opaque_reference_is_not_automatically_privacy_safe",
+    "external_research_reference_is_not_atom_identity",
+    "external_research_reference_is_not_atom_lineage_or_prerequisite",
+    "canonical_substrate_remains_operational_when_all_external_research_references_are_removed",
+    "source_sequence_is_not_prerequisite_evidence"
   ],
   "mapping_assertion": {
     "required": [
@@ -307,6 +311,12 @@
       "id": "DECISION-DELIVERY-ASSET-AND-LOCALE-IDENTITY",
       "description": "Video, YouTube, SaaS and localization assets have their own asset/overlay IDs and reference existing Atom IDs; localization never creates a second Atom.",
       "state": "ADOPTED"
+    },
+    {
+      "id": "DECISION-INDEPENDENT-SUBSTRATE-RESEARCH-SEPARATION",
+      "description": "Canonical knowledge and dependency logic are independently authored. External publications are optional research and verification evidence held in a separate research reference register; they do not define Atom identity, lineage, prerequisite graph, curriculum sequence or authored expression.",
+      "state": "ADOPTED",
+      "authority_ref": "architecture/decisions/ADR-AE2-002-independent-substrate-and-research-separation.md"
     }
   ],
   "production_readiness": {
