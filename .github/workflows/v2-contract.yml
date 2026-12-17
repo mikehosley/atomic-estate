@@ -1,0 +1,33 @@
+name: Atomic Estate V2 contract
+
+on:
+  push:
+    branches:
+      - "v2-*"
+    paths:
+      - "v2/**"
+      - "docs/v2-accretive-content-aggregation-contract.md"
+      - ".github/workflows/v2-contract.yml"
+  pull_request:
+    paths:
+      - "v2/**"
+      - "docs/v2-accretive-content-aggregation-contract.md"
+      - ".github/workflows/v2-contract.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned validation dependency
+        run: python -m pip install -r v2/requirements-dev.txt
+      - name: Validate V2 schemas and relationship registry
+        run: python v2/tools/validate_contract.py --contracts-only
