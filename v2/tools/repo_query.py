@@ -20,8 +20,8 @@ TEXT_SUFFIXES = {
     ".html", ".htm", ".css", ".scss", ".sh", ".sql", ".tex",
 }
 EXCLUDED_SEGMENTS = {
-    "learner", "learners", "student-records", "student_records",
-    "voice-recordings", "voice_recordings", "private", "secrets",
+    "learner", "learners", "student", "students", "student-records", "student_records",
+    "voice", "voices", "recordings", "voice-recordings", "voice_recordings", "private", "secrets",
     "credentials", "assessment-evidence", "assessment_evidence",
 }
 EXCLUDED_NAMES = {
@@ -79,7 +79,7 @@ def search_tree(commit: str, query: str | None, path_filter: str | None,
         "path_filter": path_filter,
         "suffix_filter": suffix_filter,
         "counts": {"tracked": len(tree), "excluded": 0, "binary_or_unsupported": 0,
-                   "searched_text": 0, "matches": 0},
+                   "searched_text": 0, "filtered_out": 0, "matches": 0},
         "excluded": [],
         "unsupported": [],
         "results": [],
@@ -92,9 +92,11 @@ def search_tree(commit: str, query: str | None, path_filter: str | None,
             result["excluded"].append({"path": path, "reason": reason})
             continue
         if path_filter and path_filter.casefold() not in path.casefold():
+            result["counts"]["filtered_out"] += 1
             continue
         suffix = PurePosixPath(path).suffix.casefold()
         if suffix_filter and suffix != suffix_filter.casefold():
+            result["counts"]["filtered_out"] += 1
             continue
         if suffix not in TEXT_SUFFIXES:
             result["counts"]["binary_or_unsupported"] += 1
@@ -132,7 +134,7 @@ def search_tree(commit: str, query: str | None, path_filter: str | None,
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--commit", default="HEAD", help="commit, tag or ref; resolved before reading")
-    parser.add_argument("--query", help="case-insensitive exact phrase or substring")
+    parser.add_argument("--query", help="case-insensitive substring within a single line")
     parser.add_argument("--path", dest="path_filter", help="case-insensitive path substring")
     parser.add_argument("--suffix", help="file suffix filter, e.g. .md")
     parser.add_argument("--json", action="store_true", help="emit complete JSON report")
@@ -150,7 +152,7 @@ def main() -> int:
         print(f"Branch: {report['branch_at_execution']}")
         print(f"Commit: {report['commit']}")
         print(f"Scope: {report['scope']}")
-        print(f"Tracked: {c['tracked']} | excluded: {c['excluded']} | unsupported/binary: {c['binary_or_unsupported']} | searched text: {c['searched_text']} | matches: {c['matches']}")
+        print(f"Tracked: {c['tracked']} | excluded: {c['excluded']} | unsupported/binary: {c['binary_or_unsupported']} | filtered out: {c['filtered_out']} | searched text: {c['searched_text']} | matches: {c['matches']}")
         for item in report["results"]:
             print(f"\n{item['path']}  blob={item['blob']}  sha256={item['sha256']}")
             for match in item.get("matching_lines", []):

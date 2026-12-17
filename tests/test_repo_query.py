@@ -6,6 +6,8 @@ from v2.tools.repo_query import excluded_reason, parse_tree
 class RepositoryQueryTests(unittest.TestCase):
     def test_protected_paths_are_excluded(self):
         self.assertEqual(excluded_reason("v2/data/learner/record.json"), "protected_path_segment")
+        self.assertEqual(excluded_reason("v2/data/students/record.json"), "protected_path_segment")
+        self.assertEqual(excluded_reason("v2/data/voice/session.json"), "protected_path_segment")
         self.assertEqual(excluded_reason("private/source-library/book.pdf"), "protected_path_segment")
 
     def test_sensitive_filenames_and_keys_are_excluded(self):
