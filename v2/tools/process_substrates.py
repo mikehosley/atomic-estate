@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Rights-gated, provenance-preserving substrate processing pipeline.
 
-This tool never decides copyright status from text similarity or web metadata.
-A human-approved rights manifest is required. Unknown/pending rights are quarantined.
-Objective matches are candidates, not authoritative curriculum decisions.
+Purgatory is the fail-closed holding state. Only explicit human adjudication
+can release a volume. The tool does not make legal determinations.
 """
 from __future__ import annotations
 
@@ -18,10 +17,10 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 SUPPORTED = {".txt", ".md", ".rst", ".html", ".htm"}
+APPROVED = {"JUDGED_APPROVED", "JUDGED_CONDITIONAL"}
+RESTRICTED = {"JUDGED_RESTRICTED"}
+VALID = APPROVED | RESTRICTED
 TOKEN = re.compile(r"[a-z0-9][a-z0-9'-]{1,}", re.I)
-ALLOWED = {"public_domain", "open_license", "licensed_internal"}
-EXCLUDED = {"restricted", "prohibited", "no_permission"}
-PENDING = {"unknown", "pending", "unverified"}
 
 
 def sha256(data: bytes) -> str:
@@ -33,20 +32,15 @@ def normalize(text: str) -> str:
 
 
 def extract(path: Path) -> list[dict]:
-    suffix = path.suffix.lower()
-    raw = path.read_text(encoding="utf-8")
-    text = normalize(raw)
-    if suffix in {".html", ".htm"}:
-        text = re.sub(r"(?is)<(script|style).*?>.*?</\1>", " ", text)
+    text = normalize(path.read_text(encoding="utf-8"))
+    if path.suffix.lower() in {".html", ".htm"}:
+        text = re.sub(r"(?is)<(script|style).*?>.*?</\\1>", " ", text)
         text = re.sub(r"(?s)<[^>]+>", "\n", text)
         text = (text.replace("&nbsp;", " ").replace("&amp;", "&")
                     .replace("&lt;", "<").replace("&gt;", ">"))
-    blocks = []
-    for n, block in enumerate(re.split(r"\n\s*\n", text), 1):
-        block = block.strip()
-        if block:
-            blocks.append({"sequence": n, "text": block})
-    return blocks
+    return [{"sequence": n, "text": block.strip()}
+            for n, block in enumerate(re.split(r"\n\s*\n", text), 1)
+            if block.strip()]
 
 
 def terms(text: str) -> set[str]:
@@ -57,15 +51,14 @@ def objective_candidates(text: str, objectives: list[dict], limit: int) -> list[
     source = terms(text)
     scored = []
     for obj in objectives:
-        objective_text = " ".join(str(obj.get(k, "")) for k in ("code", "title", "description", "keywords"))
+        objective_text = " ".join(str(obj.get(k, "")) for k in
+                                  ("code", "title", "description", "keywords"))
         target = terms(objective_text)
-        if not target:
-            continue
-        overlap = len(source & target)
-        score = overlap / max(1, len(target))
-        if overlap:
-            scored.append({"objective_id": obj["id"], "score": round(score, 4),
-                           "matched_terms": sorted(source & target)})
+        overlap = source & target
+        if target and overlap:
+            scored.append({"objective_id": obj["id"],
+                           "score": round(len(overlap) / len(target), 4),
+                           "matched_terms": sorted(overlap)})
     return sorted(scored, key=lambda x: (-x["score"], x["objective_id"]))[:limit]
 
 
@@ -73,105 +66,158 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def adjudication_error(decision: dict) -> str | None:
+    required = ("judge_id", "decision_id", "decided_at", "rationale", "evidence")
+    missing = [key for key in required if not decision.get(key)]
+    if missing:
+        return "missing adjudication fields: " + ", ".join(missing)
+    if decision.get("status") == "JUDGED_CONDITIONAL" and not decision.get("conditions"):
+        return "conditional approval requires explicit conditions"
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--sources", required=True, type=Path, help="Directory of source volumes")
-    ap.add_argument("--rights", required=True, type=Path, help="Human-approved JSON rights register keyed by relative path")
-    ap.add_argument("--objectives", required=True, type=Path, help="JSON array of course objectives")
-    ap.add_argument("--out", required=True, type=Path, help="Output directory (never the source directory)")
+    ap.add_argument("--sources", required=True, type=Path)
+    ap.add_argument("--rights", required=True, type=Path,
+                    help="Human adjudication register keyed by source-relative path")
+    ap.add_argument("--objectives", required=True, type=Path)
+    ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--minimum-score", type=float, default=0.12)
     ap.add_argument("--top-k", type=int, default=5)
     args = ap.parse_args()
 
-    rights = load_json(args.rights)
-    objectives = load_json(args.objectives)
+    rights, objectives = load_json(args.rights), load_json(args.objectives)
     if not isinstance(rights, dict) or not isinstance(objectives, list):
-        raise SystemExit("Rights register must be an object and objectives must be an array.")
-    args.out.mkdir(parents=True, exist_ok=True)
-    routed = defaultdict(list)
-    report = {"generated_at": datetime.now(timezone.utc).isoformat(), "source_root": str(args.sources),
-              "rights_decisions": {}, "volumes": [], "blocks": 0, "routed_blocks": 0,
-              "unmatched_blocks": 0, "quarantined_volumes": 0, "excluded_volumes": 0}
+        raise SystemExit("Rights register must be an object and objectives an array.")
+    if not args.sources.is_dir():
+        raise SystemExit(f"Source directory does not exist: {args.sources}")
+    if args.out.resolve() == args.sources.resolve() or args.sources.resolve() in args.out.resolve().parents:
+        raise SystemExit("Output must be separate from the source tree.")
+    for obj in objectives:
+        if not isinstance(obj, dict) or not obj.get("id"):
+            raise SystemExit("Every objective requires a stable id.")
 
-    files = sorted(p for p in args.sources.rglob("*") if p.is_file() and p.suffix.lower() in SUPPORTED)
+    args.out.mkdir(parents=True, exist_ok=True)
+    purgatory, routed = [], defaultdict(list)
+    report = {"generated_at": datetime.now(timezone.utc).isoformat(),
+              "source_root": str(args.sources), "volumes": [],
+              "counts": {"inventoried": 0, "supported": 0, "processed": 0,
+                         "purgatory": 0, "excluded": 0, "unsupported": 0,
+                         "blocks": 0, "routed_blocks": 0, "unmatched_blocks": 0}}
+
+    # Inventory every file, not just formats this adapter can read.
+    files = sorted(p for p in args.sources.rglob("*") if p.is_file())
     for path in files:
         rel = path.relative_to(args.sources).as_posix()
+        raw = path.read_bytes()
+        digest = sha256(raw)
+        report["counts"]["inventoried"] += 1
         decision = rights.get(rel, {})
-        status = decision.get("status", "unknown") if isinstance(decision, dict) else "unknown"
-        entry = {"path": rel, "status": status, "source_sha256": sha256(path.read_bytes()),
-                 "rights_evidence": decision.get("evidence") if isinstance(decision, dict) else None}
-        report["rights_decisions"][rel] = status
-        if status in PENDING or status not in ALLOWED | EXCLUDED:
-            entry["processing"] = "quarantined_rights_pending"
-            report["quarantined_volumes"] += 1
+        if not isinstance(decision, dict):
+            decision = {}
+        status = decision.get("status", "PURGATORY")
+        entry = {"path": rel, "source_sha256": digest, "rights_status": status,
+                 "decision_id": decision.get("decision_id"),
+                 "judge_id": decision.get("judge_id"),
+                 "decided_at": decision.get("decided_at"),
+                 "rights_evidence": decision.get("evidence"),
+                 "conditions": decision.get("conditions", [])}
+
+        if status not in VALID:
+            entry.update({"state": "PURGATORY", "hold_reason":
+                          "no valid human adjudication; missing, pending, or unrecognized status"})
+            purgatory.append(entry)
+            report["counts"]["purgatory"] += 1
             report["volumes"].append(entry)
             continue
-        if status in EXCLUDED:
-            entry["processing"] = "excluded_from_distribution"
-            report["excluded_volumes"] += 1
+
+        error = adjudication_error(decision)
+        if error:
+            entry.update({"state": "PURGATORY", "hold_reason": error})
+            purgatory.append(entry)
+            report["counts"]["purgatory"] += 1
             report["volumes"].append(entry)
             continue
-        license_id = decision.get("license") if isinstance(decision, dict) else None
-        if status == "open_license" and not license_id:
-            entry["processing"] = "quarantined_missing_license_identifier"
-            report["quarantined_volumes"] += 1
+
+        if status in RESTRICTED:
+            entry.update({"state": "EXCLUDED", "processing": "excluded_from_distribution"})
+            report["counts"]["excluded"] += 1
             report["volumes"].append(entry)
             continue
+
+        if path.suffix.lower() not in SUPPORTED:
+            entry.update({"state": "ADAPTER_REQUIRED", "hold_reason":
+                          "unsupported format; source retained, no extraction attempted"})
+            purgatory.append(entry)
+            report["counts"]["unsupported"] += 1
+            report["counts"]["purgatory"] += 1
+            report["volumes"].append(entry)
+            continue
+
         try:
             blocks = extract(path)
         except Exception as exc:
-            entry["processing"] = "quarantined_extraction_error"
-            entry["error"] = str(exc)
-            report["quarantined_volumes"] += 1
+            entry.update({"state": "PURGATORY", "hold_reason":
+                          "extraction failure: " + str(exc)})
+            purgatory.append(entry)
+            report["counts"]["purgatory"] += 1
             report["volumes"].append(entry)
             continue
 
-        entry.update({"processing": "processed_for_alignment", "license": license_id,
-                      "block_count": len(blocks)})
-        report["blocks"] += len(blocks)
+        report["counts"]["supported"] += 1
+        report["counts"]["processed"] += 1
+        report["counts"]["blocks"] += len(blocks)
+        entry.update({"state": "PROCESSING", "block_count": len(blocks)})
         for block in blocks:
             excerpt = block["text"]
-            candidates = objective_candidates(excerpt, objectives, args.top_k)
-            candidates = [c for c in candidates if c["score"] >= args.minimum_score]
-            record = {"source_path": rel, "source_sha256": entry["source_sha256"],
+            candidates = [c for c in objective_candidates(excerpt, objectives, args.top_k)
+                          if c["score"] >= args.minimum_score]
+            record = {"source_path": rel, "source_sha256": digest,
                       "block_sequence": block["sequence"], "text": excerpt,
                       "text_sha256": sha256(excerpt.encode("utf-8")),
-                      "rights_status": status, "license": license_id,
+                      "rights_status": status, "decision_id": decision["decision_id"],
+                      "judge_id": decision["judge_id"], "conditions": decision.get("conditions", []),
                       "objective_candidates": candidates,
                       "alignment_status": "human_review_required" if candidates else "unmatched_review_required"}
             if candidates:
-                for c in candidates:
-                    routed[c["objective_id"]].append(record)
-                report["routed_blocks"] += 1
+                for candidate in candidates:
+                    routed[candidate["objective_id"]].append(record)
+                report["counts"]["routed_blocks"] += 1
             else:
-                report["unmatched_blocks"] += 1
+                report["counts"]["unmatched_blocks"] += 1
         report["volumes"].append(entry)
+
+    # Purgatory register is metadata-only; the immutable source remains the held material.
+    (args.out / "PURGATORY.json").write_text(
+        json.dumps({"state": "PURGATORY", "generated_at": report["generated_at"],
+                    "items": purgatory}, ensure_ascii=False, indent=2), encoding="utf-8")
 
     supplemental = args.out / "supplemental"
     supplemental.mkdir(exist_ok=True)
     for objective_id, records in sorted(routed.items()):
         safe = re.sub(r"[^A-Za-z0-9._-]+", "-", objective_id).strip("-")
-        lines = [f"# Supplemental material — {objective_id}", "",
-                 "> Objective matches are machine-generated candidates. Teacher/editor approval is required before publication.", ""]
+        lines = [f"# Supplemental candidates — {objective_id}", "",
+                 "> Machine-suggested alignment only. Human teacher/editor approval is required before lesson publication.", ""]
         for i, rec in enumerate(records, 1):
             lines += [f"## Candidate {i}", "",
                       f"- Source: `{rec['source_path']}`",
                       f"- Source SHA-256: `{rec['source_sha256']}`",
-                      f"- Extracted block: {rec['block_sequence']}",
+                      f"- Block sequence: {rec['block_sequence']}",
                       f"- Excerpt SHA-256: `{rec['text_sha256']}`",
-                      f"- Rights: {rec['rights_status']} ({rec.get('license') or 'no license identifier'})",
-                      f"- Alignment: {rec['alignment_status']}", "",
-                      rec["text"], ""]
+                      f"- Rights decision: {rec['decision_id']} ({rec['rights_status']})",
+                      f"- Judge: {rec['judge_id']}",
+                      f"- Conditions: {json.dumps(rec['conditions'], ensure_ascii=False)}",
+                      f"- Alignment: {rec['alignment_status']}", "", rec["text"], ""]
         (supplemental / f"{safe}.md").write_text("\n".join(lines), encoding="utf-8")
 
     (args.out / "unmatched-review.json").write_text(
-        json.dumps({"note": "Unmatched material is retained for review, not discarded.",
-                    "volumes": [v["path"] for v in report["volumes"] if v["processing"] == "processed_for_alignment"]},
+        json.dumps({"note": "Unmatched material remains eligible for review; it is not discarded.",
+                    "unmatched_block_count": report["counts"]["unmatched_blocks"]},
                    ensure_ascii=False, indent=2), encoding="utf-8")
-    (args.out / "processing-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("rights_decisions", "blocks", "routed_blocks",
-                                              "unmatched_blocks", "quarantined_volumes", "excluded_volumes")},
-                     ensure_ascii=False, indent=2))
+    (args.out / "processing-report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(json.dumps(report["counts"], ensure_ascii=False, indent=2))
     return 0
 
 
