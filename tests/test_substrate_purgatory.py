@@ -30,16 +30,16 @@ class PurgatoryPipelineTests(unittest.TestCase):
             sources = root / "sources"
             sources.mkdir()
             (sources / "unreviewed.md").write_text("Unreviewed source text.", encoding="utf-8")
-            (sources / "scan.pdf").write_bytes(b"%PDF-placeholder")
+            (sources / "scan.odt").write_bytes(b"%PDF-placeholder")
             approved = {"status": "JUDGED_APPROVED", "judge_id": "judge-1",
                         "decision_id": "RIGHTS-PDF-1", "decided_at": "2026-12-17T00:00:00Z",
                         "rationale": "Test fixture approval", "evidence": ["fixture"]}
-            out = self.run_pipeline(sources, {"scan.pdf": approved}, root)
+            out = self.run_pipeline(sources, {"scan.odt": approved}, root)
             purgatory = json.loads((out / "PURGATORY.json").read_text(encoding="utf-8"))
             held = {item["path"]: item["state"] for item in purgatory["items"]}
             self.assertEqual(held["unreviewed.md"], "PURGATORY")
-            self.assertEqual(held["scan.pdf"], "PURGATORY")
-            self.assertEqual(purgatory["items"][1]["hold_reason"], "extraction failure: EOF marker not found")
+            self.assertEqual(held["scan.odt"], "ADAPTER_REQUIRED")
+            self.assertIn("unsupported format", purgatory["items"][1]["hold_reason"])
 
     def test_incomplete_adjudication_cannot_release_volume(self):
         with tempfile.TemporaryDirectory() as tmp:
