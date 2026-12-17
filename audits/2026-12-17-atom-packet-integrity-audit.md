@@ -72,3 +72,40 @@ The underlying estate is considered repaired only when:
 - the validator reports exact corpus coverage and zero unexplained omissions;
 - all exceptions are visible, sourced and dispositioned;
 - CI validates the real canonical corpus, not a parallel sample schema.
+
+
+## 2026-12-17 follow-up: source-native integrity and registry refresh
+
+The expanded deterministic audit completed successfully on GitHub Actions run
+[50023346753](https://github.com/mikehosley/atomic-estate/actions/runs/50023346753).
+
+Verified against the full repository tree:
+
+- 368 source-native Markdown Atoms; 368 unique IDs; zero duplicate IDs.
+- 368/368 have the required source-native frontmatter fields.
+- 338/368 `catalogue_source` references resolve to a repository file.
+- 30/368 point to the absent `ielts-distillation-2026-12-13.md`; all 30 are
+  registered under `PROV-IELTS-001` in
+  `audits/2026-12-17-source-provenance-exceptions.json`. These records remain
+  intact but are under a provenance production hold.
+- 275 canonical Y1–9 mirror records; 275 unique mirror IDs; zero duplicates
+  within that mirror surface.
+- 21 catalogue JSON entries with explicit `atom_file` paths were verified
+  against their source records.
+- The prior 326-row address index omitted 42 source-tree IDs. A deterministic
+  rebuild generated a 368-row index from all 368 source Atom frontmatter
+  records. The build passed in CI. The workflow now persists the refreshed
+  dated index to the canonical index directory when the generated content
+  changes.
+
+The 368 source-native records are intentionally not packetized merely by
+adding headers. ASB-PACKET-1 metadata is attached at packetization/release.
+All 368 are therefore PRE_PACKET until a governed packetization process
+populates evidence-backed verification, dependency, sequence, priority and
+review fields. No guessed metadata has been inserted.
+
+This is a successful **source integrity and index-build gate**, not a
+production release approval. Remaining release blockers include the 30
+provenance exceptions, governed packetization, full reference/dependency
+validation, crosswalk evidence validation, and runtime controls for
+assessment, voice capture, authorization, delivery and localization.
