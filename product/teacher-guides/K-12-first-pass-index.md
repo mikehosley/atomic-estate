@@ -26,7 +26,7 @@ The research brief is [K–12 Gap Research and Lesson Quality](research/K-12-gap
 | 9 | Secondary | Diagnostic-first provisional guide | WA Year 9 English is available as an authoritative comparator; confirm whether it governs the authored course. |
 | 10 | WA/SCSA Year 10 English | 94 Semester 1 preambles inspected; 84 Semester 2 preambles reported | Unit 3 Lessons 3.1–3.5 absent from the Semester 1 preamble set. Semester 2 canonical source is not readable here; status report says 84 lesson bodies verified and 0/84 daily handouts. |
 | 11 | Senior EAL/D ATAR Units 1–2 | Integrated-course provisional guide | Complete Grade 11 preamble corpus not verified. SCSA Year 11 ATAR syllabus for teaching from 2026 is available. |
-| 12 | Senior EAL/D ATAR Units 3–4 | 20 draft preambles extracted | M12-L11–L20 and M13-L06–L15; lesson bodies not written. SCSA Year 12 ATAR syllabus for teaching from 2027 must be used for 2027 alignment. |
+| 12 | Senior EAL/D ATAR Units 3–4 | 20 preamble-derived teacher-guide entries built; draft only | M12-L11–L20 and M13-L06–L15 arranged in `grade-12/preamble-derived-guide-batch-01.md`. Source preambles still say lesson bodies are not written; canonical read-back, rights, materials and release review remain open. |
 
 ## What is actually built
 
@@ -34,7 +34,7 @@ The research brief is [K–12 Gap Research and Lesson Quality](research/K-12-gap
 - Grade 10 Semester 1 preamble extraction manifest: 94 inspected blocks across Units 1, 2 and 4 plus Unit 3 Lessons 3.6–3.25.
 - Grade 10 Semester 2: 84/84 preambles and lesson bodies are reported by the 25 November status reconciliation; the canonical document was not independently read in this pass, and daily handouts are reported 0/84.
 - Grade 12 M12 Block 2 extraction JSON: 10 entries, M12-L11–L20.
-- Grade 12 M13 Block 4 extraction JSON: 10 entries, M13-L06–L15.
+- Grade 12 M13 Block 4 extraction JSON: 10 entries, M13-L06–L15.\n- Grade 12 Preamble-Derived Guide Batch 01: 20 source-faithful teacher-guide draft entries arranged from the two existing extraction packets; no lesson bodies invented and no classroom-release claim.
 - The K–6 canonical Cambridge Atom bank remains a comparison and skill-level foundation; it does not override the authored Grade 0–12 course.
 - The reporting safeguards in the classroom-event contract remain in force: attendance, participation, work production, review and demonstrated learning are separate events.
 
@@ -58,7 +58,7 @@ The research brief is [K–12 Gap Research and Lesson Quality](research/K-12-gap
 3. For genuine holes, research the exact prerequisite or target, then add a clearly labelled, cited supplementary lesson.
 4. Prioritise load-bearing vertical progression: oral language/decoding; sentence construction; reading fluency and comprehension; vocabulary/morphology; evidence-based analysis; synthesis; extended writing; oral communication; research and referencing.
 5. Audit Grade 10 Semester 2 source entries when the canonical document is accessible, then prioritise its reported 84 missing handouts.
-6. Continue Grade 12 from the next available preamble blocks, preserving source order and draft status.
+6. Continue Grade 12 by obtaining canonical source read-back and completing source/rights/lesson-body gates for Batch 01; then process the next available preamble blocks in source order.
 7. Retrieve the Grade 1 `PREAMBLES.md` and crosswalk the twelve candidate ELAP scripts to the authored Grade 1 work and Cambridge Stage 1.
 8. Retrieve actual Grade 2–6 preambles and match them to the authored corpus and canonical Atom bank.
 9. Confirm the Grade 7–9 governing curriculum and Grade 11 source packet before writing lesson-level content.
