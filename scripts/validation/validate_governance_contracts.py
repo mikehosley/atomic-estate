@@ -17,6 +17,7 @@ SCHEMAS = {
     "audit": GOV / "audit_event.schema.json",
     "exception": GOV / "exception.schema.json",
     "gate_policy": GOV / "gate_policy.schema.json",
+    "release_blockers": GOV / "release_blockers.schema.json",
 }
 
 def load_schema(path):
@@ -90,9 +91,41 @@ def validate_gate_policy(policy, schema, label="gate policy"):
             raise ValueError(f"{label}: APPROVED policy must cover all six stages")
     return True
 
+def validate_release_blockers(register, schema, label="release blocker register"):
+    validate(register, schema)
+    blocker_ids = [item["blocker_id"] for item in register["blockers"]]
+    if len(blocker_ids) != len(set(blocker_ids)):
+        raise ValueError(f"{label}: duplicate blocker_id")
+    for item in register["blockers"]:
+        if item["source_ref"] != register["authority_ref"]:
+            raise ValueError(f"{label}:{item['blocker_id']}: source_ref must match the declared authority_ref")
+    # A blocker marked VERIFIED does not independently authorize release.
+    if register["release_status"] != "HOLD":
+        raise ValueError(f"{label}: release remains HOLD until a separate authorized release decision")
+    return True
+
 def main():
     schemas = {name: load_schema(path) for name, path in SCHEMAS.items()}
     gate_policy = yaml.safe_load((GOV / "gate_policy.yaml").read_text(encoding="utf-8"))
+    release_blockers = yaml.safe_load((GOV / "release_blockers.yaml").read_text(encoding="utf-8"))
+    validate_release_blockers(release_blockers, schemas["release_blockers"], "governance/release_blockers.yaml")
+    duplicate_blocker_fixture = dict(
+        release_blockers,
+        blockers=release_blockers["blockers"] + [dict(release_blockers["blockers"][0])]
+    )
+    try:
+        validate_release_blockers(duplicate_blocker_fixture, schemas["release_blockers"], "negative-duplicate-blocker-fixture")
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("duplicate release blocker ID was accepted")
+    invalid_release_fixture = dict(release_blockers, release_status="READY")
+    try:
+        validate_release_blockers(invalid_release_fixture, schemas["release_blockers"], "negative-release-promotion-fixture")
+    except ValidationError:
+        pass
+    else:
+        raise AssertionError("release blocker register accepted a non-HOLD release status")
     validate_gate_policy(gate_policy, schemas["gate_policy"], "governance/gate_policy.yaml")
     invalid_approved_policy = dict(gate_policy, status="APPROVED")
     try:
@@ -191,6 +224,9 @@ def main():
 
     print(json.dumps({
         "status": "PASS", "schemas_checked": len(schemas),
+        "release_blocker_register": "PASS",
+        "duplicate_release_blocker_rejected": "PASS",
+        "release_promotion_without_authority_rejected": "PASS",
         "gate_policy_draft_schema": "PASS",
         "incomplete_policy_approval_rejected": "PASS",
         "approved_policy_exact_gate_id_set_fixture": "PASS",
