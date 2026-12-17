@@ -147,7 +147,7 @@ The production CI workflow now includes:
 - deterministic rebuild and persistence of the source-native Atom address index.
 
 The source-native address index was rebuilt from 368 Markdown Atom records and committed at
-`index/rebuild-atom-address-index-2026-12-17.json`. The earlier 326-row snapshot is retained as historical evidence and is no longer the current address index.
+`index/rebuild-atom-address-index-2026-12-17.json`. A single global registry was then built and committed at `index/atom-address-registry-2026-12-17.json`: 995 unique Atom IDs across 368 source-native Markdown records and 627 structured lexical JSON records. Profile is registry metadata; it is not a second identity. The earlier 326-row snapshot is retained as historical evidence.
 
 The first independent A11/Cambridge recomputation established:
 - 273/273 WA spine rows resolve; 273/273 source sentences match exactly; all 273 carry the recorded verification statement.
@@ -159,4 +159,4 @@ The first independent A11/Cambridge recomputation established:
 
 These results validate structural integrity and declared crosswalk accounting. They do not independently prove that every semantic curriculum judgment is pedagogically correct or that the original Cambridge/SCSA source documents are rights-cleared for every proposed distribution use.
 
-**Release status remains HOLD** until the 30 IELTS provenance exceptions are resolved, the full 627-record canonical packet audit passes, and private runtime, agent authorization, publication controls and distribution operations are tested in their actual environments.
+**Production release status remains HOLD.** The complete 627-record canonical packet audit, global 995-ID uniqueness audit, A11/Cambridge structural audit and integration-schema fixture suite all pass in GitHub Actions run [50024629646](https://github.com/mikehosley/atomic-estate/actions/runs/50024629646). Remaining release blockers are the 30 IELTS provenance exceptions; implementation and operational testing of private learner/voice runtimes, consent, retention/deletion, evidence vault, agent authorization and audit sinks; verification of repository branch protection and publication approvals; and rights/quality review of actual video, YouTube, SaaS and localized assets. A successful CI run certifies the tested repository contracts, not the operation of external services.
