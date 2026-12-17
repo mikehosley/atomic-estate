@@ -136,3 +136,17 @@ Teachers see only learners and classes they are authorized to teach. Students se
 - Dashboard summaries must link back to their underlying evidence and show when evidence is missing or stale.
 - Teachers retain professional judgment; automated summaries are decision support, not autonomous grading or student diagnosis.
 
+
+
+## 7. Start-of-class routine: OCR assessment, attendance, preamble
+
+Apply this opening routine to each class session, unless a verified lesson or school requirement explicitly overrides it:
+
+1. **Minute 0 — Entry task:** students begin the prepared OCR assessment/task as they arrive. The material must be source-backed and appropriate to the class and current learning sequence. OCR is an intake/extraction aid; it does not itself establish that an answer is correct or that a student has mastered a skill.
+2. **Minute 4 — Attendance:** the teacher takes and records attendance while students continue working. Do not interrupt the assessment merely to call the register unless safety or school policy requires it.
+3. **Minute 5 — Preamble:** the teacher delivers the lesson preamble, allowing a short settling window for late arrivals. The preamble remains the instructional anchor and should orient the class to the purpose and work of the lesson.
+4. **After the preamble:** continue with the preamble-derived lesson sequence. Record late arrivals and any missed opening instructions through the normal class record; do not silently alter the lesson's instructional intent.
+
+The five-minute offset is an opening routine, not permission to invent a five-minute preamble or to compress the actual lesson sequence. The calendar supplies the class start time and scheduled period; the routine is positioned relative to that start. If the source preamble specifies a different mandatory opening or the school timetable/policy conflicts, flag the conflict for teacher review.
+
+The dashboard records the distinct events: class started, OCR task issued/attempted, attendance taken (including late arrivals), preamble delivered, and lesson sequence commenced. Attendance is not assessment evidence, and OCR task completion is not mastery evidence.
