@@ -19,7 +19,7 @@ This contract does **not** replace the existing seven-entity governance model do
 6. Teacher-Created Lesson Assembly
 7. Accreditation & Audit Record
 
-The terms overlap at the conceptual level but are not interchangeable record types. In particular, a canonical Skills Bank atom must not be silently reclassified as a teacher-guide atom, student component, or assessment evidence.
+The terms overlap at the conceptual level but are not interchangeable record types. The new V2 `atom` register implements the teacher-guide instructional-atom layer; it does not re-key the existing canonical Skills Bank atom register. In particular, a canonical Skills Bank atom must not be silently reclassified as a teacher-guide atom, student component, or assessment evidence.
 
 ## 2. The four core records
 
@@ -41,7 +41,7 @@ The initially approved endpoint set is `atom`, `standard`, `scope`, `substrate`,
 - `assessment_evidence`
 - `audit_record`
 
-These extensions preserve the seven-entity model. They do not make every entity an atom. Existing canonical atoms continue to use the `atom` endpoint type; teacher-guide atoms and student-facing components use their own endpoint types.
+These extensions preserve the seven-entity model. They do not make every entity an atom. New V2 teacher-guide instructional atoms use the `atom` endpoint type and `atm_...` IDs. Existing Skills Bank records retain their native IDs and use the separate `canonical_atom` endpoint type. Student-facing components, assessment evidence, and audit records retain their own endpoint types.
 
 A type-to-ID prefix rule and a registry-resolution check are both mandatory. Schema-valid prefixes do not prove that a referenced record exists.
 
