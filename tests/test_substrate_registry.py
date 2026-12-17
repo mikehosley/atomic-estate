@@ -48,7 +48,7 @@ class SubstrateAnchorRegistryTests(unittest.TestCase):
             raw = source.read_bytes()
             digest = hashlib.sha256(raw).hexdigest()
             blocks = [{"sequence": 1, "text": "One source paragraph.", "location": {}, "extraction_method": "utf8-paragraph"}]
-            decision = {"decision_id": "R-2", "judge_id": "J-2"}
+            decision = {"decision_id": "R-2", "judge_id": "J-2", "rights_status": "licensed_internal"}
             out = root / "build"
             a = register_volume(source, "one.txt", digest, blocks, decision, out)
             b = register_volume(source, "one.txt", digest, blocks, decision, out)
