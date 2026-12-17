@@ -6,6 +6,7 @@ on:
       - "v2-*"
     paths:
       - "v2/**"
+      - "tests/**"
       - "docs/v2-accretive-content-aggregation-contract.md"
       - ".github/workflows/v2-contract.yml"
   pull_request:
