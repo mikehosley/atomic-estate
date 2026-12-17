@@ -1,0 +1,101 @@
+{
+  "method_id": "MTH-ENG-0003",
+  "record_version": "0.1.0",
+  "title": "Distributed practice across separated learning encounters",
+  "lifecycle_status": "proposed",
+  "origin": {
+    "source_id": "SRC-ENG-0003",
+    "source_type": "journal_article",
+    "citation": "Dunlosky et al. (2013). Improving students’ learning with effective learning techniques. Psychological Science in the Public Interest, 14(1), 4–58.",
+    "uri": "https://doi.org/10.1177/1529100612453266",
+    "acquired_at": "2026-12-17T00:00:00Z",
+    "rights_status": "metadata_only"
+  },
+  "evidence_assessment": {
+    "type": "external_research",
+    "quality": "high",
+    "confidence": "moderate",
+    "basis": "A broad review rated distributed practice highly useful across varied learning conditions and learner characteristics. This supports consideration, not automatic validation of this local implementation."
+  },
+  "audience": {
+    "segments": [
+      "learners needing retention beyond one session",
+      "audiences returning to a multi-part course or video series"
+    ],
+    "starting_point": "Learner has encountered target content at least once.",
+    "exclusions": [
+      "Do not schedule repetition without regard to starting knowledge, spacing interval or task demands."
+    ]
+  },
+  "contexts": [
+    "classroom",
+    "online_learning",
+    "youtube_video",
+    "audio_voice",
+    "textbook",
+    "interactive_exercise"
+  ],
+  "problem": "Massed exposure can create short-term familiarity without durable retention.",
+  "hypothesis": {
+    "statement": "Revisiting key material in spaced encounters, with retrieval rather than passive repetition, will improve delayed retention compared with an equivalent massed schedule.",
+    "mechanism": "Spacing creates repeated opportunities to retrieve and reconstruct knowledge over time.",
+    "expected_result": "Higher delayed retrieval performance at a pre-specified retention interval."
+  },
+  "implementation": {
+    "steps": [
+      "Choose a small set of high-value learning targets.",
+      "Schedule multiple encounters separated in time.",
+      "Begin later encounters with a brief retrieval attempt.",
+      "Provide corrective feedback and concise re-explanation where needed.",
+      "Assess delayed retention and transfer separately."
+    ],
+    "resources": [
+      "Sequence map",
+      "Retrieval prompts",
+      "Delayed assessment"
+    ],
+    "adaptation_rules": [
+      "For a course, revisit targets across lessons.",
+      "For YouTube, return to concepts across a series; playlist views alone are not learning evidence.",
+      "For text, use cumulative low-stakes review prompts.",
+      "For audio, revisit concepts with brief recall cues."
+    ]
+  },
+  "measurement": {
+    "outcomes": [
+      "retention",
+      "retrieval_comprehension",
+      "application_transfer"
+    ],
+    "baseline_required": true,
+    "design_guidance": "Compare a spaced schedule with a credible massed or existing schedule, controlling total study time where feasible. Pre-register intervals and delayed assessment."
+  },
+  "limitations": [
+    "Optimal spacing varies with retention goal and material.",
+    "Distributed exposure without retrieval may not produce the same effect.",
+    "Transfer must be tested with distinct application tasks."
+  ],
+  "failure_conditions": [
+    "Intervals exceed learner readiness without scaffolding.",
+    "Only immediate post-session performance is measured.",
+    "Total exposure differs materially between comparison groups without adjustment."
+  ],
+  "history": [
+    {
+      "version": "0.1.0",
+      "event": "created",
+      "date": "2026-12-17",
+      "actor": "AE2 Engagement engineering",
+      "rationale": "Seed method based on a major review; local experiment pending."
+    }
+  ],
+  "relationships": [
+    {
+      "relation": "complements",
+      "target_type": "engagement_method",
+      "target_id": "MTH-ENG-0001",
+      "target_version": "0.1.0"
+    }
+  ],
+  "created_at": "2026-12-17T00:00:00Z"
+}

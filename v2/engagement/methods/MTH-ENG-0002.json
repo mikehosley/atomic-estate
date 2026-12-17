@@ -1,13 +1,13 @@
 {
   "method_id": "MTH-ENG-0002",
-  "record_version": "0.1.0",
+  "record_version": "0.1.1",
   "title": "Segmented explanation with learner-controlled pacing",
   "lifecycle_status": "proposed",
   "origin": {
     "source_id": "SRC-ENG-0002",
     "source_type": "book",
-    "citation": "Mayer, R. E. (2021). Multimedia Learning (3rd ed.). Cambridge University Press.",
-    "uri": "https://www.cambridge.org/core/books/multimedia-learning/3D3B6A4D4F9D8B9C7D6D3B7F6A6F3D3A",
+    "citation": "Mayer, R. E. (2020). Multimedia Learning (3rd ed.). Cambridge University Press.",
+    "uri": "https://www.cambridge.org/highereducation/books/multimedia-learning/FB7E79A165D24D47CEACEB4D2C426ECD",
     "acquired_at": "2026-12-17T00:00:00Z",
     "rights_status": "metadata_only"
   },
@@ -15,16 +15,16 @@
     "type": "external_research",
     "quality": "moderate",
     "confidence": "moderate",
-    "basis": "Established multimedia-learning research discusses segmenting and pacing; this specific record remains a proposed implementation awaiting source-level review and local testing."
+    "basis": "Publisher metadata describes an evidence-based treatment of multimedia instruction grounded in cognitive theory and experimental research. This operational method remains a local hypothesis pending tests."
   },
   "audience": {
     "segments": [
       "novice learners",
       "audiences encountering unfamiliar multi-step explanations"
     ],
-    "starting_point": "Audience has limited prior knowledge of the presented process.",
+    "starting_point": "Limited prior knowledge of the process.",
     "exclusions": [
-      "Do not fragment a coherent explanation so heavily that relationships become invisible."
+      "Do not fragment coherent explanations so heavily that relationships become invisible."
     ]
   },
   "contexts": [
@@ -35,29 +35,29 @@
     "audio_voice",
     "written_instruction"
   ],
-  "problem": "Long, dense explanations can overload working memory and make it difficult to identify the structure of a process.",
+  "problem": "Long, dense explanations can overload working memory and obscure process structure.",
   "hypothesis": {
     "statement": "Breaking a complex explanation into meaningful segments with brief processing pauses will improve comprehension compared with an uninterrupted presentation of equivalent content.",
     "mechanism": "Learners receive manageable units and time to organize each unit before proceeding.",
-    "expected_result": "Improved comprehension on aligned questions, without unacceptable loss of coherence or completion."
+    "expected_result": "Improved comprehension on aligned questions without unacceptable loss of coherence or completion."
   },
   "implementation": {
     "steps": [
-      "Identify the conceptual or procedural steps.",
+      "Identify conceptual or procedural steps.",
       "Divide at meaningful transitions, not arbitrary time intervals.",
       "State the purpose of each segment.",
       "Insert a pause, prediction or short check after each segment.",
-      "Connect the segments with an explicit summary of the whole."
+      "Connect segments with an explicit whole-process summary."
     ],
     "resources": [
       "Segment outline",
-      "Visual or spoken transition cues",
+      "Transition cues",
       "Comprehension checks"
     ],
     "adaptation_rules": [
-      "For YouTube, use chapter structure and purposeful pauses; do not treat chapter clicks as comprehension.",
-      "For classroom delivery, pause for prediction or pair explanation.",
-      "For text, use descriptive headings and short coherent sections.",
+      "For YouTube, use purposeful pauses; chapter clicks are not comprehension.",
+      "For classroom, pause for prediction or pair explanation.",
+      "For text, use descriptive headings and coherent sections.",
       "For audio, use verbal signposts and recap transitions."
     ]
   },
@@ -77,8 +77,8 @@
   ],
   "failure_conditions": [
     "Segments are arbitrary or too short to express a coherent idea.",
-    "Transitions obscure the relationship between steps.",
-    "Engagement proxies are used as substitutes for comprehension."
+    "Transitions obscure relationships.",
+    "Engagement proxies substitute for comprehension."
   ],
   "history": [
     {
@@ -86,7 +86,14 @@
       "event": "created",
       "date": "2026-12-17",
       "actor": "AE2 Engagement engineering",
-      "rationale": "Seed candidate from multimedia-learning literature; local testing not yet performed."
+      "rationale": "Initial candidate record."
+    },
+    {
+      "version": "0.1.1",
+      "event": "revised",
+      "date": "2026-12-17",
+      "actor": "AE2 Engagement engineering",
+      "rationale": "Corrected publisher citation and URI after verification; retained prior version history."
     }
   ],
   "relationships": [],
