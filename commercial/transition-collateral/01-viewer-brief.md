@@ -1,77 +1,56 @@
 # Atomic Estate — Viewer Brief
 ## A structured English-teaching resource, built from teachable parts
 
-**Purpose of this document:** Give a prospective institutional, publishing, public-sector or philanthropic audience a clear first understanding of Atomic Estate and a low-friction way to begin a substantive conversation.
+**Purpose:** Give a viewer a clear, accurate first understanding of Atomic Estate. This is approved introductory material only; it is not a diligence pack or commercial proposal.
 
-**Status:** Introductory collateral. Not an offer, contract, procurement response, validated impact report or claim of completed K–12 coverage.
+**Status:** Work in progress. This brief is not an offer, contract, procurement response, validated impact report or claim of completed K–12 coverage.
 
 ---
 
 ## The proposition
 
-Atomic Estate breaks English learning into small, teachable components called **atoms**, groups those into teachable blocks, and organises those blocks into a Skills Bank that can support lesson construction and teacher use.
+Atomic Estate organises English learning into small teachable components called **atoms**, groups those into teachable blocks, and structures those blocks in a Skills Bank intended to support lesson construction and teacher use.
 
 The design objective is practical: make the relationship between a learning objective, the component being taught, the lesson in which it is used and the source or standard behind it visible and inspectable.
 
-The bank is intended to be useful to teachers and to organisations that support teaching at scale. It is not a claim that software or a content bank replaces teacher judgment.
+The resource is intended to support teachers and organisations that support teaching at scale. It is not a claim that software or a content bank replaces teacher judgment.
 
-## What exists today
+## What the work is trying to make possible
 
-The repository's published status statement (16 December 2026) reports:
+- More visible relationships between curriculum objectives and teachable content.
+- Reusable teaching components rather than opaque, one-off lesson files.
+- Traceability from source material through assembly into teaching resources.
+- A structure that can be inspected, evaluated and improved.
+- Clear separation between what is built, what is mapped, what is verified and what remains incomplete.
 
-- Cambridge Primary English (K–6): 627 atomic records in 13 families; the published coverage map reports 458 covered-verified and 123 carried-supplemental objective relationships across the 581-objective framework.
-- Western Australian SCSA Years 1–12: a 273-code curriculum spine, with Years 1–10 reported as verified.
-- Senior Grades 10–12: 558 lessons decomposed into 5,554 atom occurrences and 3,439 distinct atoms.
-- Senior Years 11–12: course lists are held, but mapping senior stock to those lists remains a named gap.
-- Kindergarten, remedial containers and several other components have their own documented standing and limitations.
+## Current status — stated carefully
 
-These are repository-reported construction and mapping facts. They are not independent evidence of improved student outcomes, classroom adoption, teacher time saved or commercial demand.
+The repository contains Cambridge Primary English work, a Western Australian SCSA curriculum spine, senior English lesson decomposition and supporting skills-bank structures. The work also has documented gaps and areas requiring further source review, mapping and validation.
 
-The repository itself names unfinished areas. We do not present the estate as a finished, fully validated K–12 system.
+These are construction and documentation facts. They are not independent evidence of improved student outcomes, classroom adoption, teacher time saved or commercial demand. The estate should not be represented as a finished, fully validated K–12 system.
 
-## Why an organisation might look at it
+A detailed status and evidence review is reserved for a controlled diligence process.
 
-Depending on its role, an organisation may be interested in:
+## Why an organisation might want to learn more
 
-- a structured English-teaching resource to inspect or build upon;
-- curriculum mapping and traceability;
-- a potential publishing or distribution relationship;
-- a basis for a bounded institutional evaluation;
-- support for teacher access through a sponsored programme;
-- a defined non-exclusive copy of the complete downloadable bank.
+Depending on its mandate, an organisation may have questions about curriculum traceability, teacher usability, publishing, distribution, sponsored access, institutional evaluation or broader implementation. These are different possible areas of interest, not pre-defined products or assumed buying intentions.
 
-The correct next step depends on the organisation's mandate and intended use. These are different use cases and should not be collapsed into one licence.
+The first conversation is simply to understand what responsibility the organisation has and what question it wants answered.
 
-## What the motherlode purchase means
+## What happens next
 
-The current reference offer for the defined complete downloadable motherlode copy is:
+If a viewer sees a genuine reason to explore further, the formal sequence is:
 
-- **Rack price: US$150,000**
-- **Maximum discretionary discount: 30%**
-- **Lowest permitted price under that discount rule: US$105,000**
+1. Identify the organisation, role and stated reason for further discussion.
+2. Execute an appropriately scoped NDA with authorised signatories.
+3. Provide current, independently verifiable proof of funds or formally committed funding relevant to the proposed transaction.
+4. Establish authority, intended use, rights, scope and procurement route.
+5. Only then consider controlled confidential diligence and define whether a real opportunity exists.
 
-The download is **non-exclusive**. Price reduction does not expand the rights granted. Ownership of the underlying estate is not transferred. Exclusivity, resale, redistribution, adaptation, derivative-product rights, country deployment, integration, customisation, training, ongoing support and equity are not silently included. Any such rights or services require separate written scope and approval.
+There is no confidential access merely because someone attended a presentation, received this brief or expressed general curiosity. No purchase or partnership is assumed.
 
-The price is a reference for that defined download only. It is not the price of a country programme, school network deployment, sponsored access arrangement, publisher distribution deal or investment.
-
-## What we would want to understand before proposing anything
-
-A first conversation should establish:
-
-1. Who is the organisation and what is its education mandate?
-2. What is the intended use: internal review, teaching, publishing, distribution, country programme, sponsorship or investment?
-3. Which territories, learner populations and institutions are in scope?
-4. What rights are actually needed?
-5. What curriculum, language, accessibility and localisation requirements apply?
-6. What procurement, safeguarding, privacy and evidence requirements must be met?
-7. What implementation, training, update and support obligations are expected?
-
-We will not invent answers to these questions or assume that a viewer is a buyer.
-
-## A sensible next step
-
-Request a short briefing or a controlled review of the relevant repository materials. The first conversation is for fit and scope—not a commitment to buy.
+## Closing
 
 **Atomic Estate is a work in progress. Its strengths and its gaps should both be visible before anyone makes a decision.**
 
-Repository: https://github.com/mikehosley/atomic-estate
+Repository overview: https://github.com/mikehosley/atomic-estate
