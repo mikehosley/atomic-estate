@@ -8,8 +8,7 @@
 
 ## 1. Scope lock
 
-This volume is Grade 1, mapped to Cambridge Primary English Stage 1. It must not be mixed with the separate SCSA Kindergarten record set. The repository currently has a scope-label conflict: README labels Cambridge as K–6 but separately labels Kindergarten as SCSA. Cambridge 0058 coverage data begins at Stage 1 and its objective map contains Stages 1–6. Therefore the product's Kindergarten-to-Cambridge mapping must be resolved explicitly before claiming a Cambridge Kindergarten volume. This file does not silently relabel Stage 1 as Kindergarten.
-
+Cambridge Primary English 0058 is the governing curriculum framework for the complete K–6 product. This file covers **Grade 1 / Cambridge Stage 1** specifically. It does not define Kindergarten or any other grade. Kindergarten remains a separate grade-level production record to be built within the Cambridge K–6 product scope; do not relabel Stage 1 as Kindergarten, and do not substitute an SCSA Kindergarten crosswalk for the K–6 Cambridge authority.
 ## 2. Stage 1 coverage audit
 
 The rebuilt coverage map contains **90 Stage 1 objectives**. Distribution: covered-verified: 85; carried-supplemental: 5.
