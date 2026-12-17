@@ -1,0 +1,40 @@
+schema_version: 2.0.0
+skill_id: ENG-G3-PHON-014
+status: draft
+content_hash: sha256:22b0305c1c88bb7160d11a397b0fca78ba481abbdac0e2315d8e0fc2b6e0a721
+identity:
+  title: Phoneme awareness
+  subject: English
+  grade_band: G3
+  domain: phonology
+  language_locale: en
+curriculum:
+  mappings:
+    - framework: TEST_FRAMEWORK
+      framework_version: "1.0"
+      subject: English
+      grade_or_stage: Grade 3
+      standard_code: TEST-001
+      descriptor: "Fixture descriptor only; not a real curriculum claim."
+      mapping_status: provisional
+learning_graph:
+  prerequisites: []
+  next_skills: []
+source_provenance:
+  source_refs: ["fixture://source-1"]
+  rights_status: unknown
+  extraction_method: test fixture
+mcp:
+  access_mode: read_only
+  allowed_agents: [chatgpt]
+tracks:
+  voice_coaching:
+    enabled: false
+    profile_ref: null
+    rubric_ref: null
+  distribution:
+    availability_tier: free_scsa
+    mastery_threshold: 0.8
+    youtube_asset_refs: []
+localization:
+  overlay_refs: []
