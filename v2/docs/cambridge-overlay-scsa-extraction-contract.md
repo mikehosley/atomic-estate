@@ -18,13 +18,15 @@ The overlay is not a merger of curricula. It is a controlled relationship layer 
 Declare Cambridge Primary English 0058 as a **foundational/progression overlay profile**, not as the default secondary qualification for Grades 10–12.
 
 The known inventory baseline is retained as a historical measurement:
-- 581 Cambridge 0058 objective records in the baseline inventory;
-- 358 verified coverage;
+- 581 official Cambridge 0058 objectives in the framework inventory (Stage 1–6 counts are 90, 99, 102, 106, 92 and 92);
+- 358 objectives recorded as verified coverage;
 - 96 supplemental;
 - 18 partial;
 - 109 not covered.
 
-These categories are not interchangeable and must not be collapsed into a single "covered" count. Every future report must identify its source snapshot, date, profile version, denominator and verification method. The baseline is not proof that the current branch contains 581 fully imported, source-anchored records; that must be confirmed by a fresh registry audit.
+A separate canonical configuration records 180 K–6 atom records as verified against Cambridge Primary English 0058 v2.1 under the A3 verification pass. These are different denominators: 581 is the official objective universe; 180 is the bank's instructional-atom population. Verification of an atom's Cambridge identity/objective code does not mean that the full 581-objective universe is covered.
+
+These categories and denominators are not interchangeable and must not be collapsed into a single "covered" count. Every future report must identify its source snapshot, date, profile version, denominator and verification method. The baseline is not proof that the active extraction branch contains 581 fully imported, source-anchored standard records; that must be confirmed by a fresh registry audit.
 
 Cambridge IGCSE 0500, 0510 and AS/A Level 9093 remain separate optional profiles. They must not be silently inferred from Primary 0058 or mixed into its ledger.
 
