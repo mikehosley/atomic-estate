@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/schemas/lesson-occurrence.schema.json",
+  "title": "Atomic Estate Senior Lesson Occurrence",
+  "description": "A grade-scoped lesson occurrence is an instructional/source instance, not a canonical knowledge Atom. It points to a canonical Atom or a framework code where that relationship is supported; unsupported relationships remain explicit exceptions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "occurrence_key",
+    "occurrence_id",
+    "record_profile",
+    "source_path",
+    "grade",
+    "lesson",
+    "kind",
+    "disposition",
+    "anchor_id",
+    "anchor_type",
+    "anchor_resolution"
+  ],
+  "properties": {
+    "occurrence_key": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Grade-scoped key; e.g. G10:1.1:STD:01."
+    },
+    "occurrence_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Source-native occurrence identifier; not an Atom ID."
+    },
+    "record_profile": {
+      "const": "senior_lesson_occurrence"
+    },
+    "source_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "grade": {
+      "enum": [
+        "G10",
+        "G11",
+        "G12"
+      ]
+    },
+    "lesson": {
+      "type": "string",
+      "minLength": 1
+    },
+    "semester": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 2
+    },
+    "kind": {
+      "type": "string",
+      "minLength": 1
+    },
+    "disposition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "anchor_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "anchor_type": {
+      "enum": [
+        "code",
+        "atom",
+        "NOT-YET-SUPPORTED",
+        "none"
+      ]
+    },
+    "anchor_resolution": {
+      "enum": [
+        "RESOLVED",
+        "OPEN_EXCEPTION"
+      ]
+    },
+    "source_file": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_catalogue": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "anchor_type": {
+            "const": "none"
+          }
+        },
+        "required": [
+          "anchor_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "anchor_id": {
+            "type": "null"
+          },
+          "anchor_resolution": {
+            "const": "OPEN_EXCEPTION"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "anchor_type": {
+            "const": "NOT-YET-SUPPORTED"
+          }
+        },
+        "required": [
+          "anchor_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "anchor_resolution": {
+            "const": "OPEN_EXCEPTION"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "anchor_type": {
+            "enum": [
+              "code",
+              "atom"
+            ]
+          }
+        },
+        "required": [
+          "anchor_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "anchor_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}
