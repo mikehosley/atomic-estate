@@ -378,3 +378,12 @@ The run should produce:
 - If a field is not captured, record it as a data-model gap rather than silently deriving it.
 
 **Success criterion:** the same underlying, permissioned event history can produce an accurate parent report, an operational administrative report and a defensible longitudinal learning-progress view, each with the correct audience, level of detail, definitions and limitations.
+
+
+## 13. First synthetic execution artifacts
+
+The first deterministic synthetic fixture is committed at `product/masterclass/fixtures/k12-business-process-synthetic-ledger-v1.json`. It contains five synthetic learners, five synthetic teachers, 65 learner-grade records and 1,009 event records across Kindergarten–Grade 12. The fixture deliberately contains zero attainment judgements because verified curriculum criteria and rubrics have not been loaded.
+
+A derived reporting prototype is committed at `product/masterclass/k12-synthetic-reporting-prototype.md`. It reconciles delivery, attendance, attempts, evidence review, parent report cycles and transitions from the event ledger. It also demonstrates parent-report suppression of unsupported attainment claims and an admin view that exposes missing source/criteria data.
+
+These are synthetic process-test artifacts. They do not certify curriculum coverage, learning outcomes, deployed permissions or real-school performance.
