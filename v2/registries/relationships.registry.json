@@ -175,7 +175,7 @@
       "joint_type": "maps_to",
       "source_types": [
         "atom",
-        "teacher_guide_atom",
+        "atom",
         "student_component"
       ],
       "target_types": [
@@ -188,7 +188,7 @@
     {
       "joint_type": "teaches",
       "source_types": [
-        "teacher_guide_atom"
+        "atom"
       ],
       "target_types": [
         "atom"
@@ -200,7 +200,7 @@
     {
       "joint_type": "models",
       "source_types": [
-        "teacher_guide_atom"
+        "atom"
       ],
       "target_types": [
         "atom",
@@ -213,7 +213,7 @@
     {
       "joint_type": "prompts",
       "source_types": [
-        "teacher_guide_atom"
+        "atom"
       ],
       "target_types": [
         "atom",
@@ -230,7 +230,7 @@
       ],
       "target_types": [
         "atom",
-        "teacher_guide_atom"
+        "atom"
       ],
       "symmetric": false,
       "cycle_check": false,
@@ -242,7 +242,7 @@
         "manifest"
       ],
       "target_types": [
-        "teacher_guide_atom",
+        "atom",
         "student_component",
         "assessment_evidence"
       ],
@@ -258,7 +258,7 @@
       "target_types": [
         "manifest",
         "student_component",
-        "teacher_guide_atom",
+        "atom",
         "standard"
       ],
       "symmetric": false,
@@ -276,7 +276,7 @@
         "scope",
         "substrate",
         "manifest",
-        "teacher_guide_atom",
+        "atom",
         "student_component",
         "assessment_evidence"
       ],
@@ -287,7 +287,7 @@
     {
       "joint_type": "derived_from",
       "source_types": [
-        "teacher_guide_atom",
+        "atom",
         "student_component",
         "assessment_evidence"
       ],
