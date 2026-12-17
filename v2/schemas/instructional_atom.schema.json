@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/instructional-atom.schema.json",
+  "title": "V2 Instructional Atom",
+  "description": "A recovered, independently addressable teacher-facing instructional element. Existing canonical Skills Bank atoms remain in their native register and use canonical_atom graph endpoints.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "atom_id",
+    "atom_type",
+    "content",
+    "intent_summary",
+    "provenance_refs",
+    "record_version",
+    "validation_status"
+  ],
+  "properties": {
+    "atom_id": {
+      "type": "string",
+      "pattern": "^atm_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "atom_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "body",
+        "format",
+        "language",
+        "text_sha256"
+      ],
+      "properties": {
+        "body": {
+          "type": "string",
+          "minLength": 1
+        },
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "pattern": "^[a-z]{2}(-[A-Z]{2})?$"
+        },
+        "text_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "intent_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provenance_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "anchor_id",
+          "sub_span"
+        ],
+        "properties": {
+          "anchor_id": {
+            "type": "string",
+            "pattern": "^anc_[0-9A-HJKMNP-TV-Z]{26}$"
+          },
+          "sub_span": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "char_offset_start",
+              "char_offset_end",
+              "text_sha256"
+            ],
+            "properties": {
+              "char_offset_start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "char_offset_end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text_sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          }
+        }
+      }
+    },
+    "record_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "classification_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "previous_type",
+          "new_type",
+          "changed_by",
+          "changed_at",
+          "reason"
+        ],
+        "properties": {
+          "previous_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "new_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "changed_by": {
+            "type": "string",
+            "minLength": 1
+          },
+          "changed_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "validation_status": {
+      "type": "string",
+      "enum": [
+        "provisional",
+        "verified",
+        "disputed",
+        "deprecated"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
