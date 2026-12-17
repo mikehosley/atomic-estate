@@ -31,8 +31,6 @@
       "type": "object",
       "additionalProperties": false,
       "required": [
-        "page_start",
-        "page_end",
         "extraction_sequence"
       ],
       "properties": {
@@ -104,6 +102,10 @@
           ]
         },
         "extraction_sequence": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "shape_index": {
           "type": "integer",
           "minimum": 0
         }
