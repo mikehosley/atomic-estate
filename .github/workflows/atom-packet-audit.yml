@@ -23,12 +23,18 @@ jobs:
           python-version: "3.12"
       - name: Install YAML parser
         run: python -m pip install --disable-pip-version-check PyYAML
-      - name: Run full report-only Atom inventory
+      - name: Run source, catalogue, and mirror integrity audit
         run: |
           python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
-      - name: Upload machine-readable audit
+      - name: Rebuild complete Atom address index
+        run: |
+          python scripts/validation/rebuild_atom_address_index.py --output atom-address-index-2026-12-17.json
+      - name: Upload machine-readable audit and rebuilt index
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: atom-packet-corpus-audit
-          path: atom-packet-corpus-audit.json
-          if-no-files-found: error
+          name: atom-estate-production-audit
+          path: |
+            atom-packet-corpus-audit.json
+            atom-address-index-2026-12-17.json
+          if-no-files-found: warn
