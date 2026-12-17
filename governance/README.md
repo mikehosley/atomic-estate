@@ -38,7 +38,7 @@ The validator checks JSON Schema Draft 2020-12 validity, positive fixtures, reje
 
 The release blocker register records only blockers already stated in the canonical architecture, with source locators and next actions. It currently tracks the documented IELTS provenance exceptions, Year 10 same-ID conflicts, unsupported senior lesson anchors, private-runtime and data-governance controls, repository protection/publication approval verification, and rights/quality review of released assets.
 
-The validator rejects duplicate blocker IDs, source references that diverge from the declared authority, and any attempt to change the register's release status away from HOLD. A blocker marked VERIFIED is not, by itself, a release authorization. The register does not invent owners, deadlines, acceptance criteria, or completion evidence.
+The validator rejects duplicate blocker IDs, source references that diverge from the declared authority, and any attempt to change the register's release status away from HOLD. A blocker cannot be marked VERIFIED without at least one resolution-evidence reference. The validator's positive verification fixture uses an explicitly synthetic reference and does not represent production evidence. A blocker marked VERIFIED is not, by itself, a release authorization. The register does not invent owners, deadlines, acceptance criteria, or completion evidence.
 
 ## Deliberately not asserted yet
 
