@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from substrate_extractors import extract_blocks
+from substrate_registry import register_volume, write_registry
 
 SUPPORTED = {".txt", ".md", ".rst", ".html", ".htm", ".pdf", ".docx",
              ".xlsx", ".xlsm", ".pptx", ".png", ".jpg", ".jpeg",
@@ -95,6 +96,7 @@ def main() -> int:
 
     args.out.mkdir(parents=True, exist_ok=True)
     purgatory = []
+    substrate_records, anchor_records, extracted_records = [], [], []
     routed = defaultdict(list)
     unmatched = []
     report = {
@@ -166,10 +168,25 @@ def main() -> int:
             report["volumes"].append(entry)
             continue
 
+        try:
+            substrate_record, volume_anchors, volume_blocks = register_volume(
+                path, relative, digest, blocks, decision, args.out)
+        except Exception as exc:
+            entry.update({"state": "PURGATORY", "hold_reason": "snapshot or anchor registration failure: " + str(exc)})
+            purgatory.append(entry)
+            report["counts"]["purgatory"] += 1
+            report["volumes"].append(entry)
+            continue
+
+        substrate_records.append(substrate_record)
+        anchor_records.extend(volume_anchors)
+        extracted_records.extend(volume_blocks)
         report["counts"]["supported"] += 1
         report["counts"]["processed"] += 1
         report["counts"]["blocks"] += len(blocks)
-        entry.update({"state": "PROCESSED_CANDIDATES", "block_count": len(blocks)})
+        entry.update({"state": "PROCESSED_CANDIDATES", "block_count": len(blocks),
+                      "substrate_id": substrate_record["substrate_id"],
+                      "anchor_count": len(volume_anchors)})
 
         for block in blocks:
             excerpt = block["text"]
@@ -198,6 +215,8 @@ def main() -> int:
                 unmatched.append(record)
                 report["counts"]["unmatched_blocks"] += 1
         report["volumes"].append(entry)
+
+    write_registry(args.out, substrate_records, anchor_records, extracted_records)
 
     (args.out / "PURGATORY.json").write_text(
         json.dumps({"state": "PURGATORY", "generated_at": report["generated_at"],
