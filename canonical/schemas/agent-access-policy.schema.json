@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.invalid/schemas/agent-access-policy.schema.json",
+  "title": "Atomic Estate Agent Access Policy",
+  "type": "object",
+  "additionalProperties": false,
+  "description": "Declarative least-privilege adapter policy. This schema is not an authorization engine; runtime enforcement, authentication, audit logging and deny-by-default controls are mandatory.",
+  "required": [
+    "policy_id",
+    "agent_id",
+    "version",
+    "issued_at",
+    "expires_at",
+    "scopes",
+    "allowed_operations",
+    "write_mode",
+    "approval_required",
+    "audit_sink_ref",
+    "status"
+  ],
+  "properties": {
+    "policy_id": {
+      "type": "string"
+    },
+    "agent_id": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "scopes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "READ_PUBLIC_ATOMS",
+          "READ_PUBLIC_PACKETS",
+          "READ_FRAMEWORKS",
+          "READ_CROSSWALKS",
+          "PROPOSE_ATOM_CHANGE",
+          "PROPOSE_MAPPING_CHANGE",
+          "READ_PRIVATE_RUNTIME"
+        ]
+      }
+    },
+    "allowed_operations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "write_mode": {
+      "enum": [
+        "READ_ONLY",
+        "PROPOSAL_ONLY",
+        "HUMAN_APPROVED_WRITE"
+      ]
+    },
+    "approval_required": {
+      "const": true
+    },
+    "audit_sink_ref": {
+      "type": "string"
+    },
+    "data_classification_ceiling": {
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "RESTRICTED"
+      ]
+    },
+    "denied_data_classes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "LEARNER_DIRECT_IDENTIFIERS",
+          "RAW_AUDIO_VIDEO",
+          "VOICEPRINTS_BIOMETRICS",
+          "CONSENT_DOCUMENTS",
+          "PRIVATE_ASSESSMENT_EVIDENCE",
+          "AUTHENTICATION_SECRETS"
+        ]
+      }
+    },
+    "status": {
+      "enum": [
+        "DRAFT",
+        "ACTIVE",
+        "SUSPENDED",
+        "REVOKED"
+      ]
+    }
+  }
+}
