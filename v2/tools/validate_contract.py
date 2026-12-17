@@ -200,6 +200,10 @@ def validate_data(schemas: dict[str, dict], registry: dict, data_root: Path, err
         substrate_id = anchor.get("substrate_id")
         if substrate_id not in ids["substrate"]:
             report(errors, f'anchor {anchor.get("anchor_id")} has unresolved substrate {substrate_id}')
+        else:
+            substrate = next((r for r in records["substrate"] if r.get("substrate_id") == substrate_id), None)
+            if substrate and anchor.get("substrate_sha256") != substrate.get("sha256"):
+                report(errors, f'anchor {anchor.get("anchor_id")} substrate hash does not match its substrate record')
         location = anchor.get("location", {})
         if location.get("page_start", 0) > location.get("page_end", 0):
             report(errors, f'anchor {anchor.get("anchor_id")} page_start exceeds page_end')
@@ -215,6 +219,8 @@ def validate_data(schemas: dict[str, dict], registry: dict, data_root: Path, err
             span = provenance.get("sub_span", {})
             if span.get("char_offset_start", 0) >= span.get("char_offset_end", 0):
                 report(errors, f'atom {atom.get("atom_id")} has invalid sub_span')
+            if span.get("text_sha256") != atom.get("content", {}).get("text_sha256"):
+                report(errors, f'atom {atom.get("atom_id")} content hash differs from provenance sub_span hash')
 
     relationship_rows = registry.get("relationships", [])
     edges = records["edge"]
@@ -246,7 +252,15 @@ def validate_data(schemas: dict[str, dict], registry: dict, data_root: Path, err
                 report(errors, f'duplicate symmetric edge: {key}')
             symmetric_seen.add(key)
 
+    for substrate in records["substrate"]:
+        supersedes = substrate.get("supersedes_substrate_id")
+        if supersedes and supersedes not in ids["substrate"]:
+            report(errors, f'substrate {substrate.get("substrate_id")} supersedes unresolved snapshot {supersedes}')
+
     for manifest in records["manifest"]:
+        sequences = [item.get("sequence") for item in manifest.get("items", [])]
+        if len(sequences) != len(set(sequences)):
+            report(errors, f'manifest {manifest.get("manifest_id")} has duplicate item sequence numbers')
         for item in manifest.get("items", []):
             if item.get("atom_id"):
                 if item["atom_id"] not in ids["atom"] and item["atom_id"] not in ids["canonical_atom"]:
