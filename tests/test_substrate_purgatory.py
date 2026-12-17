@@ -55,7 +55,8 @@ class PurgatoryPipelineTests(unittest.TestCase):
                 writer.write(handle)
             decision = {"status": "JUDGED_APPROVED", "judge_id": "judge-1",
                         "decision_id": "RIGHTS-SCAN-1", "decided_at": "2026-12-17T00:00:00Z",
-                        "rationale": "Fixture approval only", "evidence": ["fixture"]}
+                        "rationale": "Fixture approval only", "evidence": ["fixture"],
+                        "rights_status": "licensed_internal"}
             out = self.run_pipeline(sources, {"scan.pdf": decision}, root)
             purgatory = json.loads((out / "PURGATORY.json").read_text(encoding="utf-8"))
             self.assertEqual(len(purgatory["items"]), 1)
@@ -64,6 +65,22 @@ class PurgatoryPipelineTests(unittest.TestCase):
             report = json.loads((out / "processing-report.json").read_text(encoding="utf-8"))
             self.assertEqual(report["counts"]["processed"], 0)
             self.assertEqual(report["counts"]["purgatory"], 1)
+
+    def test_missing_rights_classification_cannot_release_volume(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            sources = root / "sources"
+            sources.mkdir()
+            (sources / "lesson.md").write_text("Approved text without a rights class.", encoding="utf-8")
+            decision = {"status": "JUDGED_APPROVED", "judge_id": "judge-1",
+                        "decision_id": "RIGHTS-NO-CLASS", "decided_at": "2026-12-17T00:00:00Z",
+                        "rationale": "Fixture decision", "evidence": ["fixture"]}
+            out = self.run_pipeline(sources, {"lesson.md": decision}, root)
+            purgatory = json.loads((out / "PURGATORY.json").read_text(encoding="utf-8"))
+            self.assertEqual(purgatory["items"][0]["state"], "PURGATORY")
+            self.assertIn("rights_status", purgatory["items"][0]["hold_reason"])
+            report = json.loads((out / "processing-report.json").read_text(encoding="utf-8"))
+            self.assertEqual(report["counts"]["processed"], 0)
 
     def test_incomplete_adjudication_cannot_release_volume(self):
         with tempfile.TemporaryDirectory() as tmp:
