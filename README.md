@@ -102,3 +102,17 @@ This repository is the system of record for the atomic estate. It
 stands public by the owner's ruling while it fills — a work in
 progress and a solid resource, improved recursively — and its gaps
 stand named with it.
+
+
+## Learning distribution and revenue workstream
+
+A separate proposal covers teacher and learner onboarding, public video distribution, lesson products, institutional licensing and other revenue channels. It is distinct from the complete Motherlode download and its separate commercial terms.
+
+- [Learning revenue workstream index](commercial/learning-revenue/README.md)
+- [Onboarding rationale](commercial/learning-revenue/01-onboarding-rationale.md)
+- [Experience wireframes](commercial/learning-revenue/02-experience-wireframes.md)
+- [Full business proposal](commercial/learning-revenue/03-full-business-proposal.md)
+- [Assumptions and measurement](commercial/learning-revenue/04-assumptions-and-measurement.md)
+- [Platform policy research](commercial/learning-revenue/05-platform-policy-research.md)
+
+This workstream is a staged proposal, not an approved launch or revenue forecast. It does not grant additional content rights.
