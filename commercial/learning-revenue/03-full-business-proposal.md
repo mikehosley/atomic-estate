@@ -133,11 +133,19 @@ Every upload should pass:
 
 Do not publish identifiable students, student voice, marks, work or school details as promotional material without specific legal authority, safeguarding review and valid permissions. Prefer adult narration, animation, diagrams and synthetic examples.
 
-### 6.4 Channel Jurisdiction & Revenue Sequence (US-Signed Channel)
+### 6.4 Parent-Held Rights, Subsidiary Publishing & Channel Jurisdiction
 
-The intended operating model is a US-centred channel and rights structure. The channel is proposed to be registered and operated through a United States-based account structure, aligned with the US family operating entity that holds or is intended to hold the relevant likeness and voiceprint rights. This alignment is a planning assumption until the legal operator, rights chain, channel country setting, AdSense for YouTube account, payment/tax profile and YouTube eligibility are verified.
+The intended scalable rights and publishing structure has three distinct roles:
 
-**A US signature, US family entity or US rights holder does not by itself make a channel US-based or establish YPP eligibility.** YouTube's published requirements include being based in a country/region where the relevant YPP tier is available, linking an active AdSense for YouTube account and meeting programme policies. The account must accurately represent the real operator and relevant residence, entity and tax facts. No country setting or payment details should be selected merely to obtain a more favourable threshold. Confirm the actual channel's Earn tab and account configuration before relying on any monetisation feature.
+1. **Creator / original grantor:** The creator grants likeness and voice rights to Zoe's US-based parent holding company under a written rights instrument.
+2. **Parent holding company / rights holder and licensor:** The parent holds the granted rights and licenses the rights required for publishing to its wholly owned publishing subsidiary. The parent remains the rights-holding and licensing entity unless the governing documents expressly provide otherwise.
+3. **Wholly owned publishing subsidiary / licensee and publisher:** The subsidiary licenses the necessary rights from its parent, then synthesises, produces, packages and publishes authorised content to YouTube and other approved distribution channels. This structure is designed to scale across channels, series, subjects, languages, products and distribution partners, subject to the actual licence scope and platform rules.
+
+The subsidiary is the publishing operation; that fact alone does not establish that it is the legal operator of every YouTube channel. Record and verify the actual channel operator, account owner, country setting, AdSense for YouTube account, payment/tax profile and YouTube Studio Earn status for each channel before relying on any country-specific eligibility.
+
+**A US parent, US subsidiary, US rights holder or US payment route does not by itself make a YouTube channel US-based or establish YPP eligibility.** YouTube's published requirements include being based in a country/region where the relevant YPP tier is available, linking an active AdSense for YouTube account and meeting programme policies. Account and tax details must accurately represent the real operator and relevant residence/entity facts. Do not select a country setting or payment details merely to obtain a more favourable threshold.
+
+**Rights-chain requirement:** The creator-to-parent grant and parent-to-subsidiary licence are separate legal instruments. The subsidiary's licence should expressly cover synthetic voice and likeness uses, permitted outputs and adaptations, territories, term, platforms/channels, sublicensing, security, quality controls, records, termination/revocation and treatment of already-published outputs. The subsidiary may not use or sublicense rights beyond the parent's authority or the written licence. Corporate ownership does not itself transfer rights or expand the licence.
 
 Revenue and adoption should proceed in this order:
 
