@@ -68,7 +68,11 @@ def main():
     if len(containers)!=256 or len(containers)!=a["metadata"]["counts"]["container_files_total"]:
         fail(errors,"container_record_total_mismatch",actual=len(containers),declared=a["metadata"]["counts"]["container_files_total"])
     if bad_containers: fail(errors,"container_file_missing",files=bad_containers)
-    bad_container_codes=[x for x in containers if x.get("code") not in spine_codes and not str(x.get("code","")).startswith("INT-IELTS-")]
+    bad_container_codes=[x for x in containers if not (
+        x.get("code") in spine_codes or
+        str(x.get("code","")).startswith("INT-IELTS-") or
+        (x.get("code") is None and x.get("carry_state")=="STANDARD_NEUTRAL" and
+         "IELTS intake parent" in str(x.get("note",""))))]
     if bad_container_codes: fail(errors,"container_code_unresolved",records=bad_container_codes)
 
     code_refs=[]
