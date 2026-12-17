@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.org/schemas/v2/curriculum-overlay.schema.json",
+  "title": "Directed Curriculum Overlay Relationship",
+  "description": "A reviewable relationship between separately preserved authority standards or an instructional atom and an authority standard. It never merges authority records.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "relationship_id",
+    "relationship_kind",
+    "source",
+    "target",
+    "mapping_status",
+    "coverage_strength",
+    "rationale",
+    "source_profile_version",
+    "target_profile_version",
+    "evidence_refs",
+    "record_version"
+  ],
+  "properties": {
+    "relationship_id": {
+      "type": "string",
+      "pattern": "^ovl_[0-9A-HJKMNP-TV-Z]{26}$"
+    },
+    "relationship_kind": {
+      "enum": [
+        "direct_correspondence",
+        "foundational_support",
+        "progression_checkpoint",
+        "contrast",
+        "not_equivalent"
+      ]
+    },
+    "source": {
+      "$ref": "#/$defs/endpoint"
+    },
+    "target": {
+      "$ref": "#/$defs/endpoint"
+    },
+    "mapping_status": {
+      "enum": [
+        "machine_candidate",
+        "teacher_reviewed",
+        "verified",
+        "partial",
+        "unmapped",
+        "disputed"
+      ]
+    },
+    "coverage_strength": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "full",
+        "substantial",
+        "partial",
+        "contextual",
+        null
+      ]
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "shared_demands": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "distinct_demands": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_profile_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_profile_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "anchor_id",
+          "role"
+        ],
+        "properties": {
+          "anchor_id": {
+            "type": "string",
+            "pattern": "^anc_[0-9A-HJKMNP-TV-Z]{26}$"
+          },
+          "role": {
+            "enum": [
+              "source_evidence",
+              "target_evidence",
+              "comparative_evidence"
+            ]
+          },
+          "locator": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "decision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reviewed_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "record_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date-time"
+    },
+    "supersedes_relationship_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^ovl_[0-9A-HJKMNP-TV-Z]{26}$"
+    }
+  },
+  "$defs": {
+    "endpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity_type",
+        "id",
+        "framework_id",
+        "external_code"
+      ],
+      "properties": {
+        "entity_type": {
+          "enum": [
+            "standard",
+            "canonical_atom",
+            "atom"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "framework_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "external_code": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "relationship_kind": {
+            "const": "not_equivalent"
+          }
+        },
+        "required": [
+          "relationship_kind"
+        ]
+      },
+      "then": {
+        "properties": {
+          "coverage_strength": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mapping_status": {
+            "const": "verified"
+          }
+        },
+        "required": [
+          "mapping_status"
+        ]
+      },
+      "then": {
+        "required": [
+          "reviewer",
+          "decision_id",
+          "reviewed_at"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "mapping_status": {
+            "const": "machine_candidate"
+          }
+        },
+        "required": [
+          "mapping_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "reviewer": {
+            "const": null
+          },
+          "decision_id": {
+            "const": null
+          },
+          "reviewed_at": {
+            "const": null
+          }
+        }
+      }
+    }
+  ]
+}
