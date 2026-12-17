@@ -396,3 +396,20 @@ For each scheduled class, the teacher opens the lesson guide, sees the preamble-
 
 The product contract is therefore: **preamble defines the lesson; calendar schedules the lesson; classroom evidence updates the learner record.** These layers can be joined in the teacher interface but remain separately traceable and independently correctable.
 
+
+
+## 15. Standard class opening: OCR task, attendance and preamble
+
+The standard opening sequence for each class is:
+
+- **T+0 minutes:** students begin the prepared, source-backed OCR assessment/task as they enter.
+- **T+4 minutes:** the teacher records attendance while students continue the task.
+- **T+5 minutes:** the teacher delivers the lesson preamble. This five-minute settling allowance accounts for stragglers without delaying the instructional anchor unnecessarily.
+- **Then:** proceed through the preamble-derived lesson sequence and record the actual delivery.
+
+The OCR task is a prepared opening activity and intake route; OCR extraction does not validate answers or prove learning. Use only assessment material appropriate to the class and supported by the approved course/lesson sources. Do not invent diagnostic questions, scoring rules or success criteria to fill a source gap.
+
+The five-minute offset is relative to the calendar's scheduled class start. It does not mean the preamble itself lasts five minutes. If a preamble or binding school rule requires a different opening, surface the conflict for teacher review rather than silently overriding either source.
+
+The teacher dashboard records separate events for class start, OCR task issue/attempt, attendance (including late arrivals), preamble delivery and lesson commencement. Attendance remains administrative participation data, not evidence of mastery; completion of the OCR task is an attempt, not proof of mastery. Late arrivals should be recorded accurately and given access to the preamble/instructions they missed.
+
