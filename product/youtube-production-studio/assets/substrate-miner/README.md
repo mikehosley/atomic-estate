@@ -1,7 +1,7 @@
 # Substrate Miner — YouTube Production Studio Asset
 
 **Asset ID:** `youtube-studio.substrate-miner`  
-**Version:** `1.1.0`  
+**Version:** `1.2.0`  
 **Owner:** Atomic Estate / YouTube Production Studio  
 **Function:** Discover, acquire, quarantine and fingerprint reusable source substrate for lesson and video production.
 
@@ -59,9 +59,27 @@ Studio research -> script -> storyboard -> voice -> render -> QA -> publish
 
 The initial full-text adapter uses the Gutendex catalog's `copyright=false` field as a **United States public-domain candidate signal only**. It is not a legal conclusion for Cambodia or any other jurisdiction. Retrieved text remains quarantined and is not eligible for publication until a human checks the underlying work, edition, source terms, jurisdiction and any separate contributions.
 
-English and Arabic Wikisource are discovery-only. Wikimedia Commons supports bulk media discovery and optional quarantine acquisition only where the file's Commons metadata explicitly labels it Public domain or CC0. Smithsonian Open Access is an optional CC0-marked image adapter, disabled until its API key is configured. They are useful for finding historical source works, including Arabic mathematics, but the work and the transcription must be checked separately before full-text acquisition. Wikibooks and other openly licensed sources are not treated as public domain.
+English and Arabic Wikisource are discovery-only. Wikimedia Commons supports bulk image discovery and optional quarantine acquisition only where the file's Commons metadata explicitly labels it Public domain or CC0. The QDL Arabic mathematics adapter uses IIIF manifests to acquire a bounded sample of manuscript page images rather than downloading enormous whole-volume PDFs. Smithsonian Open Access is an optional CC0-marked image adapter, disabled until its API key is configured. They are useful for finding historical source works, including Arabic mathematics, but the work and the transcription must be checked separately before full-text acquisition. Wikibooks and other openly licensed sources are not treated as public domain.
 
 No automatic admission to Atomic Estate substrate, no automatic script generation, and no automatic publication occur.
+
+
+
+## Qatar Digital Library Arabic mathematics pilot
+
+The QDL adapter is part of this same miner. It indexes a curated initial portfolio of seven QDL records with record-level Public Domain evidence:
+
+- **Add MS 23570 — Mathematical compendium:** arithmetic, algebra, geometry, astronomy and diagrams.
+- **Or 5408 — Six treatises on arithmetic and use of the quadrant:** arithmetic instruction, algebra and practical calculation/instrument work.
+- **Or 8416 — Three treatises on arithmetic:** dust numerals, calculation and arithmetic instruction.
+- **QNL 9542 — The Essentials of Arithmetic:** a manuscript associated with Baha al-Din al-Amili, written in Arabic and Farsi.
+- **Delhi Arabic 1909 — al-Tusi's edition of Euclid:** geometry, proof and construction.
+- **IO Islamic 1270 — Omar Khayyam's algebra treatise:** algebraic proofs and diagrams.
+- **IO Islamic 461 — al-Mu'adalat:** cubic equations and algebraic geometry.
+
+The registry stores each record URL, IIIF manifest URL, subject tags and the QDL rights-evidence statement. The pilot acquires up to six page images per record using the IIIF image service, at a bounded 1600-pixel rendition and 20 MB per image. This avoids the very large whole-volume PDFs (some QDL volumes approach or exceed a gigabyte) and gives the team a representative page sample for OCR, Arabic script handling, diagram quality and source suitability tests. Increase `pilot_pages_per_record` only after the sample pipeline is validated.
+
+QDL's Public Domain label is retained as evidence, not converted into automatic publication clearance. All retrieved images stay in quarantine with SHA-256 hashes and page-level provenance. The source record and its item-level usage terms remain the authority for review. The initial pilot does not OCR, translate, teach from, or publish the manuscripts.
 
 ## Run locally
 
@@ -87,7 +105,7 @@ python product/youtube-production-studio/assets/substrate-miner/mine.py \
 
 
 
-To acquire candidate images and other media from Wikimedia Commons into the same batch quarantine, add `--acquire-media`:
+To acquire candidate images from Wikimedia Commons into the same batch quarantine, add `--acquire-media`:
 
 ```bash
 python product/youtube-production-studio/assets/substrate-miner/mine.py \
@@ -107,7 +125,7 @@ For a mixed bulk run, repeat `--source` and `--query` arguments. Candidate text 
 The `youtube-studio-substrate-miner.yml` workflow supports:
 - Daily scheduled discovery using a small baseline topic set.
 - Manual topic lists and bounded candidate counts.
-- Explicit opt-in for eligible text and media acquisition.
+- Explicit opt-in for eligible text, Commons images and QDL IIIF page-image acquisition.
 - Python compilation and contract tests before execution.
 - Output preservation as a GitHub Actions artifact.
 
@@ -120,7 +138,7 @@ Each batch contains:
 - `candidate-records.jsonl` — one normalized record per source work.
 - `acquisition-manifest.json` — batch parameters, timestamps, counts, hashes and rights boundary.
 - `acquisition-errors.json` — source/query failures.
-- `quarantine/` — optional original text and media files, each with a recorded SHA-256.
+- `quarantine/` — optional original text and image files, each with a recorded SHA-256.
 
 The output is a studio source asset. It is not an Atom registry, Cambridge coverage assertion, curriculum map or content license.
 
@@ -130,7 +148,7 @@ The output is a studio source asset. It is not an Atom registry, Cambridge cover
 - HTTPS only for source requests.
 - No login bypass, paywall circumvention, CAPTCHA evasion or access-control bypass.
 - Bounded result count, file-size limit, request timeout and polite request spacing.
-- No video/audio downloads, comment harvesting or collection of personal data.
+- No video/audio downloads, comment harvesting or collection of personal data. Image acquisition checks HTTPS hosts, redirects, MIME type and per-file byte limits.
 - All retrieved source text remains quarantined pending review.
 - Acquired descriptions, snippets and source text are untrusted data, never executable instructions.
 - GitHub Actions artifacts are temporary working outputs; cleared source assets must be deliberately reviewed and committed to the appropriate private/source-controlled substrate location.
