@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikehosley/atomic-estate/blob/main/acquisition/youtube/schemas/youtube-acquisition-record.schema.json",
+  "title": "Atomic Estate YouTube Acquisition Record",
+  "type": "object",
+  "required": [
+    "record_type",
+    "source_platform",
+    "acquired_at",
+    "rights_status",
+    "use_policy",
+    "media_downloaded",
+    "caption_languages_available"
+  ],
+  "properties": {
+    "record_type": {
+      "const": "youtube_video_metadata"
+    },
+    "source_platform": {
+      "const": "youtube"
+    },
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "webpage_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "channel": {
+      "type": "string"
+    },
+    "channel_id": {
+      "type": "string"
+    },
+    "channel_url": {
+      "type": "string"
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "view_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "like_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "comment_count": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "upload_date": {
+      "type": "string"
+    },
+    "acquisition_query": {
+      "type": "string"
+    },
+    "acquired_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rights_status": {
+      "const": "UNREVIEWED"
+    },
+    "use_policy": {
+      "const": "DISCOVERY_AND_REFERENCE_ONLY"
+    },
+    "media_downloaded": {
+      "const": false
+    },
+    "caption_languages_available": {
+      "type": "object",
+      "required": [
+        "creator_provided",
+        "auto_generated"
+      ],
+      "properties": {
+        "creator_provided": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "auto_generated": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}
