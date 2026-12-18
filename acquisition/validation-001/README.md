@@ -11,7 +11,7 @@
 - Internet Archive items:
   - `aprimaryarithme00walsgoog` — John Henry Walsh, *A Primary Arithmetic*, D. C. Heath, 1895. [NDLI catalogue record](https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/aprimaryarithme00walsgoog)
   - `anelementaryari02walsgoog` — John Henry Walsh, *An Elementary Arithmetic*, D. C. Heath, 1894. [NDLI catalogue record](https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/anelementaryari02walsgoog)
-  - `intermediateari00walsgoog` — John Henry Walsh, *Intermediate Arithmetic*, D. C. Heath, 1893. [NDLI catalogue record](https://ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/intermediateari00walsgoog) · [Google Books contents/index record](https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC)
+  - `intermediateari01walsgoog` — John Henry Walsh, *Intermediate Arithmetic*, D. C. Heath, catalogue record dated 1893. [NDLI catalogue record](https://ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/intermediateari01walsgoog) · [Google Books indexed contents](https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC) · [Google Books contents/index record](https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC)
 - Acquisition rationale: complementary primary, elementary and intermediate instructional levels; the intermediate volume has an indexed contents record for fractions, decimals, measures, percentage, area, volume and elementary geometry, full book objects rather than isolated pages, Internet Archive-hosted text resources, and catalogue records identifying Harvard as the holding organization.
 
 ### MAT-001B — Heath edition of Euclid
@@ -27,7 +27,7 @@
 
 ## Rights decision — provisional, not a publication authorization
 
-The cited editions are nineteenth-century / 1908 publications. This is strong evidence for U.S. public-domain status: the U.S. Copyright Office states that U.S. copyright in works published or copyrighted before January 1, 1931 has expired. The 1908 Heath edition is also beyond a life-plus-70 term if assessed on Heath's 1940 death date. These findings support a **provisional public-domain candidate** classification, not a universal legal warranty.
+The cited editions are nineteenth-century / 1908 publications. The intermediate-arithmetic catalogue item and Google Books record are separate bibliographic evidence; the printed title page remains the controlling edition/date check. This is strong evidence for U.S. public-domain status: the U.S. Copyright Office states that U.S. copyright in works published or copyrighted before January 1, 1931 has expired. The 1908 Heath edition is also beyond a life-plus-70 term if assessed on Heath's 1940 death date. These findings support a **provisional public-domain candidate** classification, not a universal legal warranty.
 
 Before a public collection manifest can be approved:
 1. Inspect the actual title page, copyright page, publisher, publication date and any inserted later material in each downloaded object.
@@ -45,7 +45,7 @@ The intake utility at `acquisition/tools/ia_collection_intake.py` retrieves Inte
 ```bash
 python acquisition/tools/ia_collection_intake.py \
   --collection math-walsh-elementary-1895 \
-  --items aprimaryarithme00walsgoog anelementaryari02walsgoog intermediateari00walsgoog \
+  --items aprimaryarithme00walsgoog anelementaryari02walsgoog intermediateari01walsgoog \
   --output /private/source-library/incoming
 ```
 
