@@ -81,6 +81,80 @@
         "image/*"
       ],
       "notes": "Optional adapter; enable only after an API key is configured as the SMITHSONIAN_API_KEY Actions secret. CC0-marked items remain subject to record-level review."
+    },
+    {
+      "source_id": "qdl-arabic-math",
+      "name": "Qatar Digital Library / British Library Arabic manuscripts",
+      "adapter": "qdl",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "source_file_acquisition": true,
+      "rights_evidence": "Individual Qatar Digital Library record explicitly states Public Domain / Usage terms Public Domain",
+      "rights_status": "RECORD_MARKED_PUBLIC_DOMAIN_CANDIDATE",
+      "jurisdiction": "Record-specific review required",
+      "content_formats": [
+        "application/pdf",
+        "IIIF image assets"
+      ],
+      "notes": "Curated seed set for Arabic mathematics. Each seed has its own record URL, explicit rights evidence and direct PDF URL. Retrieved scans remain quarantined pending item-level review.",
+      "seed_records": [
+        {
+          "record_id": "Add-MS-23570",
+          "title": "Mathematical compendium",
+          "date": "Copied 1605–1610",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022582060.0x000001",
+          "download_url": "https://www.qdl.qa/download/pdf/81055_vdc_100022582060.0x000001_en.pdf",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "algebra",
+            "geometry",
+            "astronomy",
+            "mathematical diagrams"
+          ],
+          "rights_evidence": "QDL PDF record states Copyright for document: Public Domain; item pages state Copyright for this page: Public Domain.",
+          "description": "A 306-image manuscript compendium with treatises and notes on astronomy, arithmetic, algebra and geometry."
+        },
+        {
+          "record_id": "Delhi-Arabic-1926",
+          "title": "Kitab al-ukar (Theodosius, De sphaericis)",
+          "date": "18th century",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022547806.0x000001",
+          "download_url": "https://www.qdl.qa/download/pdf/81055_vdc_100022547806.0x000001_en.pdf",
+          "subjects": [
+            "Arabic mathematics",
+            "geometry",
+            "spherics",
+            "Theodosius",
+            "diagrams"
+          ],
+          "rights_evidence": "QDL PDF record states Copyright for document: Public Domain.",
+          "description": "Arabic translation of Theodosius's spherical geometry, including numerous diagrams; translation associated with Qusta ibn Luqa and Thabit ibn Qurra."
+        },
+        {
+          "record_id": "Or-11209",
+          "title": "Kitab al-tadhkirah fi al-hay'ah (Nasir al-Din al-Tusi)",
+          "date": "Copied 1289",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022583159.0x000001",
+          "download_url": "https://www.qdl.qa/download/pdf/81055_vdc_100022583159.0x000001_en.pdf",
+          "subjects": [
+            "Arabic mathematics",
+            "astronomy",
+            "mathematical models",
+            "Tusi couple",
+            "diagrams"
+          ],
+          "rights_evidence": "QDL PDF record states Copyright for document: Public Domain.",
+          "description": "Arabic astronomy treatise by al-Tusi with 26 diagrams; manuscript copy completed in 1289."
+        }
+      ]
     }
   ]
 }
