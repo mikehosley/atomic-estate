@@ -1,6 +1,12 @@
 name: YouTube Studio — Substrate Miner
 
 on:
+  push:
+    branches:
+      - feat/youtube-studio-substrate-miner
+    paths:
+      - '.github/workflows/youtube-studio-substrate-miner.yml'
+      - 'product/youtube-production-studio/assets/substrate-miner/**'
   workflow_dispatch:
     inputs:
       queries:
