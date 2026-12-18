@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://atomic-estate.example/schemas/atomic-packet.schema.json",
+  "$id": "urn:atomic-estate:schema:atomic-packet:1.0.0",
   "title": "Atomic Estate Packet",
   "description": "Estate-wide packet control envelope. A packet references independently identified atoms and assets; it does not replace their identities.",
   "type": "object",
