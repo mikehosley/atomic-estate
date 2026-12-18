@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.github.io/schemas/studio-project.schema.json",
+  "title": "Atomic Estate Studio Project",
+  "description": "A production workspace record. Project identity is operational and never replaces canonical Atom identity.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project_id", "title", "status", "created_at", "updated_at", "owner_role", "atom_ids", "stages", "access"],
+  "properties": {
+    "project_id": {"type": "string", "pattern": "^studio-project-[a-z0-9][a-z0-9._-]*$"},
+    "title": {"type": "string", "minLength": 1, "maxLength": 180},
+    "description": {"type": "string", "maxLength": 4000},
+    "project_type": {"enum": ["lesson", "video", "course", "campaign", "research", "other"]},
+    "status": {"enum": ["idea", "briefing", "in_development", "in_production", "in_review", "blocked", "published", "archived"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "owner_role": {"enum": ["teacher", "producer", "researcher", "editor", "reviewer", "publisher", "administrator"]},
+    "atom_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "stages": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false, "required": ["stage", "state"],
+      "properties": {
+        "stage": {"enum": ["brief", "research", "story", "script", "storyboard", "voice_sound", "edit", "review", "publish"]},
+        "state": {"enum": ["not_started", "ready", "active", "waiting", "blocked", "approved", "complete"]},
+        "artifact_asset_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "next_action": {"type": "string", "maxLength": 300},
+        "owner_role": {"enum": ["teacher", "producer", "researcher", "editor", "reviewer", "publisher", "administrator"]}
+      }
+    }},
+    "access": {"type": "object", "additionalProperties": false, "required": ["teacher", "producer", "student"], "properties": {
+      "teacher": {"enum": ["none", "read", "comment", "edit", "approve"]},
+      "producer": {"enum": ["none", "read", "comment", "edit", "approve"]},
+      "student": {"enum": ["none", "read", "submit"]},
+      "student_scope": {"enum": ["not_applicable", "assigned_activity_only", "private_individual_workspace"]}
+    }},
+    "learner_data": {"type": "object", "additionalProperties": false, "required": ["present", "handling"], "properties": {
+      "present": {"type": "boolean"},
+      "handling": {"enum": ["none", "restricted_learner_boundary"]},
+      "retention_policy_ref": {"type": "string"}
+    }, "allOf": [{
+      "if": {"properties": {"present": {"const": true}}, "required": ["present"]},
+      "then": {"properties": {"handling": {"const": "restricted_learner_boundary"}}}
+    }]},
+    "series": {"type": "string", "maxLength": 180},
+    "channel": {"type": "string", "maxLength": 180},
+    "tags": {"type": "array", "uniqueItems": true, "items": {"type": "string", "maxLength": 80}},
+    "source_lead_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "version": {"type": "integer", "minimum": 1}
+  }
+}
