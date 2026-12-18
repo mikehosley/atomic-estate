@@ -117,6 +117,17 @@ The registry stores each record URL, IIIF manifest URL, subject tags and the QDL
 
 QDL's Public Domain label is retained as evidence, not converted into automatic publication clearance. All retrieved images stay in quarantine with SHA-256 hashes and page-level provenance. The source record and its item-level usage terms remain the authority for review. The initial pilot does not OCR, translate, teach from, or publish the manuscripts.
 
+
+## Arabic digital-library market sweep
+
+The miner now has a catalogue-first Arabic market discovery map at [ARABIC-MARKET-CATALOGUE-MAP.json](targets/ARABIC-MARKET-CATALOGUE-MAP.json). It prioritizes the Library of Congress Arabic Language Rare Materials Collection, Arabic Collections Online (NYU and partner libraries), OPenn / Manuscripts of the Muslim World, Qatar National Library and the UAE National Library and Archives.
+
+The first verified Library of Congress mathematics leads include Ibn al-Hāʼim's *al-Nuzhat al-ḥisāb* (a structured arithmetic text covering whole numbers, operations, roots and fractions), *al-Lumʻah al-Māridīnīyah* (algebra commentary), *Ḍawʼ al-lumaʻ fī al-ḥisāb* (a didactic arithmetic poem), and *Qabas al-ḍawʼ fī al-ḥisāb* (arithmetic and fractions). The LOC collection rights page says collection contents are public domain or have no known restrictions and are free to use and reuse; each item still needs its own record, credit-line and edition review.
+
+Arabic Collections Online is a large printed-book catalogue with public MARC metadata and high-resolution PDFs. The first step is metadata mining from its published metadata repository, not automated bulk PDF scraping. Its project-level public-domain statement is useful evidence, but does not override any partner-site access restrictions or rights attached to modern editorial contributions.
+
+**Current state:** catalogue and seed-record map committed; no claim that the new LOC, ACO or OPenn adapters have been implemented or that these new records have been downloaded. The next engineering step is a bounded LOC API/IIIF adapter plus ACO MARC and OPenn TEI catalogue ingestion. All results remain discovery candidates until exact-copy rights, completeness and access are checked.
+
 ## Run locally
 
 ```bash
