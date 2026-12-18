@@ -214,6 +214,7 @@ def main() -> int:
     parser.add_argument("--source", action="append", help="Source ID; default all enabled registry sources")
     parser.add_argument("--limit", type=int, default=15, help="Maximum results per source and query (1-50)")
     parser.add_argument("--acquire-text", action="store_true", help="Fetch eligible Gutendex plain text into quarantine")
+    parser.add_argument("--acquire-media", action="store_true", help="Fetch PD/CC0-labelled media candidates into quarantine")
     parser.add_argument("--out", default="studio-substrate-miner-output", help="Batch output directory")
     args = parser.parse_args()
     if not 1 <= args.limit <= 50:
@@ -238,6 +239,10 @@ def main() -> int:
                     batch = discover_gutendex(query, args.limit, args.acquire_text, output)
                 elif source["adapter"] == "mediawiki":
                     batch = discover_mediawiki(source, query, args.limit)
+                elif source["adapter"] == "commons":
+                    batch = discover_commons(source, query, args.limit, args.acquire_media, output)
+                elif source["adapter"] == "smithsonian":
+                    batch = discover_smithsonian(source, query, args.limit, args.acquire_media, output)
                 else:
                     raise ValueError("No adapter implemented for " + source["adapter"])
                 candidates.extend(batch)
@@ -271,7 +276,7 @@ def main() -> int:
     manifest = {
         "manifest_version": "AE-YT-STUDIO-SUBSTRATE-MINER-1.0",
         "asset_id": "youtube-studio.substrate-miner",
-        "asset_version": "1.0.0",
+        "asset_version": "1.1.0",
         "created_at": datetime.now(timezone.utc).isoformat(),
         "queries": args.query,
         "sources": selected,
