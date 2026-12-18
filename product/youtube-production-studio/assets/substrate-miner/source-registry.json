@@ -393,8 +393,10 @@
               "216r"
             ]
           },
-          "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain.",
-          "description": "452-image digitization of a 216-folio Arabic manuscript of al-Tusi's annotated Euclid. Complete fifteen-book folio index, extensive marginalia including Syriac and Karshuni notes, red-ink diagrams, colophon and seals. Selected as primary acquisition target over the later Delhi Arabic 1909 copy."
+          "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain. QDL's Copyright & Ethical Terms of Reuse require prior informed consent from QDL, host institutions/contributors and traditional custodians for commercial use; do not treat the Public Domain label as unrestricted commercial clearance.",
+          "description": "452-image digitization of a 216-folio Arabic manuscript of al-Tusi's annotated Euclid. Complete fifteen-book folio index, extensive marginalia including Syriac and Karshuni notes, red-ink diagrams, colophon and seals. Selected as primary acquisition target over the later Delhi Arabic 1909 copy. Research/discovery target only until commercial reuse consent is obtained or a separate independently cleared source is used.",
+          "rights_status": "PUBLIC_DOMAIN_LABEL_COMMERCIAL_CONSENT_REQUIRED",
+          "commercial_use_status": "HOLD_PENDING_PRIOR_INFORMED_CONSENT"
         }
       ],
       "pilot_pages_per_record": 6,
@@ -407,7 +409,8 @@
         "stage_3": "If approved endpoints and transfer behavior are confirmed, acquire all 452 image views in bounded resumable batches; preserve original sequence and page labels.",
         "stage_4": "Generate page-level SHA-256 manifest, OCR/transcription candidates, diagram crops, marginalia annotations and human-review queue.",
         "stage_5": "Build folio-to-book-to-proposition index; reconcile Arabic proposition headings and diagrams with an independently sourced Euclid reference edition.",
-        "safety": "No access-control bypass. HTTP 403 stops acquisition and routes the source to an approved-access request or alternate official source."
+        "safety": "No access-control bypass. HTTP 403 stops acquisition and routes the source to an approved-access request or alternate official source.",
+        "commercial_release_gate": "Do not promote to commercial-use substrate based only on QDL Public Domain label. Obtain and archive prior informed consent under QDL Copyright & Ethical Terms of Reuse, or source the underlying public-domain mathematical text and images from an independently cleared provider with explicit commercial reuse permission."
       }
     }
   ]
