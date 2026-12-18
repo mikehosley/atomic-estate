@@ -1,0 +1,574 @@
+{
+  "register_id": "AT-ESTATE-RECON-001",
+  "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
+  "version": "0.1.0",
+  "status": "baseline_open",
+  "generated_at": "2026-12-18",
+  "canonical_repository": "mikehosley/atomic-estate",
+  "canonical_branch": "reconciliation/estate-wide-baseline-2026-12-18",
+  "source_branch": "atomic-taxonomy-cutover",
+  "source_commit": "61c4c5c37249b4b1b8c6da52554a6e8ef7ab4d08",
+  "operating_rule": "Preserve verified intellectual work, identity, provenance, hashes, dependency logic, audit evidence, and working code; do not preserve legacy directory layouts or duplicate systems merely because they exist.",
+  "evidence_policy": {
+    "verified": "Directly inspected in the cited repository, branch, commit, file, or tree during this baseline pass.",
+    "reported": "Recorded in an existing manifest or project document but not independently validated against the underlying external asset.",
+    "unresolved": "Conflicting, incomplete, inaccessible, or not yet inspected evidence. Must not be promoted to verified by assumption.",
+    "disposition_policy": "Disposition applies to the component or implementation, not to the intellectual content or evidence it contains. RETIRE means retire an active role or duplicate structure after migration proof, never silently destroy source evidence."
+  },
+  "disposition_values": [
+    "KEEP",
+    "RECONCILE",
+    "COMPLETE",
+    "QUARANTINE",
+    "RETIRE",
+    "INVESTIGATE"
+  ],
+  "records": [
+    {
+      "id": "REC-0001",
+      "component": "Atomic Taxonomy identity and provenance layer",
+      "domain": "core_architecture",
+      "systems": [
+        "mikehosley/atomic-estate"
+      ],
+      "status": "active_in_cutover_branch",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@atomic-taxonomy-cutover",
+          "commit": "61c4c5c37249b4b1b8c6da52554a6e8ef7ab4d08",
+          "detail": "Current cutover branch; 7,684 tracked tree entries."
+        },
+        {
+          "path": "governance/",
+          "detail": "Governance directory exists in cutover tree; exact identity artifacts to be enumerated in the next pass."
+        }
+      ],
+      "dependencies": [
+        "single canonical object model",
+        "typed identifiers",
+        "hash-scope rules"
+      ],
+      "disposition": "KEEP",
+      "next_action": "Treat stable typed identity and provenance as invariants; reconcile all registries against one identity contract."
+    },
+    {
+      "id": "REC-0002",
+      "component": "Atom, container, and packet boundary",
+      "domain": "data_model",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "overlapping_implementations",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@atomic-taxonomy-cutover",
+          "detail": "Cutover tree includes atoms/, containers/, canonical/, taxonomy/."
+        },
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "commit": "2bd415ec18e2591e2ced14210bcd44dd18f5fb9b",
+          "detail": "Workshop tree includes atoms/, containers/, canonical/, pipeline/."
+        }
+      ],
+      "dependencies": [
+        "REC-0001",
+        "atom schema",
+        "container schema",
+        "packet lifecycle contract"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Compare schemas and object populations; retain one canonical identity per object and represent assemblies by typed references."
+    },
+    {
+      "id": "REC-0003",
+      "component": "Container permanent identity relabel",
+      "domain": "identity_migration",
+      "systems": [
+        "mikehosley/atomic-estate"
+      ],
+      "status": "implemented_on_cutover_branch_audit_evidence_exists",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@atomic-taxonomy-cutover",
+          "detail": "Cutover work is present on the branch; prior audit reported 256 CTN assignments and preserved legacy/source identifiers. Reconfirm exact current files in detailed audit."
+        }
+      ],
+      "dependencies": [
+        "REC-0001",
+        "typed alias policy",
+        "migration ledger"
+      ],
+      "disposition": "KEEP",
+      "next_action": "Retain CTN identities and migration evidence; do not globally rewrite ambiguous references without type-aware resolution."
+    },
+    {
+      "id": "REC-0004",
+      "component": "English atom and container corpus",
+      "domain": "curriculum_content",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "substantial_corpus_with_reconciliation_needed",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@atomic-taxonomy-cutover",
+          "detail": "Cutover tree includes 512 paths under atoms/ and 385 under containers/."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@main",
+          "path": "README.md",
+          "blob": "f3709303b77ea9634fbb1ea03ac6aba50892ec8a",
+          "detail": "README reports Cambridge K–6 atom records, SCSA spine, senior decomposition and container coverage; counts are repository claims pending fresh population-level verification."
+        },
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "detail": "Workshop has 510 paths under atoms/ and 385 under containers/."
+        }
+      ],
+      "dependencies": [
+        "REC-0001",
+        "source provenance",
+        "curriculum crosswalks"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Perform content-level atom and container comparison, classify exact duplicates, mirrors, forks, supersessions, and unique assets."
+    },
+    {
+      "id": "REC-0005",
+      "component": "Workshop system-of-record ruling",
+      "domain": "architecture_governance",
+      "systems": [
+        "mikehosley/atomic-estate-workshop",
+        "mikehosley/atomic-estate"
+      ],
+      "status": "conflicting_repository_authority_statements",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "path": "README.md",
+          "blob": "a1d8dd431eed313a72de23bb1beb1ca9657feb88",
+          "detail": "States workshop is system of record under a 13 Dec 2026 ruling; Google Docs are generated human views."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@main",
+          "path": "README.md",
+          "blob": "f3709303b77ea9634fbb1ea03ac6aba50892ec8a",
+          "detail": "Describes atomic-estate as the published standard and identifies its canonical content locations."
+        }
+      ],
+      "dependencies": [
+        "REC-0001",
+        "repository ownership and publication policy"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Issue one current authority ruling distinguishing canonical published standard, development/workshop workspace, and source/production repositories."
+    },
+    {
+      "id": "REC-0006",
+      "component": "Workshop Knowledge Bank external corpus",
+      "domain": "source_assets",
+      "systems": [
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "manifested_external_content_not_in_repository",
+      "evidence_level": "reported",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "path": "knowledge-bank-manifest.json",
+          "blob": "2d55deffb7e1552924766ebc06001087fc1bb5ea",
+          "detail": "Manifest reports 3,884 files and 3,447,752,113 bytes, with paths, byte sizes, and SHA-256 values; underlying external corpus not independently inspected in this pass."
+        }
+      ],
+      "dependencies": [
+        "source registry",
+        "external storage inventory",
+        "hash verification"
+      ],
+      "disposition": "INVESTIGATE",
+      "next_action": "Reconcile every manifest entry to its actual storage object; validate hash scope and accessibility; do not treat title/hash manifest as possession of source content."
+    },
+    {
+      "id": "REC-0007",
+      "component": "Mathematics product and historical manuscript separation",
+      "domain": "curriculum_content",
+      "systems": [
+        "mikehosley/what-in-the-world-happened-to-mathematics"
+      ],
+      "status": "explicitly_separated_in_repository_contract",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "commit": "3d5f9624f6657cb9e4ef8ba8246c41af7a72dc1a",
+          "detail": "234 tracked tree entries."
+        },
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "README.md",
+          "blob": "264afd2c6e519f4388ed69477f0e1c3d13e3a05e",
+          "detail": "Separates historical book initiative from original K–12 mathematics product; states K–12 progression and prerequisite graph are first-pass hypotheses, not validated curriculum."
+        }
+      ],
+      "dependencies": [
+        "mathematics atom schema",
+        "source registry",
+        "prerequisite graph",
+        "assessment evidence"
+      ],
+      "disposition": "KEEP",
+      "next_action": "Preserve this separation; audit each mathematics source, atom, prerequisite edge, lesson, and standards claim against its own evidence."
+    },
+    {
+      "id": "REC-0008",
+      "component": "Cambridge mathematics requirements and crosswalks",
+      "domain": "standards_alignment",
+      "systems": [
+        "mikehosley/what-in-the-world-happened-to-mathematics"
+      ],
+      "status": "partial_with_explicit_source_and_validation_gaps",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "curriculum/cambridge_requirements_register.json",
+          "detail": "Requirements register exists."
+        },
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "curriculum/reconciliation_matrix.json",
+          "detail": "Reconciliation matrix exists."
+        },
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "curriculum/CAMBRIDGE-PATHWAY-SOURCE-REGISTER.md",
+          "detail": "README identifies detailed junior framework objectives as a source gap and 0580/9709 as requiring objective/version-level crosswalks."
+        }
+      ],
+      "dependencies": [
+        "official edition/source acquisition",
+        "math atom registry",
+        "prerequisite graph"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Validate official source versions, requirement counts, objective mappings, and evidence status; keep unverified coverage explicitly provisional."
+    },
+    {
+      "id": "REC-0009",
+      "component": "Mathematics skills bank and substrate",
+      "domain": "curriculum_content",
+      "systems": [
+        "mikehosley/what-in-the-world-happened-to-mathematics"
+      ],
+      "status": "active_development",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "detail": "Tree contains skills-bank/ (104 paths) and substrate/ (24 paths)."
+        },
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "README.md",
+          "detail": "Identifies atom schema, source schemas, prerequisite graph, source coverage matrix and change-control records."
+        }
+      ],
+      "dependencies": [
+        "REC-0007",
+        "REC-0008",
+        "mathematical correctness gates"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Compare mathematics object contracts with Atomic Taxonomy; reuse common identity/provenance mechanics without forcing English-specific content schemas onto mathematics."
+    },
+    {
+      "id": "REC-0010",
+      "component": "Lesson, assessment, and teacher-guide production",
+      "domain": "production",
+      "systems": [
+        "mikehosley/what-in-the-world-happened-to-mathematics",
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "partial_contracts_and_prototypes",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "manifest.json",
+          "blob": "6f80f0b9f97517cae43780ece671bc5ac0e59b3e",
+          "detail": "Manifest labels lesson and assessment schemas draft, production compiler pending, validator committed."
+        },
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "detail": "pipeline/ contains 1,977 paths in the current tree."
+        }
+      ],
+      "dependencies": [
+        "stable atom/packet references",
+        "assessment evidence model",
+        "teacher workflow"
+      ],
+      "disposition": "COMPLETE",
+      "next_action": "Inventory production components by executable status, input/output contract, test evidence, and asset ownership; prioritize one reproducible end-to-end batch."
+    },
+    {
+      "id": "REC-0011",
+      "component": "Voice and media rendering pipeline",
+      "domain": "media_production",
+      "systems": [
+        "mikehosley/atomic-estate-workshop",
+        "mikehosley/tool-shed"
+      ],
+      "status": "multiple_implementation_surfaces",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "detail": "pipeline/ is a major repository subtree."
+        },
+        {
+          "ref": "mikehosley/tool-shed@master",
+          "commit": "810233dc15280c01704514b2f5099cff600660f6",
+          "detail": "214 tracked tree entries; includes voice_render_stage.py and voice-bank utilities under tools/."
+        }
+      ],
+      "dependencies": [
+        "approved lesson packets",
+        "voice rights and consent",
+        "media asset manifests",
+        "deterministic render contracts"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Map each renderer, model, dataset, script, and output to one owned production workflow; retain external services as replaceable components, not system owners."
+    },
+    {
+      "id": "REC-0012",
+      "component": "Chumreap OS",
+      "domain": "operational_tooling",
+      "systems": [
+        "mikehosley/chumreap-os"
+      ],
+      "status": "repository_found_initial_inventory_only",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/chumreap-os@main",
+          "commit": "8c100ee508a61e917c63e4da16596e3f1697f92e",
+          "detail": "29 tracked tree entries; includes server.py, routes.json, tools/, deployment/, chumreap/."
+        }
+      ],
+      "dependencies": [
+        "tool registry",
+        "authentication and authorization",
+        "operational audit"
+      ],
+      "disposition": "INVESTIGATE",
+      "next_action": "Inspect route and tool contracts; determine whether it is a general operations shell, an integration layer, or a product component."
+    },
+    {
+      "id": "REC-0013",
+      "component": "Tool Shed",
+      "domain": "operational_tooling",
+      "systems": [
+        "mikehosley/tool-shed"
+      ],
+      "status": "repository_found_initial_inventory_only",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/tool-shed@master",
+          "commit": "810233dc15280c01704514b2f5099cff600660f6",
+          "detail": "214 tracked tree entries; includes teaching-arsenal atom ledger, code pipeline, voice render stage and workbench utilities."
+        }
+      ],
+      "dependencies": [
+        "tool contracts",
+        "workflow orchestration",
+        "credential boundaries"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Identify duplicate scripts versus unique reusable tools; publish a typed tool catalogue and retire dead or shadow implementations only after dependency checks."
+    },
+    {
+      "id": "REC-0014",
+      "component": "AssetOS ledger and manifest",
+      "domain": "asset_governance",
+      "systems": [
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "manifest_present_separate_application_not_located",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "path": "manifest.json",
+          "blob": "017e4bc77c86f3bbd04c7292e4bbde90b532f68c",
+          "detail": "Manifest describes itself as machine-readable register from which AssetOS ledger view is generated."
+        }
+      ],
+      "dependencies": [
+        "estate asset IDs",
+        "repository census",
+        "external asset inventory"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Locate the AssetOS application and current ledger; determine whether manifest or ledger is the current source of truth and remove duplicate authority."
+    },
+    {
+      "id": "REC-0015",
+      "component": "Halodia production platform",
+      "domain": "media_production",
+      "systems": [],
+      "status": "repository_or_application_not_located_in_connected_github_inventory",
+      "evidence_level": "unresolved",
+      "evidence": [
+        {
+          "detail": "No Halodia repository was returned by the connected GitHub repository search in this pass; this does not establish that no repository or external workspace exists."
+        }
+      ],
+      "dependencies": [
+        "production architecture",
+        "voice/media pipeline"
+      ],
+      "disposition": "INVESTIGATE",
+      "next_action": "Locate authoritative repository, app, or workspace and inventory its source, build outputs, and ownership boundaries."
+    },
+    {
+      "id": "REC-0016",
+      "component": "Apps Script routing and mechanical-task automation",
+      "domain": "operational_tooling",
+      "systems": [],
+      "status": "not_located_in_current_repository_inventory",
+      "evidence_level": "unresolved",
+      "evidence": [
+        {
+          "detail": "No Apps Script repository or deployment was verified in this pass."
+        }
+      ],
+      "dependencies": [
+        "GitHub API",
+        "connected services",
+        "credential policy"
+      ],
+      "disposition": "INVESTIGATE",
+      "next_action": "Locate scripts, deployments, triggers, owners, and service accounts; classify each as active, redundant, or retired."
+    },
+    {
+      "id": "REC-0017",
+      "component": "Atomic Taxonomy repository publication and production boundary",
+      "domain": "publishing",
+      "systems": [
+        "mikehosley/atomic-estate"
+      ],
+      "status": "public_main_and_private_development_repositories_coexist",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate",
+          "detail": "Repository metadata identifies public visibility and main as default branch."
+        },
+        {
+          "ref": "mikehosley/atomic-estate-workshop",
+          "detail": "Repository metadata identifies private visibility and master as default branch."
+        }
+      ],
+      "dependencies": [
+        "rights and licensing",
+        "release manifests",
+        "governance gates"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Define which object classes may be public, which remain private, and how release artifacts are built from reviewed canonical objects."
+    },
+    {
+      "id": "REC-0018",
+      "component": "Rights, source acquisition, and external research library",
+      "domain": "source_governance",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/what-in-the-world-happened-to-mathematics"
+      ],
+      "status": "source_registers_and_research_artifacts_exist_but_estate_wide_audit_open",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@atomic-taxonomy-cutover",
+          "detail": "research/, shared-intelligence/, and taxonomy/ exist in the cutover tree."
+        },
+        {
+          "ref": "mikehosley/what-in-the-world-happened-to-mathematics@master",
+          "path": "curriculum/MATHEMATICAL-SOURCE-FOUNDATION-AND-ACQUISITION-PLAN.md",
+          "detail": "README identifies source acquisition, rights checks, coverage tests, and release gate."
+        }
+      ],
+      "dependencies": [
+        "source identity",
+        "edition metadata",
+        "rights status",
+        "atom provenance"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Build one source register across subjects with distinct states for discovery lead, acquired object, rights-reviewed source, extracted substrate, and atomized derivative."
+    }
+  ],
+  "repositories_observed": [
+    {
+      "name": "mikehosley/atomic-estate",
+      "branch": "atomic-taxonomy-cutover",
+      "commit": "61c4c5c37249b4b1b8c6da52554a6e8ef7ab4d08",
+      "visibility": "public",
+      "tree_entries": 7684
+    },
+    {
+      "name": "mikehosley/atomic-estate-workshop",
+      "branch": "master",
+      "commit": "2bd415ec18e2591e2ced14210bcd44dd18f5fb9b",
+      "visibility": "private",
+      "tree_entries": 9588
+    },
+    {
+      "name": "mikehosley/what-in-the-world-happened-to-mathematics",
+      "branch": "master",
+      "commit": "3d5f9624f6657cb9e4ef8ba8246c41af7a72dc1a",
+      "visibility": "private",
+      "tree_entries": 234
+    },
+    {
+      "name": "mikehosley/chumreap-os",
+      "branch": "main",
+      "commit": "8c100ee508a61e917c63e4da16596e3f1697f92e",
+      "visibility": "public",
+      "tree_entries": 29
+    },
+    {
+      "name": "mikehosley/tool-shed",
+      "branch": "master",
+      "commit": "810233dc15280c01704514b2f5099cff600660f6",
+      "visibility": "private",
+      "tree_entries": 214
+    }
+  ],
+  "not_located_yet": [
+    "Halodia repository or application",
+    "AssetOS application or current ledger",
+    "Apps Script project/deployments",
+    "external Knowledge Bank source bodies"
+  ],
+  "audit_order": [
+    "repository authority and object identity",
+    "source and rights provenance",
+    "atom/container/packet population reconciliation",
+    "cross-repository duplicates and divergent copies",
+    "curriculum and prerequisite integrity",
+    "production pipeline and rendered assets",
+    "operational tooling and credentials",
+    "publishing, governance, reporting, and succession"
+  ]
+}
