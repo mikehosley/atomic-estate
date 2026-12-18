@@ -1,0 +1,23 @@
+name: Substrate miner contract tests
+
+on:
+  pull_request:
+    paths:
+      - "acquisition/substrate-miner/**"
+      - ".github/workflows/substrate-miner-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile miner
+        run: python -m py_compile acquisition/substrate-miner/scripts/mine.py
+      - name: Run contract tests
+        run: python -m unittest discover -s acquisition/substrate-miner/tests -v
