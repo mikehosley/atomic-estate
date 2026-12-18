@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.example/schemas/asset-manifest.schema.json",
+  "title": "Atomic Estate Asset Manifest",
+  "description": "Byte-level identity and provenance record for a concrete digital asset or rendition.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "asset_id",
+    "asset_type",
+    "filename",
+    "media_type",
+    "byte_length",
+    "sha256",
+    "created_at",
+    "provenance",
+    "storage",
+    "access_classification",
+    "status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "asset_id": {
+      "type": "string",
+      "pattern": "^AST-[A-Z0-9]{3,12}-[0-9]{6,}$"
+    },
+    "asset_type": {
+      "enum": [
+        "AUDIO",
+        "VIDEO",
+        "IMAGE",
+        "DOCUMENT",
+        "DATA",
+        "ARCHIVE",
+        "SOURCE_CAPTURE",
+        "SOFTWARE",
+        "OTHER"
+      ]
+    },
+    "filename": {
+      "type": "string",
+      "minLength": 1
+    },
+    "media_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "byte_length": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "duration_seconds": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "technical_metadata": {
+      "type": "object"
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin_type",
+        "origin_ref"
+      ],
+      "properties": {
+        "origin_type": {
+          "enum": [
+            "RECORDED",
+            "AUTHORED",
+            "GENERATED",
+            "IMPORTED",
+            "DERIVED",
+            "EXTRACTED",
+            "RENDERED"
+          ]
+        },
+        "origin_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent_asset_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "atom_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "assembly_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tool_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "tool_version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "processing_notes_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "storage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "storage_ref",
+        "access_classification"
+      ],
+      "properties": {
+        "storage_ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "access_classification": {
+          "enum": [
+            "PUBLIC",
+            "INTERNAL",
+            "CONFIDENTIAL",
+            "RESTRICTED",
+            "SENSITIVE_MEDIA"
+          ]
+        },
+        "replicas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rights": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "rights_holder": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "basis": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "permitted_uses": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "consent_reference": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "UNASSESSED",
+            "PENDING",
+            "APPROVED",
+            "RESTRICTED",
+            "DENIED"
+          ]
+        }
+      }
+    },
+    "archive_inventory": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "member_count",
+        "members"
+      ],
+      "properties": {
+        "format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "compression": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "member_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "byte_length",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "byte_length": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "media_type": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "STAGED",
+        "VERIFIED",
+        "QUARANTINED",
+        "APPROVED",
+        "RETIRED"
+      ]
+    }
+  }
+}
