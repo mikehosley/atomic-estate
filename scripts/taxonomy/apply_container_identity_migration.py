@@ -130,9 +130,9 @@ def main() -> None:
         if not legacy_value or legacy_value.group(1).strip() != row["legacy_id"]:
             fail(f"Post-migration legacy alias validation failed: {row['path']}")
         body = raw[match.end():]
-        if body.startswith("\\r\\n"):
+        if body.startswith("\r\n"):
             body = body[2:]
-        elif body.startswith("\\n"):
+        elif body.startswith("\n"):
             body = body[1:]
         body_digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
         whole_digest = hashlib.sha256(raw_bytes).hexdigest()
@@ -154,7 +154,7 @@ def main() -> None:
         manifest_entry["whole_file_bytes"] = len(raw_bytes)
         row["whole_file_sha256"] = whole_digest
 
-    REGISTRY.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    REGISTRY.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     ledger["records"] = ledger_records
     for row in ledger_records:
