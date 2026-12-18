@@ -218,3 +218,76 @@ This document establishes the operating standard; it does not certify that the r
 The existing Atomic Estate governance register records production blockers and keeps release status at `HOLD`. Existing subject repositories also disclose incomplete mappings, content gaps and review requirements. Those facts remain binding. Each compilation must inherit the relevant blockers from its source assets and may narrow scope only through an evidence-backed decision.
 
 **Initial target:** establish a navigable, source-traceable compendium; a credible showcase; a functioning studio workflow; and complete, tested onboarding journeys for the first selected teacher, audience and commercial use cases before scaling.
+
+
+## 3A. First-feedback-to-granular-lesson response
+
+The first entrance assessment must produce instruction immediately. A score, grade band or generic recommendation alone is not an acceptable learner response. The system returns a skill-level feedback profile and a sequenced set of small lessons targeted to the evidence.
+
+### Required feedback cycle
+
+1. **Capture evidence:** retain each item response, spoken response where applicable, timing where relevant, confidence if collected, rubric dimension, objective/skill reference and assessment version.
+2. **Diagnose by skill:** classify each assessed skill as `NOT_YET_MET`, `PARTIAL`, `DEMONSTRATED` or `ADVANCED`. Do not infer a broad weakness from one ambiguous item; flag insufficient evidence and ask a targeted follow-up question.
+3. **Locate the source:** resolve the relevant existing Atom, objective, prerequisite, lesson, example, misconception and assessment references. Reuse source assets and stable IDs. Do not create duplicate Skills Bank content.
+4. **Select the response:** assign each skill to remediation, reinforcement, progression or advanced challenge. A learner may receive different pathways for different skills in the same subject.
+5. **Generate granular lessons:** assemble the smallest useful lesson units that address the diagnosed gap or next objective. Each lesson must be actionable in one sitting and must link to its source and evidence.
+6. **Check understanding:** include a short formative check with answer/evidence criteria, feedback for likely errors and a retry route.
+7. **Adapt the next lesson:** use the learner's response to the check to select the next micro-lesson, not a fixed generic sequence.
+8. **Update the learner dossier:** append assessment evidence, diagnosis, lessons assigned, lesson outcomes, gateway decisions, scholarship status changes and reassessment history to the cumulative learner record in the authorized private system.
+9. **Return a clear next step:** tell the learner what they demonstrated, what needs work, what to do next and how to qualify for the next gateway or scholarship.
+
+### Four instructional response classes
+
+| Finding | Lesson response | Progression rule |
+|---|---|---|
+| `NOT_YET_MET` | Remediation: rebuild the prerequisite using explicit instruction, worked examples, guided practice and a short check | Retry the gateway after evidence of learning |
+| `PARTIAL` | Reinforcement: target the misconception or missing step, then practise varied examples | Advance when the defined criterion is met |
+| `DEMONSTRATED` | Progression: move to the next prerequisite-valid objective with a brief retrieval check | Unlock the next eligible objective |
+| `ADVANCED` | Challenge / enrichment: transfer, explain, create, solve unfamiliar cases or test out of already-mastered material | Permit accelerated placement only on valid assessment evidence |
+
+### Granular lesson contract
+
+Every generated or assembled micro-lesson must include:
+
+- learner-facing title and unique delivery-instance ID;
+- subject, grade/course level and skill/Atom IDs;
+- objective stated as an observable action and success criterion;
+- diagnosis that triggered the lesson, with evidence reference;
+- prerequisite check and prerequisite Atom/objective references;
+- one focused explanation or demonstration;
+- at least one worked example or model response;
+- guided practice with graduated prompts;
+- independent practice or spoken performance;
+- a formative check with scoring rule / answer key / rubric criterion;
+- misconception-specific feedback and retry path;
+- accessibility and language support appropriate to the learner;
+- estimated duration and required materials or voice mode;
+- mastery threshold and the next-step rule;
+- source path, source version/commit, rights state and reviewer status.
+
+A lesson must not claim to teach a skill that is absent from its cited source material. Where the source bank has a gap, return a visible `CONTENT_GAP` task for authoring and review rather than fabricating a canonical lesson or Atom.
+
+### Six-lesson weekly rhythm
+
+For the standard $1 weekly learning offer, the default delivery rhythm is up to six focused lessons per week, sequenced from the learner's live feedback profile. The six lessons are not six arbitrary calendar lectures: they are six purposeful learning units selected from remediation, reinforcement, progression and challenge as needed. Learners may move faster when assessment evidence supports it, pause and resume, or test out of mastered material without being forced to repeat it.
+
+The weekly sequence should normally contain: (1) highest-priority prerequisite or gap; (2) explicit teaching and worked example; (3) guided practice; (4) independent application; (5) transfer or mixed practice; and (6) a mastery check and next-step decision. This is a default planning pattern, not a requirement to manufacture six lessons when the learner needs fewer or a different sequence.
+
+### Voice access and day-one advancement
+
+- Basic Voice is free for every new learner for the first 30 days, subject to published fair-use and safety rules.
+- The entrance assessment includes an opportunity to test directly into Advanced Voice on the learner's first full day. A learner who meets the published Advanced Voice rubric may receive immediate access; there is no mandatory 30-day waiting period.
+- After the introductory period, Advanced Voice may be available through a published paid entitlement or an earned merit scholarship. Scholarship awards and renewals must cite assessment evidence and published criteria.
+- Basic Voice must remain sufficient to access core instruction and complete the standard learning pathway. Advanced Voice may enrich interaction, practice and feedback, but must not be used to make essential instruction inaccessible to learners who do not purchase or earn it.
+- Voice assessments must distinguish language proficiency from microphone quality, accent conformity, disability, connectivity and device limitations. Provide reasonable alternatives and human review for uncertain automated results.
+
+### Learner-facing first-feedback receipt
+
+After the entrance assessment, return a concise but specific report containing: demonstrated strengths; skill-level gaps; the first set of granular lessons; any content gaps requiring authoring; current placement; Basic Voice entitlement; Advanced Voice test result or next available challenge; scholarship eligibility and criteria; and the next assessment/gateway. The report must not expose private assessor notes or other learners' records.
+
+### Quality controls
+
+- Assessment items and generated lesson assignments must map to approved objectives and versioned rubrics.
+- Automated diagnosis may recommend a pathway; high-impact scholarship denial, contested voice assessment and exceptional placement decisions require a defined review/appeal route.
+- Track false-positive mastery, repeated remediation loops, learner abandonment and assessment reliability.
+- Never award a scholarship solely for attendance, payment, speed or game points. Game mechanics may motivate practice; mastery decisions require evidence against the rubric.
