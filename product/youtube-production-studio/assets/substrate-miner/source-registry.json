@@ -241,6 +241,27 @@
           ],
           "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain.",
           "description": "Arabic version of Euclid's Optica presented in Naṣīr al-Dīn al-Ṭūsī's edition; QDL item record and image endpoint are published by QDL."
+        },
+        {
+          "record_id": "Delhi-Arabic-1909-Euclid-Elements-Alternate",
+          "title": "Taḥrīr uṣūl al-handasah wa-al-ḥisāb — al-Tusi's Euclid Elements",
+          "date": "Manuscript completed 1799; text edition completed 1248",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100066471587.0x000043",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100032992749.0x000001/manifest",
+          "smoke_test_image_url": "https://iiif.qdl.qa/iiif/images/81055/vdc_100032992749.0x000001/Delhi%20Arabic%201909_0068.jp2/full/!1200,1200/0/default.jpg",
+          "subjects": [
+            "Euclid",
+            "Elements",
+            "Arabic mathematics",
+            "geometry",
+            "proof",
+            "constructions",
+            "al-Tusi"
+          ],
+          "rights_evidence": "QDL item page identifies Usage terms: Public Domain; the item is part of British Library Oriental Manuscripts.",
+          "description": "Alternative 313-image digitization of al-Tusi's Arabic annotated Euclid Elements. QDL page directly exposes an official IIIF image URL and a download-image link."
         }
       ],
       "pilot_pages_per_record": 6
