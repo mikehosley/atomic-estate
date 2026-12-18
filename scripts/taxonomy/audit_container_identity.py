@@ -95,12 +95,17 @@ def main():
                 cross_type.append({'legacy_container_id': legacy_id, 'path': path_text,
                                    'also_canonical_atom_id': True,
                                    'note': 'Typed adjudication required; do not resolve by string equality.'})
-            if not item.get('source_doc_id'):
-                row['source_provenance_state'] = 'LOCAL_OR_UNRESOLVED_SOURCE_REQUIRES_EVIDENCE'
-            elif item.get('kind', '').endswith('(DRAFT)'):
-                row['source_provenance_state'] = 'SOURCE_LOCATOR_PRESENT_DRAFT'
+            if local_source_scope:
+                if item.get('source_doc_id') and item.get('volume_placement'):
+                    row['source_provenance_state'] = 'LOCAL_FILE_OF_RECORD; SOURCE_DOC_ID_IS_PLACEMENT_ONLY'
+                elif item.get('source_doc_id'):
+                    row['source_provenance_state'] = 'LOCAL_FILE_OF_RECORD; SOURCE_DOC_ROLE_REQUIRES_REVIEW'
+                else:
+                    row['source_provenance_state'] = 'LOCAL_FILE_OF_RECORD; NO_SOURCE_DOC_ID'
+            elif item.get('source_doc_id'):
+                row['source_provenance_state'] = 'EXTERNAL_GOOGLE_DOC_BODY_SOURCE'
             else:
-                row['source_provenance_state'] = 'SOURCE_LOCATOR_PRESENT'
+                row['source_provenance_state'] = 'SOURCE_LOCATOR_MISSING'
         except Exception as exc:
             errors.append({'path': path_text, 'error': 'frontmatter_or_hash_audit_error', 'detail': str(exc)})
         rows.append(row)
@@ -114,7 +119,10 @@ def main():
         'missing_file_count': sum(1 for row in rows if not row.get('file_exists')),
         'duplicate_manifest_ids': duplicate_manifest_ids,
         'cross_type_atom_id_overlaps': cross_type,
-        'source_doc_id_missing_count': sum(1 for row in rows if row.get('source_provenance_state') == 'LOCAL_OR_UNRESOLVED_SOURCE_REQUIRES_EVIDENCE'),
+        'source_doc_id_missing_count': sum(1 for row in rows if not row.get('source_doc_id')),
+        'local_file_of_record_count': sum(1 for row in rows if str(row.get('source_provenance_state','')).startswith('LOCAL_FILE_OF_RECORD')),
+        'placement_only_doc_locator_count': sum(1 for row in rows if row.get('source_provenance_state') == 'LOCAL_FILE_OF_RECORD; SOURCE_DOC_ID_IS_PLACEMENT_ONLY'),
+        'external_google_doc_body_source_count': sum(1 for row in rows if row.get('source_provenance_state') == 'EXTERNAL_GOOGLE_DOC_BODY_SOURCE'),
         'local_body_hash_comparable_count': sum(1 for row in rows if row.get('body_sha256_comparable_to_local_file') is True),
         'local_body_hash_mismatch_count': sum(1 for row in rows if row.get('body_sha256_matches_manifest') is False),
         'external_source_body_hash_count': sum(1 for row in rows if row.get('legacy_hash_scope') == 'EXTERNAL_SOURCE_DOCUMENT_BODY'),
@@ -128,7 +136,7 @@ def main():
     if args.json_out:
         args.json_out.write_text(output, encoding='utf-8')
     print(json.dumps({k: result[k] for k in ('manifest_record_count','audited_file_count','missing_file_count',
-          'duplicate_manifest_ids','cross_type_atom_id_overlaps','source_doc_id_missing_count',
+          'duplicate_manifest_ids','cross_type_atom_id_overlaps','source_doc_id_missing_count','local_file_of_record_count','placement_only_doc_locator_count','external_google_doc_body_source_count',
           'local_body_hash_comparable_count','local_body_hash_mismatch_count','external_source_body_hash_count','whole_file_hashes_computed','errors','writes_performed',
           'identity_allocation_performed')}, ensure_ascii=False, indent=2))
     return 1 if errors else 0
