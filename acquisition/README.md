@@ -35,3 +35,8 @@ python acquisition/acquisition-validator.py
 ```
 
 The validator fails on schema errors, publication-gate mismatches, broken source references, missing canonical Atom IDs, prohibited rights combinations, and missing attribution. CI runs it on relevant pull requests and pushes.
+
+
+## Source selection engine
+
+Before intake, rank candidate editions and acquisition targets with `acquisition/tools/source_candidate_ranker.py` and the weighted policy in `acquisition/selection/selection-policy.yaml`. Rights eligibility is a hard gate; quality scores cannot override unknown or restricted rights. Subject codes are extensible through `acquisition/selection/subject-taxonomy.json`, and source language is independent of subject. Every published collection manifest should record the chosen target type and rationale.
