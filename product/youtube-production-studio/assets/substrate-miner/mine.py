@@ -313,6 +313,7 @@ def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Pa
                         "content_sha256": saved["content_sha256"],
                         "content_bytes": saved["content_bytes"]
                     })
+                    time.sleep(PAUSE_SECONDS)
                 rec["content_acquired"] = bool(rec["acquired_pages"])
                 if rec["content_acquired"]:
                     rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
@@ -330,7 +331,7 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=15, help="Maximum results per source and query (1-50)")
     parser.add_argument("--acquire-text", action="store_true", help="Fetch eligible Gutendex plain text into quarantine")
     parser.add_argument("--acquire-media", action="store_true", help="Fetch PD/CC0-labelled media candidates into quarantine")
-    parser.add_argument("--acquire-source-files", action="store_true", help="Acquire catalogued QDL manuscript PDFs into quarantine")
+    parser.add_argument("--acquire-source-files", action="store_true", help="Acquire bounded QDL IIIF page images into quarantine")
     parser.add_argument("--out", default="studio-substrate-miner-output", help="Batch output directory")
     args = parser.parse_args()
     if not 1 <= args.limit <= 50:
@@ -394,7 +395,7 @@ def main() -> int:
     manifest = {
         "manifest_version": "AE-YT-STUDIO-SUBSTRATE-MINER-1.0",
         "asset_id": "youtube-studio.substrate-miner",
-        "asset_version": "1.1.0",
+        "asset_version": "1.2.0",
         "created_at": datetime.now(timezone.utc).isoformat(),
         "queries": args.query,
         "sources": selected,
