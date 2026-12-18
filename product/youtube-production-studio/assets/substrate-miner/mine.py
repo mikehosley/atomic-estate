@@ -319,6 +319,8 @@ def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Pa
                     rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
         except Exception as exc:
             rec["acquisition_error"] = str(exc)[:500]
+            status_code = getattr(getattr(exc, "response", None), "status_code", None)
+            rec["source_access_status"] = "HTTP_403_ACCESS_DENIED" if status_code == 403 else "SOURCE_REQUEST_FAILED"
         records.append(rec)
         if len(records) >= limit:
             break
@@ -401,6 +403,8 @@ def main() -> int:
         "sources": selected,
         "candidate_count": len(ordered),
         "error_count": len(errors),
+        "acquisition_failure_count": sum(1 for item in ordered if item.get("acquisition_error")),
+        "source_access_denied_count": sum(1 for item in ordered if item.get("source_access_status") == "HTTP_403_ACCESS_DENIED"),
         "candidate_file": records_path.name,
         "candidate_sha256": sha256(records_bytes),
         "acquired_source_files": acquired_files,
@@ -419,6 +423,8 @@ def main() -> int:
     print(json.dumps({
         "candidate_count": len(ordered),
         "acquired_file_count": len(acquired_files),
+        "acquisition_failure_count": sum(1 for item in ordered if item.get("acquisition_error")),
+        "source_access_denied_count": sum(1 for item in ordered if item.get("source_access_status") == "HTTP_403_ACCESS_DENIED"),
         "error_count": len(errors),
         "manifest": str(output / "acquisition-manifest.json"),
     }, indent=2))
