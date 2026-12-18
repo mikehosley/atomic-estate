@@ -75,6 +75,26 @@ class StudioSubstrateMinerTests(unittest.TestCase):
         self.assertEqual(len(rows[0]["acquired_pages"]), 2)
         self.assertEqual(rows[0]["reuse_status"], "HOLD_FOR_HUMAN_REVIEW")
 
+    def test_math_candidates_receive_shared_language_neutral_tags(self):
+        record = {
+            "title": "An Elementary Arithmetic",
+            "subjects": ["Fractions", "Multiplication"],
+            "languages": ["en"],
+            "query": "arithmetic",
+            "asset_type": "source_text_candidate",
+            "rights_status": "US_PUBLIC_DOMAIN_CANDIDATE",
+            "content_acquired": False,
+        }
+        tagged = MINER.apply_domain_tags(record)
+        self.assertEqual(tagged["domain_classification"], "mathematics")
+        self.assertIn("number_and_operations", tagged["tags"]["topics"])
+        self.assertEqual(tagged["tags"]["source_language"], ["en"])
+        self.assertEqual(tagged["tags"]["domain"], ["mathematics"])
+
+    def test_non_math_candidates_are_not_forced_into_math_domain(self):
+        record = {"title": "English Grammar", "subjects": ["Language"], "query": "grammar"}
+        self.assertNotIn("domain_classification", MINER.apply_domain_tags(record))
+
     def test_hash_is_sha256(self):
         self.assertEqual(len(MINER.sha256(b"Atomic Estate")), 64)
         self.assertEqual(MINER.sha256(b"Atomic Estate"), MINER.sha256(b"Atomic Estate"))
