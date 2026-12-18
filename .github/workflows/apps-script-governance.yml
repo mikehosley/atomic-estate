@@ -1,0 +1,23 @@
+name: Apps Script Governance
+on:
+  push:
+    paths:
+      - 'governance/apps-script/**'
+      - 'scripts/apps-script/**'
+      - '.github/workflows/apps-script-governance.yml'
+  pull_request:
+    paths:
+      - 'governance/apps-script/**'
+      - 'scripts/apps-script/**'
+      - '.github/workflows/apps-script-governance.yml'
+  workflow_dispatch:
+jobs:
+  validate-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate project register and preservation controls
+        run: python scripts/apps-script/validate_manifest.py
