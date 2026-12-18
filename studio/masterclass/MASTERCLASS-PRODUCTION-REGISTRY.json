@@ -32,5 +32,6 @@
     "Kindergarten English lesson identities were not found in the inspected inventories.",
     "Senior English lesson shells group lesson-scoped occurrence records by explicit grade+lesson key; occurrence IDs are not treated as Atom IDs."
   ],
-  "operating_rule": "Cleared lessons enter rolling recording batches immediately while assembly continues on other shells."
+  "operating_rule": "Cleared lessons enter rolling recording batches immediately while assembly continues on other shells.",
+  "deduplication_note": "WA1ELAP1 reuses its original permanent recording shell; no duplicate shell is maintained."
 }
