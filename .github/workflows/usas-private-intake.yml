@@ -1,0 +1,115 @@
+name: USAS-001 Private Source Intake
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_private_storage:
+        description: "Confirm AE_PRIVATE_SOURCE_ROOT is a private mounted source library"
+        required: true
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: usas-private-intake
+  cancel-in-progress: false
+
+jobs:
+  private-intake:
+    if: ${{ inputs.confirm_private_storage == true }}
+    runs-on: [self-hosted, linux, ae-private-source-library]
+    environment: private-source-intake
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feat/math-source-bulk-intake
+      - name: Verify private destination is configured
+        shell: bash
+        env:
+          AE_PRIVATE_SOURCE_ROOT: ${{ vars.AE_PRIVATE_SOURCE_ROOT }}
+        run: |
+          set -euo pipefail
+          test -n "$AE_PRIVATE_SOURCE_ROOT"
+          mkdir -p "$AE_PRIVATE_SOURCE_ROOT"
+          test -d "$AE_PRIVATE_SOURCE_ROOT"
+          test -w "$AE_PRIVATE_SOURCE_ROOT"
+          case "$AE_PRIVATE_SOURCE_ROOT" in
+            "$GITHUB_WORKSPACE"|"$GITHUB_WORKSPACE"/*)
+              echo "Private source root must not be inside the GitHub workspace." >&2
+              exit 1
+              ;;
+          esac
+      - name: Metadata preflight
+        shell: bash
+        env:
+          AE_PRIVATE_SOURCE_ROOT: ${{ vars.AE_PRIVATE_SOURCE_ROOT }}
+        run: |
+          set -euo pipefail
+          python acquisition/tools/math_validation_001_bulk_intake.py --metadata-only --collection all >/dev/null
+      - name: Download six volumes and build private collection archives
+        shell: bash
+        env:
+          AE_PRIVATE_SOURCE_ROOT: ${{ vars.AE_PRIVATE_SOURCE_ROOT }}
+        run: |
+          set -euo pipefail
+          python acquisition/tools/math_validation_001_bulk_intake.py --collection all > "$AE_PRIVATE_SOURCE_ROOT/intake-console-private.log"
+      - name: Reconcile staged candidates against canonical Atom IDs
+        shell: bash
+        env:
+          AE_PRIVATE_SOURCE_ROOT: ${{ vars.AE_PRIVATE_SOURCE_ROOT }}
+        run: |
+          set -euo pipefail
+          for collection in SL-MATH-0001 SL-MATH-0002; do
+            python - "$AE_PRIVATE_SOURCE_ROOT/$collection/skills-bank-slot-candidates.json" \
+              "$AE_PRIVATE_SOURCE_ROOT/$collection/skills-bank-reconciliation.json" <<'PY'
+          import json, pathlib, subprocess, sys
+          candidates, output = map(pathlib.Path, sys.argv[1:])
+          if not candidates.is_file():
+              raise SystemExit(f"missing candidate staging file for {candidates.parent.name}")
+          subprocess.run([
+              sys.executable, "acquisition/tools/reconcile_math_slot_candidates.py",
+              "--candidates", str(candidates),
+              "--registry", "index/atom-address-registry-2026-12-17.json",
+              "--out", str(output)
+          ], check=True)
+          PY
+          done
+      - name: Verify two archives and emit aggregate audit summary
+        shell: bash
+        env:
+          AE_PRIVATE_SOURCE_ROOT: ${{ vars.AE_PRIVATE_SOURCE_ROOT }}
+        run: |
+          set -euo pipefail
+          python - "$AE_PRIVATE_SOURCE_ROOT" <<'PY'
+          import hashlib, json, pathlib, sys, tarfile
+          root=pathlib.Path(sys.argv[1])
+          refs=["SL-MATH-0001","SL-MATH-0002"]
+          rows=[]
+          for ref in refs:
+              archive=root/(ref+".tar.gz")
+              if not archive.is_file() or archive.stat().st_size==0:
+                  raise SystemExit("required collection archive missing or empty: "+ref)
+              with tarfile.open(archive,"r:gz") as tf:
+                  bad=tf.testzip() if hasattr(tf,"testzip") else None
+                  if bad: raise SystemExit("archive CRC failure: "+ref+"/"+bad)
+                  members=tf.getmembers()
+                  if not members: raise SystemExit("empty archive: "+ref)
+              h=hashlib.sha256()
+              with archive.open("rb") as f:
+                  for chunk in iter(lambda:f.read(1024*1024),b""): h.update(chunk)
+              inv=json.loads((root/ref/"private-intake-inventory.json").read_text())
+              rows.append({"archive_ref":ref,"archive_bytes":archive.stat().st_size,
+                "archive_sha256":h.hexdigest(),"item_count":len(inv.get("items",[])),
+                "file_count":sum(len(x.get("files",[])) for x in inv.get("items",[]))})
+          (root/"MATH-VALIDATION-001-public-safe-summary.json").write_text(json.dumps(
+            {"validation_id":"MATH-VALIDATION-001","collections":rows,
+             "private_source_files_retained_outside_github":True,
+             "rights_state":"PROVISIONAL_PENDING_ITEM_LEVEL_REVIEW"},indent=2)+"\n")
+          print(json.dumps({"collection_archives_verified":len(rows),
+            "volumes":sum(x["item_count"] for x in rows),
+            "source_files":sum(x["file_count"] for x in rows),
+            "status":"ACQUIRED_PENDING_RIGHTS_AND_CONTENT_REVIEW"},indent=2))
+          PY
