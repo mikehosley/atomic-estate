@@ -18,14 +18,20 @@ def sha256(data: bytes) -> str:
 
 def split_frontmatter(raw: bytes):
     text = raw.decode('utf-8')
-    match = re.match(r'\A---\s*\n(.*?)\n---\s*(?:\n|\Z)', text, re.S)
+    match = re.match(r'\A---\r?\n(.*?)\r?\n---\r?\n', text, re.S)
     if not match:
         raise ValueError('missing_or_unparseable_frontmatter')
     meta = yaml.safe_load(match.group(1))
     if not isinstance(meta, dict):
         raise ValueError('frontmatter_not_mapping')
     body_start = match.end()
-    return meta, text[:body_start].encode('utf-8'), text[body_start:].encode('utf-8')
+    body = text[body_start:]
+    # The legacy manifest's documented body scope removes exactly one leading newline.
+    if body.startswith('\r\n'):
+        body = body[2:]
+    elif body.startswith('\n'):
+        body = body[1:]
+    return meta, text[:body_start].encode('utf-8'), body.encode('utf-8')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
