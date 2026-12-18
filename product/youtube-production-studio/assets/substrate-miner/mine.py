@@ -15,6 +15,8 @@ from urllib.parse import urlparse
 
 import requests
 
+from selection import evaluate_candidate
+
 HERE = Path(__file__).resolve().parent
 REGISTRY = HERE / "source-registry.json"
 USER_AGENT = "AtomicEstateYouTubeStudioSubstrateMiner/1.0 (+https://github.com/mikehosley/atomic-estate)"
@@ -391,6 +393,8 @@ def main() -> int:
     for item in candidates:
         unique[(item["source_id"], item["source_record_id"])] = item
     ordered = sorted(unique.values(), key=lambda item: (item["source_id"], item["source_record_id"]))
+    for item in ordered:
+        item["selection_evaluation"] = evaluate_candidate(item)
     records_bytes = "".join(
         json.dumps(item, ensure_ascii=False, sort_keys=True) + "\n" for item in ordered
     ).encode("utf-8")
@@ -429,6 +433,8 @@ def main() -> int:
         "automatic_substrate_admission": False,
         "automatic_script_or_video_generation": False,
         "rights_review_required": True,
+        "selection_policy": "AE-STUDIO-SOURCE-SELECTION-001",
+        "selection_evaluation_applied": True,
     }
     (output / "acquisition-manifest.json").write_text(
         json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
