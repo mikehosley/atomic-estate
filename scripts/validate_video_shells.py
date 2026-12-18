@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 VIDEO_ROOT = ROOT / "studio" / "videos"
-REQUIRED = ("video_id", "title", "product", "subject", "grade", "lesson_id",
+REQUIRED = ("video_id", "product", "subject", "grade", "lesson_id",
             "source", "version", "state", "stations", "commercial_release")
 STATES = {"INTAKE", "ASSEMBLY", "REVIEW", "STUDIO_READY", "RECORDING", "EDITING",
           "THUMBNAIL", "CAPTIONING", "MEDIA_QA", "RELEASE_READY", "RELEASED",
@@ -38,6 +38,8 @@ def validate(path: Path):
         errors.append(f"{path}: invalid state {data['state']}")
     if not data["video_id"]:
         errors.append(f"{path}: video_id must not be empty")
+    if not (data.get("title") or data.get("lesson_title")):
+        errors.append(f"{path}: title or lesson_title is required")
     if not isinstance(data["stations"], dict):
         errors.append(f"{path}: stations must be an object")
         return errors
