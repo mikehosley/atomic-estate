@@ -97,7 +97,7 @@
         "application/pdf",
         "IIIF image assets"
       ],
-      "notes": "Curated seed set for Arabic mathematics. Each seed has its own record URL, explicit rights evidence and direct PDF URL. Retrieved scans remain quarantined pending item-level review.",
+      "notes": "QDL records with item-level Public Domain usage terms. Miner retrieves bounded IIIF page-image samples, not enormous full-volume PDFs. All downloaded page images remain quarantined and are hash-indexed; rights review is required before promotion.",
       "seed_records": [
         {
           "record_id": "Add-MS-23570",
@@ -106,7 +106,7 @@
           "language": "Arabic",
           "holding_institution": "British Library: Oriental Manuscripts",
           "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022582060.0x000001",
-          "download_url": "https://www.qdl.qa/download/pdf/81055_vdc_100022582060.0x000001_en.pdf",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100022582060.0x000001/manifest",
           "subjects": [
             "Arabic mathematics",
             "arithmetic",
@@ -115,46 +115,117 @@
             "astronomy",
             "mathematical diagrams"
           ],
-          "rights_evidence": "QDL PDF record states Copyright for document: Public Domain; item pages state Copyright for this page: Public Domain.",
-          "description": "A 306-image manuscript compendium with treatises and notes on astronomy, arithmetic, algebra and geometry."
+          "rights_evidence": "QDL states Copyright for document: Public Domain; item pages state Copyright for this page: Public Domain.",
+          "description": "Compendium of seven treatises and related notes covering astronomy, arithmetic, algebra and geometry."
         },
         {
-          "record_id": "Delhi-Arabic-1926",
-          "title": "Kitab al-ukar (Theodosius, De sphaericis)",
-          "date": "18th century",
+          "record_id": "Or-5408",
+          "title": "Six treatises on arithmetic and use of the quadrant",
+          "date": "Copied 1659–1660",
           "language": "Arabic",
           "holding_institution": "British Library: Oriental Manuscripts",
-          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022547806.0x000001",
-          "download_url": "https://www.qdl.qa/download/pdf/81055_vdc_100022547806.0x000001_en.pdf",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100086325989.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100086325989.0x000001/manifest",
           "subjects": [
             "Arabic mathematics",
+            "arithmetic",
+            "algebra",
+            "quadrant",
+            "calculation",
+            "geometry"
+          ],
+          "rights_evidence": "QDL record and all six listed constituent works state Usage terms: Public Domain.",
+          "description": "Six works: arithmetic instruction, algebra commentary, arithmetic, and three quadrant/instrument treatises."
+        },
+        {
+          "record_id": "Or-8416",
+          "title": "Three treatises on arithmetic",
+          "date": "Completed 1614",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100055934394.0x000001",
+          "manifest_url": "https://qdl.qa/en/iiif/81055/vdc_100055934394.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "dust numerals",
+            "calculation",
+            "decimal arithmetic"
+          ],
+          "rights_evidence": "QDL record and all three constituent works state Usage terms: Public Domain.",
+          "description": "Three substantial arithmetic texts, including Sharh Nuzhat al-Nuzzar and Umdat al-Tullab fi ilm al-hisab."
+        },
+        {
+          "record_id": "QNL-9542",
+          "title": "The Essentials of Arithmetic",
+          "date": "1547–1621",
+          "language": "Arabic and Farsi",
+          "holding_institution": "Qatar National Library",
+          "record_url": "https://www.qdl.qa/en/archive/qnlhc/9542",
+          "manifest_url": "https://www.qdl.qa/en/iiif/qnlhc/9542/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "practical calculation"
+          ],
+          "rights_evidence": "QDL record explicitly states Usage terms: Public Domain.",
+          "description": "58-item manuscript associated with Baha al-Din al-Amili."
+        },
+        {
+          "record_id": "Delhi-Arabic-1909",
+          "title": "Tahrir usul al-handasah wa-al-hisab (al-Tusi's Euclid)",
+          "date": "Dated 1214 AH",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100066471588.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100066471588.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "Euclid",
             "geometry",
-            "spherics",
-            "Theodosius",
-            "diagrams"
+            "proof",
+            "constructions"
           ],
-          "rights_evidence": "QDL PDF record states Copyright for document: Public Domain.",
-          "description": "Arabic translation of Theodosius's spherical geometry, including numerous diagrams; translation associated with Qusta ibn Luqa and Thabit ibn Qurra."
+          "rights_evidence": "QDL record's Public Domain usage statement; verify item-level terms in record before reuse.",
+          "description": "Al-Tusi's annotated Arabic edition of Euclid's Elements, fifteen books."
         },
         {
-          "record_id": "Or-11209",
-          "title": "Kitab al-tadhkirah fi al-hay'ah (Nasir al-Din al-Tusi)",
-          "date": "Copied 1289",
+          "record_id": "IO-Islamic-1270-Khayyam",
+          "title": "Maqalah fi al-jabr (Omar Khayyam)",
+          "date": "16th-century manuscript",
           "language": "Arabic",
           "holding_institution": "British Library: Oriental Manuscripts",
-          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022583159.0x000001",
-          "download_url": "https://www.qdl.qa/download/pdf/81055_vdc_100022583159.0x000001_en.pdf",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100023697729.0x00000a",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100023619742.0x000001/manifest",
           "subjects": [
             "Arabic mathematics",
-            "astronomy",
-            "mathematical models",
-            "Tusi couple",
+            "algebra",
+            "cubic equations",
+            "geometric diagrams"
+          ],
+          "rights_evidence": "QDL item record explicitly states Usage terms: Public Domain.",
+          "description": "Khayyam's treatise on proofs for algebra and al-muqabala; 17 images, many diagrams."
+        },
+        {
+          "record_id": "IO-Islamic-461-Muadalat",
+          "title": "al-Muadalat (cubic equations)",
+          "date": "1198 AH",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100025776458.0x000003",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100025776458.0x000003/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "algebra",
+            "cubic equations",
+            "algebraic geometry",
             "diagrams"
           ],
-          "rights_evidence": "QDL PDF record states Copyright for document: Public Domain.",
-          "description": "Arabic astronomy treatise by al-Tusi with 26 diagrams; manuscript copy completed in 1289."
+          "rights_evidence": "QDL item record explicitly states Usage terms: Public Domain.",
+          "description": "Anonymous epitome of Sharaf al-Din al-Tusi's lost treatise on cubic equations; diagrams on foldout."
         }
-      ]
+      ],
+      "pilot_pages_per_record": 6
     }
   ]
 }
