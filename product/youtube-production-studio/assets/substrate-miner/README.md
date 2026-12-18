@@ -1,13 +1,13 @@
 # Substrate Miner — YouTube Production Studio Asset
 
 **Asset ID:** `youtube-studio.substrate-miner`  
-**Version:** `1.0.0`  
+**Version:** `1.1.0`  
 **Owner:** Atomic Estate / YouTube Production Studio  
 **Function:** Discover, acquire, quarantine and fingerprint reusable source substrate for lesson and video production.
 
 ## Rationale
 
-The studio should not begin every video by manually searching the web, nor should it outsource its research memory to a third-party scraper. The Substrate Miner is an in-house research and acquisition function: a bounded spider that repeatedly searches approved catalogs, identifies source works relevant to curriculum and production themes, acquires eligible out-of-copyright text, and preserves evidence about every item.
+The studio should not begin every video by manually searching the web, nor should it outsource its research memory to a third-party scraper. The Substrate Miner is an in-house research and acquisition function: a bounded spider that repeatedly searches approved catalogs, identifies source works relevant to curriculum and production themes, acquires eligible public-domain candidate text and media in bounded batches, and preserves source, rights, provenance and hash evidence for every item.
 
 This is a production asset, not a separate product or a curriculum authority. Its job is to supply traceable raw material to the studio's later research, scripting and editorial stages. The same acquired source can support multiple videos and lesson formats, while the studio retains its own source inventory and does not repeatedly pay for or repeat discovery work.
 
@@ -28,7 +28,7 @@ Candidate discovery + deduplication
 Rights-evidence gate
       |
       v
-Eligible public-domain text acquisition
+Eligible text and media acquisition
       |
       v
 Quarantine + original file hash + provenance manifest
@@ -48,10 +48,10 @@ Studio research -> script -> storyboard -> voice -> render -> QA -> publish
 1. Accepts repeatable studio research topics, e.g. arithmetic, geometry, algebra, Arabic mathematics, grammar and phonics.
 2. Searches allowlisted public catalogs, not the unrestricted web.
 3. Discovers catalog entries and records source identifiers, title, author, language, subjects, edition URL and the query that found them.
-4. Acquires plain-text files only from a source adapter with a specific public-domain evidence rule.
+4. Acquires bulk text and media only from allowlisted adapters with explicit source-level or file-level public-domain / CC0 candidate signals.
 5. Stores acquired originals in a batch quarantine directory and computes SHA-256 hashes.
 6. Writes JSONL candidate records, an acquisition manifest and an error log.
-7. Exposes outputs as GitHub Actions artifacts for review and later controlled admission.
+7. Exposes outputs as GitHub Actions artifacts for review and later controlled admission. The same miner can run large topic batches and acquire eligible image/media files; this is an expanded mode of the existing miner, not a second tool.
 
 ## Rights boundary
 
@@ -59,7 +59,7 @@ Studio research -> script -> storyboard -> voice -> render -> QA -> publish
 
 The initial full-text adapter uses the Gutendex catalog's `copyright=false` field as a **United States public-domain candidate signal only**. It is not a legal conclusion for Cambodia or any other jurisdiction. Retrieved text remains quarantined and is not eligible for publication until a human checks the underlying work, edition, source terms, jurisdiction and any separate contributions.
 
-English and Arabic Wikisource are discovery-only in this first release. They are useful for finding historical source works, including Arabic mathematics, but the work and the transcription must be checked separately before full-text acquisition. Wikibooks and other openly licensed sources are not treated as public domain.
+English and Arabic Wikisource are discovery-only. Wikimedia Commons supports bulk media discovery and optional quarantine acquisition only where the file's Commons metadata explicitly labels it Public domain or CC0. Smithsonian Open Access is an optional CC0-marked image adapter, disabled until its API key is configured. They are useful for finding historical source works, including Arabic mathematics, but the work and the transcription must be checked separately before full-text acquisition. Wikibooks and other openly licensed sources are not treated as public domain.
 
 No automatic admission to Atomic Estate substrate, no automatic script generation, and no automatic publication occur.
 
@@ -85,12 +85,29 @@ python product/youtube-production-studio/assets/substrate-miner/mine.py \
   --acquire-text
 ```
 
+
+
+To acquire candidate images and other media from Wikimedia Commons into the same batch quarantine, add `--acquire-media`:
+
+```bash
+python product/youtube-production-studio/assets/substrate-miner/mine.py \
+  --source commons-media \
+  --query "historical geometry diagrams" \
+  --query "Arabic mathematical manuscript diagrams" \
+  --limit 50 \
+  --acquire-media
+```
+
+For a mixed bulk run, repeat `--source` and `--query` arguments. Candidate text and media share one manifest, candidate index, quarantine and hash inventory. Smithsonian Open Access can be enabled in the source registry after setting the `SMITHSONIAN_API_KEY` GitHub Actions secret.
+
+**Bulk does not mean auto-cleared.** Commons Public Domain/CC0 labels and Smithsonian CC0 flags are discovery evidence, not blanket clearance of every underlying work, contributor, jurisdiction or embedded element. Acquired files remain quarantined until reviewed.
+
 ## Automated operation
 
 The `youtube-studio-substrate-miner.yml` workflow supports:
 - Daily scheduled discovery using a small baseline topic set.
 - Manual topic lists and bounded candidate counts.
-- Explicit opt-in for eligible text acquisition.
+- Explicit opt-in for eligible text and media acquisition.
 - Python compilation and contract tests before execution.
 - Output preservation as a GitHub Actions artifact.
 
@@ -103,7 +120,7 @@ Each batch contains:
 - `candidate-records.jsonl` — one normalized record per source work.
 - `acquisition-manifest.json` — batch parameters, timestamps, counts, hashes and rights boundary.
 - `acquisition-errors.json` — source/query failures.
-- `quarantine/` — optional original text files, each with a recorded SHA-256.
+- `quarantine/` — optional original text and media files, each with a recorded SHA-256.
 
 The output is a studio source asset. It is not an Atom registry, Cambridge coverage assertion, curriculum map or content license.
 
