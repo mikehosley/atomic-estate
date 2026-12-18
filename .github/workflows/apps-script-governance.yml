@@ -22,6 +22,6 @@ jobs:
       - name: Compile Apps Script capture tooling
         run: python -m py_compile scripts/apps-script/bulk_capture.py scripts/apps-script/validate_manifest.py
       - name: Test inventory parser
-        run: python -m unittest scripts/apps-script/test_bulk_capture.py
+        run: python -m unittest discover -s scripts/apps-script -p 'test_*.py'
       - name: Validate project register and preservation controls
         run: python scripts/apps-script/validate_manifest.py
