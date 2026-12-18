@@ -1,0 +1,26 @@
+{
+  "asset_id": "youtube-studio.substrate-miner",
+  "asset_version": "1.0.0",
+  "asset_type": "studio_function",
+  "owner": "Atomic Estate",
+  "studio": "YouTube Production Studio",
+  "status": "implemented_pending_ci_and_first_batch",
+  "entrypoint": "product/youtube-production-studio/assets/substrate-miner/mine.py",
+  "rationale": "Reusable, provenance-preserving source discovery and public-domain candidate acquisition for video and lesson production. Upstream of scripting and rendering; never self-clears rights or admits content to substrate.",
+  "inputs": [
+    "repeatable research queries",
+    "allowlisted source IDs",
+    "bounded result limit",
+    "explicit text-acquisition opt-in"
+  ],
+  "outputs": [
+    "candidate-records.jsonl",
+    "acquisition-manifest.json",
+    "acquisition-errors.json",
+    "quarantine/ source text when explicitly acquired"
+  ],
+  "rights_policy": "US public-domain candidate flag is not global clearance; human rights review required; Wikisource is discovery-only.",
+  "admission_policy": "No automatic Atom or substrate admission.",
+  "production_handoff": "Only reviewed and cleared assets may enter studio scripting, storyboard, voice, rendering or publication.",
+  "integrity": "SHA-256 for batch records and each acquired text file."
+}
