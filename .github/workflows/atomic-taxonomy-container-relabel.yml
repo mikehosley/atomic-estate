@@ -1,0 +1,36 @@
+name: Atomic Taxonomy one-shot container relabel
+
+on:
+  push:
+    branches:
+      - atomic-taxonomy-cutover
+    paths:
+      - 'scripts/taxonomy/apply_container_identity_migration.py'
+      - 'taxonomy/registries/container-identity-registry-v1.json'
+      - '.github/workflows/atomic-taxonomy-container-relabel.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atomic-taxonomy-container-relabel
+  cancel-in-progress: false
+
+jobs:
+  relabel:
+    if: github.ref_name == 'atomic-taxonomy-cutover'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out cutover branch
+        uses: actions/checkout@v4
+        with:
+          ref: atomic-taxonomy-cutover
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply and validate the registered 256-container identity migration
+        run: python scripts/taxonomy/apply_container_identity_migration.py
+        env:
+          GITHUB_REF_NAME: atomic-taxonomy-cutover
