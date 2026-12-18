@@ -25,7 +25,7 @@ class SnippetAttributionTests(unittest.TestCase):
     def test_legacy_code_is_preserved_as_opaque_string(self):
         record = base_record()
         record["attribution"] = {
-            "assessment_state":"attributed",
+            "assessment_state":"unknown",
             "legacy_author_refs":[{
                 "system_namespace":"legacy-author-system-v1",
                 "code_value":"  Ab-001/x  ",
