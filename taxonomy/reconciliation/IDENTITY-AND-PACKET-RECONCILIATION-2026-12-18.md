@@ -102,7 +102,8 @@ The corrected audit passed:
 - 4 local-file-of-record body hashes compared; 4 matched, 0 mismatched.
 - 252 external Google-Doc body hashes retained as source-document hashes and not incorrectly compared to local Markdown.
 - 256 whole-file SHA-256 digests computed.
-- 2 records still have no source_doc_id and remain local-source provenance cases.
+- 4 records are local-file-of-record cases: WA5ELAP2 and WA6ELAP2 have Google Doc IDs that identify placement volumes only; WA10ELYC3 and WA10ELYC4 have no Google Doc IDs.
+- 252 records retain external Google Doc body-hash references.
 - 0 audit errors.
 
 The one-shot migration script also recomputes and records whole-file SHA-256 after relabel, including file byte length, in the identity registry and manifest. External source-document body hashes are preserved with their original scope; they are not represented as whole-file hashes.
