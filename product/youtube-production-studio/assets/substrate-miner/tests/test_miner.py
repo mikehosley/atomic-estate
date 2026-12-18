@@ -47,7 +47,7 @@ class StudioSubstrateMinerTests(unittest.TestCase):
 
     def test_iiif_v2_and_v3_canvas_parsing(self):
         v2 = {"sequences": [{"canvases": [{"images": [{"resource": {"service": {"@id": "https://www.qdl.qa/iiif/image/abc"}}}]}]}]}
-        v3 = {"items": [{"items": [{"body": {"service": [{"id": "https://www.qdl.qa/iiif/image/xyz"}]}}]}]}
+        v3 = {"items": [{"items": [{"items": [{"body": {"service": [{"id": "https://www.qdl.qa/iiif/image/xyz"}]}}]}]}]}
         self.assertEqual(len(MINER.iiif_canvases(v2)), 1)
         self.assertEqual(MINER.iiif_image_service(MINER.iiif_canvases(v2)[0]), "https://www.qdl.qa/iiif/image/abc")
         self.assertEqual(MINER.iiif_image_service(MINER.iiif_canvases(v3)[0]), "https://www.qdl.qa/iiif/image/xyz")
