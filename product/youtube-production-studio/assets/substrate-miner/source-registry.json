@@ -262,9 +262,153 @@
           ],
           "rights_evidence": "QDL item page identifies Usage terms: Public Domain; the item is part of British Library Oriental Manuscripts.",
           "description": "Alternative 313-image digitization of al-Tusi's Arabic annotated Euclid Elements. QDL page directly exposes an official IIIF image URL and a download-image link."
+        },
+        {
+          "record_id": "Add-MS-23387-Euclid-Primary",
+          "title": "Taḥrīr kitāb uṣūl al-handasah wa-al-ḥisāb — al-Ṭūsī's annotated Euclid",
+          "date": "Copy completed 21 April 1258; al-Ṭūsī edition completed 10 December 1248",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "shelfmark": "Add MS 23387",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100023486658.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100022599883.0x000001/manifest",
+          "smoke_test_image_url": "https://iiif.qdl.qa/iiif/images/81055/vdc_100022599883.0x000001/Add%20MS%2023387_0279.jp2/full/!1200,1200/0/default.jpg",
+          "image_count": 452,
+          "folio_count": 216,
+          "subjects": [
+            "Euclid",
+            "Elements",
+            "Arabic mathematics",
+            "geometry",
+            "proof",
+            "constructions",
+            "mathematical diagrams",
+            "history of mathematics",
+            "marginalia",
+            "translation history"
+          ],
+          "contents_index": [
+            {
+              "book": 1,
+              "arabic": "المقالة الأولى",
+              "folios": "2v-38r"
+            },
+            {
+              "book": 2,
+              "arabic": "المقالة الثانية",
+              "folios": "38r-48r"
+            },
+            {
+              "book": 3,
+              "arabic": "المقالة الثالثة",
+              "folios": "48r-66v"
+            },
+            {
+              "book": 4,
+              "arabic": "المقالة الرابعة",
+              "folios": "66v-77v"
+            },
+            {
+              "book": 5,
+              "arabic": "المقالة الخامسة",
+              "folios": "77v-89v"
+            },
+            {
+              "book": 6,
+              "arabic": "المقالة السادسة",
+              "folios": "89v-107r"
+            },
+            {
+              "book": 7,
+              "arabic": "المقالة السابعة",
+              "folios": "107r-117v"
+            },
+            {
+              "book": 8,
+              "arabic": "المقالة الثامنة",
+              "folios": "117v-126r"
+            },
+            {
+              "book": 9,
+              "arabic": "المقالة التاسعة",
+              "folios": "126r-134r"
+            },
+            {
+              "book": 10,
+              "arabic": "المقالة العاشرة",
+              "folios": "134r-163v"
+            },
+            {
+              "book": 11,
+              "arabic": "المقالة الحادية عاشر",
+              "folios": "163v-182r"
+            },
+            {
+              "book": 12,
+              "arabic": "المقالة الثانية عاشر",
+              "folios": "182r-194v"
+            },
+            {
+              "book": 13,
+              "arabic": "المقالة الثالثة عاشر",
+              "folios": "194v-208r"
+            },
+            {
+              "book": 14,
+              "arabic": "المقالة الرابعة عاشر",
+              "folios": "208r-214r"
+            },
+            {
+              "book": 15,
+              "arabic": "المقالة الخامسة عاشر",
+              "folios": "214r-216v"
+            }
+          ],
+          "annotation_profile": {
+            "marginalia": "Many notes by various hands",
+            "languages_scripts": [
+              "Arabic",
+              "Syriac note on f. 43r",
+              "Karshuni note on f. 78r"
+            ],
+            "diagrams": "Numerous diagrams; red ink diagrams and rubricated headings",
+            "seals_folios": [
+              "2r",
+              "4r",
+              "38r",
+              "48r",
+              "66v",
+              "77v",
+              "89v",
+              "107r",
+              "117v",
+              "126r",
+              "134r",
+              "163v",
+              "182r",
+              "194r",
+              "194v",
+              "208r",
+              "214r",
+              "216r"
+            ]
+          },
+          "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain.",
+          "description": "452-image digitization of a 216-folio Arabic manuscript of al-Tusi's annotated Euclid. Complete fifteen-book folio index, extensive marginalia including Syriac and Karshuni notes, red-ink diagrams, colophon and seals. Selected as primary acquisition target over the later Delhi Arabic 1909 copy."
         }
       ],
-      "pilot_pages_per_record": 6
+      "pilot_pages_per_record": 6,
+      "primary_acquisition_target": "Add-MS-23387-Euclid-Primary",
+      "acquisition_strategy": {
+        "mode": "staged_full_volume",
+        "target_images": 452,
+        "stage_1": "Acquire IIIF manifest and normalize every canvas, page label, image service URL and sequence position; persist a full page inventory before downloading.",
+        "stage_2": "Run a small transport pilot across cover, title page, representative text/diagram page, marginalia folios 43r and 78r, Book X, and colophon.",
+        "stage_3": "If approved endpoints and transfer behavior are confirmed, acquire all 452 image views in bounded resumable batches; preserve original sequence and page labels.",
+        "stage_4": "Generate page-level SHA-256 manifest, OCR/transcription candidates, diagram crops, marginalia annotations and human-review queue.",
+        "stage_5": "Build folio-to-book-to-proposition index; reconcile Arabic proposition headings and diagrams with an independently sourced Euclid reference edition.",
+        "safety": "No access-control bypass. HTTP 403 stops acquisition and routes the source to an approved-access request or alternate official source."
+      }
     }
   ]
 }
