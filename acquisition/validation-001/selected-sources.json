@@ -1,0 +1,77 @@
+{
+  "validation_id": "MATH-VALIDATION-001",
+  "usas_version": "USAS-001",
+  "status": "selected_pending_private_intake_and_rights_review",
+  "selected_collections": [
+    {
+      "collection_id": "math-walsh-elementary-1895",
+      "archive_ref": "SL-MATH-0001",
+      "subject": "mathematics",
+      "title": "Walsh primary and elementary arithmetic source set",
+      "items": [
+        {
+          "internet_archive_identifier": "aprimaryarithme00walsgoog",
+          "title": "A Primary Arithmetic",
+          "author": "John Henry Walsh",
+          "publisher": "D. C. Heath",
+          "publication_year": 1895,
+          "catalogue_url": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/aprimaryarithme00walsgoog"
+        },
+        {
+          "internet_archive_identifier": "anelementaryari02walsgoog",
+          "title": "An Elementary Arithmetic",
+          "author": "John Henry Walsh",
+          "publisher": "D. C. Heath",
+          "publication_year": 1894,
+          "catalogue_url": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/anelementaryari02walsgoog"
+        }
+      ],
+      "rights_assessment": {
+        "candidate_status": "public_domain",
+        "publication_jurisdiction": "United States (to verify from title pages)",
+        "publication_date_basis": "Both catalogue records identify editions published before 1931.",
+        "evidence_url": "https://www.copyright.gov/circs/circ22.pdf",
+        "verification_state": "provisional_pending_title_page_and_local_jurisdiction_review"
+      },
+      "archive_state": "not_yet_downloaded",
+      "sha256": null
+    },
+    {
+      "collection_id": "math-heath-euclid-1908",
+      "archive_ref": "SL-MATH-0002",
+      "subject": "mathematics",
+      "title": "Heath 1908 edition of The Thirteen Books of Euclid's Elements (three-volume set)",
+      "items": [
+        {
+          "internet_archive_identifier": "thirteenbookseu02heibgoog",
+          "volume_identity": "pending item metadata verification"
+        },
+        {
+          "internet_archive_identifier": "thirteenbookseu00heibgoog",
+          "volume_identity": "pending item metadata verification"
+        },
+        {
+          "internet_archive_identifier": "thirteenbookseu03heibgoog",
+          "volume_identity": "pending item metadata verification"
+        }
+      ],
+      "bibliographic_control_url": "https://openlibrary.org/books/OL7010624M/The_thirteen_books_of_Euclid%27s_Elements",
+      "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:The_thirteen_books_of_Euclid%27s_Elements_Volume_I.pdf",
+      "rights_assessment": {
+        "candidate_status": "public_domain",
+        "publication_year": 1908,
+        "translator": "Thomas Little Heath",
+        "translator_death_year": 1940,
+        "verification_state": "provisional_pending_each_volume_title_page_and_jurisdiction_review"
+      },
+      "archive_state": "not_yet_downloaded",
+      "sha256": null
+    }
+  ],
+  "hard_stops": [
+    "Do not publish a USAS collection manifest until the archive exists and its exact bytes have a computed SHA-256.",
+    "Do not classify an item as approved_redistribution solely because an aggregator labels access as open.",
+    "Do not infer Heath volume identity from item identifier ordering; inspect each item.",
+    "Do not place source scans, OCR, archive paths, Drive IDs, or private storage references in the public repository."
+  ]
+}
