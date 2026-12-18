@@ -1,7 +1,7 @@
 {
   "register_id": "AT-ESTATE-RECON-001",
   "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "baseline_open",
   "generated_at": "2026-12-18",
   "canonical_repository": "mikehosley/atomic-estate",
@@ -560,6 +560,40 @@
       ],
       "disposition": "RECONCILE",
       "next_action": "Census legacy ASB-PACKET-1 records; build packet/asset emitters and validators; run one voice pilot in shadow mode; locate external tarballs and inventory them before any extraction or migration."
+    },
+    {
+      "id": "REC-0020",
+      "component": "First-class snippet object model and snippet-level signaling",
+      "domain": "core_architecture",
+      "systems": [
+        "mikehosley/atomic-estate"
+      ],
+      "status": "proposed_contracts_committed_on_reconciliation_branch",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "path": "governance/architecture/ATOMIC_FIRST_CLASS_SNIPPET_MODEL.md",
+          "detail": "Defines snippets as independently identifiable, typed, addressable objects that may be content, information, events, requests, instructions, evidence, decisions, media segments, or other declared object kinds; distinguishes snippets from Atoms, Assets, Messages, Packets, and response series."
+        },
+        {
+          "path": "governance/schemas/snippet.schema.json",
+          "detail": "Adds a Draft 2020-12 schema for stable snippet identity, type/version, status, payload reference, lineage, locators, intention, destination, context, rights/privacy/safety, and integrity."
+        },
+        {
+          "path": "governance/architecture/ATOMIC_PACKET_SWITCHING_ARCHITECTURE.md",
+          "detail": "Integrates snippet-level addressing and signaling into packet-switching architecture; signals may address messages or individual snippets, and snippets may originate, participate in, or result from response series."
+        }
+      ],
+      "dependencies": [
+        "REC-0001",
+        "REC-0002",
+        "REC-0019",
+        "typed reference registry",
+        "response-series signaling contract",
+        "snippet schema validation"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Define and validate response-series signal and instance contracts; inventory candidate snippet populations; pilot snippet-level addressing on synthetic learner-response and scheduled media-production flows without changing production behavior."
     }
   ],
   "repositories_observed": [
@@ -614,5 +648,6 @@
     "production pipeline and rendered assets",
     "operational tooling and credentials",
     "publishing, governance, reporting, and succession"
-  ]
+  ],
+  "updated_at": "2026-12-18"
 }
