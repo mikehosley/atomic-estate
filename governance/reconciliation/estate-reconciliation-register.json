@@ -1,7 +1,7 @@
 {
   "register_id": "AT-ESTATE-RECON-001",
   "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "status": "baseline_open",
   "generated_at": "2026-12-18",
   "canonical_repository": "mikehosley/atomic-estate",
@@ -707,6 +707,49 @@
       ],
       "disposition": "RECONCILE",
       "next_action": "Add schema validation fixtures and CI; define response-series instance/event persistence and implement an idempotent router/scheduler behind shadow mode before production activation."
+    },
+    {
+      "id": "REC-0024",
+      "component": "Teacher-first K–12 Masterclass guide experience and choice architecture",
+      "domain": "teacher_product_experience",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop",
+        "mikehosley/what-in-the-world-happened-to-mathematics"
+      ],
+      "status": "experience_spec_committed_source_guide_contract_preserved",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/README.md",
+          "detail": "New teacher-guide landing page and six-second short-form video concept."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/TEACHER-GUIDE-EXPERIENCE-v2.md",
+          "detail": "Teacher-facing guide experience with choice board, four teaching routes, voice/text options, progress evidence states and flexible teaching rhythm."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/K12-MASTERCLASS-TEACHING-STANDARD-v1.md",
+          "detail": "Existing authoritative teaching standard retained as instructional, calendar, student-material and assessment authority."
+        },
+        {
+          "ref": "mikehosley/atomic-estate-workshop@master",
+          "path": "docs/teacher-guide-cambridge-primary/production-register.json",
+          "detail": "Existing Stage 1–6 guide production register read as source inventory; counts and source records are not rewritten by this experience layer."
+        }
+      ],
+      "dependencies": [
+        "lesson preamble source records",
+        "authoritative academic calendar",
+        "student material links",
+        "assessment and rubric evidence",
+        "private learner progress data boundary"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Build the interactive teacher cockpit against verified lesson/preamble/calendar sources; connect choice selections to lesson-level adaptation records and keep private learner progress outside public Git."
     }
   ],
   "repositories_observed": [
