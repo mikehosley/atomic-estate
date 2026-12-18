@@ -1,0 +1,42 @@
+name: Teacher Studio checks
+
+on:
+  push:
+    branches:
+      - reconciliation/estate-wide-baseline-2026-12-18
+    paths:
+      - 'product/masterclass/teacher-studio/**'
+      - '.github/workflows/teacher-studio-checks.yml'
+  pull_request:
+    paths:
+      - 'product/masterclass/teacher-studio/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static-app-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: node --check product/masterclass/teacher-studio/studio.js
+      - name: Check app entry points
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          root = Path("product/masterclass/teacher-studio")
+          html = (root / "index.html").read_text(encoding="utf-8")
+          js = (root / "studio.js").read_text(encoding="utf-8")
+          css = (root / "studio.css").read_text(encoding="utf-8")
+          required_html = ['id="navigation"', 'id="view-builder"', 'id="view-evidence"', 'studio.css', 'studio.js']
+          required_js = ['function saveLesson', 'function renderEvidence', 'function backup', 'localStorage']
+          missing = [x for x in required_html if x not in html] + [x for x in required_js if x not in js]
+          if missing or not css.strip():
+              raise SystemExit(f"Teacher Studio static check failed: {missing}")
+          print("Teacher Studio entry points and core functions found.")
+          PY
