@@ -1,8 +1,8 @@
-# Workforce Onboarding and Accredited-Compilation Standard v1
+# Compendium, Showcase and Studio — Operating Standard v1
 
 **Status:** Operating standard — initial issue; implementation and external accreditation evidence remain in progress.  
 **Authority:** Subordinate to `architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md`, existing canonical Atom schemas, source-specific governance and explicit owner rulings.  
-**Purpose:** Stabilize the existing asset collection as a traceable, scalable workforce learning and onboarding system.
+**Purpose:** Establish the existing body of work as an organized compendium, a public- or permission-controlled showcase, and a working studio for assembling, refining, testing and producing new work from existing assets. Onboarding across money, teachers, audiences and every other participant is a core operating function within that larger environment.
 
 ## 1. Governing decision
 
@@ -63,7 +63,7 @@ Every objective must state:
 
 Objectives such as “understand the system” or “be familiar with the process” are insufficient unless converted into observable performance.
 
-## 4. Workforce progression
+## 4. Teacher and workforce progression
 
 Use these stages as a common progression. A source programme may add role-specific stages without changing the canonical knowledge layer.
 
@@ -79,9 +79,14 @@ Use these stages as a common progression. A source programme may add role-specif
 
 Allowed competency states are `NOT_ASSESSED`, `NOT_YET_MET`, `IN_PRACTICE`, `DEMONSTRATED`, `REASSESSMENT_REQUIRED`, and `EXPIRED`. Delivery, attendance, engagement and completion must never be treated as proof of competence.
 
-## 5. 24/7 learning and operations schedule
+## 5. 24/7 compendium, showcase, studio and support operations
 
-### Continuous learner access
+### Continuous access
+
+- The compendium, approved showcase materials, studio workflows, learning materials, diagnostics, practice and help documentation are available on demand, 24 hours a day, subject to platform availability and access rights.
+- Each audience sees only the materials, tools and records authorized for its role and purpose.
+- Commercial entry points, payments and account actions must disclose their terms and use approved secure services; the studio must not imply that access is free or paid where the offer does not say so.
+- Learners may start, pause and resume without losing validated progress.
 
 - Learning materials, diagnostics, practice and help documentation are available on demand, 24 hours a day, subject to platform availability.
 - Learners may start, pause and resume without losing validated progress.
@@ -107,7 +112,7 @@ A 24/7 learner service does not imply a 24/7 staffed assessor desk. Publish a re
 
 No schedule may invent staffing or guarantee response times that have not been operationally funded and tested.
 
-## 6. Scale and collection management
+## 6. Scale, collection and studio management
 
 The collection scales by adding validated source-backed compilations and role pathways, not by copying source content into new repositories.
 
@@ -164,4 +169,4 @@ This document establishes the operating standard; it does not certify that the r
 
 The existing Atomic Estate governance register records production blockers and keeps release status at `HOLD`. Existing subject repositories also disclose incomplete mappings, content gaps and review requirements. Those facts remain binding. Each compilation must inherit the relevant blockers from its source assets and may narrow scope only through an evidence-backed decision.
 
-**Initial target:** establish one internally quality-assured, source-traceable onboarding compilation and prove the 24/7 operating model before scaling the collection.
+**Initial target:** establish a navigable, source-traceable compendium; a credible showcase; a functioning studio workflow; and complete, tested onboarding journeys for the first selected teacher, audience and commercial use cases before scaling.
