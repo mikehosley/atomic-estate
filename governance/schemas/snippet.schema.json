@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:atomic-estate:schema:snippet:0.3.0",
+  "$id": "urn:atomic-estate:schema:snippet:0.3.1",
   "title": "Atomic Taxonomy Snippet",
   "description": "A first-class typed and addressable object with explicit attribution assessment and mandatory signaling declaration. A snippet is not automatically an Atom, Asset, executable command, or message.",
   "type": "object",
@@ -372,6 +372,7 @@
             "PUBLICATION",
             "SUBSTRATE",
             "POLICY",
+            "SIGNAL",
             "RESPONSE_SERIES",
             "OTHER",
             "PERSON",
