@@ -1,0 +1,73 @@
+{
+  "packet_id": "AE-ENG-Y1-WA1ELAP1-REC-001",
+  "product": "Atomic Estate English Masterclass",
+  "subject": "English",
+  "grade": "Year 1",
+  "stage": "Cambridge Primary Stage 1 / Grade 1 learner audience; WA1ELAP1 source anchor",
+  "lesson_id": "WA1ELAP1",
+  "lesson_title": "Break a spoken word into its sounds",
+  "atom_ids": ["WA1ELAP1"],
+  "source_paths": [
+    "containers/year-01/elap/container--year-01--elap--bank--wa1elap1.md",
+    "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap1.md",
+    "canonical/spine/elap_44_phonemes.json"
+  ],
+  "script_path": "studio/english/packets/WA1ELAP1/recording-script.md",
+  "scene_count": 8,
+  "scenes": [
+    {"scene_id": "SC-01", "title": "Listen first"},
+    {"scene_id": "SC-02", "title": "One sound, one counter"},
+    {"scene_id": "SC-03", "title": "Your turn: simple words"},
+    {"scene_id": "SC-04", "title": "Keep the end sounds"},
+    {"scene_id": "SC-05", "title": "Two more words"},
+    {"scene_id": "SC-06", "title": "Fix it when a sound goes missing"},
+    {"scene_id": "SC-07", "title": "Teacher diagnostic check"},
+    {"scene_id": "SC-08", "title": "What happens next"}
+  ],
+  "recording_scope": "INTERNAL_PILOT_ONLY",
+  "studio_status": "STUDIO_READY",
+  "commercial_release_status": "HOLD",
+  "media_policy": {
+    "voice": "Original narration; performer/provider usage consent must be recorded before session",
+    "visuals": "Original simple counters and prompt graphics only",
+    "third_party_media": "EXCLUDED",
+    "music": "NONE",
+    "stock_footage": "NONE",
+    "fonts": "Use studio/system default; do not bundle third-party font assets"
+  },
+  "gates": {
+    "source_files_present": "PASS",
+    "source_instruction_extracted": "PASS",
+    "atom_identity_preserved": "PASS",
+    "curriculum_claim_bounded": "PASS",
+    "full_narration_present": "PASS",
+    "scene_storyboard_present": "PASS",
+    "learner_response_key_present": "PASS",
+    "non_video_teacher_path_present": "PASS",
+    "third_party_media_excluded": "PASS",
+    "internal_pilot_scope_defined": "PASS",
+    "performer_consent": "REQUIRED_BEFORE_SESSION",
+    "independent_instructional_signoff": "REQUIRED_BEFORE_COMMERCIAL_RELEASE",
+    "commercial_rights_review": "REQUIRED_BEFORE_COMMERCIAL_RELEASE",
+    "caption_timing": "AFTER_RECORDING",
+    "final_media_qa": "AFTER_RECORDING"
+  },
+  "recording_handoff": {
+    "audio_capture": "Isolated clean narration track plus scene-specific pickups",
+    "transcript": "Use approved recording-script.md; align final transcript to scene IDs",
+    "response_pauses": "Preserve all learner response windows; do not cover with music",
+    "deliverables": [
+      "raw_voice_takes",
+      "edited_voice_master",
+      "scene_aligned_transcript",
+      "caption_file",
+      "original_graphics",
+      "editable_project",
+      "final_export",
+      "sha256_manifest"
+    ],
+    "file_naming": "AE-ENG-Y1-WA1ELAP1-REC-001_SCENE-XX_TAKE-YY"
+  },
+  "version": "1.0.0",
+  "source_commit": "main@2026-12-18 repository read-back; packet created on feat/english-studio-factory"
+}
