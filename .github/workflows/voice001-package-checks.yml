@@ -1,0 +1,24 @@
+name: VOICE-001 package checks
+on:
+  push:
+    branches:
+      - voice/voice-001-gpt-sovits-v2-execution
+    paths:
+      - pipeline/voice001/**
+      - .github/workflows/voice001-package-checks.yml
+  pull_request:
+    paths:
+      - pipeline/voice001/**
+      - .github/workflows/voice001-package-checks.yml
+jobs:
+  contract-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile package
+        run: python -m compileall -q pipeline/voice001
+      - name: Run contract tests
+        run: python -m unittest discover -s pipeline/voice001/tests -v
