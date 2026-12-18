@@ -144,12 +144,16 @@ def discover_mediawiki(source: dict, query: str, limit: int) -> list[dict]:
     return records
 
 
-def download_asset(url: str, target: Path, allowed_hosts: set[str]) -> dict:
+def download_asset(url: str, target: Path, allowed_hosts: set[str], max_bytes: int = MAX_TEXT_BYTES * 4) -> dict:
     parsed = urlparse(url)
     if parsed.scheme != 'https' or (parsed.hostname or '').lower() not in allowed_hosts:
         raise ValueError('Asset URL must be HTTPS')
     response = SESSION.get(url, timeout=TIMEOUT_SECONDS, stream=True)
     response.raise_for_status()
+    final = urlparse(response.url)
+    if final.scheme != 'https' or (final.hostname or '').lower() not in allowed_hosts:
+        response.close()
+        raise ValueError('Redirect target failed HTTPS host allowlist')
     target.parent.mkdir(parents=True, exist_ok=True)
     total = 0
     hasher = hashlib.sha256()
@@ -157,7 +161,7 @@ def download_asset(url: str, target: Path, allowed_hosts: set[str]) -> dict:
         for chunk in response.iter_content(262144):
             if not chunk: continue
             total += len(chunk)
-            if total > MAX_TEXT_BYTES * 4: raise ValueError('Asset exceeds 100 MB limit')
+            if total > max_bytes: raise ValueError(f'Asset exceeds {max_bytes} byte safety limit')
             hasher.update(chunk)
             stream.write(chunk)
     return {'content_acquired': True, 'content_path': str(target), 'content_sha256': hasher.hexdigest(), 'content_bytes': total}
@@ -209,8 +213,46 @@ def discover_smithsonian(source: dict, query: str, limit: int, acquire: bool, ou
     return records
 
 
+def iiif_canvases(manifest: dict) -> list[dict]:
+    """Read IIIF Presentation 2 or 3 canvases without assuming one version."""
+    if manifest.get("sequences"):
+        return (manifest.get("sequences") or [{}])[0].get("canvases", [])
+    return manifest.get("items", []) or []
+
+
+def iiif_image_service(canvas: dict) -> str | None:
+    # IIIF Presentation 2
+    images = canvas.get("images") or []
+    if images:
+        resource = images[0].get("resource") or {}
+        services = resource.get("service") or {}
+        if isinstance(services, list):
+            services = services[0] if services else {}
+        service_id = services.get("@id") or services.get("id")
+        if service_id:
+            return service_id.rstrip("/")
+        body_id = resource.get("@id") or resource.get("id")
+        if body_id:
+            return body_id.rsplit("/", 1)[0]
+    # IIIF Presentation 3
+    for annotation_page in canvas.get("items") or []:
+        for annotation in annotation_page.get("items") or []:
+            body = annotation.get("body") or {}
+            services = body.get("service") or []
+            if isinstance(services, dict):
+                services = [services]
+            if services:
+                service_id = services[0].get("id") or services[0].get("@id")
+                if service_id:
+                    return service_id.rstrip("/")
+            body_id = body.get("id") or body.get("@id")
+            if body_id:
+                return body_id.rsplit("/", 1)[0]
+    return None
+
+
 def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Path) -> list[dict]:
-    query_terms = set(re.findall(r"[a-z0-9]+", query.lower()))
+    query_terms = [term for term in re.findall(r"[a-z0-9]+", query.lower()) if term not in {"arabic", "mathematics", "math"}]
     records = []
     for seed in source.get("seed_records", []):
         haystack = " ".join([seed.get("title", ""), seed.get("description", ""), " ".join(seed.get("subjects", []))]).lower()
@@ -221,21 +263,40 @@ def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Pa
             "source_record_id": seed["record_id"], "title": seed["title"],
             "language": seed.get("language", "Arabic"), "date": seed.get("date"),
             "holding_institution": seed.get("holding_institution"),
-            "source_url": seed["record_url"], "download_url": seed["download_url"],
+            "source_url": seed["record_url"], "iiif_manifest_url": seed["manifest_url"],
             "subjects": seed.get("subjects", []), "rights_evidence": seed.get("rights_evidence"),
+            "rights_evidence_url": seed["record_url"],
             "rights_status": "SOURCE_MARKED_PUBLIC_DOMAIN_CANDIDATE",
             "reuse_status": "HOLD_FOR_HUMAN_REVIEW", "content_acquired": False,
             "query": query, "discovered_at": datetime.now(timezone.utc).isoformat(),
-            "rights_note": "QDL record explicitly states Public Domain; retain record-level evidence and review scan, embedded contributions, jurisdiction and QDL terms before release."
+            "rights_note": "QDL record states Public Domain. Each downloaded image remains quarantined; review exact record, page, embedded contributions, jurisdiction and QDL terms before release."
         }
-        if acquire:
-            try:
-                saved = download_asset(seed["download_url"], output / "quarantine" / "qdl" / (slug(seed["record_id"]) + ".pdf"), {"www.qdl.qa", "qdl.qa"})
-                rec.update(saved)
-                rec["content_path"] = str(Path(saved["content_path"]).relative_to(output))
-                rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
-            except Exception as exc:
-                rec["acquisition_error"] = str(exc)[:400]
+        try:
+            manifest = get_json(seed["manifest_url"])
+            canvases = iiif_canvases(manifest)
+            rec["manifest_version"] = manifest.get("type") or manifest.get("@type")
+            rec["manifest_canvas_count"] = len(canvases)
+            rec["acquired_pages"] = []
+            if acquire:
+                for page_index, canvas in enumerate(canvases[:source.get("pilot_pages_per_record", 8)]):
+                    service = iiif_image_service(canvas)
+                    if not service:
+                        continue
+                    image_url = service + "/full/1600,/0/default.jpg"
+                    target = output / "quarantine" / "qdl" / slug(seed["record_id"]) / f"page-{page_index+1:04d}.jpg"
+                    saved = download_asset(image_url, target, {"www.qdl.qa", "qdl.qa"}, max_bytes=20_000_000)
+                    rec["acquired_pages"].append({
+                        "canvas_id": canvas.get("id") or canvas.get("@id"),
+                        "page_index": page_index + 1,
+                        "content_path": str(Path(saved["content_path"]).relative_to(output)),
+                        "content_sha256": saved["content_sha256"],
+                        "content_bytes": saved["content_bytes"]
+                    })
+                rec["content_acquired"] = bool(rec["acquired_pages"])
+                if rec["content_acquired"]:
+                    rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
+        except Exception as exc:
+            rec["acquisition_error"] = str(exc)[:500]
         records.append(rec)
         if len(records) >= limit:
             break
@@ -306,7 +367,7 @@ def main() -> int:
                     "path": str(file.relative_to(output)),
                     "sha256": sha256(content),
                     "bytes": len(content),
-                    "rights_status": "QUARANTINED_US_PD_CANDIDATE",
+                    "rights_status": "QUARANTINED_CANDIDATE_REQUIRES_REVIEW",
                 })
 
     manifest = {
