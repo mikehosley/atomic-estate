@@ -30,6 +30,58 @@ SESSION.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json,te
 def sha256(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
+MATH_TAG_RULES = {
+    "number_and_operations": ("arithmetic", "number", "whole number", "multiplication", "division", "addition", "subtraction", "place value"),
+    "fractions_decimals_percentages": ("fraction", "decimal", "percent", "ratio"),
+    "algebra": ("algebra", "al-jabr", "equation", "equations", "polynomial", "cubic"),
+    "geometry": ("geometry", "euclid", "geometric", "quadrant", "mensuration"),
+    "measurement": ("measurement", "measure", "length", "area", "volume"),
+    "trigonometry": ("trigonometry", "sine", "cosine", "tangent"),
+    "functions_and_graphs": ("function", "graph", "coordinate"),
+    "statistics": ("statistics", "mean", "median", "data"),
+    "probability": ("probability", "chance"),
+    "calculus": ("calculus", "derivative", "integral"),
+    "number_theory": ("number theory", "prime", "divisibility"),
+    "mathematical_astronomy": ("astronomy", "astrolabe", "quadrant"),
+}
+MATH_MARKERS = ("mathemat", "math ", "maths", "arithmetic", "algebra", "geometry", "euclid", "calculus", "trigonometry", "number theory", "fractions", "quadrant", "equation")
+
+
+def apply_domain_tags(record: dict) -> dict:
+    """Attach shared, language-neutral subject tags to every mathematics candidate."""
+    raw_languages = record.get("languages") or record.get("language") or []
+    if isinstance(raw_languages, str):
+        raw_languages = [raw_languages]
+    subjects = record.get("subjects") or []
+    if isinstance(subjects, str):
+        subjects = [subjects]
+    query = record.get("query") or ""
+    searchable = " ".join(str(value) for value in [
+        record.get("title") or "", record.get("snippet") or "", query,
+        *subjects, *(record.get("bookshelves") or []),
+    ]).lower()
+    topics = sorted({
+        tag for tag, markers in MATH_TAG_RULES.items()
+        if any(marker in searchable for marker in markers)
+    })
+    is_math = bool(topics) or any(marker in searchable for marker in MATH_MARKERS)
+    if not is_math:
+        return record
+    record["tags"] = {
+        "domain": ["mathematics"],
+        "topics": topics or ["mathematics_unspecified"],
+        "source_language": [str(value).lower() for value in raw_languages] or ["unknown"],
+        "source_form": [record.get("asset_type") or "catalogue_record"],
+        "stage_candidates": [],
+        "rights_state": [record.get("rights_status") or "unknown"],
+        "acquisition_state": ["acquired_to_quarantine" if record.get("content_acquired") else "discovery_only"],
+        "completeness_state": "unknown",
+        "evidence_confidence": "automated_metadata_tag; human_review_required",
+    }
+    record["domain_classification"] = "mathematics"
+    record["tagging_policy"] = "AE-MATH-SUBSTRATE-REGISTRY-1.0"
+    return record
+
 
 def slug(value: str) -> str:
     return re.sub(r"[^A-Za-z0-9._-]+", "-", value).strip("-._")[:90] or "untitled"
@@ -393,7 +445,11 @@ def main() -> int:
     for item in candidates:
         unique[(item["source_id"], item["source_record_id"])] = item
     ordered = sorted(unique.values(), key=lambda item: (item["source_id"], item["source_record_id"]))
+    math_candidate_count = 0
     for item in ordered:
+        apply_domain_tags(item)
+        if item.get("domain_classification") == "mathematics":
+            math_candidate_count += 1
         item["selection_evaluation"] = evaluate_candidate(item)
     records_bytes = "".join(
         json.dumps(item, ensure_ascii=False, sort_keys=True) + "\n" for item in ordered
@@ -422,6 +478,8 @@ def main() -> int:
         "queries": args.query,
         "sources": selected,
         "candidate_count": len(ordered),
+        "mathematics_candidate_count": math_candidate_count,
+        "mathematics_tagging_policy": "AE-MATH-SUBSTRATE-REGISTRY-1.0",
         "error_count": len(errors),
         "acquisition_failure_count": sum(1 for item in ordered if item.get("acquisition_error")),
         "source_access_denied_count": sum(1 for item in ordered if item.get("source_access_status") == "HTTP_403_ACCESS_DENIED"),
@@ -444,6 +502,7 @@ def main() -> int:
     )
     print(json.dumps({
         "candidate_count": len(ordered),
+        "mathematics_candidate_count": math_candidate_count,
         "acquired_file_count": len(acquired_files),
         "acquisition_failure_count": sum(1 for item in ordered if item.get("acquisition_error")),
         "source_access_denied_count": sum(1 for item in ordered if item.get("source_access_status") == "HTTP_403_ACCESS_DENIED"),
