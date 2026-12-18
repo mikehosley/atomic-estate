@@ -25,8 +25,9 @@
       "path": "containers/senior-examination/exam/container--senior-examination--exam--draft-intake--int-ielts-exam.md",
       "source": {
         "source_doc_id": "1OPksxUQj28w6z6c8dAny6V4fploHFaBJlxQoiY0me2Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c04cea1152e1ab880f28393a957bff23be0777f26505ab0396ca17c5d14ee5d0",
@@ -54,8 +55,9 @@
       "path": "containers/senior-examination/list/container--senior-examination--list--draft-intake--int-ielts-list.md",
       "source": {
         "source_doc_id": "1OPksxUQj28w6z6c8dAny6V4fploHFaBJlxQoiY0me2Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4b90197e249ef364f5fc0842b202f0a96b3fb3571e5a7943254ab0a35e4cf629",
@@ -83,8 +85,9 @@
       "path": "containers/senior-examination/read/container--senior-examination--read--draft-intake--int-ielts-read.md",
       "source": {
         "source_doc_id": "1OPksxUQj28w6z6c8dAny6V4fploHFaBJlxQoiY0me2Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "72a919d716760c339260d65b3cfaeb46cc979e298f7e12e635e9212ebfb4f022",
@@ -112,8 +115,9 @@
       "path": "containers/senior-examination/speak/container--senior-examination--speak--draft-intake--int-ielts-speak.md",
       "source": {
         "source_doc_id": "1OPksxUQj28w6z6c8dAny6V4fploHFaBJlxQoiY0me2Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ce7fe1122d3c71a1fc5e3599a1f1167b86d79c58f2b0d3143750266a634d2848",
@@ -141,8 +145,9 @@
       "path": "containers/senior-examination/writ/container--senior-examination--writ--draft-intake--int-ielts-writ.md",
       "source": {
         "source_doc_id": "1OPksxUQj28w6z6c8dAny6V4fploHFaBJlxQoiY0me2Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e57dd258f5621d6afeb0609a8feebbd502c4542f751003b07198ee074f4763ac",
@@ -170,8 +175,9 @@
       "path": "containers/year-01/elai/container--year-01--elai--bank--wa1elai1.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0c8c452c344ff7059aac239dec96aab6c8ae8ceda91ac11fd7304014c49f7748",
@@ -199,8 +205,9 @@
       "path": "containers/year-01/elai/container--year-01--elai--bank--wa1elai2.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "24a6d476973abd9ced1cfcbb1c2e4e8628850c8faacfb80c248b13e9a3f816d8",
@@ -228,8 +235,9 @@
       "path": "containers/year-01/elala/container--year-01--elala--bank--wa1elala1.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a447e108307a7dbc2dde65cf7cd7a943397fea2548a322f928f63cf37e8ca830",
@@ -257,8 +265,9 @@
       "path": "containers/year-01/elala/container--year-01--elala--bank--wa1elala2.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f5c4e750db1d83a4a1aa79589126dc7f6659fb5265400effe2267b9f6d6e6204",
@@ -286,8 +295,9 @@
       "path": "containers/year-01/elala/container--year-01--elala--bank--wa1elala3.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1d8647111b994cfe4910d953ea7dcb0771b52d8232e3b14c9a09289ae34fc1c0",
@@ -315,8 +325,9 @@
       "path": "containers/year-01/elala/container--year-01--elala--bank--wa1elala4.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "9c14e402e676b68fca43f4e3034592c0e4bac3282a12ae51d19056baea63e680",
@@ -344,8 +355,9 @@
       "path": "containers/year-01/elala/container--year-01--elala--bank--wa1elala5.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "3389986d6aea2e06c5155371af64c71bd8216c4d12390fd5405e1835656b900a",
@@ -373,8 +385,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap1.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "bc2cdb877cc3d5d4949d4efc14af90fd13946b6cb76175af4bff122bd1165bd2",
@@ -402,8 +415,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap2.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c638cbd33c5e09be0c26f3bee84b63f0550d30dc933f1b61e034c0690a9fa99a",
@@ -431,8 +445,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap3.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2ba8d4dc5487fb16a2c31d4383eec80c8d04de0ea8468649055b2ee95d5e4439",
@@ -460,8 +475,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap4.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2f88971dc86953367cf2f51532521fd5934439b3b81deef477ca170fc7741937",
@@ -489,8 +505,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap5.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c9b58c650ef011a865054914ed85a8afa8d9822060318d745234c71373848194",
@@ -518,8 +535,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap6.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "45d180e014de7c86748a615e5326dd3263d02c15a56681be37b474b1982f9c3e",
@@ -547,8 +565,9 @@
       "path": "containers/year-01/elap/container--year-01--elap--bank--wa1elap7.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0ce249df92347794276943f3152c298744063839c26ccb752abd025430b10782",
@@ -576,8 +595,9 @@
       "path": "containers/year-01/elat/container--year-01--elat--bank--wa1elat1.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a875e4c40908241dfdc62919064ee814881d667590b99e64af9e866ff4029d15",
@@ -605,8 +625,9 @@
       "path": "containers/year-01/elat/container--year-01--elat--bank--wa1elat2.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4e193bed7695e56ec8e0f4c08247be68ca7fa78aa6d948aea0626c146cd8ce0b",
@@ -634,8 +655,9 @@
       "path": "containers/year-01/elat/container--year-01--elat--bank--wa1elat3.md",
       "source": {
         "source_doc_id": "1pSm04D7n-MaTS4Qo47faVAUOmFvCtOot9u-cjpmHO9Y",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "af3eb4586ea2f0544afbb660084121ad79c088fb22f0eee6d399849abeb3e36e",
@@ -663,8 +685,9 @@
       "path": "containers/year-01/elico/container--year-01--elico--bank--wa1elico1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ee034bb7674939cf492ce531a2ace48430c91e00c9bf860f4acffae82023103e",
@@ -692,8 +715,9 @@
       "path": "containers/year-01/elicr/container--year-01--elicr--bank--wa1elicr1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e49a0f5f171658196bad3fe9251ed8aa5bd9433bcdbe37905b5b9642d25d775a",
@@ -721,8 +745,9 @@
       "path": "containers/year-01/elien/container--year-01--elien--bank--wa1elien1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "355fd998ef6ba17cc1637a7e5943415f4b19fefa9ab34397acf663ce4b262f87",
@@ -750,8 +775,9 @@
       "path": "containers/year-01/eliex/container--year-01--eliex--bank--wa1eliex1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e61501dcefeefca70499b22ea5a03c23bb7855d015947ff1f625d1d628ae676e",
@@ -779,8 +805,9 @@
       "path": "containers/year-01/eliex/container--year-01--eliex--bank--wa1eliex2.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "684221d1bd27d4d06196c82a9f5d955f3cbe9415fe2e1fc82d6739e582e262d9",
@@ -808,8 +835,9 @@
       "path": "containers/year-01/elya/container--year-01--elya--bank--wa1elya1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "3158e85d5c37443b169332fa980fd84fdadb411c538c831ac019dee74bbb0d82",
@@ -837,8 +865,9 @@
       "path": "containers/year-01/elya/container--year-01--elya--bank--wa1elya2.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "92a1051b99290f69b684bdfabbaac5ace20b8412c366cce8e6a5fb5a890c334c",
@@ -866,8 +895,9 @@
       "path": "containers/year-01/elya/container--year-01--elya--bank--wa1elya3.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "dc3ece81c8a6e2a40fd5a948e0c1fb305463b83896dcea1b719e60c0e8b69557",
@@ -895,8 +925,9 @@
       "path": "containers/year-01/elyc/container--year-01--elyc--bank--wa1elyc1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "019cdaeb976420a6b9830e7aabb1329f6d87a9097c51102f61a58de77d591605",
@@ -924,8 +955,9 @@
       "path": "containers/year-01/elyc/container--year-01--elyc--bank--wa1elyc2.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "eb335d409313706feeb0d685e0709d03bacd2ca5f354c16b0efef2135f23c8da",
@@ -953,8 +985,9 @@
       "path": "containers/year-01/elyc/container--year-01--elyc--bank--wa1elyc3.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "3b6f2bc3de09027cb8a269cc55b9450b65941f1d317c410133c4aaeb800c16a0",
@@ -982,8 +1015,9 @@
       "path": "containers/year-01/elyc/container--year-01--elyc--bank--wa1elyc4.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "930732d6960b16ab7548df0289444bf38dbc9e754518a2b4277a9ab7117930f6",
@@ -1011,8 +1045,9 @@
       "path": "containers/year-01/elyi/container--year-01--elyi--bank--wa1elyi1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "86830df733c8738c2d3ef72a049ec39b6cfddf984f7c86a4e375f6d26aee7c29",
@@ -1040,8 +1075,9 @@
       "path": "containers/year-01/elyt/container--year-01--elyt--bank--wa1elyt1.md",
       "source": {
         "source_doc_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "61f8261849dd91000e017b4f422d95c8395c48c9895530768be99e71e44b0946",
@@ -1069,8 +1105,9 @@
       "path": "containers/year-02/elai/container--year-02--elai--bank--wa2elai1.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0fe7b2070ee55127a305c3973e7e3b3cf7cc08f05dedb936561b9a87010ee35f",
@@ -1098,8 +1135,9 @@
       "path": "containers/year-02/elai/container--year-02--elai--bank--wa2elai2.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8b55595b788f21df3ab00064a2b513c19ad2d06862014f032dfade69675fd777",
@@ -1127,8 +1165,9 @@
       "path": "containers/year-02/elala/container--year-02--elala--bank--wa2elala1.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "9fd94ac9628478298ed8064c5c8b3f12bbcf2c0ca9e54d4705ae83da2ed67b5e",
@@ -1156,8 +1195,9 @@
       "path": "containers/year-02/elala/container--year-02--elala--bank--wa2elala2.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "901d8ed56d201f2617c23486f6125dc7284d1a890cd8d770c9166be51a53ad10",
@@ -1185,8 +1225,9 @@
       "path": "containers/year-02/elala/container--year-02--elala--bank--wa2elala3.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0a09399e6402fc171e9c51164c3bc26756a763cc3751900e0f5fdb9ae0ef1a51",
@@ -1214,8 +1255,9 @@
       "path": "containers/year-02/elala/container--year-02--elala--bank--wa2elala4.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "25aaedb203256375c3dc85fd4bc152c2e1b34ffb6e8204ceee663d78c0ecd400",
@@ -1243,8 +1285,9 @@
       "path": "containers/year-02/elala/container--year-02--elala--bank--wa2elala5.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "307c1b00d28088edc01e7a7d5a466abe66d361c8097bb97140b49b1cf2164133",
@@ -1272,8 +1315,9 @@
       "path": "containers/year-02/elap/container--year-02--elap--bank--wa2elap1.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a98eefd6dfe5ffcb5d24c1579e641e16e102f1c45db444b7c5cc461f222e8314",
@@ -1301,8 +1345,9 @@
       "path": "containers/year-02/elap/container--year-02--elap--bank--wa2elap2.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a4471ce164e034e124a6a3d1c56e8b02954212246f19d7877402e09a78b9049b",
@@ -1330,8 +1375,9 @@
       "path": "containers/year-02/elap/container--year-02--elap--bank--wa2elap3.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f99965a19679b2cf21d1731ca7ff245376a61c6ca211979d5294393700e7ecd1",
@@ -1359,8 +1405,9 @@
       "path": "containers/year-02/elap/container--year-02--elap--bank--wa2elap4.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e891fb2cb3b2502f05511c49a22c8ab6bdcd498f0d39da59968fd217e92642e5",
@@ -1388,8 +1435,9 @@
       "path": "containers/year-02/elap/container--year-02--elap--bank--wa2elap5.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "af333dab80a9f7aa33d97451aefeeec81b12f4b7e4f29610b87d15ce40181091",
@@ -1417,8 +1465,9 @@
       "path": "containers/year-02/elap/container--year-02--elap--bank--wa2elap6.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "44d008b381c9ce069e38063d1001c301f8fe8fb3e1e69a0a526540acf7e774dd",
@@ -1446,8 +1495,9 @@
       "path": "containers/year-02/elat/container--year-02--elat--bank--wa2elat1.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8c0ba6b02b3dda4f2ae02e5793168fb63f423cc77252d86eb5ed519f76f274d7",
@@ -1475,8 +1525,9 @@
       "path": "containers/year-02/elat/container--year-02--elat--bank--wa2elat2.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c2994057c7e9b05600a6d04a1e7f3082fdf2fdfb953eb27422a3ce38bcb77f79",
@@ -1504,8 +1555,9 @@
       "path": "containers/year-02/elat/container--year-02--elat--bank--wa2elat3.md",
       "source": {
         "source_doc_id": "16_Ex0udfRGZ6zS1Xb6H9kWboMJ7IIeNsfqiGFCxLsMQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "05257a914c08855470e07c1bd99256844981db0b1e6b784b6ecf04c7076bb4ed",
@@ -1533,8 +1585,9 @@
       "path": "containers/year-02/elico/container--year-02--elico--bank--wa2elico1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "44a4a7d2b51df90a9ee194dc4561548ea8b1676810cb91916de26c58a2de7c88",
@@ -1562,8 +1615,9 @@
       "path": "containers/year-02/elicr/container--year-02--elicr--bank--wa2elicr1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b9da24c54aab390abeac7c4a8490ca559e74010a407bc1e539647a363feb80df",
@@ -1591,8 +1645,9 @@
       "path": "containers/year-02/elien/container--year-02--elien--bank--wa2elien1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "9e42f6fbd18510ab5670c786c55a14956f895b5506183138e51d592c505958aa",
@@ -1620,8 +1675,9 @@
       "path": "containers/year-02/eliex/container--year-02--eliex--bank--wa2eliex1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1cc391d6443cb25a56ad6481de3d84912ed33af94e9c7fab476bfa8804753a39",
@@ -1649,8 +1705,9 @@
       "path": "containers/year-02/eliex/container--year-02--eliex--bank--wa2eliex2.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "27bd8c2a28c0bc0ef8ff2ea2b09a79819f04b46aabe6998759200da63198d717",
@@ -1678,8 +1735,9 @@
       "path": "containers/year-02/elya/container--year-02--elya--bank--wa2elya1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a459b3d8e87a0f81202ace425b738e320f1210fd558a33c7f099292a2e632db8",
@@ -1707,8 +1765,9 @@
       "path": "containers/year-02/elya/container--year-02--elya--bank--wa2elya2.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "7529b3818466dfb44d1c843fd8bda12147d038b536232ff269cfaf503f2a97a5",
@@ -1736,8 +1795,9 @@
       "path": "containers/year-02/elya/container--year-02--elya--bank--wa2elya3.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "02676f87e0680f07998fc7bb37f3e2b06f5187ed3dc3447af80432890e191cf8",
@@ -1765,8 +1825,9 @@
       "path": "containers/year-02/elyc/container--year-02--elyc--bank--wa2elyc1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "84781a5c0f0d01f6e149d9c89cb33e6d153b83cde4b51270c766a545b257dc5b",
@@ -1794,8 +1855,9 @@
       "path": "containers/year-02/elyc/container--year-02--elyc--bank--wa2elyc2.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "31ae73010fefb89c31398e24b4964376ab658e4024f55ee34449db46e0887f83",
@@ -1823,8 +1885,9 @@
       "path": "containers/year-02/elyc/container--year-02--elyc--bank--wa2elyc3.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "caadb51035ef3e8a4e3606a0d3f06f3771996205a27437b93f72dfac8d62679a",
@@ -1852,8 +1915,9 @@
       "path": "containers/year-02/elyc/container--year-02--elyc--bank--wa2elyc4.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "fa08a662de31b542b86890e20386cddc762ad67c312f59cf1fe3e13771950f7e",
@@ -1881,8 +1945,9 @@
       "path": "containers/year-02/elyi/container--year-02--elyi--bank--wa2elyi1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ccb3c92a0764b2174dd60f90319c1907ea59511f858c2a62bdfacba0efb9403c",
@@ -1910,8 +1975,9 @@
       "path": "containers/year-02/elyt/container--year-02--elyt--bank--wa2elyt1.md",
       "source": {
         "source_doc_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "6189bdee5a0692879719c59f161cbc1113c33daec20b031c064893aa0f524a6e",
@@ -1939,8 +2005,9 @@
       "path": "containers/year-03/elai/container--year-03--elai--bank--wa3elai1.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "49a0956b77847b2abf467ca1f4c6226a7299dc730609867c7faaa33dfd584f78",
@@ -1968,8 +2035,9 @@
       "path": "containers/year-03/elai/container--year-03--elai--bank--wa3elai2.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f5a861eaefbafa6ae9292e559afbd1969a341c53ddb57250063cf5bffc46453e",
@@ -1997,8 +2065,9 @@
       "path": "containers/year-03/elala/container--year-03--elala--bank--wa3elala1.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c77fba59eef782c9fe45955c006d32befd59a76d312f7759c8eec739f00e2aa2",
@@ -2026,8 +2095,9 @@
       "path": "containers/year-03/elala/container--year-03--elala--bank--wa3elala2.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "367d044a0a851625378d7c8aee15a4b6c0f67fffc4a44d8e41ee8580a15cd1ed",
@@ -2055,8 +2125,9 @@
       "path": "containers/year-03/elala/container--year-03--elala--bank--wa3elala3.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c6db04392167b0bdadee41fe73f19c48e4aa8c5da666f267027966044ed70741",
@@ -2084,8 +2155,9 @@
       "path": "containers/year-03/elala/container--year-03--elala--bank--wa3elala4.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f4860a70f9c3343eb4f539d816aa98b4b3dd4709d02b06667d87da04105c18b2",
@@ -2113,8 +2185,9 @@
       "path": "containers/year-03/elala/container--year-03--elala--bank--wa3elala5.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "34a3ef1f03a2d2e2b49cd6fed25669a4e012e3a33832b1049080732f01a17f26",
@@ -2142,8 +2215,9 @@
       "path": "containers/year-03/elala/container--year-03--elala--bank--wa3elala6.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4f202bf503ee8e7ca2f29c6252986ffc4de84ea66286acb4ee9563be66630f28",
@@ -2171,8 +2245,9 @@
       "path": "containers/year-03/elap/container--year-03--elap--bank--wa3elap1.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "edb6647f3f771da1700819307e2cbd22811d3097d080de16eae3f9427476e0b4",
@@ -2200,8 +2275,9 @@
       "path": "containers/year-03/elap/container--year-03--elap--bank--wa3elap2.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8e1a2ddf9a00c5881d7096c3940b97a3996af45876630dba66893bb3441e14b2",
@@ -2229,8 +2305,9 @@
       "path": "containers/year-03/elap/container--year-03--elap--bank--wa3elap3.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "336951bdb96d35c9e7a27b0ee8a127a2290365d32f0f56ffdaeea5435b48746a",
@@ -2258,8 +2335,9 @@
       "path": "containers/year-03/elap/container--year-03--elap--bank--wa3elap4.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "769ea0086ea64d400ec0c650323dc15c37958f8d7b7086d64d2cae642cc81405",
@@ -2287,8 +2365,9 @@
       "path": "containers/year-03/elat/container--year-03--elat--bank--wa3elat1.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "45f5b32632a2668ff521398aa347e2d3477f482d786d1cdfa9507a0743a9d95d",
@@ -2316,8 +2395,9 @@
       "path": "containers/year-03/elat/container--year-03--elat--bank--wa3elat2.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "46eed25db28a528811dde04753ae2b28747bb84877012c70750534e621172601",
@@ -2345,8 +2425,9 @@
       "path": "containers/year-03/elat/container--year-03--elat--bank--wa3elat3.md",
       "source": {
         "source_doc_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0f6e5ca585fe44a442d311ed9ff4282b611481f3ad5c17aff5cdaa67bcfc649c",
@@ -2374,8 +2455,9 @@
       "path": "containers/year-03/elico/container--year-03--elico--bank--wa3elico1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f9b0c48defef15b9f5196038ebb968a8e3f7d73a0b08c8cdfc6c07f248f982fa",
@@ -2403,8 +2485,9 @@
       "path": "containers/year-03/elicr/container--year-03--elicr--bank--wa3elicr1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ddd7e94ad9280a11e648fbdac65635db4074c00af747823d320c691e078a3c5e",
@@ -2432,8 +2515,9 @@
       "path": "containers/year-03/elien/container--year-03--elien--bank--wa3elien1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0fb070410a3cde4f0ea553480147d67ce30baf2e7dc078cc10ecd2eb7154e3b6",
@@ -2461,8 +2545,9 @@
       "path": "containers/year-03/eliex/container--year-03--eliex--bank--wa3eliex1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "cc27a99f6e2cdcc20c04370e7d2e2a3494760e820727df562de4e7e6391379b5",
@@ -2490,8 +2575,9 @@
       "path": "containers/year-03/eliex/container--year-03--eliex--bank--wa3eliex2.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "bb6add3410909ced88e153796d24c56a4dbba718e2dab5a3cf4a2304085f7e7d",
@@ -2519,8 +2605,9 @@
       "path": "containers/year-03/elya/container--year-03--elya--bank--wa3elya1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "cf72598e1e3afb69bf995e103a13ea2bfc37f57f9bafff0336830cd1c559fe6b",
@@ -2548,8 +2635,9 @@
       "path": "containers/year-03/elya/container--year-03--elya--bank--wa3elya2.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c93b57b4d48d99a5044798f5d14c1c8a5e658ef7fd67498f88bae16b3e6ee199",
@@ -2577,8 +2665,9 @@
       "path": "containers/year-03/elya/container--year-03--elya--bank--wa3elya3.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "04208933413a0ef5dd3b7e75e8f933ad86de396067de2cbb6e800ed7f9e6ebb6",
@@ -2606,8 +2695,9 @@
       "path": "containers/year-03/elyc/container--year-03--elyc--bank--wa3elyc1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8311d7cf792c6182f0679b00ee792aeb16999675187e6a5032bbe72b2be2bb11",
@@ -2635,8 +2725,9 @@
       "path": "containers/year-03/elyc/container--year-03--elyc--bank--wa3elyc2.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8c2bfbf9c732cfe0b13806efb83bd9ed2e386981bcd181e7b7e02668800ea5c6",
@@ -2664,8 +2755,9 @@
       "path": "containers/year-03/elyc/container--year-03--elyc--bank--wa3elyc3.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "accc5912923e4699e7c9f9cc369097b30d43df7bf9f0fda2586cbb711a1d826e",
@@ -2693,8 +2785,9 @@
       "path": "containers/year-03/elyc/container--year-03--elyc--bank--wa3elyc4.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e5eae9256b303853bf97dd3d021baae484999895bf409eec4019ad695d5decb5",
@@ -2722,8 +2815,9 @@
       "path": "containers/year-03/elyi/container--year-03--elyi--bank--wa3elyi1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4c749f40bf7430a68639faf968ddea3b0483c3bed44cb8e30cad9afb0ae09671",
@@ -2751,8 +2845,9 @@
       "path": "containers/year-03/elyt/container--year-03--elyt--bank--wa3elyt1.md",
       "source": {
         "source_doc_id": "10V4nBnQNdmnaCe3KXHpaKK8GeLMNbBr-4wmrg_KgjzM",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "68517be7b6c8f6c98d8698057530e8f8bc847c45577e535726de54321c3f2f0c",
@@ -2780,8 +2875,9 @@
       "path": "containers/year-04/elai/container--year-04--elai--bank--wa4elai1.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "6543e6aae7f559db4c405c1ce93bab4ec97a5c3530167fe6e6670005e2585e3a",
@@ -2809,8 +2905,9 @@
       "path": "containers/year-04/elai/container--year-04--elai--bank--wa4elai2.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0108ef65958442e03a80aebe5ef34ff167a23833f43ac4f514d004c3786bfbcd",
@@ -2838,8 +2935,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala1.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c7c69ed72a63b0562140e186d3830c9f223f08e974598aa5e1d90a5b4d845e9f",
@@ -2867,8 +2965,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala2.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f21f4fe7b045a6df2ab4e7a26c8909ca553343dadf46d304971fa9668ae4cfaf",
@@ -2896,8 +2995,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala3.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e520a8e76ad48fafb3c9bc5abbd1820ef441b7087da688b8cf5392fc040bab57",
@@ -2925,8 +3025,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala4.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "62e4b91015554a633d6e6311ef359838ec9f9ed990cb4c9d466c60138d234cf4",
@@ -2954,8 +3055,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala5.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "d8dfdc70bb1ad0324320593290eb5b1a942f08bae492ba4bd4603f4aca9244bb",
@@ -2983,8 +3085,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala6.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "861485b8b9a28d0c6937531befeab1487cfcebf2224c3b53ee1f9ef15dfc8185",
@@ -3012,8 +3115,9 @@
       "path": "containers/year-04/elala/container--year-04--elala--bank--wa4elala7.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "86e8dc4f34a9a0e16f7ac6ba83eb0846e71387a9e8335c0b11f63aa5200705e1",
@@ -3041,8 +3145,9 @@
       "path": "containers/year-04/elap/container--year-04--elap--bank--wa4elap1.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "baab66b16a0886b8469d64da7322b83e920a687210438aabee01021a1d2fc45c",
@@ -3070,8 +3175,9 @@
       "path": "containers/year-04/elap/container--year-04--elap--bank--wa4elap2.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1b5bacc2956cf9afac79760de9d082093cc975020f7ea8d65cad6d0a5ba0e2c6",
@@ -3099,8 +3205,9 @@
       "path": "containers/year-04/elap/container--year-04--elap--bank--wa4elap3.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1e989e27f47938413cb43eb74bf7af13c8de20df517340fd0c8cf015763fe788",
@@ -3128,8 +3235,9 @@
       "path": "containers/year-04/elat/container--year-04--elat--bank--wa4elat1.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1c9c779b91811abc449e17e99d8efcee09c0e987dcc11d3e4d4b7818bd4d2a3a",
@@ -3157,8 +3265,9 @@
       "path": "containers/year-04/elat/container--year-04--elat--bank--wa4elat2.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4a6a67cc27b570424dd63da5423f6bc85b25a78d559b3f498e113cc42024d012",
@@ -3186,8 +3295,9 @@
       "path": "containers/year-04/elat/container--year-04--elat--bank--wa4elat3.md",
       "source": {
         "source_doc_id": "1NPEeq6kKdAxsHcLxhOEiu5uhcVfTx5sMqfLWC9c5Gpo",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "40fe42bbc80f1296dff408c42f3e33f67b3fe8dba609d3247cf417ed10249b7c",
@@ -3215,8 +3325,9 @@
       "path": "containers/year-04/elico/container--year-04--elico--bank--wa4elico1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e786dcdd425fce3c298394f08307fd6526116959e19bca2679a3620b0c85f700",
@@ -3244,8 +3355,9 @@
       "path": "containers/year-04/elicr/container--year-04--elicr--bank--wa4elicr1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2a59414bda4757a495d2fbd344d1a64593822be1f29e617fd78f11b475df8801",
@@ -3273,8 +3385,9 @@
       "path": "containers/year-04/elien/container--year-04--elien--bank--wa4elien1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "48a43e6ccefd50582fd4a81a363ee90f479bdbc018a3823e9b96a75049903289",
@@ -3302,8 +3415,9 @@
       "path": "containers/year-04/eliex/container--year-04--eliex--bank--wa4eliex1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "dce62713fd6fac2d28bc709d05125f51cd29d0b28f86ebb4dfd76cd8a7a27bde",
@@ -3331,8 +3445,9 @@
       "path": "containers/year-04/eliex/container--year-04--eliex--bank--wa4eliex2.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "cd258fb5e33fb3811895b2b024870b1443eb91da7111d04c28c24a012f0b0afc",
@@ -3360,8 +3475,9 @@
       "path": "containers/year-04/elya/container--year-04--elya--bank--wa4elya1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "45caf217d7bb10d92c0fa70ce24d9d8d02e91fbabd55c534028d9a9dd938cccf",
@@ -3389,8 +3505,9 @@
       "path": "containers/year-04/elya/container--year-04--elya--bank--wa4elya2.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a6e6576dcc6c38addee50bed4e882553f4a1946377ba4141b29c726dcde799a1",
@@ -3418,8 +3535,9 @@
       "path": "containers/year-04/elya/container--year-04--elya--bank--wa4elya3.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "bc8e4a9d2f1409c3ad02d4f3cb787ee4d2699733990e86426e6eb9192c919db2",
@@ -3447,8 +3565,9 @@
       "path": "containers/year-04/elyc/container--year-04--elyc--bank--wa4elyc1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "46fbce64e45bc276cbadcf2aa083808388211dce8f46e88152821883e1f2da66",
@@ -3476,8 +3595,9 @@
       "path": "containers/year-04/elyc/container--year-04--elyc--bank--wa4elyc2.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "08fa8fbb055ee3066df33a1567daf1f549ac6228a9fd92d4cf74e214d451545e",
@@ -3505,8 +3625,9 @@
       "path": "containers/year-04/elyc/container--year-04--elyc--bank--wa4elyc3.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "7fa5093ae3e35f401573c8ad448a8f32070cd7b36bcc101fbae749aab129e52f",
@@ -3534,8 +3655,9 @@
       "path": "containers/year-04/elyc/container--year-04--elyc--bank--wa4elyc4.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e1223e5bfba9a082abe49a3057ce428d07997eb307779a4625ce8a35ed64930e",
@@ -3563,8 +3685,9 @@
       "path": "containers/year-04/elyi/container--year-04--elyi--bank--wa4elyi1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a3461a506cdb6df0063b216922d13fd0409d266c2550f27ea43036302efcd1b5",
@@ -3592,8 +3715,9 @@
       "path": "containers/year-04/elyt/container--year-04--elyt--bank--wa4elyt1.md",
       "source": {
         "source_doc_id": "1MZZabJBtB9aMYYsEMxHpi-u3p4GrCuCZzokDiDlHxdE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "50ee5f4f8ef9babd02955cc8a9f2a052efe2f50a4ff3186c68af3df33e36efcb",
@@ -3621,8 +3745,9 @@
       "path": "containers/year-05/elai/container--year-05--elai--bank--wa5elai1.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "30c75a670f18d0e181974444934f0d46e3e7ffc8284609e2cc0b55148cd6c5d7",
@@ -3650,8 +3775,9 @@
       "path": "containers/year-05/elai/container--year-05--elai--bank--wa5elai2.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ea78e12695c9557d66c7d98bcfd9956d051087342a5f3610e9a7bb164d2085ad",
@@ -3679,8 +3805,9 @@
       "path": "containers/year-05/elala/container--year-05--elala--bank--wa5elala1.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "9aaed94b5c8d1a3174e9b34ca292e60b4a91f58b5fcbf9ea1129fee04ea86d22",
@@ -3708,8 +3835,9 @@
       "path": "containers/year-05/elala/container--year-05--elala--bank--wa5elala2.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "3772c73f7436b46fb892a0f34a650f66a3e947f101315edebe4149fb9c931035",
@@ -3737,8 +3865,9 @@
       "path": "containers/year-05/elala/container--year-05--elala--bank--wa5elala3.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1bcfbd8663527bdfb01bf21e1cc00fa0439f3134ee3e9e4772f85560663cf061",
@@ -3766,8 +3895,9 @@
       "path": "containers/year-05/elala/container--year-05--elala--bank--wa5elala4.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "dc732955dd21359edfca99533c035b0f6b600a44d3c3959b13fe02e8f9ae39fa",
@@ -3795,8 +3925,9 @@
       "path": "containers/year-05/elala/container--year-05--elala--bank--wa5elala5.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "767926510fbd21668c9d64f800a8af4dcb156d1db063c3cf8a5f62ce1c21ff64",
@@ -3825,8 +3956,9 @@
       "path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "7f3764c53573384e4691d0c7eebedf6dc3e2aeb1d17c3e85e130b0bc1477a09a",
@@ -3854,8 +3986,9 @@
       "path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap1.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "bf257edf889947e214e73ac3a3953475d9b848672c177d0d702d1af827064b90",
@@ -3883,8 +4016,9 @@
       "path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap2.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "LOCAL_FILE_OF_RECORD_OR_UNRESOLVED",
-        "source_title": null
+        "source_role": "LOCAL_FILE_OF_RECORD",
+        "source_title": null,
+        "source_doc_id_role": "PLACEMENT_DESTINATION_ONLY"
       },
       "integrity": {
         "legacy_body_sha256": "82226d077fba98a3b739972c232e064e739d2092cce51980694b8dc2fd54d4ea",
@@ -3912,8 +4046,9 @@
       "path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap3.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "44d4ea5bf97d2849f652256b6ab37c284c4ae3fce8b3b9a44a89086cbc30e13a",
@@ -3941,8 +4076,9 @@
       "path": "containers/year-05/elat/container--year-05--elat--bank--wa5elat1.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "710153bdd34ce3c4df124a571c45065bec4cf7a23055372d0d9b69d05c3120e5",
@@ -3970,8 +4106,9 @@
       "path": "containers/year-05/elat/container--year-05--elat--bank--wa5elat2.md",
       "source": {
         "source_doc_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c0111010e2aca6a6b04d4f63eb0d5a43daefb84c9b810b7b94c3a87ca588a500",
@@ -3999,8 +4136,9 @@
       "path": "containers/year-05/elico/container--year-05--elico--bank--wa5elico1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "97d2df19f0677b8dd2e820d094f2f2e7ab76a5496c9213cf15f4846e6cc3052f",
@@ -4028,8 +4166,9 @@
       "path": "containers/year-05/elicr/container--year-05--elicr--bank--wa5elicr1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8c29dca6009691a9da5a5778a6ca5e36474b739ade0acdc3bd1460bbb822bc88",
@@ -4057,8 +4196,9 @@
       "path": "containers/year-05/elien/container--year-05--elien--bank--wa5elien1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "860beaab6bde7dc79264fae0c2a9588e279a739947bd29e5519d01983cc90daa",
@@ -4086,8 +4226,9 @@
       "path": "containers/year-05/eliex/container--year-05--eliex--bank--wa5eliex1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "21655ce6b1a950a2750f346b5a3a91dc47eb28273bd88e1092d2854632e6f119",
@@ -4115,8 +4256,9 @@
       "path": "containers/year-05/eliex/container--year-05--eliex--bank--wa5eliex2.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "41823d6ea05a3115a241990f1b7a23a93802aea7d15a72947b77b5478dfa2512",
@@ -4144,8 +4286,9 @@
       "path": "containers/year-05/elya/container--year-05--elya--bank--wa5elya1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "04a4706e5f026fd452b05527558feffcc0ca3aa4b4f8e8cbae2d4398b6ab41ad",
@@ -4173,8 +4316,9 @@
       "path": "containers/year-05/elya/container--year-05--elya--bank--wa5elya2.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "41f3974be48f9229ed0862d577c048182a8c403a7ef0f6d3eca35740eb472e9a",
@@ -4202,8 +4346,9 @@
       "path": "containers/year-05/elya/container--year-05--elya--bank--wa5elya3.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "87d01315b5d60574a2fb47f7ce860f0c4bfdf53df56a2ee70726b51ab9ffd28e",
@@ -4231,8 +4376,9 @@
       "path": "containers/year-05/elyc/container--year-05--elyc--bank--wa5elyc1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "63349d40d8b1e7ada294fc652017a9d2b5411f59ef06b0374209ccd0d3017891",
@@ -4260,8 +4406,9 @@
       "path": "containers/year-05/elyc/container--year-05--elyc--bank--wa5elyc2.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "db7a0c6d62fd5fcb3b3785a07bd4b691c92747549fb32939dc9b45b0a4a48ec0",
@@ -4289,8 +4436,9 @@
       "path": "containers/year-05/elyc/container--year-05--elyc--bank--wa5elyc3.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4c8299096fdc71d81391608de22942277947785706ba64937267e9c887b23465",
@@ -4318,8 +4466,9 @@
       "path": "containers/year-05/elyc/container--year-05--elyc--bank--wa5elyc4.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "34e35d26bd665fbb9975e03e3d14cb9aa85c23c2e4748bc0aa678f76202f6012",
@@ -4347,8 +4496,9 @@
       "path": "containers/year-05/elyi/container--year-05--elyi--bank--wa5elyi1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "15e5a15315179fc631bba43da2e63e9751d35fc1724e242137c503cbf093202a",
@@ -4376,8 +4526,9 @@
       "path": "containers/year-05/elyt/container--year-05--elyt--bank--wa5elyt1.md",
       "source": {
         "source_doc_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f1f48f88bcd6518c37318027f1eceb62a2049192ddb2833e695e2f14ae10d454",
@@ -4405,8 +4556,9 @@
       "path": "containers/year-06/elai/container--year-06--elai--bank--wa6elai1.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "68b22ab9f942879feaa834bcd7fd9590a8b522435747fa37e998017139b15c2a",
@@ -4434,8 +4586,9 @@
       "path": "containers/year-06/elai/container--year-06--elai--bank--wa6elai2.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f6ddca6d89b23ea8d41e0af952a288d317ab3edf267ca312d1f9fccb27076d36",
@@ -4463,8 +4616,9 @@
       "path": "containers/year-06/elala/container--year-06--elala--bank--wa6elala1.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "28b793e7211630f825e696ab73019b9962c86ec3746d7d353cf8363fb7d46072",
@@ -4492,8 +4646,9 @@
       "path": "containers/year-06/elala/container--year-06--elala--bank--wa6elala2.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1fa852016c1047fe3870a749ef2dceb1442771d56b5ec15a68aa60e7d351d9b1",
@@ -4521,8 +4676,9 @@
       "path": "containers/year-06/elala/container--year-06--elala--bank--wa6elala3.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "c89040c7313881eed86f13eb2d90f6906557e929900b2f4e8d73b1f0dee5bfbf",
@@ -4550,8 +4706,9 @@
       "path": "containers/year-06/elala/container--year-06--elala--bank--wa6elala4.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e460b93bd6e9fd526ddcb03c8574a424a6e4488745b3ce8129eaadf4738e78ca",
@@ -4579,8 +4736,9 @@
       "path": "containers/year-06/elala/container--year-06--elala--bank--wa6elala5.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "714e9ce3e2a1e2e605d091ceee9d0b30ffd41337f4339f6bc66085619653d9ba",
@@ -4609,8 +4767,9 @@
       "path": "containers/year-06/elap/container--year-06--elap--bank--wa6elap1-rung-spelling.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f4060ee0e3089732966f9d9f8306dedb832513cb077aa3d0acf22c6ab867b1e2",
@@ -4638,8 +4797,9 @@
       "path": "containers/year-06/elap/container--year-06--elap--bank--wa6elap1.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "7a7a3ac92505bee105e6c85537c06720e4d4ba42e395f1260daf7dcf826494da",
@@ -4667,8 +4827,9 @@
       "path": "containers/year-06/elap/container--year-06--elap--bank--wa6elap2.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "LOCAL_FILE_OF_RECORD_OR_UNRESOLVED",
-        "source_title": null
+        "source_role": "LOCAL_FILE_OF_RECORD",
+        "source_title": null,
+        "source_doc_id_role": "PLACEMENT_DESTINATION_ONLY"
       },
       "integrity": {
         "legacy_body_sha256": "4e3620e4ebc7d947dbdab68ca1d78b840afde708deb9d93df9dba554590e9d0a",
@@ -4696,8 +4857,9 @@
       "path": "containers/year-06/elat/container--year-06--elat--bank--wa6elat1.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "5578949da970f717a803b77343b6d999ada054a04b3a3891a1401b4970fad4d8",
@@ -4725,8 +4887,9 @@
       "path": "containers/year-06/elat/container--year-06--elat--bank--wa6elat2.md",
       "source": {
         "source_doc_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "33df5340cdf4237dc4af2d0f8778355a5f63791a2d058bec62c4bd038caa0103",
@@ -4754,8 +4917,9 @@
       "path": "containers/year-06/elico/container--year-06--elico--bank--wa6elico1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e41b3c41d5a8abbe19e1fd6571cf841b9e0a4c16ac12674bdc8c6e53832c3311",
@@ -4783,8 +4947,9 @@
       "path": "containers/year-06/elicr/container--year-06--elicr--bank--wa6elicr1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "6e24ed20187257ca876e901dac577301cd90e853c6b38a2cad38fba3207fda94",
@@ -4812,8 +4977,9 @@
       "path": "containers/year-06/elien/container--year-06--elien--bank--wa6elien1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "04368ff31f1f162384e2f8a8e1dbdfe4bc587c4a2fb650870d54769fd72f96c5",
@@ -4841,8 +5007,9 @@
       "path": "containers/year-06/eliex/container--year-06--eliex--bank--wa6eliex1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4b6982d53d48c483dbbef4d5976d7fbb3e323e4a9318d7cd5649c17504f72b92",
@@ -4870,8 +5037,9 @@
       "path": "containers/year-06/eliex/container--year-06--eliex--bank--wa6eliex2.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "438ad756d567be35f8f4794db5586e539e99a2e52ac09fc01fb0ff149276c3d0",
@@ -4899,8 +5067,9 @@
       "path": "containers/year-06/elya/container--year-06--elya--bank--wa6elya1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ecad44baf6f06662f2eaefbe1296f348c9fdcdd70700171e68485c5fc5c09ed0",
@@ -4928,8 +5097,9 @@
       "path": "containers/year-06/elya/container--year-06--elya--bank--wa6elya2.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b9feb5ba8c9035e52e2a9f83811eb2a356b6309233b192eac1175f8c6f2cef45",
@@ -4957,8 +5127,9 @@
       "path": "containers/year-06/elya/container--year-06--elya--bank--wa6elya3.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "d48827805731a848289bbf1aa7d8d4ca0f4912e935f0d97cbf0e21425eda44af",
@@ -4986,8 +5157,9 @@
       "path": "containers/year-06/elyc/container--year-06--elyc--bank--wa6elyc1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2b0fb29834fba238316b6a4ef14d150a741b48c212813309f7d8fef2ff93b34d",
@@ -5015,8 +5187,9 @@
       "path": "containers/year-06/elyc/container--year-06--elyc--bank--wa6elyc2.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b82dbf12eecf0f8059f631faf1138c730de72df1b46d63e92da8b75da96df952",
@@ -5044,8 +5217,9 @@
       "path": "containers/year-06/elyc/container--year-06--elyc--bank--wa6elyc3.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0cbd014fc53038810ae3bd79e7334ab372473125db04fe38a289cbf2cdd2dc0d",
@@ -5073,8 +5247,9 @@
       "path": "containers/year-06/elyc/container--year-06--elyc--bank--wa6elyc4.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ea921676b855c7579517f021f5607234642a9f9ca0808524cd9f2cd905ec1646",
@@ -5102,8 +5277,9 @@
       "path": "containers/year-06/elyi/container--year-06--elyi--bank--wa6elyi1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e65c3bfb0f4cc2e4618954407401c4f7dbbd6eed50c3318065b781b84c8295c6",
@@ -5131,8 +5307,9 @@
       "path": "containers/year-06/elyt/container--year-06--elyt--bank--wa6elyt1.md",
       "source": {
         "source_doc_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "3b7b3b61e85d3a3e368533805009efd7d83b04db147850faab869009560cc8e4",
@@ -5160,8 +5337,9 @@
       "path": "containers/year-07/elai/container--year-07--elai--bank--wa7elai1.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "87d43d5dab0c0deb1333c801dd19af98eddd47234bd561f18557430d13af9a50",
@@ -5189,8 +5367,9 @@
       "path": "containers/year-07/elai/container--year-07--elai--bank--wa7elai2.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "60ff6d400269736d31afbd054e88497e82ce15f48cfe81457334a27d9be1d483",
@@ -5218,8 +5397,9 @@
       "path": "containers/year-07/elala/container--year-07--elala--bank--wa7elala1.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "db43d089f7d1971a6f6c05e2bcdd8fc598cdc0e01828acc7615c7ea7204c3a76",
@@ -5247,8 +5427,9 @@
       "path": "containers/year-07/elala/container--year-07--elala--bank--wa7elala2.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "35c7311eb7d50e406f7dd3ca44a8ed18dea599f3227943f46524dfff76c11f12",
@@ -5276,8 +5457,9 @@
       "path": "containers/year-07/elala/container--year-07--elala--bank--wa7elala3.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2543b7127830ca78f68ece111b08b9a5d8bfe81fc7c59b71d4357ce62729a1d1",
@@ -5305,8 +5487,9 @@
       "path": "containers/year-07/elala/container--year-07--elala--bank--wa7elala4.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "d8be7dbf173d6c14150b68a4a88b82bff6132060b3899743037f3a5e7e2c1a67",
@@ -5334,8 +5517,9 @@
       "path": "containers/year-07/elala/container--year-07--elala--bank--wa7elala5.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b535148e066914fbb6a18b8ab9f6666ab846476ca055ddcbd00ee95bb583ce95",
@@ -5363,8 +5547,9 @@
       "path": "containers/year-07/elat/container--year-07--elat--bank--wa7elat1.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b0eed084b55282293b2bd11e482b278cb9931c6287907bb72a8ef7b56a5e698e",
@@ -5392,8 +5577,9 @@
       "path": "containers/year-07/elat/container--year-07--elat--bank--wa7elat2.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "39417dd5a551cc89b403ee6717e04d6189d02053538c90c10df8ddab18de4017",
@@ -5421,8 +5607,9 @@
       "path": "containers/year-07/elaw/container--year-07--elaw--bank--wa7elaw1.md",
       "source": {
         "source_doc_id": "13MM8oXFOuy5BAE3qtiPlkaU-u-zdiJjy6lzat2EtJKg",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ff1e96d3c5aaec39e614405612b2ad52794201cbc67c21e08f07b7b8e116dcb1",
@@ -5450,8 +5637,9 @@
       "path": "containers/year-07/elico/container--year-07--elico--bank--wa7elico1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1e2f0c87bdf92c8c1d4a82e3edbc3a73e7749f9343474eaae38e3c752af7c370",
@@ -5479,8 +5667,9 @@
       "path": "containers/year-07/elicr/container--year-07--elicr--bank--wa7elicr1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f1877c523c5c20277a7aa62a8c4fba23d6e8f893dc96cf2c7d4bd03abcf8e255",
@@ -5508,8 +5697,9 @@
       "path": "containers/year-07/elien/container--year-07--elien--bank--wa7elien1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "be509caaf1daa09fca6de6a274fcf7ac2228aff52055485bce85996c86aa8c1e",
@@ -5537,8 +5727,9 @@
       "path": "containers/year-07/elien/container--year-07--elien--bank--wa7elien2.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4856907453802476cafab3f089d23c50f3372484e2d6b3f9f75afcd3dc31a1fa",
@@ -5566,8 +5757,9 @@
       "path": "containers/year-07/elien/container--year-07--elien--bank--wa7elien3.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "d688a236627b22b0b3cb75d2c4cf3bb7160bca4e393fb595a5143ebb30768fec",
@@ -5595,8 +5787,9 @@
       "path": "containers/year-07/eliex/container--year-07--eliex--bank--wa7eliex1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "0aa2015219a92b801fd9e82114e8bf87380f1407fe40f66be52178f1791bbe13",
@@ -5624,8 +5817,9 @@
       "path": "containers/year-07/eliex/container--year-07--eliex--bank--wa7eliex2.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "6287bebecb236833fdc4c1c522936557e923751e25c3d80b70781d931281c6aa",
@@ -5653,8 +5847,9 @@
       "path": "containers/year-07/elya/container--year-07--elya--bank--wa7elya1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "36906d3b232cbe9f61c8a26727cb4093973d5ea02495c5261bc08b00c8a91a23",
@@ -5682,8 +5877,9 @@
       "path": "containers/year-07/elya/container--year-07--elya--bank--wa7elya2.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "78cc71daa4a6d48eecf198840918c1fda3fb3d5ce156337987d84c9eb231275a",
@@ -5711,8 +5907,9 @@
       "path": "containers/year-07/elya/container--year-07--elya--bank--wa7elya3.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "28fbb757dbf2d1a92e758e9eaab26c19391c9e40fea661d6650b43af0bb37adf",
@@ -5740,8 +5937,9 @@
       "path": "containers/year-07/elyc/container--year-07--elyc--bank--wa7elyc1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a9f0c2b9f5fe0fea24ea2689c71e4b3038034dcb09ac037dac072755c7f8e610",
@@ -5769,8 +5967,9 @@
       "path": "containers/year-07/elyc/container--year-07--elyc--bank--wa7elyc2.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1edecdc3b15b1d071ddefa3e7d9883ac1923381f0945d4e85faa56a70982bbae",
@@ -5798,8 +5997,9 @@
       "path": "containers/year-07/elyc/container--year-07--elyc--bank--wa7elyc3.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "589a10815575f9d8121c4f683f9f7d4c79efa492259f11d821586a1c41561ff5",
@@ -5827,8 +6027,9 @@
       "path": "containers/year-07/elyc/container--year-07--elyc--bank--wa7elyc4.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b8500cd99746ac7049bf2ef61f68ccf4e280145b736539438d35deac9caa40dd",
@@ -5856,8 +6057,9 @@
       "path": "containers/year-07/elyi/container--year-07--elyi--bank--wa7elyi1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "71b66997c348e2bb312dee19f146644abb4ca69d60d4a4d50faf3cfff4ec682b",
@@ -5885,8 +6087,9 @@
       "path": "containers/year-07/elyt/container--year-07--elyt--bank--wa7elyt1.md",
       "source": {
         "source_doc_id": "1ambch3rodyxiSzypqvNgpuE4FORhQELX2n1hMXo6QqU",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "dc7f068e1772a6b30cc9402b4d0373c24010833822e75598f4525c250e6ae134",
@@ -5914,8 +6117,9 @@
       "path": "containers/year-08/elai/container--year-08--elai--bank--wa8elai1.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "51e5a23f6b0fcb98e57ff097c2c1527ec4ab29a9fde8346a2fa9b0e7d2f0140a",
@@ -5943,8 +6147,9 @@
       "path": "containers/year-08/elai/container--year-08--elai--bank--wa8elai2.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "d0c1df825d2c744fcb55a5c703854421f5bbbf8993bee17567a17b1c4c15101a",
@@ -5972,8 +6177,9 @@
       "path": "containers/year-08/elala/container--year-08--elala--bank--wa8elala1.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8ca4dbddb5a586ac9ee7ace71440a2af75ed761b969e7916f4ae93ea343d917f",
@@ -6001,8 +6207,9 @@
       "path": "containers/year-08/elala/container--year-08--elala--bank--wa8elala2.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "5c650379d4ae3086a611946136fd12258f4c101e34a62a7a566b0c641406f414",
@@ -6030,8 +6237,9 @@
       "path": "containers/year-08/elala/container--year-08--elala--bank--wa8elala3.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b6ec73bfd41fb99c47d77ec3961581c87b0e5d2c5b3d83380bd99a4042d0ebf4",
@@ -6059,8 +6267,9 @@
       "path": "containers/year-08/elala/container--year-08--elala--bank--wa8elala4.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "9339bcbaa0bab828b8c287bb007b2bd0e6033b472a784614ce7ffa34eefb30b1",
@@ -6088,8 +6297,9 @@
       "path": "containers/year-08/elala/container--year-08--elala--bank--wa8elala5.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "32062f09baf92410c642a65d2a8d290f792c4db878495bf169ca2b0d8da85a35",
@@ -6117,8 +6327,9 @@
       "path": "containers/year-08/elat/container--year-08--elat--bank--wa8elat1.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e85e1933e6f6c1ebee05c7df97cbf7417f7a870b21d7b384d0f5afc14089ca8d",
@@ -6146,8 +6357,9 @@
       "path": "containers/year-08/elat/container--year-08--elat--bank--wa8elat2.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1c5e39bec96705f1e417c676dbebbda91976ea652069ea15cd1f984949548cbd",
@@ -6175,8 +6387,9 @@
       "path": "containers/year-08/elaw/container--year-08--elaw--bank--wa8elaw1.md",
       "source": {
         "source_doc_id": "1OQW_jWmUnlG9RT-X9aBx7PbvWsb6oRSIJ7O16ictEug",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "232c22810d69e4032faa93ba2c8fb5bcbaf60ddba0c3c67a8e85c9fe3e76ff80",
@@ -6204,8 +6417,9 @@
       "path": "containers/year-08/elico/container--year-08--elico--bank--wa8elico1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "28548af079b5fcb2885eaec3c1e29adedc5db47b619c34c784a28d87f8003d98",
@@ -6233,8 +6447,9 @@
       "path": "containers/year-08/elicr/container--year-08--elicr--bank--wa8elicr1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "a3c824b07f61067fee00d04436ba404902399db5650c789445a27f48b4fbd1e3",
@@ -6262,8 +6477,9 @@
       "path": "containers/year-08/elien/container--year-08--elien--bank--wa8elien1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1d6496f396474c9c4209c829541886adee12a088c784607e952fe5ab2606fc98",
@@ -6291,8 +6507,9 @@
       "path": "containers/year-08/elien/container--year-08--elien--bank--wa8elien2.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "56d1188afa016e6f1643cbb135ff65c5537bbf3fbe591ab9f2bd3217bb15973d",
@@ -6320,8 +6537,9 @@
       "path": "containers/year-08/eliex/container--year-08--eliex--bank--wa8eliex1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b5a7cab75970b657871a1608fea11b46e29d07eb5d9988ed656e80b688bc3815",
@@ -6349,8 +6567,9 @@
       "path": "containers/year-08/eliex/container--year-08--eliex--bank--wa8eliex2.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "662c331de130e1b1b2f70da15df5954cbc4f91efe75318fe97c11afb38e49dea",
@@ -6378,8 +6597,9 @@
       "path": "containers/year-08/elya/container--year-08--elya--bank--wa8elya1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "6dce2706b25af9c73185204b7747f1dc3ab9781a7dc84f7fff360632980c9bc9",
@@ -6407,8 +6627,9 @@
       "path": "containers/year-08/elya/container--year-08--elya--bank--wa8elya2.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "13ebd2aba2b381d34251544ba05063214ae7524457dc0940643deb4b53366105",
@@ -6436,8 +6657,9 @@
       "path": "containers/year-08/elya/container--year-08--elya--bank--wa8elya3.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2e9186ce0eeffb8faa3fc53c491c76a09e3b8c31eafc62d7cccc6fd1e4b6e99e",
@@ -6465,8 +6687,9 @@
       "path": "containers/year-08/elyc/container--year-08--elyc--bank--wa8elyc1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "2414fbcefa6a1f05b53708dd3f810529d20827a170b56a71da4908cbcb5bdd39",
@@ -6494,8 +6717,9 @@
       "path": "containers/year-08/elyc/container--year-08--elyc--bank--wa8elyc2.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "25de773d45b2f889649223513a94edadbbaea493b2f4046bae0e7a76efc10a47",
@@ -6523,8 +6747,9 @@
       "path": "containers/year-08/elyc/container--year-08--elyc--bank--wa8elyc3.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "885016da38cbd994bee4969430e3c5929bf64f54d5b099ccc256043bde2e71e6",
@@ -6552,8 +6777,9 @@
       "path": "containers/year-08/elyc/container--year-08--elyc--bank--wa8elyc4.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8bdcf7c7f2cf9ef6fe1d4c5769875e790fd360d05819dd2896dbd853247fee8b",
@@ -6581,8 +6807,9 @@
       "path": "containers/year-08/elyi/container--year-08--elyi--bank--wa8elyi1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "3e1d6ed7d726cca0e9f928e2b07af587449408ce7a462bc3024429a26d668416",
@@ -6610,8 +6837,9 @@
       "path": "containers/year-08/elyt/container--year-08--elyt--bank--wa8elyt1.md",
       "source": {
         "source_doc_id": "1UvbY1q7Tbr9_WVy__BEsnpXG93zsch-RMu_XNjLDjcY",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ca3e74ad672cc54cc7ca82371c0b2902fefe2fa3827cf07078e8b2b9c0b2475a",
@@ -6639,8 +6867,9 @@
       "path": "containers/year-09/elai/container--year-09--elai--bank--wa9elai1.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f0dbd7b3b948702b6ca7f37757140754ee6f4a1415d8d286d8ae237a9b4d1924",
@@ -6668,8 +6897,9 @@
       "path": "containers/year-09/elai/container--year-09--elai--bank--wa9elai2.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "de954831601b0f8ab243b721694cae93786ef95cb8bf359f1f45ad4e161f6d48",
@@ -6697,8 +6927,9 @@
       "path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala1.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8394de9f603d39d27182ff0d134a40623a6aff2453da9867e5f1d2f441f6bffd",
@@ -6726,8 +6957,9 @@
       "path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala2.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b4f4673993edfd3cb7873ad052b743b37290a47ec067bf33b16e7af5452e17e8",
@@ -6755,8 +6987,9 @@
       "path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala3.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8cae592d3f7b2296ae5392aef8a24a24a2c25b4fd91d369f0adfa6ea17b40b0d",
@@ -6784,8 +7017,9 @@
       "path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala4.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "ca9e0642a82f9bf31e98ecc3d12f6a00c82ac71a74418594fd512cc22ca934f3",
@@ -6813,8 +7047,9 @@
       "path": "containers/year-09/elala/container--year-09--elala--bank--wa9elala5.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "f02cc56ed8dcdbfeeab5c2c870f0cb3fd966b486c041cb7380910e3f46ce8253",
@@ -6842,8 +7077,9 @@
       "path": "containers/year-09/elat/container--year-09--elat--bank--wa9elat1.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "1f5912886f40c988a22299dd661155f6f61aca45ab80532d95c989b35a3c96c0",
@@ -6871,8 +7107,9 @@
       "path": "containers/year-09/elat/container--year-09--elat--bank--wa9elat2.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b08ec77277d31e80f93083c7335e1c47445831e92350f0219678df4a42e819d2",
@@ -6900,8 +7137,9 @@
       "path": "containers/year-09/elaw/container--year-09--elaw--bank--wa9elaw1.md",
       "source": {
         "source_doc_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "5490559bb34543f005b70d3d280ae625ac673447d02221602155d95f33b0360b",
@@ -6929,8 +7167,9 @@
       "path": "containers/year-09/elico/container--year-09--elico--bank--wa9elico1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8626f04a8b64cd563e887a7145d1bfe3c01f4b6ce6e398520d71334140cce0d9",
@@ -6958,8 +7197,9 @@
       "path": "containers/year-09/elicr/container--year-09--elicr--bank--wa9elicr1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "28eb346c1274f634e822f0e8cc0e3c242e72510847d6e21cdb1aeb67c85c02c2",
@@ -6987,8 +7227,9 @@
       "path": "containers/year-09/elien/container--year-09--elien--bank--wa9elien1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "6a6ff38ef1ea35ced964174f060953027a5d10d85d310f1c3e6de3dfccd649a0",
@@ -7016,8 +7257,9 @@
       "path": "containers/year-09/elien/container--year-09--elien--bank--wa9elien2.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "63bfddeb697ea354cd6d55fb695068fa2dabaa33c724e0a3b7e0ac2e8f197737",
@@ -7045,8 +7287,9 @@
       "path": "containers/year-09/eliex/container--year-09--eliex--bank--wa9eliex1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "960dfa35f1931d861187718a77de7adff6c604979a559ce93b5285c5b1650ab3",
@@ -7074,8 +7317,9 @@
       "path": "containers/year-09/eliex/container--year-09--eliex--bank--wa9eliex2.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4eb10c1d15db30dfcf9f825059d2365b407c4839f8b4f9a4bd0c2ebda4867250",
@@ -7103,8 +7347,9 @@
       "path": "containers/year-09/elya/container--year-09--elya--bank--wa9elya1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "86933399806648f847f32a6ac7254b0be9ce58cbaa65a57b815fb6daf2fb970d",
@@ -7132,8 +7377,9 @@
       "path": "containers/year-09/elya/container--year-09--elya--bank--wa9elya2.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "8ddc7b1e9273622c55c99705deb701bee4b035a01cf62ba7b35552874b389d8c",
@@ -7161,8 +7407,9 @@
       "path": "containers/year-09/elya/container--year-09--elya--bank--wa9elya3.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e47310aff9b96352654c41548d5780bec1fbdd1c3c43caa2789890567821d514",
@@ -7190,8 +7437,9 @@
       "path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "022e063e3f7b256674bbd1c5c972bbfe55eabf8df50d5ea115831f8be5c40a91",
@@ -7219,8 +7467,9 @@
       "path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc2.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "fd80425cc5a8a31e72f2ecbd9b1efc812dabee149a3d621e890af93c5a5162f1",
@@ -7248,8 +7497,9 @@
       "path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc3.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "4810fde48a930bf4a31d3a272044175e1e1711cbfa399fa33ed1d963eabe536d",
@@ -7277,8 +7527,9 @@
       "path": "containers/year-09/elyc/container--year-09--elyc--bank--wa9elyc4.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "9e4a492e816adf5600bb347b4c86061119599dfe80db3d64d1584ccec947e6dd",
@@ -7306,8 +7557,9 @@
       "path": "containers/year-09/elyi/container--year-09--elyi--bank--wa9elyi1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "b561e270be8f9c69a8ad78438608601b137c13a1fd29f2c9c5e5c624c91e70e9",
@@ -7335,8 +7587,9 @@
       "path": "containers/year-09/elyt/container--year-09--elyt--bank--wa9elyt1.md",
       "source": {
         "source_doc_id": "1D8uUdiYQKL0rggnnjQOgfSpPNiIG9VIeX81kwXeg3GQ",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "12f413f5bdad034aad14146a9b7244b61dcd102c7056c8ea5b032f739de03e4d",
@@ -7364,8 +7617,9 @@
       "path": "containers/year-10/elaw/container--year-10--elaw--draft--wa10elaw1.md",
       "source": {
         "source_doc_id": "1miTGP8NzyaE0Ftgc2IYXr4_0NXUwO5urrnyulTNi8f0",
-        "source_role": "SOURCE_OR_PLACEMENT_LOCATOR_REQUIRES_ROLE_RECONCILIATION",
-        "source_title": null
+        "source_role": "EXTERNAL_GOOGLE_DOC_BODY_HASH",
+        "source_title": null,
+        "source_doc_id_role": "SOURCE_DOCUMENT_HASH_REFERENCE"
       },
       "integrity": {
         "legacy_body_sha256": "e25b1f8008208122a976b3385959fcc785c509d4ec88c0b20de7c9f4a38d7d4d",
@@ -7393,8 +7647,9 @@
       "path": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc3.md",
       "source": {
         "source_doc_id": null,
-        "source_role": "LOCAL_FILE_OF_RECORD_OR_UNRESOLVED",
-        "source_title": null
+        "source_role": "LOCAL_FILE_OF_RECORD",
+        "source_title": null,
+        "source_doc_id_role": "NO_SOURCE_DOC_ID"
       },
       "integrity": {
         "legacy_body_sha256": "1066170fc92ec6feaf51fdf3e6a8ff3df1a37c725437c35a3847cd3dd021c1ee",
@@ -7422,8 +7677,9 @@
       "path": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc4.md",
       "source": {
         "source_doc_id": null,
-        "source_role": "LOCAL_FILE_OF_RECORD_OR_UNRESOLVED",
-        "source_title": null
+        "source_role": "LOCAL_FILE_OF_RECORD",
+        "source_title": null,
+        "source_doc_id_role": "NO_SOURCE_DOC_ID"
       },
       "integrity": {
         "legacy_body_sha256": "1989c0bd6163e915c30af7c9f76e54366873f05556b59501a4057a00f21d6643",
