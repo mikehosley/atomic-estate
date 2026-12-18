@@ -50,6 +50,8 @@ jobs:
         run: python scripts/validation/validate_canonical_atom_population.py
       - name: Validate integration schemas and privacy fixtures
         run: python scripts/validation/validate_integration_contracts.py
+      - name: Validate master schema controller family cardinality (read-only)
+        run: python scripts/validation/validate_master_schema_controller.py
       - name: Rebuild complete Atom address index
         run: |
           python scripts/validation/rebuild_atom_address_index.py --output index/rebuild-atom-address-index-2026-12-17.json

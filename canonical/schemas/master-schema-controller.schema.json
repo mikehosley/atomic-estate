@@ -11,7 +11,7 @@
    "required": ["rule", "families", "superseded_gloss_sets"],
    "properties": {
     "families": {
-     "type": "array", "minItems": 13, "maxItems": 13,
+     "type": "array", "minItems": 1,
      "items": {"type": "object", "required": ["code", "canonical_name", "cambridge_strand"],
                "properties": {"code": {"type": "string", "pattern": "^EL[A-Z]{2,4}$"}}}
     }
