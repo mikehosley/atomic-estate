@@ -50,7 +50,7 @@ The source-native Atom at atoms/year-01/elai/atom--year-01--elai--separable--wa1
 
 The container manifest and body identify WA1ELAI1 as a WA curriculum code. The Atom registry independently identifies WA1ELAI1 as a canonical Atom ID. This is a cross-type identity collision and a container-identity defect, not a duplicate canonical Atom ID.
 
-**Cutover rule:** preserve WA1ELAI1 as the Atom ID and external curriculum mapping code. Assign the container a new permanent ID in a distinct container namespace, with an explicit legacy-ID mapping. Rewrite references only after their semantic target is established. Never infer that a WA1ELAI1 reference means the container rather than the Atom or curriculum code.
+**Applied on the cutover branch:** preserve WA1ELAI1 as the Atom ID and external curriculum mapping code. The container now has a separate CTN identity, and WA1ELAI1 is retained as its typed legacy alias. The same separation has been applied to all 256 container records. References elsewhere are not globally rewritten: a WA1ELAI1 reference may still mean the Atom or curriculum code, so resolution remains typed and context-dependent.
 
 ## 3. Container manifest census
 
@@ -73,6 +73,39 @@ Two Year 10 draft entries, WA10ELYC3 and WA10ELYC4, have null source_doc_id. The
 The WA5ELAP2 and WA6ELAP2 gap notes say the local file was placed in a semester volume but no Google Docs source document exists for the container. The semester volume is a placement destination, not proof of original Google Docs provenance. Preserve this distinction.
 
 The five IELTS entries are explicitly draft intake parent records. They must remain draft/intake objects and must not be promoted silently to approved instructional containers.
+
+
+
+## 3.1 Permanent container identity allocation and relabel
+
+The registry taxonomy/registries/container-identity-registry-v1.json allocates 256 permanent IDs in the CTN namespace, CTN-000001 through CTN-000256. Allocation order was lexicographic by legacy path for this initial population; the registry is authoritative and IDs must never be regenerated or renumbered after additions.
+
+The one-shot relabel has been applied to the isolated atomic-taxonomy-cutover branch:
+- All 256 container frontmatter id fields now hold the CTN identity.
+- The prior value is preserved in legacy_id.
+- source_container_id is preserved unchanged as source-native provenance.
+- All 256 original file paths remain unchanged in this pass.
+- All container bodies remain unchanged.
+- containers/manifest.json now indexes the CTN id and retains legacy_id plus source_container_id.
+- taxonomy/migrations/container-id-migration-2026-12-18.json records the one-to-one migration ledger.
+
+This is a branch-level migration, not a production/default-branch cutover. The pre-cutover snapshot remains intact.
+
+## 3.2 Hash-scope audit result
+
+The first full-population audit compared the manifest's legacy body hash against every local Markdown body and reported 252 mismatches. That comparison was invalid for the 252 records whose hashes were measured from external Google Docs rather than the repository Markdown files. The audit was corrected to distinguish hash scopes.
+
+The corrected audit passed:
+- 256 of 256 container files present and inspected.
+- 0 duplicate legacy IDs in the original manifest.
+- 226 legacy labels overlap with Atom IDs; each now has a distinct CTN identity.
+- 4 local-file-of-record body hashes compared; 4 matched, 0 mismatched.
+- 252 external Google-Doc body hashes retained as source-document hashes and not incorrectly compared to local Markdown.
+- 256 whole-file SHA-256 digests computed.
+- 2 records still have no source_doc_id and remain local-source provenance cases.
+- 0 audit errors.
+
+The one-shot migration script also recomputes and records whole-file SHA-256 after relabel, including file byte length, in the identity registry and manifest. External source-document body hashes are preserved with their original scope; they are not represented as whole-file hashes.
 
 ## 4. ASB-PACKET-1 schema reconciliation
 
