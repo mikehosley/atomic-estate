@@ -69,13 +69,17 @@ def main():
             row['frontmatter_source_container_id'] = meta.get('source_container_id')
             row['frontmatter_source_doc_id'] = meta.get('source_doc_id')
             row['body_sha256_actual'] = sha256(body_bytes)
-            row['body_sha256_matches_manifest'] = row['body_sha256_actual'] == item.get('body_sha256')
+            method = str(item.get('measurement_method') or '')
+            local_source_scope = ('local file of record' in method.lower()) or ('no google docs source' in method.lower())
+            row['legacy_hash_scope'] = 'LOCAL_FILE_BODY' if local_source_scope else ('EXTERNAL_SOURCE_DOCUMENT_BODY' if item.get('source_doc_id') else 'UNRESOLVED_SOURCE_BODY')
+            row['body_sha256_comparable_to_local_file'] = local_source_scope
+            row['body_sha256_matches_manifest'] = (row['body_sha256_actual'] == item.get('body_sha256')) if local_source_scope else None
             row['whole_file_bytes'] = len(raw)
             row['body_bytes'] = len(body_bytes)
             if row['frontmatter_id'] != legacy_id:
                 errors.append({'path': path_text, 'error': 'manifest_frontmatter_id_mismatch',
                                'manifest_id': legacy_id, 'frontmatter_id': row['frontmatter_id']})
-            if not row['body_sha256_matches_manifest']:
+            if row['body_sha256_matches_manifest'] is False:
                 errors.append({'path': path_text, 'error': 'manifest_body_sha256_mismatch',
                                'expected': item.get('body_sha256'), 'actual': row['body_sha256_actual']})
             if legacy_id in atom_ids:
@@ -102,7 +106,9 @@ def main():
         'duplicate_manifest_ids': duplicate_manifest_ids,
         'cross_type_atom_id_overlaps': cross_type,
         'source_doc_id_missing_count': sum(1 for row in rows if row.get('source_provenance_state') == 'LOCAL_OR_UNRESOLVED_SOURCE_REQUIRES_EVIDENCE'),
-        'body_hash_mismatch_count': sum(1 for row in rows if row.get('body_sha256_matches_manifest') is False),
+        'local_body_hash_comparable_count': sum(1 for row in rows if row.get('body_sha256_comparable_to_local_file') is True),
+        'local_body_hash_mismatch_count': sum(1 for row in rows if row.get('body_sha256_matches_manifest') is False),
+        'external_source_body_hash_count': sum(1 for row in rows if row.get('legacy_hash_scope') == 'EXTERNAL_SOURCE_DOCUMENT_BODY'),
         'whole_file_hashes_computed': sum(1 for row in rows if row.get('whole_file_sha256')),
         'errors': errors,
         'records': rows,
@@ -114,7 +120,7 @@ def main():
         args.json_out.write_text(output, encoding='utf-8')
     print(json.dumps({k: result[k] for k in ('manifest_record_count','audited_file_count','missing_file_count',
           'duplicate_manifest_ids','cross_type_atom_id_overlaps','source_doc_id_missing_count',
-          'body_hash_mismatch_count','whole_file_hashes_computed','errors','writes_performed',
+          'local_body_hash_comparable_count','local_body_hash_mismatch_count','external_source_body_hash_count','whole_file_hashes_computed','errors','writes_performed',
           'identity_allocation_performed')}, ensure_ascii=False, indent=2))
     return 1 if errors else 0
 
