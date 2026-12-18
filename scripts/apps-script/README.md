@@ -67,3 +67,29 @@ Never commit `.clasprc.json`, OAuth tokens, service-account keys, secret Script 
 ## Completion evidence
 
 Update the manifest only with observed facts. Record source commit SHA, source hash, test evidence, deployment/version, verification date, and rollback reference. A migration without runtime evidence remains `MIGRATED_UNVERIFIED`.
+
+
+## Automated bulk capture (preferred)
+
+After installing clasp and authenticating the Google account that can see the projects, run this once from the repository root:
+
+```bash
+clasp login
+python3 scripts/apps-script/bulk_capture.py
+```
+
+The capture utility:
+- runs clasp list itself; no manually assembled inventory file is required;
+- saves the raw inventory and normalized project list under governance/apps-script/inventory/;
+- clones each discovered project into apps-script-snapshots/ using its Script ID;
+- preserves each project's appsscript.json and .clasp.json metadata;
+- refuses to overwrite a non-empty snapshot directory;
+- computes a SHA-256 digest over captured source files;
+- updates project-manifest.json while retaining known project records not visible in the current account inventory;
+- hard-fences the AssetOS record as PRESERVE_DO_NOT_RETIRE and retirement_eligible=false.
+
+Review the generated inventory, snapshots, and manifest before committing them to GitHub. Do not commit .clasprc.json, tokens, secret Script Properties, personal vault records, or learner PII.
+
+Important boundary: clasp list and clasp clone do not provide a complete trigger, deployment, external dependency, or runtime-behavior audit. The manifest deliberately leaves those controls pending rather than claiming they were captured. Run the audit against each live project before any consolidation or retirement decision.
+
+If a project cannot be cloned, the utility stops with the failing command and does not mark the migration complete. Resolve access or API errors, then rerun. Existing non-empty snapshots are left untouched; review them manually before any recapture.
