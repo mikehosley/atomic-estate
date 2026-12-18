@@ -155,11 +155,11 @@ def main() -> None:
         row["whole_file_sha256"] = whole_digest
 
     REGISTRY.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     ledger["records"] = ledger_records
     for row in ledger_records:
         row["whole_file_sha256"] = registry_by_path[row["path"]]["integrity"]["whole_file_sha256"]
-    LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Commit the entire identity relabel as one atomic Git commit.
     subprocess.run(["git", "config", "user.name", "github-actions[bot]"], cwd=ROOT, check=True)
