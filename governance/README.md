@@ -4,9 +4,9 @@
 **Status:** Initial machine-validated contract layer  
 **Identity rule:** Existing canonical Atom IDs are the only knowledge identities.
 
-## Workforce onboarding and compilation
+## Compendium, showcase, studio and onboarding
 
-- `WORKFORCE-ONBOARDING-AND-COMPILATION-STANDARD-v1.md` defines the evidence-backed onboarding pathway, compilation dossier, objective format, workforce progression, 24/7 learner-access model, human coverage cadence, scale controls and accreditation-claim boundaries. It is an operating standard over existing Atom IDs and source assets, not a parallel Skills Bank or an external accreditation award.
+- `WORKFORCE-ONBOARDING-AND-COMPILATION-STANDARD-v1.md` defines the Compendium / Showcase / Studio operating model and its cross-cutting, all-participant onboarding function. It covers financial/commercial onboarding; teachers and contributors; learners and audiences; partners and other participants; complete lifecycle phases; source-backed compilation; 24/7 access and human coverage; and the boundaries around rights, privacy and external accreditation. It operates over existing Atom IDs and source assets, not a parallel Skills Bank or an external accreditation award.
 
 ## Contracts
 
