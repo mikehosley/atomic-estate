@@ -1,7 +1,7 @@
 {
   "register_id": "AT-ESTATE-RECON-001",
   "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "status": "baseline_open",
   "generated_at": "2026-12-18",
   "canonical_repository": "mikehosley/atomic-estate",
@@ -628,6 +628,43 @@
       ],
       "disposition": "KEEP",
       "next_action": "Locate and snapshot the original author-attribution codebook, software, and representative records; verify code semantics and assignment rules; build a read-only resolver and crosswalk before any code interpretation or migration."
+    },
+    {
+      "id": "REC-0022",
+      "component": "External source-volume reference registry and non-ingested source graph",
+      "domain": "source_governance",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop",
+        "mikehosley/what-in-the-world-happened-to-mathematics"
+      ],
+      "status": "proposed_architecture_schema_and_empty_registry_committed_on_reconciliation_branch",
+      "evidence_level": "verified_artifacts_created_source_population_not_yet_imported",
+      "evidence": [
+        {
+          "path": "governance/architecture/EXTERNAL_SOURCE_VOLUME_REFERENCE_ARCHITECTURE.md",
+          "detail": "Defines separate identities for source works, editions, volumes, collections, catalogue records, source locators, acquired captures, and Atomic Taxonomy Atoms; explicitly supports reference-only use without ingesting source bodies."
+        },
+        {
+          "path": "governance/schemas/external-source-record.schema.json",
+          "detail": "Draft 2020-12 schema for bibliographic metadata, opaque legacy attribution references, source locators, discovery leads, access/acquisition states, rights evidence, and Atom relationships."
+        },
+        {
+          "path": "governance/registries/external-source-registry.json",
+          "detail": "Initial empty registry created deliberately; no source volume is asserted as verified or acquired."
+        }
+      ],
+      "dependencies": [
+        "REC-0018",
+        "REC-0021",
+        "REC-0020",
+        "source identity rules",
+        "legacy attribution codebook recovery",
+        "source-locator validation",
+        "rights evidence"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Census existing source-volume manifests, research notes, external catalogues, and source references; import only metadata/evidence-backed records as leads or reference-only entries; recover and snapshot the historical author-code specification before enabling code resolution."
     }
   ],
   "repositories_observed": [
