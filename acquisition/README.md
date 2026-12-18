@@ -40,3 +40,7 @@ The validator fails on schema errors, publication-gate mismatches, broken source
 ## Source selection engine
 
 Before intake, rank candidate editions and acquisition targets with `acquisition/tools/source_candidate_ranker.py` and the weighted policy in `acquisition/selection/selection-policy.yaml`. Rights eligibility is a hard gate; quality scores cannot override unknown or restricted rights. Subject codes are extensible through `acquisition/selection/subject-taxonomy.json`, and source language is independent of subject. Every published collection manifest should record the chosen target type and rationale.
+
+## Provider-neutral acquisition (current operating method)
+
+Internet Archive is no longer a required backend. Follow `USAS-001-SOURCE-ACQUISITION-STRATEGY.md`: discover through multiple catalogues, resolve the exact edition, then acquire from the holding institution's documented API/IIIF endpoint or an explicitly open direct-file repository. Use Google Books for bibliographic and TOC/index discovery, not scraping. Use Source Library for discovery and provenance navigation only; its own terms reserve commercial text-and-data mining and its OCR/transcriptions are CC BY-NC-SA 4.0 unless separately licensed. The MATH-VALIDATION-001 source route register and Commons Heath adapter demonstrate the new method.
