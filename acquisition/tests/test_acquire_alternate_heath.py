@@ -17,7 +17,7 @@ class AlternateHeathTests(unittest.TestCase):
             with patch("urllib.request.urlopen",return_value=FakeResponse()):
                 result=fetch(item,Path(tmp))
             self.assertEqual(result["status"],"downloaded_verified_pdf")
-            self.assertEqual(result["bytes"],17)
+            self.assertEqual(result["bytes"],18)
             self.assertEqual(len(result["sha256"]),64)
     def test_rejects_non_pdf(self):
         item={"alternate_id":"bad","file_url":"https://example.invalid/book.pdf"}
