@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:atomic-estate:schema:snippet:0.1.0",
+  "title": "Atomic Taxonomy Snippet",
+  "description": "A first-class typed and addressable object. A snippet is not automatically an Atom, Asset, executable command, or message.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "snippet_id",
+    "snippet_type",
+    "schema_version",
+    "status",
+    "created_at",
+    "payload_ref"
+  ],
+  "properties": {
+    "snippet_id": {
+      "type": "string",
+      "pattern": "^SNP-[A-Z0-9]{3,12}-[0-9]{6,}$"
+    },
+    "snippet_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "superseded",
+        "quarantined",
+        "withdrawn",
+        "archived"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "roles": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "payload_ref": {
+      "$ref": "#/$defs/typed_ref"
+    },
+    "parent_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/typed_ref"
+      }
+    },
+    "related_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/typed_ref"
+      }
+    },
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "relation",
+          "target"
+        ],
+        "properties": {
+          "relation": {
+            "type": "string",
+            "enum": [
+              "derived_from",
+              "transcribed_from",
+              "segmented_from",
+              "translated_from",
+              "corrected_from",
+              "supersedes",
+              "responds_to",
+              "extracted_from",
+              "other"
+            ]
+          },
+          "target": {
+            "$ref": "#/$defs/typed_ref"
+          }
+        }
+      }
+    },
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "media_start_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "media_end_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "frame_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "frame_end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text_end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "region": {
+          "type": "string"
+        },
+        "byte_start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "byte_end": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "intention": {
+      "type": "string"
+    },
+    "destination": {
+      "$ref": "#/$defs/typed_ref"
+    },
+    "context_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/typed_ref"
+      }
+    },
+    "sequence": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "group_id": {
+          "type": "string"
+        },
+        "index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "rights_ref": {
+      "type": "string"
+    },
+    "privacy_classification": {
+      "type": "string"
+    },
+    "safety_classification": {
+      "type": "string"
+    },
+    "retention_policy_ref": {
+      "type": "string"
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "algorithm": {
+          "type": "string",
+          "const": "sha-256"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        },
+        "byte_length": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "payload_schema_ref": {
+      "type": "string"
+    },
+    "payload_metadata": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "typed_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref_type",
+        "ref_id"
+      ],
+      "properties": {
+        "ref_type": {
+          "type": "string",
+          "enum": [
+            "ATOM",
+            "ASSET",
+            "PACKET",
+            "MESSAGE",
+            "SNIPPET",
+            "CONTAINER",
+            "LESSON",
+            "COURSE",
+            "LEARNER_SESSION",
+            "PRODUCTION_BATCH",
+            "PUBLICATION",
+            "SUBSTRATE",
+            "POLICY",
+            "RESPONSE_SERIES",
+            "OTHER"
+          ]
+        },
+        "ref_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
