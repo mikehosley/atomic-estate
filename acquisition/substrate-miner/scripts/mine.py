@@ -43,63 +43,61 @@ def gutendex_search(query: str, limit: int, acquire: bool, out: Path) -> list[di
             payload = get_json(url, params=params)
             params = None
             for book in payload.get("results", []):
-            book_id = book.get("id")
-            if book_id in seen:
-                continue
-            seen.add(book_id)
-            formats = book.get("formats") or {}
-            text_url = formats.get("text/plain; charset=utf-8") or formats.get("text/plain")
-            record = {
-                "source_id": "gutendex-public-domain-us",
-                "source_platform": "Project Gutenberg catalog via Gutendex",
-                "source_record_id": str(book_id),
-                "title": book.get("title"),
-                "authors": book.get("authors", []),
-                "subjects": book.get("subjects", []),
-                "bookshelves": book.get("bookshelves", []),
-                "languages": book.get("languages", []),
-                "download_count": book.get("download_count"),
-                "catalog_url": f"https://www.gutenberg.org/ebooks/{book_id}",
-                "text_url": text_url,
-                "copyright": book.get("copyright"),
-                "rights_declaration": "PUBLIC_DOMAIN_US" if book.get("copyright") is False else "NOT_CLEARED",
-                "jurisdiction": "US",
-                "acquired_at": datetime.now(timezone.utc).isoformat(),
-                "content_acquired": False,
-                "rights_status": "CANDIDATE_PD_US" if book.get("copyright") is False else "QUARANTINE",
-                "use_policy": "NO_PUBLICATION_PENDING_JURISDICTION_AND_SOURCE_REVIEW"
-            }
-            if acquire and book.get("copyright") is False and text_url:
-                # Do not download Gutenberg-marked files or branded formats.
-                # Fetch only plain text formats; source-level terms and jurisdiction still require review.
-                if urlparse(text_url).scheme == "https" and (urlparse(text_url).hostname == "gutenberg.org" or (urlparse(text_url).hostname or "").endswith(".gutenberg.org")):
-                    try:
-                        response = SESSION.get(text_url, timeout=TIMEOUT)
-                        response.raise_for_status()
-                        body = response.content
-                        if len(body) > 30_000_000:
-                            raise ValueError("Text exceeds 30 MB safety limit")
-                        name = f"gutendex-{book_id}-{safe_name(book.get('title') or 'book')}.txt"
-                        target = out / "quarantine" / name
-                        target.parent.mkdir(parents=True, exist_ok=True)
-                        target.write_bytes(body)
-                        has_pg_branding = b"Project Gutenberg" in body[:12000]
-                        record.update({
-                            "content_acquired": True,
-                            "content_path": str(target.relative_to(out)),
-                            "content_sha256": sha256(body),
-                            "content_bytes": len(body),
-                            "source_branding_present": has_pg_branding,
-                            "rights_status": "QUARANTINE_PD_US_CANDIDATE",
-                            "acquisition_note": "Downloaded based on catalog copyright=false. Source header/trademark material is retained only in quarantine and must be handled separately; human review required before reuse or publication."
-                        })
-                    except Exception as exc:
-                        record["acquisition_error"] = str(exc)[:400]
-            results.append(record)
-            if len(results) >= limit:
-                break
-        url = payload.get("next")
-        time.sleep(1.0)
+                book_id = book.get("id")
+                if book_id in seen:
+                    continue
+                seen.add(book_id)
+                formats = book.get("formats") or {}
+                text_url = next((v for k, v in formats.items() if k.startswith("text/plain") and isinstance(v, str)), None)
+                record = {
+                    "source_id": "gutendex-public-domain-us",
+                    "source_platform": "Project Gutenberg catalog via Gutendex",
+                    "source_record_id": str(book_id),
+                    "title": book.get("title"),
+                    "authors": book.get("authors", []),
+                    "subjects": book.get("subjects", []),
+                    "bookshelves": book.get("bookshelves", []),
+                    "languages": book.get("languages", []),
+                    "download_count": book.get("download_count"),
+                    "catalog_url": f"https://www.gutenberg.org/ebooks/{book_id}",
+                    "text_url": text_url,
+                    "copyright": book.get("copyright"),
+                    "rights_declaration": "PUBLIC_DOMAIN_US" if book.get("copyright") is False else "NOT_CLEARED",
+                    "jurisdiction": "US",
+                    "acquired_at": datetime.now(timezone.utc).isoformat(),
+                    "content_acquired": False,
+                    "rights_status": "CANDIDATE_PD_US" if book.get("copyright") is False else "QUARANTINE",
+                    "use_policy": "NO_PUBLICATION_PENDING_JURISDICTION_AND_SOURCE_REVIEW"
+                }
+                if acquire and book.get("copyright") is False and text_url:
+                    host = urlparse(text_url).hostname or ""
+                    if urlparse(text_url).scheme == "https" and (host == "gutenberg.org" or host.endswith(".gutenberg.org")):
+                        try:
+                            response = SESSION.get(text_url, timeout=TIMEOUT)
+                            response.raise_for_status()
+                            body = response.content
+                            if len(body) > 30_000_000:
+                                raise ValueError("Text exceeds 30 MB safety limit")
+                            name = f"gutendex-{book_id}-{safe_name(book.get('title') or 'book')}.txt"
+                            target = out / "quarantine" / name
+                            target.parent.mkdir(parents=True, exist_ok=True)
+                            target.write_bytes(body)
+                            record.update({
+                                "content_acquired": True,
+                                "content_path": str(target.relative_to(out)),
+                                "content_sha256": sha256(body),
+                                "content_bytes": len(body),
+                                "source_branding_present": b"Project Gutenberg" in body[:12000],
+                                "rights_status": "QUARANTINE_PD_US_CANDIDATE",
+                                "acquisition_note": "Downloaded based on catalog copyright=false. Source header/trademark material is retained only in quarantine and must be handled separately; human review required before reuse or publication."
+                            })
+                        except Exception as exc:
+                            record["acquisition_error"] = str(exc)[:400]
+                results.append(record)
+                if len(results) >= limit:
+                    break
+            url = payload.get("next")
+            time.sleep(1.0)
     return results
 
 def mediawiki_discover(source: dict, query: str, limit: int) -> list[dict]:
