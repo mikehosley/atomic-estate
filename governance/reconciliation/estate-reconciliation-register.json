@@ -516,6 +516,42 @@
       ],
       "disposition": "RECONCILE",
       "next_action": "Build one source register across subjects with distinct states for discovery lead, acquired object, rights-reviewed source, extracted substrate, and atomized derivative."
+    },
+    {
+      "id": "REC-0019",
+      "component": "Estate-wide atomic packet-switching control plane",
+      "domain": "core_architecture",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop",
+        "mikehosley/tool-shed",
+        "mikehosley/chumreap-os"
+      ],
+      "status": "proposed_on_reconciliation_branch",
+      "evidence_level": "architecture_and_schema_drafted",
+      "evidence": [
+        {
+          "path": "governance/architecture/ATOMIC_PACKET_SWITCHING_ARCHITECTURE.md",
+          "detail": "Defines Atom, Asset, Packet, Container, Assembly and Substrate boundaries; packet lifecycle; voice/media and archive controls."
+        },
+        {
+          "path": "governance/schemas/atomic-packet.schema.json",
+          "detail": "Draft 2020-12 packet envelope schema v1.0.0; JSON syntax verified by read-back."
+        },
+        {
+          "path": "governance/schemas/asset-manifest.schema.json",
+          "detail": "Draft 2020-12 asset manifest schema v1.0.0; JSON syntax verified by read-back."
+        }
+      ],
+      "dependencies": [
+        "typed stable identities",
+        "source and rights provenance",
+        "append-only audit events",
+        "storage locator controls",
+        "archive safety validation"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Map legacy packet_header, voice, archive, AssetOS and production manifests to the new envelope; implement validators and shadow audits before producer/consumer cutover."
     }
   ],
   "repositories_observed": [
