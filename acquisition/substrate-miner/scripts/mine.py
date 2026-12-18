@@ -70,29 +70,27 @@ def gutendex_search(query: str, limit: int, acquire: bool, out: Path) -> list[di
             if acquire and book.get("copyright") is False and text_url:
                 # Do not download Gutenberg-marked files or branded formats.
                 # Fetch only plain text formats; source-level terms and jurisdiction still require review.
-                if "gutenberg.org" not in urlparse(text_url).netloc:
+                if urlparse(text_url).scheme == "https" and (urlparse(text_url).hostname == "gutenberg.org" or (urlparse(text_url).hostname or "").endswith(".gutenberg.org")):
                     try:
                         response = SESSION.get(text_url, timeout=TIMEOUT)
                         response.raise_for_status()
                         body = response.content
                         if len(body) > 30_000_000:
                             raise ValueError("Text exceeds 30 MB safety limit")
-                        if b"Project Gutenberg" in body[:12000]:
-                            record["rights_status"] = "QUARANTINE_GUTENBERG_BRANDING"
-                            record["acquisition_note"] = "Gutenberg-branded text excluded from automatic content ingestion."
-                        else:
-                            name = f"gutendex-{book_id}-{safe_name(book.get('title') or 'book')}.txt"
-                            target = out / "quarantine" / name
-                            target.parent.mkdir(parents=True, exist_ok=True)
-                            target.write_bytes(body)
-                            record.update({
-                                "content_acquired": True,
-                                "content_path": str(target.relative_to(out)),
-                                "content_sha256": sha256(body),
-                                "content_bytes": len(body),
-                                "rights_status": "QUARANTINE_PD_US_CANDIDATE",
-                                "acquisition_note": "Downloaded based on catalog copyright=false. Human review required before any reuse or publication."
-                            })
+                        name = f"gutendex-{book_id}-{safe_name(book.get('title') or 'book')}.txt"
+                        target = out / "quarantine" / name
+                        target.parent.mkdir(parents=True, exist_ok=True)
+                        target.write_bytes(body)
+                        has_pg_branding = b"Project Gutenberg" in body[:12000]
+                        record.update({
+                            "content_acquired": True,
+                            "content_path": str(target.relative_to(out)),
+                            "content_sha256": sha256(body),
+                            "content_bytes": len(body),
+                            "source_branding_present": has_pg_branding,
+                            "rights_status": "QUARANTINE_PD_US_CANDIDATE",
+                            "acquisition_note": "Downloaded based on catalog copyright=false. Source header/trademark material is retained only in quarantine and must be handled separately; human review required before reuse or publication."
+                        })
                     except Exception as exc:
                         record["acquisition_error"] = str(exc)[:400]
             results.append(record)
