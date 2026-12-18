@@ -17,6 +17,7 @@ SOURCE_REGISTER = ROOT / "source-register"
 ATOM_REGISTER = ROOT / "atom-register"
 ATOM_CORPUS = REPO_ROOT / "atoms"
 POLICY_PATH = ROOT / "rights-register" / "rights-policy.yaml"
+SUBJECT_TAXONOMY_PATH = ROOT / "selection" / "subject-taxonomy.json"
 FRONTMATTER = re.compile(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)", re.DOTALL)
 
 
@@ -54,6 +55,10 @@ def main() -> int:
             load_json(SCHEMAS / "atom.schema.json"), format_checker=FormatChecker()
         )
         policy = yaml.safe_load(POLICY_PATH.read_text(encoding="utf-8"))
+        taxonomy = load_json(SUBJECT_TAXONOMY_PATH)
+        registered_subjects = {item.get("code") for item in taxonomy.get("subjects", []) if isinstance(item, dict)}
+        if not registered_subjects:
+            raise ValueError("subject taxonomy has no registered subject codes")
         if not isinstance(policy, dict) or policy.get("policy_version") != "USAS-001":
             raise ValueError("rights policy missing or has an unsupported policy_version")
     except (OSError, ValueError, json.JSONDecodeError, yaml.YAMLError) as exc:
@@ -69,6 +74,11 @@ def main() -> int:
             continue
         for err in manifest_validator.iter_errors(data):
             errors.append(f"[MANIFEST SCHEMA] {path}: {err.message}")
+        if data.get("subject") not in registered_subjects:
+            errors.append("[UNKNOWN SUBJECT] " + str(path) + ": unregistered subject " + str(data.get("subject")))
+        target = data.get("target_selection")
+        if isinstance(target, dict) and target.get("selected_target_type") not in policy.get("target_types", {}):
+            errors.append("[UNKNOWN TARGET TYPE] " + str(path) + ": unregistered target " + str(target.get("selected_target_type")))
         cid = data.get("collection_id")
         rights = data.get("rights", {})
         status = rights.get("rights_status") if isinstance(rights, dict) else None
