@@ -1,0 +1,21 @@
+name: Teacher Studio v2 smoke checks
+
+on:
+  push:
+    branches:
+      - product/teacher-studio-operating-v1
+    paths:
+      - "product/teacher-experience/teacher-studio-v2/**"
+      - "scripts/test_teacher_studio_v2.py"
+      - ".github/workflows/teacher-studio-v2-check.yml"
+
+jobs:
+  static-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Teacher Studio prototype
+        run: python scripts/test_teacher_studio_v2.py
