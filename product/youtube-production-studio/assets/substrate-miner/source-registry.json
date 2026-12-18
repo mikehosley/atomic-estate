@@ -221,6 +221,26 @@
           ],
           "rights_evidence": "QDL item record explicitly states Usage terms: Public Domain.",
           "description": "Anonymous epitome of Sharaf al-Din al-Tusi's lost treatise on cubic equations; diagrams on foldout."
+        },
+        {
+          "record_id": "IO-Islamic-1249-Euclid-Optics",
+          "title": "Euclid's Optics (Arabic), edited by Naṣīr al-Dīn al-Ṭūsī",
+          "date": "Manuscript copied 1198 AH",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100023283032.0x000084",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100022536511.0x000001/manifest",
+          "smoke_test_image_url": "https://iiif.qdl.qa/iiif/images/81055/vdc_100022536511.0x000001/IO%20Islamic%201249_0131.jp2/full/!1200,1200/0/default.jpg",
+          "subjects": [
+            "Euclid",
+            "optics",
+            "Arabic mathematics",
+            "geometry",
+            "diagrams",
+            "al-Tusi"
+          ],
+          "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain.",
+          "description": "Arabic version of Euclid's Optica presented in Naṣīr al-Dīn al-Ṭūsī's edition; QDL item record and image endpoint are published by QDL."
         }
       ],
       "pilot_pages_per_record": 6
