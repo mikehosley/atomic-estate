@@ -10,6 +10,10 @@ Teach with confidence. Adapt without losing the learning. Choose the pace, pathw
 
 ## Start with the experience
 
+**[Open PORTICO Teacher Studio](teacher-studio/index.html)** — an interactive lesson builder, pathway selector, group workspace, evidence log, weekly planner and reusable template library. [Read its operating notes](teacher-studio/README.md). The current app is a browser-local prototype with sample data; source integrations and secure multi-user services are not yet connected.
+
+
+
 **[Open the Teacher Guide Experience v2](TEACHER-GUIDE-EXPERIENCE-v2.md)**
 
 The guide is designed around teacher choice:
