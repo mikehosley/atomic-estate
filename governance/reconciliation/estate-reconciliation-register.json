@@ -1,7 +1,7 @@
 {
   "register_id": "AT-ESTATE-RECON-001",
   "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "baseline_open",
   "generated_at": "2026-12-18",
   "canonical_repository": "mikehosley/atomic-estate",
@@ -594,6 +594,40 @@
       ],
       "disposition": "RECONCILE",
       "next_action": "Define and validate response-series signal and instance contracts; inventory candidate snippet populations; pilot snippet-level addressing on synthetic learner-response and scheduled media-production flows without changing production behavior."
+    },
+    {
+      "id": "REC-0021",
+      "component": "Legacy author-attribution coding system and granular attribution integration",
+      "domain": "identity_provenance_rights",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "preservation_contract_committed_source_specification_not_yet_located",
+      "evidence_level": "architecture_contract_committed_legacy_semantics_unverified",
+      "evidence": [
+        {
+          "path": "governance/architecture/LEGACY_AUTHOR_ATTRIBUTION_INTEGRATION.md",
+          "detail": "Establishes preservation and integration rules for the historical author-attribution coding system; exact source codebook, namespace, and semantics remain to be recovered."
+        },
+        {
+          "path": "governance/schemas/snippet.schema.json",
+          "detail": "Snippet schema v0.2.0 requires an attribution assessment state and supports evidence-backed attribution assertions and opaque legacy author-code references."
+        },
+        {
+          "path": "governance/architecture/ATOMIC_FIRST_CLASS_SNIPPET_MODEL.md",
+          "detail": "Makes attribution explicit at snippet granularity and separates attribution from identity, rights, ownership, and licensing."
+        }
+      ],
+      "dependencies": [
+        "REC-0001",
+        "REC-0020",
+        "legacy author codebook/source software",
+        "agent identity registry",
+        "rights and provenance registry"
+      ],
+      "disposition": "KEEP",
+      "next_action": "Locate and snapshot the original author-attribution codebook, software, and representative records; verify code semantics and assignment rules; build a read-only resolver and crosswalk before any code interpretation or migration."
     }
   ],
   "repositories_observed": [
