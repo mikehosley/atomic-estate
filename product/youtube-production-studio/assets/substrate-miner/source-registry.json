@@ -1,0 +1,50 @@
+{
+  "registry_version": "AE-STUDIO-SOURCE-REGISTRY-1.0",
+  "acquisition_policy": "allowlisted_sources_only",
+  "sources": [
+    {
+      "source_id": "gutendex-pg",
+      "name": "Gutendex / Project Gutenberg catalog",
+      "adapter": "gutendex",
+      "catalog_url": "https://gutendex.com/books/",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": true,
+      "rights_evidence": "Gutendex copyright=false",
+      "rights_status": "US_PUBLIC_DOMAIN_CANDIDATE_ONLY",
+      "jurisdiction": "United States",
+      "content_formats": [
+        "text/plain"
+      ],
+      "notes": "Candidate signal only. Retrieved text remains quarantined; verify work, edition, jurisdiction and Project Gutenberg terms before use."
+    },
+    {
+      "source_id": "en-wikisource",
+      "name": "English Wikisource",
+      "adapter": "mediawiki",
+      "api_url": "https://en.wikisource.org/w/api.php",
+      "article_base": "https://en.wikisource.org/wiki/",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_evidence": "Not evaluated by adapter",
+      "rights_status": "MANUAL_REVIEW_REQUIRED",
+      "jurisdiction": "Review by work and transcription",
+      "notes": "Discovery-only; verify underlying work and transcription separately."
+    },
+    {
+      "source_id": "ar-wikisource",
+      "name": "Arabic Wikisource",
+      "adapter": "mediawiki",
+      "api_url": "https://ar.wikisource.org/w/api.php",
+      "article_base": "https://ar.wikisource.org/wiki/",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_evidence": "Not evaluated by adapter",
+      "rights_status": "MANUAL_REVIEW_REQUIRED",
+      "jurisdiction": "Review by work and transcription",
+      "notes": "Priority discovery source for historical Arabic mathematics and science; no automatic full-text retrieval."
+    }
+  ]
+}
