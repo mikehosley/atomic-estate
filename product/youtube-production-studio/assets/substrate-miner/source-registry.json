@@ -98,6 +98,47 @@
       "notes": "QDL records with item-level Public Domain usage terms. Miner retrieves bounded IIIF page-image samples, not enormous full-volume PDFs. All downloaded page images remain quarantined and are hash-indexed; rights review is required before promotion.",
       "seed_records": [
         {
+          "record_id": "Columbia-MS-Or-30-Euclid-1348",
+          "title": "Uṣūl al-handasah wa-al-ḥisāb — Arabic Euclid, al-Ṭūsī recension",
+          "date": "751 AH / 1348 CE",
+          "language": "Arabic",
+          "holding_institution": "Columbia University Libraries, Rare Book & Manuscript Library",
+          "shelfmark": "MS Or 30 - FOLIO/FLAT",
+          "source_url": "https://archive.org/download/ldpd_13604039_000/ldpd_13604039_000.pdf",
+          "record_url": "https://commons.wikimedia.org/wiki/File:U%E1%B9%A3%C5%ABl_al-handasah_wa-al-%E1%B8%A5is%C4%81b_(IA_ldpd_13604039_000).pdf",
+          "catalog_url": "https://openn.library.upenn.edu/html/0032.html",
+          "archive_identifier": "ldpd_13604039_000",
+          "file_format": "application/pdf",
+          "file_size_bytes": 49272627,
+          "page_count": 208,
+          "folio_count": 95,
+          "subjects": [
+            "Arabic mathematics",
+            "Euclid",
+            "Elements",
+            "geometry",
+            "proof",
+            "constructions",
+            "marginalia",
+            "mathematical diagrams",
+            "history of mathematics"
+          ],
+          "rights_evidence": "Wikimedia Commons file page applies Creative Commons Public Domain Mark 1.0 and states the file is free of known restrictions under copyright law, including related and neighboring rights. Source scan credited to Columbia University Libraries via Internet Archive. Underlying work is medieval and public domain.",
+          "rights_status": "PUBLIC_DOMAIN_MARKED_CANDIDATE",
+          "commercial_use_status": "ELIGIBLE_FOR_COMMERCIAL_REUSE_SUBJECT_TO_PROVENANCE_REVIEW",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:U%E1%B9%A3%C5%ABl_al-handasah_wa-al-%E1%B8%A5is%C4%81b_(IA_ldpd_13604039_000).pdf",
+          "description": "Complete digitized Arabic Euclid manuscript through Book XV. 95 foliated leaves, 208-page PDF, 24–26 lines per page, extensive marginalia and geometrical shapes, Nasta'liq script, red diagrams/headings/overlines. Origin date 751 AH (1348 CE), stated on f. 95v. Cataloged by Columbia University Libraries and digitized in the Muslim World Manuscripts Project.",
+          "acquisition": {
+            "method": "direct_pdf",
+            "full_volume": true,
+            "target": "Download the 208-page, approximately 47 MB PDF as one original source file; preserve original and checksum.",
+            "validation": "Verify source response, content type, byte count, PDF page count, and source-published checksum where available. Compute SHA-256 independently.",
+            "indexing": "Extract folio sequence, OCR Arabic script, identify book/proposition headings, diagram regions, marginalia regions, and map printed PDF page to manuscript folio.",
+            "quarantine": "Store original PDF and derivatives in separate quarantine paths with provenance manifest; no automatic curriculum atom admission."
+          }
+        },
+        {
           "record_id": "Add-MS-23570",
           "title": "Mathematical compendium",
           "date": "Copied 1605–1610",
@@ -400,7 +441,7 @@
         }
       ],
       "pilot_pages_per_record": 6,
-      "primary_acquisition_target": "Add-MS-23387-Euclid-Primary",
+      "primary_acquisition_target": "Columbia-MS-Or-30-Euclid-1348",
       "acquisition_strategy": {
         "mode": "staged_full_volume",
         "target_images": 452,
