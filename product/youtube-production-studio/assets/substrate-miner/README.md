@@ -233,3 +233,20 @@ The output is a studio source asset. It is not an Atom registry, Cambridge cover
 ## Extension rule
 
 New adapters must provide source identity, canonical URL, rights evidence, jurisdiction, license/rights status, acquisition timestamp, content hash and a clear distinction between discovery-only and full-text acquisition. An adapter cannot self-certify a source as globally public domain.
+
+
+## Unified mathematics substrate registry
+
+Mathematics is organized as one language-independent substrate domain. Arabic, English, Latin and other source languages are metadata tags, not separate acquisition pipelines or curriculum silos.
+
+The consolidated seed registry is `MATH-SUBSTRATE-REGISTRY.json`. It currently normalizes the identified Library of Congress Arabic mathematics records, the seven-record Qatar Digital Library portfolio, and the Columbia Arabic Euclid manuscript candidate. Each record carries domain/topic tags, source-language and source-form tags, stage-candidate tags where justified, rights state, acquisition state, completeness state and evidence confidence.
+
+Important boundaries:
+
+- The current registry is a consolidated seed set, not a claim that every mathematics source across all enabled catalogues has been harvested.
+- Rights and acquisition status remain per exact source manifestation. The QDL candidates remain on hold; the pilot acquired zero page images.
+- Historical research stage tags are not grade placement or curriculum coverage claims.
+- Same-work clustering must preserve distinct manuscript witnesses, editions, translations and digitizations.
+- Future math discoveries from every adapter must enter this same registry and receive the same tags at ingestion.
+
+The next pass should expand mathematics discovery across all enabled sources, then compare alternate copies and build source-derived indexes for contents, pages/folios, equations, diagrams, worked examples and mathematical methods.
