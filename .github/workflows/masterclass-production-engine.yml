@@ -5,15 +5,21 @@ on:
     paths:
       - "scripts/build_video_packets.py"
       - "scripts/build_skills_bank_mvp.py"
+      - "scripts/validate_english_studio_packets.py"
       - "tests/test_video_packet_builder.py"
       - "tests/test_skills_bank_mvp.py"
+      - "tests/test_english_studio_packets.py"
+      - "studio/english/**"
       - ".github/workflows/masterclass-production-engine.yml"
   pull_request:
     paths:
       - "scripts/build_video_packets.py"
       - "scripts/build_skills_bank_mvp.py"
+      - "scripts/validate_english_studio_packets.py"
       - "tests/test_video_packet_builder.py"
       - "tests/test_skills_bank_mvp.py"
+      - "tests/test_english_studio_packets.py"
+      - "studio/english/**"
       - ".github/workflows/masterclass-production-engine.yml"
 
 jobs:
@@ -28,5 +34,14 @@ jobs:
         run: |
           python -m unittest tests.test_video_packet_builder -v
           python -m unittest tests.test_skills_bank_mvp -v
+          python -m unittest tests.test_english_studio_packets -v
+      - name: Validate English studio packets and build recording slate
+        run: |
+          python scripts/validate_english_studio_packets.py --write-slate build/english-studio/recording-slate.json
       - name: Build Skills Bank source silos
         run: python scripts/build_skills_bank_mvp.py
+      - name: Upload English studio recording slate
+        uses: actions/upload-artifact@v4
+        with:
+          name: english-studio-recording-slate
+          path: build/english-studio/recording-slate.json
