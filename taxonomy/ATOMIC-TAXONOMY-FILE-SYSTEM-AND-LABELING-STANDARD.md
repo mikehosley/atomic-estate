@@ -220,3 +220,14 @@ A failed gate blocks the cutover. It does not trigger a partial production migra
 This standard is the proposed Atomic Taxonomy file-system contract. The current working copy is held on the Atomic Estate cutover branch because the Atomic Taxonomy control-plane repository's exact GitHub identity is not yet resolvable through the connected GitHub account. Do not represent this branch as the Atomic Taxonomy control-plane repository.
 
 No production file has been renamed, moved, deleted, or overwritten by this design commit.
+
+
+### Container identity namespace — applied initial allocation
+
+- Permanent container IDs use the `CTN-` namespace (for example, `CTN-000001`).
+- The `id` field on a container record is the permanent CTN identity.
+- The prior identifier is retained in `legacy_id`; the original `source_container_id` remains unchanged as source provenance.
+- Curriculum codes and Atom IDs are not changed to resolve legacy label overlap.
+- Every legacy alias is typed. A matching string does not establish whether a reference denotes an Atom, a curriculum code, or a container.
+- Initial IDs are assigned once from lexicographic path order and recorded in `taxonomy/registries/container-identity-registry-v1.json`. The registry is authoritative. Never renumber existing IDs when new containers are added.
+- The initial allocation covers 256 existing containers. New containers receive the next unused CTN ID through a controlled registry update, never by regenerating the sequence.
