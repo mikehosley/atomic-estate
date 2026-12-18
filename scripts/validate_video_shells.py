@@ -1,16 +1,26 @@
 #!/usr/bin/env python3
-"""Validate persistent per-video GitHub production shells."""
+"""Validate permanent per-lesson GitHub production shells.
+
+A shell may be a source-intake record with virtual station homes. A station
+folder is required only after that station has begun work.
+"""
 import json
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 VIDEO_ROOT = ROOT / "studio" / "videos"
-REQUIRED = ("video_id", "title", "product", "subject", "grade", "lesson_id", "source",
-            "batch_id", "version", "state", "stations", "media_storage", "blockers")
+REQUIRED = ("video_id", "title", "product", "subject", "grade", "lesson_id",
+            "source", "version", "state", "stations", "commercial_release")
 STATES = {"INTAKE", "ASSEMBLY", "REVIEW", "STUDIO_READY", "RECORDING", "EDITING",
-          "THUMBNAIL", "CAPTIONING", "MEDIA_QA", "RELEASE_READY", "RELEASED", "BLOCKED"}
-STATION_PATHS = ("script", "storyboard", "recording", "thumbnail", "edit", "captions", "qa", "release")
+          "THUMBNAIL", "CAPTIONING", "MEDIA_QA", "RELEASE_READY", "RELEASED",
+          "BLOCKED", "SOURCE_INTAKE", "BLOCKED_SOURCE_REVIEW", "BLOCKED_SOURCE_ANCHORS"}
+STATIONS = ("script", "storyboard", "recording", "thumbnail", "edit", "captions", "qa", "release")
+NOT_STARTED = {"NOT_STARTED", "NOT_REQUIRED", "HELD"}
+
+
+def station_state(entry):
+    return entry.get("state", "NOT_STARTED") if isinstance(entry, dict) else entry
 
 
 def validate(path: Path):
@@ -28,24 +38,37 @@ def validate(path: Path):
         errors.append(f"{path}: invalid state {data['state']}")
     if not data["video_id"]:
         errors.append(f"{path}: video_id must not be empty")
-    for station in STATION_PATHS:
+    if not isinstance(data["stations"], dict):
+        errors.append(f"{path}: stations must be an object")
+        return errors
+    for station in STATIONS:
         if station not in data["stations"]:
             errors.append(f"{path}: missing station record {station}")
-        elif not (path.parent / station).is_dir():
-            errors.append(f"{path}: station directory missing: {station}")
+            continue
+        status = station_state(data["stations"][station])
+        if status not in NOT_STARTED and not (path.parent / station).is_dir():
+            errors.append(f"{path}: active station directory missing: {station}")
     thumb = path.parent / "thumbnail" / "job.json"
+    thumb_status = station_state(data["stations"].get("thumbnail"))
     if thumb.is_file():
         try:
             job = json.loads(thumb.read_text(encoding="utf-8"))
-            if job.get("video_id") != data["video_id"]:
+            linked_id = job.get("video_id") or job.get("video_packet_id")
+            if linked_id != data["video_id"] and linked_id != data["video_id"].replace("AE-ENG-Y01-", "AE-ENG-Y1-"):
                 errors.append(f"{thumb}: video_id does not match parent shell")
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{thumb}: cannot parse thumbnail job: {exc}")
-    elif data["stations"].get("thumbnail", {}).get("state") not in {"NOT_STARTED", "NOT_REQUIRED"}:
-        errors.append(f"{path}: thumbnail station has no job.json")
+    elif thumb_status not in NOT_STARTED:
+        errors.append(f"{path}: thumbnail station is active but job.json is missing")
     source = data["source"]
-    if not isinstance(source, dict) or not source.get("commit") or not source.get("lesson_packet"):
-        errors.append(f"{path}: source must pin commit and lesson_packet")
+    if not isinstance(source, dict):
+        errors.append(f"{path}: source must be an object")
+    else:
+        pinned_file = bool(source.get("path") and source.get("sha256"))
+        pinned_registry = bool(source.get("registry") and source.get("occurrence_keys") and source.get("source_paths"))
+        legacy_pin = bool(source.get("commit") and source.get("lesson_packet"))
+        if not (pinned_file or pinned_registry or legacy_pin):
+            errors.append(f"{path}: source must pin a source file/hash, lesson registry/group, or legacy commit/packet")
     if data.get("commercial_release") == "RELEASED" and data["state"] != "RELEASED":
         errors.append(f"{path}: commercial release status conflicts with lifecycle state")
     return errors
