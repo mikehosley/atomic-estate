@@ -34,13 +34,15 @@ def get_json(url: str, params: dict | None = None) -> dict:
     return response.json()
 
 def gutendex_search(query: str, limit: int, acquire: bool, out: Path) -> list[dict]:
-    results, url = [], "https://gutendex.com/books/"
-    params = {"search": query, "page": 1}
-    seen = set()
-    while url and len(results) < limit:
-        payload = get_json(url, params=params)
-        params = None
-        for book in payload.get("results", []):
+    results, seen = [], set()
+    # Search titles/authors and subject/bookshelf topics separately, then union.
+    for mode in ("search", "topic"):
+        url = "https://gutendex.com/books/"
+        params = {mode: query, "copyright": "false", "page": 1}
+        while url and len(results) < limit:
+            payload = get_json(url, params=params)
+            params = None
+            for book in payload.get("results", []):
             book_id = book.get("id")
             if book_id in seen:
                 continue
