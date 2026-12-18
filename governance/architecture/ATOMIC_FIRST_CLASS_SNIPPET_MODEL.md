@@ -92,3 +92,11 @@ Do not bulk-convert existing fragments into snippets based only on file size, he
 ## 9. Non-claims
 
 This is a target object model. It does not claim that snippet registries, segmenters, snippet-level routing, or runtime execution are implemented. Those require schemas, validators, registries, event handling, and controlled pilots.
+
+## 10. Attribution at snippet granularity
+
+Every persistent snippet carries an attribution assessment state: attributed, unattributed, unknown, or disputed. This is mandatory even when no author is currently known. Attribution assertions may identify multiple contributors and roles, with evidence references and explicit confidence. Attribution may be inherited from a parent/source object only through a declared inheritance rule; the record must identify the source of that inheritance.
+
+The existing historical author-attribution code system is preserved as a separate legacy reference. Its exact code value and namespace are stored without parsing or normalization until the original codebook and semantics are recovered. The legacy code is never reused as a snippet, Atom, Asset, Packet, or person identifier. See `governance/architecture/LEGACY_AUTHOR_ATTRIBUTION_INTEGRATION.md`.
+
+Attribution is not ownership, licensing, permission, or publication clearance. Those remain separate rights and governance records. Unknown authorship must remain unknown rather than being guessed.
