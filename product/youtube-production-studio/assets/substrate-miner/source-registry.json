@@ -59,9 +59,7 @@
       "rights_status": "PD_OR_CC0_LABEL_CANDIDATE",
       "jurisdiction": "Verify underlying work and relevant jurisdiction",
       "content_formats": [
-        "image/*",
-        "audio/*",
-        "video/*"
+        "image/*"
       ],
       "notes": "Bulk media discovery and optional quarantine retrieval only for files explicitly labelled Public domain or CC0. File-level evidence and underlying work review remain mandatory."
     },
@@ -94,8 +92,8 @@
       "rights_status": "RECORD_MARKED_PUBLIC_DOMAIN_CANDIDATE",
       "jurisdiction": "Record-specific review required",
       "content_formats": [
-        "application/pdf",
-        "IIIF image assets"
+        "image/jpeg",
+        "IIIF image service"
       ],
       "notes": "QDL records with item-level Public Domain usage terms. Miner retrieves bounded IIIF page-image samples, not enormous full-volume PDFs. All downloaded page images remain quarantined and are hash-indexed; rights review is required before promotion.",
       "seed_records": [
