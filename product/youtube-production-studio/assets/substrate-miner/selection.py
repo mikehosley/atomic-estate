@@ -35,10 +35,9 @@ def evaluate_candidate(record: dict) -> dict:
     reuse_status = str(record.get("reuse_status") or "").upper()
     commercial_status = str(record.get("commercial_use_status") or "").upper()
     evidence_url = record.get("rights_evidence_url") or record.get("license_url")
-    explicit_clearance = (
-        rights_status in CLEAR_RIGHTS
-        or commercial_status in CLEAR_RIGHTS
-    )
+    # Rights labels describe evidence; only an explicit use-specific clearance
+    # field can open the commercial production gate.
+    explicit_clearance = commercial_status in CLEAR_RIGHTS
     blocking = any(term in " ".join((rights_status, reuse_status, commercial_status)) for term in BLOCKING_TERMS)
     provenance_present = bool(record.get("source_url") or record.get("catalog_url") or record.get("rights_evidence_url"))
     if not explicit_clearance or blocking:
