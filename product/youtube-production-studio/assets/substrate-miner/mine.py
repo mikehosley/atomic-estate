@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -143,6 +144,70 @@ def discover_mediawiki(source: dict, query: str, limit: int) -> list[dict]:
     return records
 
 
+def download_asset(url: str, target: Path) -> dict:
+    parsed = urlparse(url)
+    if parsed.scheme != 'https' or not parsed.hostname:
+        raise ValueError('Asset URL must be HTTPS')
+    response = SESSION.get(url, timeout=TIMEOUT_SECONDS, stream=True)
+    response.raise_for_status()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    total = 0
+    hasher = hashlib.sha256()
+    with target.open('wb') as stream:
+        for chunk in response.iter_content(262144):
+            if not chunk: continue
+            total += len(chunk)
+            if total > MAX_TEXT_BYTES * 4: raise ValueError('Asset exceeds 100 MB limit')
+            hasher.update(chunk)
+            stream.write(chunk)
+    return {'content_acquired': True, 'content_path': str(target), 'content_sha256': hasher.hexdigest(), 'content_bytes': total}
+
+def discover_commons(source: dict, query: str, limit: int, acquire: bool, output: Path) -> list[dict]:
+    payload = get_json(source['api_url'], {'action':'query','format':'json','generator':'search','gsrsearch':query,'gsrnamespace':6,'gsrlimit':min(limit,50),'prop':'imageinfo','iiprop':'url|extmetadata'})
+    pages = (payload.get('query') or {}).get('pages') or {}
+    records = []
+    for page in pages.values():
+        info = (page.get('imageinfo') or [{}])[0]
+        meta = info.get('extmetadata') or {}
+        license_name = (meta.get('LicenseShortName') or {}).get('value','').strip()
+        if 'public domain' not in license_name.lower() and 'cc0' not in license_name.lower(): continue
+        rec = {'asset_type':'image_or_media_asset','source_id':source['source_id'],'source_record_id':str(page.get('pageid')),'title':page.get('title'),'source_url':info.get('descriptionurl'),'media_url':info.get('url'),'mime_type':info.get('mime'),'license_label':license_name,'license_url':(meta.get('LicenseUrl') or {}).get('value'),'creator':(meta.get('Artist') or {}).get('value'),'rights_status':'PD_OR_CC0_LABEL_CANDIDATE','reuse_status':'HOLD_FOR_REVIEW','content_acquired':False,'query':query,'discovered_at':datetime.now(timezone.utc).isoformat()}
+        if acquire and info.get('url'):
+            ext = Path(urlparse(info['url']).path).suffix[:10] or '.bin'
+            try:
+                saved = download_asset(info['url'], output/'quarantine'/'commons'/(str(page.get('pageid'))+ext))
+                rec.update(saved)
+                rec['content_path'] = str(Path(saved['content_path']).relative_to(output))
+                rec['rights_status'] = 'QUARANTINED_PD_OR_CC0_CANDIDATE'
+            except Exception as exc: rec['acquisition_error'] = str(exc)[:400]
+        records.append(rec)
+    return records
+
+def discover_smithsonian(source: dict, query: str, limit: int, acquire: bool, output: Path) -> list[dict]:
+    key = os.environ.get('SMITHSONIAN_API_KEY')
+    if not key: raise RuntimeError('SMITHSONIAN_API_KEY secret is required for Smithsonian adapter')
+    payload = get_json(source['api_url']+'/search', {'api_key':key,'q':query,'rows':min(limit,100),'online_media_type':'Images'})
+    records = []
+    for row in (payload.get('response') or {}).get('rows',[]):
+        content = row.get('content') or {}
+        desc = content.get('descriptiveNonRepeating') or {}
+        indexed = content.get('indexedStructured') or {}
+        usage = [str(x).upper() for x in indexed.get('usage_flag',[])]
+        if 'CC0' not in usage: continue
+        media = desc.get('online_media',{}).get('media',[])
+        media_item = next((m for m in media if m.get('content')),None)
+        rec = {'asset_type':'image_or_media_asset','source_id':source['source_id'],'source_record_id':row.get('id'),'title':(desc.get('title') or {}).get('content'),'source_url':desc.get('record_link'),'media_url':media_item.get('content') if media_item else None,'rights_status':'SMITHSONIAN_CC0_FLAGGED','reuse_status':'HOLD_FOR_REVIEW','content_acquired':False,'query':query,'discovered_at':datetime.now(timezone.utc).isoformat()}
+        if acquire and rec['media_url']:
+            ext = Path(urlparse(rec['media_url']).path).suffix[:10] or '.bin'
+            try:
+                saved = download_asset(rec['media_url'],output/'quarantine'/'smithsonian'/(slug(str(row.get('id')))+ext))
+                rec.update(saved)
+                rec['content_path'] = str(Path(saved['content_path']).relative_to(output))
+                rec['rights_status'] = 'QUARANTINED_SMITHSONIAN_CC0'
+            except Exception as exc: rec['acquisition_error'] = str(exc)[:400]
+        records.append(rec)
+    return records
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--query", action="append", required=True, help="Studio research topic; repeatable")
@@ -215,6 +280,7 @@ def main() -> int:
         "candidate_file": records_path.name,
         "candidate_sha256": sha256(records_bytes),
         "acquired_source_files": acquired_files,
+        "acquire_media_requested": args.acquire_media,
         "automatic_substrate_admission": False,
         "automatic_script_or_video_generation": False,
         "rights_review_required": True,
