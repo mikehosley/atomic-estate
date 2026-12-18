@@ -25,6 +25,10 @@ The miner is deliberately upstream of production:
 
 This separation prevents a common failure: turning a convenient web search into an undocumented content source and then accidentally reproducing protected material.
 
+## Operating contracts
+
+The [Studio operating contracts](contracts/README.md) define project, production-asset and append-only workflow-event records. They preserve Atom-only identity, component-level rights, learner-data boundaries and attributable approvals. A dedicated GitHub Actions workflow validates these contracts.
+
 ## Studio assets
 
 - [Substrate Miner](assets/substrate-miner/README.md) — source discovery, public-domain candidate acquisition, quarantine, provenance and batch manifests.
