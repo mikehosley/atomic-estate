@@ -138,7 +138,7 @@
     "code": "ELYT"
    }
   ],
-  "rule": "One canonical name and gloss per family code, taken from canonical/families/13_canonical_families.json (reconciliation C-8).",
+  "rule": "This config's canonical_families.families array is the single authoritative family register. The preserved canonical/families/13_canonical_families.json file is a historical compatibility snapshot only; it does not govern current family membership.",
   "superseded_gloss_sets": [
    {
     "set": "Thinker Protocol tag vocabulary for the same codes",
@@ -436,7 +436,7 @@
   "docs/Atomic-K-12-Disaster-Response-and-Continuity-Specification.md",
   "docs/GitHub-Repository-Tree-and-CI-Specification.md",
   "docs/pipeline-rules.md",
-  "canonical/families/13_canonical_families.json (C-8 canonical gloss source)",
+  "canonical/families/13_canonical_families.json (preserved C-8 historical compatibility snapshot; non-authoritative)",
   "docs/a3-cambridge-objective-verification-2026-12-15.md (verified 0058 strand codes)",
   "Owner rulings of 15 Dec 2026 (voice, sequence, monetization, single-hand rule) — these govern wherever a source draft conflicts"
  ],
