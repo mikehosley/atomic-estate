@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111b30">
+<title>PORTICO · Teacher Studio</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<div class="mobilebar"><button id="mobileMenu" aria-label="Open navigation">☰</button><b>PORTICO <span>TEACHER STUDIO</span></b><span class="avatar">T</span></div>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<a class="brand" href="#"><span class="brand-mark">P</span><span>PORTICO<small>TEACHER STUDIO</small></span></a>
+<div class="workspace-label">YOUR WORKSPACE</div>
+<nav id="navigation" aria-label="Main navigation">
+<button class="nav-item active" data-view="home"><i>⌂</i> Overview</button>
+<button class="nav-item" data-view="builder"><i>✳</i> Lesson builder <span class="nav-plus">+</span></button>
+<button class="nav-item" data-view="pathways"><i>↗</i> Teaching pathways</button>
+<button class="nav-item" data-view="groups"><i>◉</i> Groups & differentiation</button>
+<button class="nav-item" data-view="evidence"><i>▤</i> Progress & evidence</button>
+<button class="nav-item" data-view="planner"><i>▦</i> Planner</button>
+<button class="nav-item" data-view="library"><i>▧</i> My templates</button>
+</nav>
+<div class="sidebar-bottom"><div class="privacy-dot"></div><div><b>Teacher-controlled workspace</b><small>Demo data stays in this browser.</small></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><div><div class="eyebrow" id="crumb">YOUR TEACHING WORKSPACE</div><h1 id="pageTitle">Good teaching starts with choice.</h1><p id="pageSub">One learning destination. More than one way to get there.</p></div><div class="top-actions"><button class="icon-btn" id="exportBackup" title="Export workspace backup">⇩</button><div class="avatar">T</div></div></header>
+<section class="view active" id="view-home">
+<div class="hero"><div class="hero-copy"><div class="hero-kicker">THE TEACHER IS IN CONTROL</div><h2>Your class.<br><em>Your choices.</em></h2><p>Build the lesson around your learners. Change the route, shape the activities, and keep every learner moving toward the same clear goal.</p><div class="hero-buttons"><button class="btn white" data-go="builder">Build a lesson <span>→</span></button><button class="btn outline" data-go="pathways">Explore teaching routes</button></div></div><div class="hero-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-center"><span>ONE</span><b>LEARNING<br>GOAL</b></div><div class="float-card fc-a"><b>↗</b> Your pace</div><div class="float-card fc-b"><b>✳</b> Your pathway</div><div class="float-card fc-c"><b>◎</b> Your evidence</div></div></div>
+<div class="stat-grid"><article class="stat-card"><span class="stat-icon lilac">▤</span><div><strong id="statLessons">3</strong><small>Lessons in your workspace</small></div></article><article class="stat-card"><span class="stat-icon mint">↗</span><div><strong id="statActivities">12</strong><small>Activities ready to adapt</small></div></article><article class="stat-card"><span class="stat-icon peach">◉</span><div><strong id="statGroups">3</strong><small>Flexible learner groups</small></div></article><article class="stat-card"><span class="stat-icon blue">✓</span><div><strong id="statEvidence">0</strong><small>Evidence entries recorded</small></div></article></div>
+<div class="section-head"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Your teaching desk</h2><p>Start with a lesson, or make something new.</p></div><button class="text-btn" data-go="library">View all templates →</button></div>
+<div class="home-grid"><div class="panel"><div class="panel-head"><h3>Recent lessons</h3><button class="text-btn" data-go="builder">+ New lesson</button></div><div id="recentLessons" class="lesson-list"></div></div><div class="panel feature-panel"><div class="eyebrow">FLEXIBILITY, BUILT IN</div><h3>One goal.<br>Multiple ways forward.</h3><p>Start with a guided model. Move to independent practice. Create an extension route. Adjust without losing sight of what learners need to demonstrate.</p><button class="btn dark" data-go="pathways">Choose your pathway →</button></div></div>
+<div class="bottom-note"><b>Teacher choice without instructional drift.</b><span>The curriculum defines the destination. You control the route.</span></div>
+</section>
+<section class="view" id="view-builder">
+<div class="toolbar"><div><span class="tag">LESSON DESIGN</span><span class="muted small">Build, adapt, rearrange, reuse.</span></div><div class="toolbar-actions"><button class="btn secondary" id="duplicateLesson">Duplicate</button><button class="btn primary" id="saveLesson">Save lesson</button></div></div>
+<div class="builder-grid"><div class="panel editor-panel"><div class="field"><label for="lessonTitle">Lesson title</label><input id="lessonTitle" value="Fractions: seeing the whole" /></div><div class="field"><label for="lessonGoal">Learning destination <small>What should learners understand or demonstrate?</small></label><textarea id="lessonGoal" rows="2">Represent a fraction as equal parts of one whole and explain what the numerator and denominator tell us.</textarea></div><div class="field-row"><div class="field"><label for="lessonStage">Stage / grade</label><select id="lessonStage"><option>Primary 1</option><option>Primary 2</option><option>Primary 3</option><option>Primary 4</option><option>Primary 5</option><option>Primary 6</option><option>Lower Secondary</option><option>IGCSE</option><option>Adaptable / mixed</option></select></div><div class="field"><label for="lessonDuration">Available time</label><select id="lessonDuration"><option>30 minutes</option><option selected>45 minutes</option><option>60 minutes</option><option>90 minutes</option><option>Flexible / self-paced</option></select></div></div><div class="divider"></div><div class="panel-head"><div><div class="eyebrow">YOUR SEQUENCE</div><h3>Shape the lesson</h3></div><button class="text-btn" id="addActivity">+ Add activity</button></div><p class="muted small">Reorder activities with the arrows. Edit the activity text directly.</p><div id="activityList" class="activity-list"></div><div class="field"><label for="teacherNotes">Teacher notes and adaptations</label><textarea id="teacherNotes" rows="3" placeholder="What will you change for this class? What should you remember?"></textarea></div><div class="toolbar-actions"><button class="btn secondary" id="exportLesson">Export lesson plan ↓</button><button class="btn primary" id="saveLessonBottom">Save changes</button></div></div>
+<aside class="builder-side"><div class="panel"><div class="eyebrow">CHOOSE YOUR TEACHING ROUTE</div><h3>How will you teach it?</h3><div id="routeChoices" class="route-choices"></div></div><div class="panel"><div class="eyebrow">MAKE IT ACCESSIBLE</div><h3>Participation options</h3><div id="modeChoices" class="check-list"></div></div><div class="panel"><div class="eyebrow">KEEP THE GOAL IN VIEW</div><h3>Success looks like…</h3><textarea id="successCriteria" rows="4">Identifies equal parts of a whole.
+Names numerator and denominator.
+Explains the fraction using a model.</textarea><p class="hint">Use observable criteria. Do not mark mastery from participation or completion alone.</p></div></aside></div>
+</section>
+<section class="view" id="view-pathways">
+<div class="intro-banner"><div><div class="eyebrow">THE SAME DESTINATION. DIFFERENT ROUTES.</div><h2>Choose the route that fits the learners in front of you.</h2><p>Start with a pathway, then adapt the activities. Switch at any point when evidence tells you to.</p></div></div>
+<div class="pathway-grid" id="pathwayGrid"></div>
+<div class="panel pathway-custom"><div><div class="eyebrow">YOUR PROFESSIONAL JUDGEMENT</div><h3>Build a route of your own</h3><p class="muted">Combine elements from the pathways. Your chosen route is a teaching decision, not a permanent label for a learner.</p></div><button class="btn primary" id="customRoute">Create a custom route</button></div>
+</section>
+<section class="view" id="view-groups">
+<div class="section-head"><div><div class="eyebrow">DIFFERENTIATE WITHOUT LOWERING THE CEILING</div><h2>Organise support around learning needs.</h2><p>Flexible groups are temporary teaching arrangements—not fixed ability labels.</p></div><button class="btn primary" id="addGroup">+ Add group</button></div>
+<div id="groupGrid" class="group-grid"></div>
+<div class="callout">Keep learner identities and individual records out of public repositories. This demonstration stores only the sample group labels in this browser. Use an approved private system for identifiable learner information.</div>
+</section>
+<section class="view" id="view-evidence">
+<div class="section-head"><div><div class="eyebrow">MAKE THE NEXT STEP VISIBLE</div><h2>Evidence, not guesswork.</h2><p>Record what was demonstrated, what remains uncertain, and what you will do next.</p></div><button class="btn primary" id="addEvidence">+ Record evidence</button></div>
+<div class="evidence-summary" id="evidenceSummary"></div>
+<div class="panel"><div class="panel-head"><h3>Learning evidence log</h3><button class="text-btn" id="exportEvidence">Export CSV ↓</button></div><div class="table-wrap"><table><thead><tr><th>Date</th><th>Learner / group ref</th><th>Learning criterion</th><th>Evidence state</th><th>Next action</th></tr></thead><tbody id="evidenceRows"></tbody></table></div></div>
+<div class="callout">Progress states are not interchangeable: an attempt is not mastery, attendance is not attainment, and missing evidence is not failure.</div>
+</section>
+<section class="view" id="view-planner">
+<div class="section-head"><div><div class="eyebrow">YOUR WEEK, YOUR RHYTHM</div><h2>Plan a sequence that works.</h2><p>Move lessons around. Protect prerequisite learning. Leave room to respond to evidence.</p></div><button class="btn primary" id="addPlan">+ Add to planner</button></div>
+<div class="planner-grid" id="plannerGrid"></div>
+</section>
+<section class="view" id="view-library">
+<div class="section-head"><div><div class="eyebrow">REUSE WHAT WORKS</div><h2>Your templates and teaching patterns.</h2><p>Save your own approach. Start with a pattern and make it yours.</p></div><button class="btn primary" id="newTemplate">+ Save current as template</button></div>
+<div class="template-grid" id="templateGrid"></div>
+</section>
+<footer class="footer">PORTICO TEACHER STUDIO · Experience prototype · Sample content only · No live student records or curriculum integrations are connected.</footer>
+</main></div>
+<dialog id="modal"><form method="dialog" id="modalForm"><div class="modal-head"><h3 id="modalTitle">Add to workspace</h3><button class="icon-btn" value="cancel" aria-label="Close">×</button></div><div id="modalBody"></div><div class="modal-actions"><button class="btn secondary" value="cancel">Cancel</button><button class="btn primary" id="modalConfirm" value="confirm">Save</button></div></form></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="studio.js"></script>
+</body></html>
