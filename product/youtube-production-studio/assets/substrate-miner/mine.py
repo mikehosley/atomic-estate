@@ -208,6 +208,39 @@ def discover_smithsonian(source: dict, query: str, limit: int, acquire: bool, ou
         records.append(rec)
     return records
 
+
+def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Path) -> list[dict]:
+    query_terms = set(re.findall(r"[a-z0-9]+", query.lower()))
+    records = []
+    for seed in source.get("seed_records", []):
+        haystack = " ".join([seed.get("title", ""), seed.get("description", ""), " ".join(seed.get("subjects", []))]).lower()
+        if query_terms and not any(term in haystack for term in query_terms):
+            continue
+        rec = {
+            "asset_type": "digitized_manuscript", "source_id": source["source_id"],
+            "source_record_id": seed["record_id"], "title": seed["title"],
+            "language": seed.get("language", "Arabic"), "date": seed.get("date"),
+            "holding_institution": seed.get("holding_institution"),
+            "source_url": seed["record_url"], "download_url": seed["download_url"],
+            "subjects": seed.get("subjects", []), "rights_evidence": seed.get("rights_evidence"),
+            "rights_status": "SOURCE_MARKED_PUBLIC_DOMAIN_CANDIDATE",
+            "reuse_status": "HOLD_FOR_HUMAN_REVIEW", "content_acquired": False,
+            "query": query, "discovered_at": datetime.now(timezone.utc).isoformat(),
+            "rights_note": "QDL record explicitly states Public Domain; retain record-level evidence and review scan, embedded contributions, jurisdiction and QDL terms before release."
+        }
+        if acquire:
+            try:
+                saved = download_asset(seed["download_url"], output / "quarantine" / "qdl" / (slug(seed["record_id"]) + ".pdf"), {"www.qdl.qa", "qdl.qa"})
+                rec.update(saved)
+                rec["content_path"] = str(Path(saved["content_path"]).relative_to(output))
+                rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
+            except Exception as exc:
+                rec["acquisition_error"] = str(exc)[:400]
+        records.append(rec)
+        if len(records) >= limit:
+            break
+    return records
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--query", action="append", required=True, help="Studio research topic; repeatable")
