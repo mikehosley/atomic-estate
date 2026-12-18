@@ -37,6 +37,29 @@ A compilation may be internally quality-assured and suitable for a controlled pi
 
 Onboarding is not limited to workforce training. Each product, service, programme or studio workflow must identify its participant groups and design the full journey for each group.
 
+### Admission and access: two routes, common gateways
+
+Entry is earned or purchased through one of two explicitly governed routes:
+
+1. **Paid access:** the participant accepts the published offer and terms, completes the required payment or approved payment arrangement, and passes the applicable identity, eligibility, safety, prerequisite and readiness gateways.
+2. **Scholarship access:** the participant receives full or partial funded access through a documented award based on measured merit and demonstrated progress. Scholarship decisions must use published criteria, valid assessment evidence, defined thresholds, an authorized decision-maker and an auditable award record. Financial need may be an additional criterion where the scholarship policy says so, but it must not be silently substituted for measured merit.
+
+Both routes enter the same learning and quality system. Payment purchases the defined access entitlement; it does not purchase a pass, competence finding, credential, assessment result or waiver of a required gateway. Scholarship funding removes or reduces the financial barrier; it does not lower learning, conduct, assessment or completion standards.
+
+A participant may move between paid and scholarship status only through a documented, authorized change. Scholarship continuation or renewal may depend on published progress thresholds, attendance/participation requirements where relevant, conduct and reassessment rules. A participant who falls short must receive the stated feedback, support and appeal/reassessment route; scholarship withdrawal must follow the published policy and cannot be an arbitrary or hidden decision.
+
+**Common gateways** must be defined for each offer and recorded as pass/fail/not-yet-met/not-applicable with evidence:
+- **G0 — Offer and fit:** the participant understands the offer, outcomes, costs or funding, limitations and terms.
+- **G1 — Eligibility and safeguarding:** age or other eligibility, consent, identity checks where justified, safety and applicable legal requirements.
+- **G2 — Entry evidence and placement:** baseline diagnostic or prior-learning evidence establishes a suitable starting point and any prerequisites.
+- **G3 — Access authorization:** either confirmed paid entitlement or an approved scholarship award is recorded; account permissions match that entitlement.
+- **G4 — Orientation and readiness:** the participant can use the platform, understands expectations, assessment rules, support and conduct requirements.
+- **G5 — Progression:** required milestones are demonstrated against objective criteria before progression to the next stage or expanded access.
+- **G6 — Completion and recognition:** final outcomes are assessed against the published standard; recognition is issued only where its separate requirements are met.
+
+A gateway may be omitted only when the offer's approved policy records why it is not applicable. No gateway may be marked passed solely because a participant paid, enrolled, attended, or was awarded a scholarship. Every merit-based decision must point to the assessment instrument, rubric/version, evidence, assessor and decision record. Provide reasonable adjustments and an appeal/reassessment process without changing the underlying achievement standard.
+
+
 - **Money and commercial participation:** pricing and offer presentation, eligibility, account setup, payment method and authorization, purchase or subscription, receipts and records, refunds/cancellations, renewals, billing support, financial controls and exit. Financial handling must use approved payment providers and documented security, privacy, tax and refund rules; payment credentials must not be stored in GitHub or learning records.
 - **Teachers and contributors:** recruitment or invitation, role definition, eligibility, orientation, account/access setup, safeguarding and privacy, curriculum/tool training, rehearsal, supervised practice, quality review, authorization, ongoing development, reassignment and offboarding.
 - **Learners and audiences:** discovery, clear description of the offer, accessibility and suitability information, registration or entry, orientation, first-use guidance, learning/viewing/participation, progress feedback, help and escalation, continued engagement, renewal or next-step pathways, and exit or data deletion where applicable.
