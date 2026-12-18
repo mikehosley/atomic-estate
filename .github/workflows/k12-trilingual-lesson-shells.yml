@@ -1,0 +1,29 @@
+name: K-12 trilingual lesson shells
+on:
+  pull_request:
+    paths:
+      - 'studio/lesson-shells/**'
+      - 'studio/videos/**'
+      - 'scripts/lesson_shells.py'
+      - 'scripts/validate_lesson_shells.py'
+      - '.github/workflows/k12-trilingual-lesson-shells.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'studio/lesson-shells/**'
+      - 'studio/videos/**'
+      - 'scripts/lesson_shells.py'
+      - 'scripts/validate_lesson_shells.py'
+      - '.github/workflows/k12-trilingual-lesson-shells.yml'
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate lesson catalog and immutable shell pointers
+        run: python scripts/validate_lesson_shells.py
+      - name: Report coverage inventory
+        run: python scripts/lesson_shells.py report --repo .
