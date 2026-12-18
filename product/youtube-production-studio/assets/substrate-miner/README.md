@@ -131,6 +131,22 @@ The `youtube-studio-substrate-miner.yml` workflow supports:
 
 The scheduled run is discovery-only. Text acquisition is a manual opt-in, so an unattended schedule cannot silently accumulate source files or create legal assumptions.
 
+
+
+## QDL pilot execution result — 2026-12-18
+
+The first GitHub Actions pilot completed successfully at the workflow/test level: Python compilation passed and all five contract tests passed. The miner indexed seven QDL portfolio records and wrote the candidate JSONL, acquisition manifest and error report.
+
+**Acquisition did not succeed.** All seven IIIF manifest requests returned HTTP 403 from QDL when requested by the GitHub-hosted runner. The run therefore acquired zero page images. No attempt was made to evade the source's access controls. The pilot proves the portfolio registry and batch pipeline execute, but it does not prove QDL permits automated bulk retrieval. Until QDL provides an approved machine-access route or another official acquisition method, treat this adapter as catalog/rights-evidence discovery only.
+
+- Workflow run: [Run 13](https://github.com/mikehosley/atomic-estate/actions/runs/50228016770)
+- Candidate records: 7
+- Acquired page images: 0
+- QDL HTTP 403 responses: 7
+- Artifact: `youtube-studio-substrate-miner-50228016770` (metadata only; expires after 30 days)
+
+The miner's rights gate remains unchanged: a QDL Public Domain label is recorded as source evidence, not automatic publication clearance.
+
 ## Output contract
 
 Each batch contains:
