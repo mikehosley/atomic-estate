@@ -101,7 +101,7 @@ def discover_gutendex(query: str, limit: int, acquire_text: bool, output: Path) 
                                 "content_sha256": sha256(body),
                                 "content_bytes": len(body),
                                 "source_branding_present": b"Project Gutenberg" in body[:15000],
-                                "rights_status": "QUARANTINED_US_PD_CANDIDATE",
+                                "rights_status": "QUARANTINED_REQUIRES_ITEM_LEVEL_REVIEW",
                                 "acquisition_note": "Fetched from the allowlisted catalog format URL based on copyright=false. This is US-only candidate evidence, not global clearance. Human review of work, edition, headers, terms and jurisdiction is mandatory.",
                             })
                         except Exception as exc:
@@ -277,6 +277,8 @@ def main() -> int:
                     batch = discover_commons(source, query, args.limit, args.acquire_media, output)
                 elif source["adapter"] == "smithsonian":
                     batch = discover_smithsonian(source, query, args.limit, args.acquire_media, output)
+                elif source["adapter"] == "qdl":
+                    batch = discover_qdl(source, query, args.limit, args.acquire_source_files, output)
                 else:
                     raise ValueError("No adapter implemented for " + source["adapter"])
                 candidates.extend(batch)
@@ -320,6 +322,7 @@ def main() -> int:
         "candidate_sha256": sha256(records_bytes),
         "acquired_source_files": acquired_files,
         "acquire_media_requested": args.acquire_media,
+        "acquire_source_files_requested": args.acquire_source_files,
         "automatic_substrate_admission": False,
         "automatic_script_or_video_generation": False,
         "rights_review_required": True,
@@ -332,7 +335,7 @@ def main() -> int:
     )
     print(json.dumps({
         "candidate_count": len(ordered),
-        "acquired_text_count": len(acquired_files),
+        "acquired_file_count": len(acquired_files),
         "error_count": len(errors),
         "manifest": str(output / "acquisition-manifest.json"),
     }, indent=2))
