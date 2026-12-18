@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Apply the registered container-ID relabel on the isolated cutover branch."""
 from __future__ import annotations
+import hashlib
 import json
 import os
 import re
@@ -114,8 +115,12 @@ def main() -> None:
     LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # Re-read and validate every file after mutation before creating a commit.
+    registry_by_path = {r["path"]: r for r in records}
+    manifest_by_path = {r["path"]: r for r in entries}
     for row in ledger_records:
-        raw = (ROOT / row["path"]).read_text(encoding="utf-8")
+        file_path = ROOT / row["path"]
+        raw_bytes = file_path.read_bytes()
+        raw = raw_bytes.decode("utf-8")
         match = FRONTMATTER.match(raw)
         fm = match.group(1) if match else ""
         id_value = re.search(r'(?m)^id:\s*["\']?([^"\'\r\n#]+?)["\']?\s*$', fm)
@@ -124,11 +129,42 @@ def main() -> None:
             fail(f"Post-migration ID validation failed: {row['path']}")
         if not legacy_value or legacy_value.group(1).strip() != row["legacy_id"]:
             fail(f"Post-migration legacy alias validation failed: {row['path']}")
+        body = raw[match.end():]
+        if body.startswith("\\r\\n"):
+            body = body[2:]
+        elif body.startswith("\\n"):
+            body = body[1:]
+        body_digest = hashlib.sha256(body.encode("utf-8")).hexdigest()
+        whole_digest = hashlib.sha256(raw_bytes).hexdigest()
+        allocation = registry_by_path[row["path"]]
+        manifest_entry = manifest_by_path[row["path"]]
+        method = str(manifest_entry.get("measurement_method") or "")
+        local_scope = ("local file of record" in method.lower()) or ("no google docs source" in method.lower())
+        if local_scope and body_digest != allocation["integrity"].get("legacy_body_sha256"):
+            fail(f"Local file-of-record body hash mismatch: {row['path']}")
+        allocation["integrity"]["whole_file_sha256"] = whole_digest
+        allocation["integrity"]["whole_file_bytes"] = len(raw_bytes)
+        allocation["integrity"]["whole_file_hash_status"] = "VERIFIED_POST_RELABEL"
+        allocation["integrity"]["local_markdown_body_sha256"] = body_digest
+        allocation["integrity"]["local_markdown_body_hash_status"] = (
+            "VERIFIED_MATCHES_LEGACY_BODY_HASH" if local_scope else
+            "NOT_COMPARABLE_TO_EXTERNAL_SOURCE_DOCUMENT_BODY_HASH"
+        )
+        manifest_entry["whole_file_sha256"] = whole_digest
+        manifest_entry["whole_file_bytes"] = len(raw_bytes)
+        row["whole_file_sha256"] = whole_digest
+
+    REGISTRY.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    ledger["records"] = ledger_records
+    for row in ledger_records:
+        row["whole_file_sha256"] = registry_by_path[row["path"]]["integrity"]["whole_file_sha256"]
+    LEDGER.write_text(json.dumps(ledger, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
 
     # Commit the entire identity relabel as one atomic Git commit.
     subprocess.run(["git", "config", "user.name", "github-actions[bot]"], cwd=ROOT, check=True)
     subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], cwd=ROOT, check=True)
-    subprocess.run(["git", "add", "containers", "taxonomy/migrations/container-id-migration-2026-12-18.json"], cwd=ROOT, check=True)
+    subprocess.run(["git", "add", "containers", "taxonomy/registries/container-identity-registry-v1.json", "taxonomy/migrations/container-id-migration-2026-12-18.json"], cwd=ROOT, check=True)
     diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT)
     if diff.returncode == 0:
         print("No changes required; relabel already applied.")
