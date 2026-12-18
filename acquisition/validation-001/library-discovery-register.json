@@ -1,0 +1,488 @@
+{
+  "schema_version": "1.0.0",
+  "register_id": "USAS-LIBRARY-DISCOVERY-001",
+  "status": "seed_inventory",
+  "last_reviewed": "2026-12-18",
+  "policy": "acquisition/USAS-001-LIBRARY-DISCOVERY-NETWORK.md",
+  "note": "Seed inventory from initial mathematics, chemistry, and cross-disciplinary science search. Leads are not claims of acquisition rights or binary availability. Verify exact object terms before download or reuse.",
+  "subjects": [
+    "mathematics",
+    "chemistry",
+    "science"
+  ],
+  "institutions": [
+    {
+      "id": "LIB-MATH-CORNELL-HMM",
+      "name": "Cornell University Library — Historical Math Monographs",
+      "subjects": [
+        "mathematics"
+      ],
+      "scope": "500+ historical mathematical monographs reported in Cornell collection guides; English, German and French examples.",
+      "discovery_url": "https://digital.library.cornell.edu/collections/math",
+      "status": "promising_lead",
+      "access_modes": [
+        "institutional digital collection"
+      ],
+      "assets": [
+        "page images",
+        "bibliographic metadata"
+      ],
+      "rights_status": "object_level_review",
+      "next_action": "Resolve collection landing page and bulk/API options; sample several works and inspect rights statements."
+    },
+    {
+      "id": "LIB-MATH-GDZ",
+      "name": "Göttingen Digitization Center (GDZ)",
+      "subjects": [
+        "mathematics",
+        "science"
+      ],
+      "scope": "Historical mathematical literature, monographs and journals; major German retrospective digitization resource.",
+      "discovery_url": "https://gdz.sub.uni-goettingen.de/",
+      "status": "promising_lead",
+      "access_modes": [
+        "institutional repository",
+        "metadata services"
+      ],
+      "assets": [
+        "digitized books",
+        "journals",
+        "metadata"
+      ],
+      "rights_status": "object_level_review",
+      "next_action": "Map collection Mathematica and identify IIIF/API/OAI-PMH and bulk export documentation."
+    },
+    {
+      "id": "LIB-MATH-MICHIGAN",
+      "name": "University of Michigan — Historical Mathematics Collection",
+      "subjects": [
+        "mathematics"
+      ],
+      "scope": "Growing collection of 19th- and early-20th-century mathematical books.",
+      "discovery_url": "https://quod.lib.umich.edu/u/umhistmath/",
+      "status": "promising_lead",
+      "access_modes": [
+        "institutional digital collection"
+      ],
+      "assets": [
+        "scans",
+        "catalogue metadata"
+      ],
+      "rights_status": "object_level_review",
+      "next_action": "Inspect collection records, download options, and object-level rights."
+    },
+    {
+      "id": "LIB-MATH-GALLICA",
+      "name": "Bibliothèque nationale de France — Gallica",
+      "subjects": [
+        "mathematics",
+        "chemistry",
+        "science",
+        "history"
+      ],
+      "scope": "Encyclopedic national digital library including printed books, journals, manuscripts, maps and partner collections.",
+      "discovery_url": "https://gallica.bnf.fr/",
+      "technical_docs": "https://www.bnf.fr/en/gallica-bnf-digital-library",
+      "status": "promising_lead",
+      "access_modes": [
+        "API",
+        "IIIF",
+        "institutional viewer",
+        "partner repositories"
+      ],
+      "assets": [
+        "images",
+        "text/OCR for some works",
+        "metadata"
+      ],
+      "rights_status": "mixed_object_level_review",
+      "next_action": "Map Gallica-Math/LiNuM and API/IIIF endpoints; separate BnF-owned items from partner-held records."
+    },
+    {
+      "id": "LIB-MATH-NUMDAM",
+      "name": "NUMDAM",
+      "subjects": [
+        "mathematics"
+      ],
+      "scope": "Digitized historical mathematical journals and archives.",
+      "discovery_url": "https://www.numdam.org/",
+      "status": "promising_lead",
+      "access_modes": [
+        "institutional digital archive"
+      ],
+      "assets": [
+        "article-level records",
+        "full text for available items",
+        "metadata"
+      ],
+      "rights_status": "object_and_journal_policy_review",
+      "next_action": "Inventory journal runs, article metadata, reuse policies, and bulk harvesting options."
+    },
+    {
+      "id": "LIB-MATH-LINUM",
+      "name": "LiNuM — Virtual Library of Mathematics",
+      "subjects": [
+        "mathematics"
+      ],
+      "scope": "Unified discovery across digitized mathematical books from several collections including Gallica.",
+      "discovery_url": "https://www.linum.org/",
+      "status": "promising_lead",
+      "access_modes": [
+        "federated discovery"
+      ],
+      "assets": [
+        "bibliographic records",
+        "links to source collections"
+      ],
+      "rights_status": "follow_through_to_holding_institution",
+      "next_action": "Harvest bibliographic leads and resolve each record to its authoritative holding institution."
+    },
+    {
+      "id": "LIB-MATH-ELIBM",
+      "name": "Electronic Library of Mathematics (ELibM)",
+      "subjects": [
+        "mathematics"
+      ],
+      "scope": "Open electronic mathematical journals, article collections, monographs and other resources.",
+      "discovery_url": "https://www.emis.de/",
+      "status": "promising_lead",
+      "access_modes": [
+        "repository",
+        "journal/monograph downloads"
+      ],
+      "assets": [
+        "born-digital articles",
+        "monographs",
+        "metadata"
+      ],
+      "rights_status": "license_per_item_or_journal",
+      "next_action": "Map open collections and licenses; distinguish open-access content from moving-wall journals."
+    },
+    {
+      "id": "LIB-MATH-HARVARD-PDC",
+      "name": "Harvard Library Public Domain Corpus",
+      "subjects": [
+        "mathematics",
+        "chemistry",
+        "science",
+        "multidisciplinary"
+      ],
+      "scope": "Approximately one million digitized public-domain books; reported 350 million page images and machine-readable text across 230+ languages.",
+      "discovery_url": "https://library.harvard.edu/services-tools/harvard-library-public-domain-corpus",
+      "status": "verified_route",
+      "access_modes": [
+        "corpus access request",
+        "bulk data"
+      ],
+      "assets": [
+        "page images",
+        "machine-readable text",
+        "metadata"
+      ],
+      "rights_status": "public_domain_corpus_policy_review",
+      "next_action": "Review access policy and data delivery; build subject-filtered inventory for mathematics and chemistry."
+    },
+    {
+      "id": "LIB-MATH-HATHI",
+      "name": "HathiTrust Digital Library",
+      "subjects": [
+        "mathematics",
+        "chemistry",
+        "science",
+        "multidisciplinary"
+      ],
+      "scope": "17+ million digitized volumes from research libraries; public-domain/full-view access varies by source and jurisdiction.",
+      "discovery_url": "https://www.hathitrust.org/",
+      "status": "promising_lead",
+      "access_modes": [
+        "catalogue/search",
+        "API",
+        "download subject to access class"
+      ],
+      "assets": [
+        "bibliographic metadata",
+        "full text/search",
+        "some full-volume downloads"
+      ],
+      "rights_status": "volume_level_access_and_rights_review",
+      "next_action": "Use volume metadata/API to locate full-view volumes; identify non-Google unique scans and member restrictions."
+    },
+    {
+      "id": "LIB-MATH-IA",
+      "name": "Internet Archive Books and Texts",
+      "subjects": [
+        "mathematics",
+        "chemistry",
+        "science",
+        "multidisciplinary"
+      ],
+      "scope": "Large digitized book and periodical repository; source provenance and access conditions vary by item.",
+      "discovery_url": "https://archive.org/details/texts",
+      "status": "promising_lead",
+      "access_modes": [
+        "metadata API",
+        "item files",
+        "download"
+      ],
+      "assets": [
+        "PDF/DjVu",
+        "OCR",
+        "scandata",
+        "metadata"
+      ],
+      "rights_status": "item_level_review",
+      "next_action": "Retain as one adapter among many; deduplicate against HathiTrust/Google/institutional copies."
+    },
+    {
+      "id": "LIB-MATH-COMMONS",
+      "name": "Wikimedia Commons",
+      "subjects": [
+        "mathematics",
+        "chemistry",
+        "science"
+      ],
+      "scope": "Scattered public-domain and openly licensed scans, diagrams and scientific works; source file records carry per-file license/provenance.",
+      "discovery_url": "https://commons.wikimedia.org/",
+      "technical_docs": "https://commons.wikimedia.org/wiki/Commons:API",
+      "status": "promising_lead",
+      "access_modes": [
+        "MediaWiki API",
+        "direct original files"
+      ],
+      "assets": [
+        "PDF",
+        "page images",
+        "illustrations",
+        "metadata"
+      ],
+      "rights_status": "file_level_license_and_source_review",
+      "next_action": "Run category and full-text queries for identified works; capture original file, source institution, author, license and SHA-1."
+    },
+    {
+      "id": "LIB-CHEM-SHI",
+      "name": "Science History Institute Digital Collections / Roy G. Neville Historical Chemical Library",
+      "subjects": [
+        "chemistry",
+        "science",
+        "technology",
+        "history"
+      ],
+      "scope": "Digital collection includes 523 displayed records; underlying Roy G. Neville collection contains roughly 6,000 titles in chemistry, chemical industries and history of science/technology.",
+      "discovery_url": "https://digital.sciencehistory.org/collections/1c18dg55j",
+      "status": "verified_route",
+      "access_modes": [
+        "institutional viewer",
+        "download PDF",
+        "download image ZIP",
+        "original TIFF"
+      ],
+      "assets": [
+        "searchable PDF",
+        "page images",
+        "TIFF",
+        "metadata"
+      ],
+      "rights_status": "object_level_rights_required",
+      "next_action": "Harvest collection records; prioritize explicitly Public Domain works with complete scans, TOC/index and downloadable packages."
+    },
+    {
+      "id": "LIB-CHEM-SHI-ATLAS",
+      "name": "Science History Institute — Youmans Chemical Atlas (1856)",
+      "subjects": [
+        "chemistry",
+        "science"
+      ],
+      "scope": "Example fully digitized chemistry atlas; 115 images; Public Domain Mark 1.0 shown on record.",
+      "discovery_url": "https://digital.sciencehistory.org/works/ysnh5if",
+      "status": "verified_route",
+      "access_modes": [
+        "searchable PDF",
+        "ZIP of full-sized JPGs",
+        "individual TIFF"
+      ],
+      "assets": [
+        "115 page images",
+        "searchable PDF",
+        "bibliographic metadata"
+      ],
+      "rights_status": "public_domain_mark_displayed_verify_file_terms",
+      "next_action": "Use as chemistry adapter test case; acquire original PDF and image ZIP privately and verify hashes and page count."
+    },
+    {
+      "id": "LIB-CHEM-SHI-TEXTBOOK",
+      "name": "Science History Institute — The New Text-book of Chemistry (1881)",
+      "subjects": [
+        "chemistry"
+      ],
+      "scope": "Elementary high-school chemistry textbook; four chapters including general principles, non-metallic elements, carbon compounds, metals and classroom experiments.",
+      "discovery_url": "https://digital.sciencehistory.org/works/l1cnxdo",
+      "status": "verified_route",
+      "access_modes": [
+        "searchable PDF",
+        "ZIP of full-sized JPGs",
+        "original TIFF"
+      ],
+      "assets": [
+        "7 digitized images",
+        "PDF",
+        "metadata"
+      ],
+      "rights_status": "public_domain_displayed_verify_completeness",
+      "next_action": "Assess whether seven digitized images represent only selected content; do not classify as complete textbook until completeness is verified."
+    },
+    {
+      "id": "LIB-CHEM-SHI-NEVILLE",
+      "name": "Roy G. Neville Historical Chemical Library",
+      "subjects": [
+        "chemistry",
+        "science",
+        "technology"
+      ],
+      "scope": "Approximately 6,000 titles spanning 15th–20th centuries; strengths include alchemy, chemistry, mining, metallurgy, dyes, bleaching and pharmaceutical chemistry.",
+      "discovery_url": "https://digital.sciencehistory.org/collections/1c18dg55j",
+      "status": "verified_route",
+      "access_modes": [
+        "collection catalogue",
+        "digitized subset"
+      ],
+      "assets": [
+        "catalogue metadata",
+        "some digitized works"
+      ],
+      "rights_status": "collection_mixed_object_level_review",
+      "next_action": "Treat catalogue as a high-value lead graph; identify digitized and undigitized works and request pathways for public-domain scanning."
+    },
+    {
+      "id": "LIB-SCI-BHL",
+      "name": "Biodiversity Heritage Library",
+      "subjects": [
+        "biology",
+        "natural_history",
+        "botany",
+        "zoology",
+        "ecology",
+        "science"
+      ],
+      "scope": "Consortium digitizing biodiversity literature; metadata CC0; content files available through APIs, AWS open data and partner repositories.",
+      "discovery_url": "https://www.biodiversitylibrary.org/",
+      "technical_docs": "https://about.biodiversitylibrary.org/tools-and-services/developer-and-data-tools/",
+      "status": "verified_route",
+      "access_modes": [
+        "API",
+        "OAI-PMH",
+        "AWS open data",
+        "partner repositories"
+      ],
+      "assets": [
+        "bibliographic metadata",
+        "page images",
+        "OCR/text"
+      ],
+      "rights_status": "metadata_cc0_content_object_level_review",
+      "next_action": "Map API v2 migration to current API before implementation; request API key; inventory botany, zoology, natural history and chemistry-adjacent titles."
+    },
+    {
+      "id": "LIB-SCI-SMITHSONIAN",
+      "name": "Smithsonian Institution Libraries and Archives / Digital Collections",
+      "subjects": [
+        "science",
+        "biology",
+        "chemistry",
+        "engineering",
+        "natural_history",
+        "history"
+      ],
+      "scope": "Institutional collections across scientific disciplines; digitized materials and data access vary by collection.",
+      "discovery_url": "https://library.si.edu/digital-library",
+      "status": "promising_lead",
+      "access_modes": [
+        "digital collection",
+        "institutional APIs/exports where available"
+      ],
+      "assets": [
+        "scans",
+        "metadata",
+        "images"
+      ],
+      "rights_status": "object_level_review",
+      "next_action": "Map scientific book collections and API/IIIF availability; identify public-domain complete works."
+    },
+    {
+      "id": "LIB-SCI-QDL",
+      "name": "Qatar Digital Library",
+      "subjects": [
+        "mathematics",
+        "astronomy",
+        "medicine",
+        "engineering",
+        "science",
+        "history"
+      ],
+      "scope": "British Library/Qatar partnership; includes a selection of Arabic scientific manuscripts in mathematics, astronomy, medicine and engineering.",
+      "discovery_url": "https://www.qdl.qa/en/about",
+      "status": "verified_route",
+      "access_modes": [
+        "digital portal",
+        "institutional metadata and images"
+      ],
+      "assets": [
+        "manuscript images",
+        "metadata",
+        "contextual essays"
+      ],
+      "rights_status": "item_level_terms_review",
+      "next_action": "Search scientific manuscript holdings by subject and Arabic/English terms; record IIIF/download options and manuscript rights."
+    },
+    {
+      "id": "LIB-SCI-WELLCOME",
+      "name": "Wellcome Collection",
+      "subjects": [
+        "medicine",
+        "biology",
+        "science",
+        "history"
+      ],
+      "scope": "Digitized collections in medical and life-science history, including books, manuscripts and archives.",
+      "discovery_url": "https://wellcomecollection.org/works",
+      "status": "promising_lead",
+      "access_modes": [
+        "API",
+        "IIIF",
+        "institutional viewer"
+      ],
+      "assets": [
+        "images",
+        "metadata",
+        "some OCR/transcripts"
+      ],
+      "rights_status": "object_level_rights_review",
+      "next_action": "Inspect API/IIIF documentation and open-content filters; search historical biology, anatomy, medicine and laboratory works."
+    },
+    {
+      "id": "LIB-SCI-EUROPEANA",
+      "name": "Europeana",
+      "subjects": [
+        "science",
+        "chemistry",
+        "mathematics",
+        "history",
+        "multidisciplinary"
+      ],
+      "scope": "Federated European cultural heritage portal aggregating libraries, archives and museums.",
+      "discovery_url": "https://www.europeana.eu/",
+      "status": "promising_lead",
+      "access_modes": [
+        "API",
+        "aggregated metadata",
+        "provider links"
+      ],
+      "assets": [
+        "metadata",
+        "links to digitized objects",
+        "some media"
+      ],
+      "rights_status": "provider_and_object_rights_review",
+      "next_action": "Use as discovery/federation layer, then acquire from contributing institution; capture rights statements and provider provenance."
+    }
+  ]
+}
