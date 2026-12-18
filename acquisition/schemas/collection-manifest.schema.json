@@ -3,37 +3,189 @@
   "title": "USAS-001 Collection Manifest",
   "type": "object",
   "additionalProperties": false,
-  "required": ["usas_version", "collection_id", "subject", "title", "acquisition_date", "archive_ref", "archive_format", "sha256", "hash_scope", "source_provenance", "rights", "publication_gate"],
+  "required": [
+    "usas_version",
+    "collection_id",
+    "subject",
+    "title",
+    "acquisition_date",
+    "archive_ref",
+    "archive_format",
+    "sha256",
+    "hash_scope",
+    "source_provenance",
+    "rights",
+    "publication_gate"
+  ],
   "properties": {
-    "usas_version": { "const": "USAS-001" },
-    "collection_id": { "type": "string", "pattern": "^[a-z]+-[a-z0-9-]+-[0-9]{4}$" },
-    "subject": { "type": "string", "enum": ["mathematics", "sciences", "english", "history", "geography", "languages", "computing", "arts", "economics", "technology"] },
-    "title": { "type": "string", "minLength": 1 },
-    "authors_or_editors": { "type": "array", "items": { "type": "string", "minLength": 1 } },
-    "original_language": { "type": "string", "minLength": 2 },
-    "acquisition_date": { "type": "string", "format": "date" },
-    "archive_ref": { "type": "string", "pattern": "^SL-[A-Z]{3,4}-[0-9]{4}$", "description": "Opaque private archive identifier; never a path, Drive ID, or storage URL." },
-    "archive_format": { "type": "string", "enum": ["tar.gz", "zip", "directory"] },
-    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
-    "hash_scope": { "type": "string", "enum": ["archive_bytes", "deterministic_directory_manifest"], "description": "Defines exactly what the SHA-256 digest covers." },
-    "has_ocr": { "type": "boolean" },
-    "has_toc_index": { "type": "boolean" },
-    "source_provenance": { "type": "string", "minLength": 1, "description": "Citable origin, edition, institution/catalogue record, source URL, and access details." },
-    "toc_index_ref": { "type": "string", "minLength": 1 },
+    "usas_version": {
+      "const": "USAS-001"
+    },
+    "collection_id": {
+      "type": "string",
+      "pattern": "^[a-z]+-[a-z0-9-]+-[0-9]{4}$"
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,63}$",
+      "description": "Extensible subject code registered in acquisition/selection/subject-taxonomy.json."
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authors_or_editors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "original_language": {
+      "type": "string",
+      "minLength": 2,
+      "description": "BCP-47 language tag where known; language does not restrict subject or acquisition eligibility."
+    },
+    "acquisition_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "archive_ref": {
+      "type": "string",
+      "pattern": "^SL-[A-Z]{3,4}-[0-9]{4}$",
+      "description": "Opaque private archive identifier; never a path, Drive ID, or storage URL."
+    },
+    "archive_format": {
+      "type": "string",
+      "enum": [
+        "tar.gz",
+        "zip",
+        "directory"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "hash_scope": {
+      "type": "string",
+      "enum": [
+        "archive_bytes",
+        "deterministic_directory_manifest"
+      ],
+      "description": "Defines exactly what the SHA-256 digest covers."
+    },
+    "has_ocr": {
+      "type": "boolean"
+    },
+    "has_toc_index": {
+      "type": "boolean"
+    },
+    "source_provenance": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Citable origin, edition, institution/catalogue record, source URL, and access details."
+    },
+    "toc_index_ref": {
+      "type": "string",
+      "minLength": 1
+    },
     "rights": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["rights_status", "license_id", "license_uri", "jurisdiction", "evidence_url", "verified_date", "reviewer"],
+      "required": [
+        "rights_status",
+        "license_id",
+        "license_uri",
+        "jurisdiction",
+        "evidence_url",
+        "verified_date",
+        "reviewer"
+      ],
       "properties": {
-        "rights_status": { "type": "string", "enum": ["public_domain", "open_license", "restricted_reference", "unverified"] },
-        "license_id": { "type": "string", "minLength": 1 },
-        "license_uri": { "type": "string", "format": "uri" },
-        "jurisdiction": { "type": "string", "minLength": 2 },
-        "evidence_url": { "type": "string", "format": "uri" },
-        "verified_date": { "type": "string", "format": "date" },
-        "reviewer": { "type": "string", "minLength": 1 }
+        "rights_status": {
+          "type": "string",
+          "enum": [
+            "public_domain",
+            "open_license",
+            "restricted_reference",
+            "unverified"
+          ]
+        },
+        "license_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license_uri": {
+          "type": "string",
+          "format": "uri"
+        },
+        "jurisdiction": {
+          "type": "string",
+          "minLength": 2
+        },
+        "evidence_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "verified_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        }
       }
     },
-    "publication_gate": { "type": "string", "enum": ["approved_redistribution", "attribution_required", "metadata_only", "quarantined"] }
+    "publication_gate": {
+      "type": "string",
+      "enum": [
+        "approved_redistribution",
+        "attribution_required",
+        "metadata_only",
+        "quarantined"
+      ]
+    },
+    "acquisition_notes": {
+      "type": "string"
+    },
+    "target_selection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "selected_target_type",
+        "selection_policy_version",
+        "selection_rationale"
+      ],
+      "properties": {
+        "selected_target_type": {
+          "type": "string",
+          "enum": [
+            "complete_collection",
+            "annotated_edition",
+            "indexed_volume",
+            "complete_volume",
+            "toc_or_index",
+            "individual_atom",
+            "isolated_page"
+          ]
+        },
+        "selection_policy_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selection_rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alternatives_considered": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
   }
 }
