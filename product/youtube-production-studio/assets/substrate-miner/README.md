@@ -65,6 +65,16 @@ No automatic admission to Atomic Estate substrate, no automatic script generatio
 
 
 
+## Lead Arabic mathematics acquisition: Columbia MS Or 30
+
+The lead production acquisition target is now **Columbia University MS Or 30 — Arabic Euclid**, copied in 751 AH / 1348 CE. Its 208-page, approximately 47 MB digitized PDF is available through Internet Archive from a Columbia University Libraries contribution. The exact file's Wikimedia Commons record applies the **Creative Commons Public Domain Mark 1.0** and identifies it as free of known copyright and related-rights restrictions.
+
+The manuscript covers Euclid through Book XV, with 95 foliated leaves, extensive marginalia, geometric figures, Nasta'liq text, and red diagrams/headings. The catalogue provides a strong baseline, but the complete table of contents, proposition index, folio concordance, OCR, diagram catalog and marginalia index must be generated from the scan and reviewed. We do not claim those indexes already exist.
+
+The staged acquisition and scholarly indexing plan is [COLUMBIA-MS-OR-30-ARABIC-EUCLID-ACQUISITION-PLAN.md](targets/COLUMBIA-MS-OR-30-ARABIC-EUCLID-ACQUISITION-PLAN.md).
+
+QDL Add MS 23387 remains a high-value research witness, but its Public Domain label is accompanied by a separate prior-informed-consent requirement for commercial use. It is not the current monetized production source. Keep it separate from the commercially reusable target until permissions are documented.
+
 ## Qatar Digital Library Arabic mathematics pilot
 
 The QDL adapter is part of this same miner. It indexes a growing portfolio of Arabic mathematics records with item-level rights evidence. The lead acquisition target is **Add MS 23387 — al-Ṭūsī's annotated Euclid** (452 images; 216 folios; copied in 1258). Its record provides a complete fifteen-book table of contents with folio ranges, numerous diagrams, marginalia by multiple hands, and notes in Syriac (f. 43r) and Karshūnī (f. 78r). QDL labels the digitized item Public Domain, but QDL's reuse policy requires prior informed consent for commercial use. It is therefore a research target, not yet a cleared monetized-studio asset. The full selection rationale and staged acquisition/indexing plan are in [ADD-MS-23387-EUCLID-ACQUISITION-PLAN.md](targets/ADD-MS-23387-EUCLID-ACQUISITION-PLAN.md).\n\nThe other portfolio records include:
