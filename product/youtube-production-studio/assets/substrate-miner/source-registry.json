@@ -1,5 +1,5 @@
 {
-  "registry_version": "AE-STUDIO-SOURCE-REGISTRY-1.0",
+  "registry_version": "AE-STUDIO-SOURCE-REGISTRY-1.1",
   "acquisition_policy": "allowlisted_sources_only",
   "sources": [
     {
@@ -45,6 +45,42 @@
       "rights_status": "MANUAL_REVIEW_REQUIRED",
       "jurisdiction": "Review by work and transcription",
       "notes": "Priority discovery source for historical Arabic mathematics and science; no automatic full-text retrieval."
+    },
+    {
+      "source_id": "commons-media",
+      "name": "Wikimedia Commons",
+      "adapter": "commons",
+      "api_url": "https://commons.wikimedia.org/w/api.php",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "media_acquisition": true,
+      "rights_evidence": "Per-file Commons extmetadata license label",
+      "rights_status": "PD_OR_CC0_LABEL_CANDIDATE",
+      "jurisdiction": "Verify underlying work and relevant jurisdiction",
+      "content_formats": [
+        "image/*",
+        "audio/*",
+        "video/*"
+      ],
+      "notes": "Bulk media discovery and optional quarantine retrieval only for files explicitly labelled Public domain or CC0. File-level evidence and underlying work review remain mandatory."
+    },
+    {
+      "source_id": "smithsonian-open-access",
+      "name": "Smithsonian Open Access",
+      "adapter": "smithsonian",
+      "api_url": "https://api.si.edu/openaccess/api/v1.0",
+      "enabled": false,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "media_acquisition": true,
+      "rights_evidence": "Smithsonian indexed usage_flag CC0",
+      "rights_status": "CC0_MARKED_CANDIDATE",
+      "jurisdiction": "Review record-specific rights and asset context",
+      "content_formats": [
+        "image/*"
+      ],
+      "notes": "Optional adapter; enable only after an API key is configured as the SMITHSONIAN_API_KEY Actions secret. CC0-marked items remain subject to record-level review."
     }
   ]
 }
