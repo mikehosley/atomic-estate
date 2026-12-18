@@ -98,10 +98,10 @@ def main():
             output = os.environ.get("GITHUB_OUTPUT")
             if output:
                 with open(output, "a", encoding="utf-8") as handle:
-                    handle.write(f"matrix={json.dumps({'include': matrix['include']}, separators=(',', ':'))}\\n")
-                    handle.write(f"registered_video_count={matrix['registered_video_count']}\\n")
-                    handle.write(f"inventory_status={matrix['inventory_status']}\\n")
-                    handle.write(f"inventory_target_reported={matrix['inventory_target_reported']}\\n")
+                    handle.write(f"matrix={json.dumps({'include': matrix['include']}, separators=(',', ':'))}\n")
+                    handle.write(f"registered_video_count={matrix['registered_video_count']}\n")
+                    handle.write(f"inventory_status={matrix['inventory_status']}\n")
+                    handle.write(f"inventory_target_reported={matrix['inventory_target_reported']}\n")
         else:
             validate_shell(args.video_id)
     except Exception as exc:
