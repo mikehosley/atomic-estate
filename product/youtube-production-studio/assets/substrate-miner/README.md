@@ -135,15 +135,16 @@ The scheduled run is discovery-only. Text acquisition is a manual opt-in, so an 
 
 ## QDL pilot execution result — 2026-12-18
 
-The first GitHub Actions pilot completed successfully at the workflow/test level: Python compilation passed and all five contract tests passed. The miner indexed seven QDL portfolio records and wrote the candidate JSONL, acquisition manifest and error report.
+The run-14 GitHub Actions pilot completed successfully at the workflow/test level: Python compilation passed and all five contract tests passed. The miner indexed seven QDL portfolio records and wrote the candidate JSONL, acquisition manifest and error report.
 
-**Acquisition did not succeed.** All seven IIIF manifest requests returned HTTP 403 from QDL when requested by the GitHub-hosted runner. The run therefore acquired zero page images. No attempt was made to evade the source's access controls. The pilot proves the portfolio registry and batch pipeline execute, but it does not prove QDL permits automated bulk retrieval. Until QDL provides an approved machine-access route or another official acquisition method, treat this adapter as catalog/rights-evidence discovery only.
+**Acquisition did not succeed.** All seven IIIF manifest requests returned HTTP 403 from QDL when requested by the GitHub-hosted runner. The run therefore acquired zero page images. No attempt was made to evade the source's access controls. A QDL item page exposes its official image service on `iiif.qdl.qa`; that host is now allowlisted, but bulk page retrieval remains untested because the manifest endpoint is still blocked. The pilot proves the portfolio registry and batch pipeline execute, but it does not prove QDL permits automated bulk retrieval. Until QDL provides an approved machine-access route or another official acquisition method, treat this adapter as catalog/rights-evidence discovery only.
 
-- Workflow run: [Run 13](https://github.com/mikehosley/atomic-estate/actions/runs/50228016770)
+- Workflow run: [Run 14](https://github.com/mikehosley/atomic-estate/actions/runs/50228148978)
 - Candidate records: 7
 - Acquired page images: 0
 - QDL HTTP 403 responses: 7
-- Artifact: `youtube-studio-substrate-miner-50228016770` (metadata only; expires after 30 days)
+- Acquisition failures recorded in manifest: 7
+- Artifact: `youtube-studio-substrate-miner-50228148978` (metadata only; expires after 30 days)
 
 The miner's rights gate remains unchanged: a QDL Public Domain label is recorded as source evidence, not automatic publication clearance.
 
