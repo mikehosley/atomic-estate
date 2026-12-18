@@ -1,7 +1,7 @@
 {
   "register_id": "AT-ESTATE-RECON-001",
   "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "status": "baseline_open",
   "generated_at": "2026-12-18",
   "canonical_repository": "mikehosley/atomic-estate",
@@ -750,6 +750,53 @@
       ],
       "disposition": "RECONCILE",
       "next_action": "Build the interactive teacher cockpit against verified lesson/preamble/calendar sources; connect choice selections to lesson-level adaptation records and keep private learner progress outside public Git."
+    },
+    {
+      "id": "REC-0025",
+      "component": "PORTICO Teacher Studio interactive dashboard prototype",
+      "domain": "teacher_product_application",
+      "systems": [
+        "mikehosley/atomic-estate"
+      ],
+      "status": "functional_browser_local_prototype_committed_not_production_integrated",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/teacher-studio/index.html",
+          "detail": "Responsive teacher-facing app shell and dashboard."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/teacher-studio/studio.js",
+          "detail": "Editable lesson builder, activity sequencing, pathways, participation modes, groups, evidence, weekly planner, templates, local persistence and exports."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/teacher-studio/studio.css",
+          "detail": "Responsive desktop and mobile dashboard styling."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "product/masterclass/teacher-studio/README.md",
+          "detail": "Operating boundary, data/privacy notice, supported capabilities and unconnected integrations."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": ".github/workflows/teacher-studio-checks.yml",
+          "detail": "Node syntax and static entry-point CI checks."
+        }
+      ],
+      "dependencies": [
+        "verified lesson preambles and Atom references",
+        "approved curriculum calendar and prerequisite graph",
+        "assessment criteria and rubrics",
+        "secure teacher identity and authorization",
+        "private learner data service",
+        "deployment and release approval"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Run the new CI workflow; reconcile source-backed lesson records and official calendars; then connect authenticated teacher accounts and a secure private data service before school use."
     }
   ],
   "repositories_observed": [
