@@ -1,5 +1,6 @@
 ---
-id: "WA5ELAP1-RUNG-SPELLING"
+id: "CTN-000132"
+legacy_id: "WA5ELAP1-RUNG-SPELLING"
 parent: "WA5ELAP1"
 former_number: "WA5ELAP2"
 relationship: "RUNG"

@@ -1,5 +1,6 @@
 ---
-id: "INT-IELTS-WRIT"
+id: "CTN-000005"
+legacy_id: "INT-IELTS-WRIT"
 level: "senior-examination"
 family: "WRIT"
 standing: "DRAFT"

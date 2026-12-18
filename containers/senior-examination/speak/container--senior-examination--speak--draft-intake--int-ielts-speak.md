@@ -1,5 +1,6 @@
 ---
-id: "INT-IELTS-SPEAK"
+id: "CTN-000004"
+legacy_id: "INT-IELTS-SPEAK"
 level: "senior-examination"
 family: "SPEAK"
 standing: "DRAFT"

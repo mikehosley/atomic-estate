@@ -1,5 +1,6 @@
 ---
-id: "WA10ELAW1"
+id: "CTN-000254"
+legacy_id: "WA10ELAW1"
 level: "Year 10"
 family: "ELAW"
 standing: "DRAFT"

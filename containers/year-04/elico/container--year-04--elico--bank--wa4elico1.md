@@ -1,5 +1,6 @@
 ---
-id: "WA4ELICO1"
+id: "CTN-000111"
+legacy_id: "WA4ELICO1"
 level: "Year 4"
 semester: 2
 family: "ELICO"

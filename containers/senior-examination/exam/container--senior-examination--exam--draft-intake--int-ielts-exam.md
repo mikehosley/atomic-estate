@@ -1,5 +1,6 @@
 ---
-id: "INT-IELTS-EXAM"
+id: "CTN-000001"
+legacy_id: "INT-IELTS-EXAM"
 level: "senior-examination"
 family: "EXAM"
 standing: "DRAFT"

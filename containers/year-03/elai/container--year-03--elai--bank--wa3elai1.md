@@ -1,5 +1,6 @@
 ---
-id: "WA3ELAI1"
+id: "CTN-000067"
+legacy_id: "WA3ELAI1"
 level: "Year 3"
 semester: 1
 family: "ELAI"

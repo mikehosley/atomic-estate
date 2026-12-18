@@ -1,5 +1,6 @@
 ---
-id: "WA4ELALA7"
+id: "CTN-000104"
+legacy_id: "WA4ELALA7"
 level: "Year 4"
 semester: 1
 family: "ELALA"

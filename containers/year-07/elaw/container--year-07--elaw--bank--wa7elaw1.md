@@ -1,5 +1,6 @@
 ---
-id: "WA7ELAW1"
+id: "CTN-000187"
+legacy_id: "WA7ELAW1"
 level: "Year 7"
 semester: 1
 family: "ELAW"

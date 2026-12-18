@@ -1,5 +1,6 @@
 ---
-id: "WA1ELAT1"
+id: "CTN-000020"
+legacy_id: "WA1ELAT1"
 level: "Year 1"
 semester: 1
 family: "ELAT"

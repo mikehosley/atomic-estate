@@ -1,5 +1,6 @@
 ---
-id: "WA6ELAP2"
+id: "CTN-000161"
+legacy_id: "WA6ELAP2"
 level: "Year 6"
 family: "ELAP"
 standing: "BANK"

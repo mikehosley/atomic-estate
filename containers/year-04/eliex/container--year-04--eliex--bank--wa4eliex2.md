@@ -1,5 +1,6 @@
 ---
-id: "WA4ELIEX2"
+id: "CTN-000115"
+legacy_id: "WA4ELIEX2"
 level: "Year 4"
 semester: 2
 family: "ELIEX"

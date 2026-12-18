@@ -1,5 +1,6 @@
 ---
-id: "WA10ELYC3"
+id: "CTN-000255"
+legacy_id: "WA10ELYC3"
 level: "Year 10"
 family: "ELYC"
 standing: "DRAFT"
