@@ -11,6 +11,7 @@ import hashlib
 import json
 import pathlib
 import tarfile
+import posixpath
 import time
 import urllib.error
 import urllib.parse
@@ -95,7 +96,13 @@ def main() -> int:
             encoded = urllib.parse.quote(name, safe="/")
             url = f"https://archive.org/download/{urllib.parse.quote(identifier)}/{encoded}"
             payload = request_bytes(url)
-            destination = item_dir / pathlib.Path(name).name
+            # Preserve the source archive's internal directory structure. Reject
+            # absolute paths and traversal components before writing any bytes.
+            normalized = posixpath.normpath(name)
+            if normalized.startswith("/") or normalized == ".." or normalized.startswith("../"):
+                raise RuntimeError(f"Unsafe archive member path for {identifier}: {name!r}")
+            destination = item_dir.joinpath(*pathlib.PurePosixPath(normalized).parts)
+            destination.parent.mkdir(parents=True, exist_ok=True)
             destination.write_bytes(payload)
             downloaded.append({
                 "name": name,
