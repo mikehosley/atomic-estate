@@ -293,30 +293,46 @@ def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Pa
             "rights_note": "QDL record states Public Domain. Each downloaded image remains quarantined; review exact record, page, embedded contributions, jurisdiction and QDL terms before release."
         }
         try:
-            manifest = get_json(seed["manifest_url"])
-            canvases = iiif_canvases(manifest)
-            rec["manifest_version"] = manifest.get("type") or manifest.get("@type")
-            rec["manifest_canvas_count"] = len(canvases)
             rec["acquired_pages"] = []
-            if acquire:
-                for page_index, canvas in enumerate(canvases[:source.get("pilot_pages_per_record", 8)]):
-                    service = iiif_image_service(canvas)
-                    if not service:
-                        continue
-                    image_url = service + "/full/1600,/0/default.jpg"
-                    target = output / "quarantine" / "qdl" / slug(seed["record_id"]) / f"page-{page_index+1:04d}.jpg"
-                    saved = download_asset(image_url, target, {"www.qdl.qa", "qdl.qa", "iiif.qdl.qa"}, max_bytes=20_000_000)
-                    rec["acquired_pages"].append({
-                        "canvas_id": canvas.get("id") or canvas.get("@id"),
-                        "page_index": page_index + 1,
-                        "content_path": str(Path(saved["content_path"]).relative_to(output)),
-                        "content_sha256": saved["content_sha256"],
-                        "content_bytes": saved["content_bytes"]
-                    })
-                    time.sleep(PAUSE_SECONDS)
-                rec["content_acquired"] = bool(rec["acquired_pages"])
-                if rec["content_acquired"]:
-                    rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
+            if acquire and seed.get("smoke_test_image_url"):
+                # QDL documents direct IIIF Image API delivery; use one explicit
+                # page image for the first live transport test, without manifest access.
+                target = output / "quarantine" / "qdl" / slug(seed["record_id"]) / "smoke-test-page.jpg"
+                saved = download_asset(seed["smoke_test_image_url"], target, {"iiif.qdl.qa"}, max_bytes=20_000_000)
+                rec["acquired_pages"].append({
+                    "canvas_id": seed.get("smoke_test_image_url"),
+                    "page_index": 1,
+                    "content_path": str(Path(saved["content_path"]).relative_to(output)),
+                    "content_sha256": saved["content_sha256"],
+                    "content_bytes": saved["content_bytes"]
+                })
+                rec["content_acquired"] = True
+                rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
+                rec["acquisition_note"] = "Single-page QDL official IIIF Image API smoke test; image remains quarantined."
+            else:
+                manifest = get_json(seed["manifest_url"])
+                canvases = iiif_canvases(manifest)
+                rec["manifest_version"] = manifest.get("type") or manifest.get("@type")
+                rec["manifest_canvas_count"] = len(canvases)
+                if acquire:
+                    for page_index, canvas in enumerate(canvases[:source.get("pilot_pages_per_record", 8)]):
+                        service = iiif_image_service(canvas)
+                        if not service:
+                            continue
+                        image_url = service + "/full/1600,/0/default.jpg"
+                        target = output / "quarantine" / "qdl" / slug(seed["record_id"]) / f"page-{page_index+1:04d}.jpg"
+                        saved = download_asset(image_url, target, {"www.qdl.qa", "qdl.qa", "iiif.qdl.qa"}, max_bytes=20_000_000)
+                        rec["acquired_pages"].append({
+                            "canvas_id": canvas.get("id") or canvas.get("@id"),
+                            "page_index": page_index + 1,
+                            "content_path": str(Path(saved["content_path"]).relative_to(output)),
+                            "content_sha256": saved["content_sha256"],
+                            "content_bytes": saved["content_bytes"]
+                        })
+                        time.sleep(PAUSE_SECONDS)
+                    rec["content_acquired"] = bool(rec["acquired_pages"])
+                    if rec["content_acquired"]:
+                        rec["rights_status"] = "QUARANTINED_QDL_PUBLIC_DOMAIN_MARKED"
         except Exception as exc:
             rec["acquisition_error"] = str(exc)[:500]
             status_code = getattr(getattr(exc, "response", None), "status_code", None)
