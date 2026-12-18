@@ -91,6 +91,22 @@ Before finalizing those contracts, inspect the live corpus and validation script
 
 The packet specification's example includes fields not currently declared in the schema's packet_header definition, including substrate_ref_field, substance_definition, verified_by, doctrine, advancement_atom_id, remedial_atom_id, reinforcement_atom_id, and priority_basis. The envelope contract must be reconciled field-by-field against the standing specification.
 
+
+
+### 4.1 Validator implementation resolves the current scope more precisely
+
+The inspected validator, scripts/validation/validate_canonical_atom_population.py, scans only canonical/atoms/cambridge_k6/*.json. It validates those structured lexical-entry records against atomic_skills_bank_entry.schema.json and independently requires the ASB-PACKET-1 header plus its full verification, rests_on, sequence, priority, and review fields. It also recomputes the canonical substance hash while excluding packet_header and checks prerequisite/routing references and sequence collisions.
+
+The separate scripts/validation/audit_atom_packet_corpus.py scans source-native Markdown under atoms/. It counts packetized Markdown records separately from source Atoms not packetized; it does not impose the lexical JSON packet validator on every Markdown Atom.
+
+Therefore the observed design is more specific than a generic two-schema split:
+- The structured lexical JSON corpus under canonical/atoms/cambridge_k6 is packetized stock and is subject to the packet-header and substance-hash gate.
+- Source-native Markdown Atoms under atoms/ can remain PRE_PACKET and are audited under their own frontmatter, catalogue, identity, and mirror rules.
+- The JSON Schema's top-level required list remains incomplete relative to the Python packet validator: the validator requires packet_header by code even though the schema does not. The schema should be corrected to express the actual lexical packet contract, while the Markdown source-record contract remains separate.
+- The packet specification and schema still need a field-by-field reconciliation because the specification's example contains additional packet fields not declared in the current schema.
+
+This is an implementation-level schema/validator drift, not evidence that all 1,022 registry entries should carry ASB-PACKET-1 headers.
+
 ## 5. Migration ledger rules established
 
 1. Preserve every current Atom ID exactly; never mint a replacement Atom ID to solve a path or label defect.
