@@ -67,13 +67,13 @@ No automatic admission to Atomic Estate substrate, no automatic script generatio
 
 ## Qatar Digital Library Arabic mathematics pilot
 
-The QDL adapter is part of this same miner. It indexes a curated initial portfolio of seven QDL records with record-level Public Domain evidence:
+The QDL adapter is part of this same miner. It indexes a growing portfolio of Arabic mathematics records with item-level rights evidence. The lead acquisition target is **Add MS 23387 — al-Ṭūsī's annotated Euclid** (452 images; 216 folios; copied in 1258). Its record provides a complete fifteen-book table of contents with folio ranges, numerous diagrams, marginalia by multiple hands, and notes in Syriac (f. 43r) and Karshūnī (f. 78r). QDL labels the digitized item Public Domain. The full selection rationale and staged acquisition/indexing plan are in [ADD-MS-23387-EUCLID-ACQUISITION-PLAN.md](targets/ADD-MS-23387-EUCLID-ACQUISITION-PLAN.md).\n\nThe other portfolio records include:
 
 - **Add MS 23570 — Mathematical compendium:** arithmetic, algebra, geometry, astronomy and diagrams.
 - **Or 5408 — Six treatises on arithmetic and use of the quadrant:** arithmetic instruction, algebra and practical calculation/instrument work.
 - **Or 8416 — Three treatises on arithmetic:** dust numerals, calculation and arithmetic instruction.
 - **QNL 9542 — The Essentials of Arithmetic:** a manuscript associated with Baha al-Din al-Amili, written in Arabic and Farsi.
-- **Delhi Arabic 1909 — al-Tusi's edition of Euclid:** geometry, proof and construction.
+- **Delhi Arabic 1909 — al-Tusi's edition of Euclid:** a later comparison witness for geometry, proof and construction.\n- **Add MS 23387 — al-Tusi's annotated Euclid:** primary target; 452 images, 216 folios, indexed fifteen-book contents, cross-script marginalia and red-ink diagrams.
 - **IO Islamic 1270 — Omar Khayyam's algebra treatise:** algebraic proofs and diagrams.
 - **IO Islamic 461 — al-Mu'adalat:** cubic equations and algebraic geometry.
 
