@@ -1,7 +1,7 @@
 {
   "register_id": "AT-ESTATE-RECON-001",
   "title": "Atomic Taxonomy Estate-Wide Reconciliation Register",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "status": "baseline_open",
   "generated_at": "2026-12-18",
   "canonical_repository": "mikehosley/atomic-estate",
@@ -665,6 +665,48 @@
       ],
       "disposition": "RECONCILE",
       "next_action": "Census existing source-volume manifests, research notes, external catalogues, and source references; import only metadata/evidence-backed records as leads or reference-only entries; recover and snapshot the historical author-code specification before enabling code resolution."
+    },
+    {
+      "id": "REC-0023",
+      "component": "Estate-wide origination signaling and response-series control plane",
+      "domain": "workflow_control",
+      "systems": [
+        "mikehosley/atomic-estate",
+        "mikehosley/atomic-estate-workshop"
+      ],
+      "status": "contracts_and_architecture_committed_runtime_not_yet_implemented",
+      "evidence_level": "verified",
+      "evidence": [
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "governance/architecture/ATOMIC_SIGNALING_AND_RESPONSE_SERIES_ARCHITECTURE.md",
+          "detail": "Defines origination and execution planes, intention-bearing addressing, snippet-level signaling, workflow routing, scheduling, branching, retries, escalation, quarantine and audit invariants."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "governance/schemas/signal.schema.json",
+          "detail": "Draft 2020-12 signal contract for typed origination and execution events."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "governance/schemas/response-series.schema.json",
+          "detail": "Draft 2020-12 versioned response-series definition contract."
+        },
+        {
+          "ref": "mikehosley/atomic-estate@reconciliation/estate-wide-baseline-2026-12-18",
+          "path": "governance/schemas/snippet.schema.json",
+          "detail": "Snippet schema v0.3.0 requires a signaling declaration on every snippet."
+        }
+      ],
+      "dependencies": [
+        "REC-0019",
+        "REC-0020",
+        "identity and authorization contracts",
+        "append-only audit event contract",
+        "processor capability registry"
+      ],
+      "disposition": "RECONCILE",
+      "next_action": "Add schema validation fixtures and CI; define response-series instance/event persistence and implement an idempotent router/scheduler behind shadow mode before production activation."
     }
   ],
   "repositories_observed": [
