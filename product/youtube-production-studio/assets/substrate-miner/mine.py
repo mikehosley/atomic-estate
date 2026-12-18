@@ -146,25 +146,45 @@ def discover_mediawiki(source: dict, query: str, limit: int) -> list[dict]:
 
 def download_asset(url: str, target: Path, allowed_hosts: set[str], max_bytes: int = MAX_TEXT_BYTES * 4) -> dict:
     parsed = urlparse(url)
-    if parsed.scheme != 'https' or (parsed.hostname or '').lower() not in allowed_hosts:
-        raise ValueError('Asset URL must be HTTPS')
+    if parsed.scheme != "https" or (parsed.hostname or "").lower() not in allowed_hosts:
+        raise ValueError("Asset URL failed HTTPS host allowlist")
     response = SESSION.get(url, timeout=TIMEOUT_SECONDS, stream=True)
     response.raise_for_status()
     final = urlparse(response.url)
-    if final.scheme != 'https' or (final.hostname or '').lower() not in allowed_hosts:
+    if final.scheme != "https" or (final.hostname or "").lower() not in allowed_hosts:
         response.close()
-        raise ValueError('Redirect target failed HTTPS host allowlist')
+        raise ValueError("Redirect target failed HTTPS host allowlist")
+    content_type = response.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+    if not content_type.startswith("image/"):
+        response.close()
+        raise ValueError("Only image assets are accepted by the media acquisition path")
     target.parent.mkdir(parents=True, exist_ok=True)
+    partial = target.with_suffix(target.suffix + ".part")
     total = 0
     hasher = hashlib.sha256()
-    with target.open('wb') as stream:
-        for chunk in response.iter_content(262144):
-            if not chunk: continue
-            total += len(chunk)
-            if total > max_bytes: raise ValueError(f'Asset exceeds {max_bytes} byte safety limit')
-            hasher.update(chunk)
-            stream.write(chunk)
-    return {'content_acquired': True, 'content_path': str(target), 'content_sha256': hasher.hexdigest(), 'content_bytes': total}
+    try:
+        with partial.open("wb") as stream:
+            for chunk in response.iter_content(262144):
+                if not chunk:
+                    continue
+                total += len(chunk)
+                if total > max_bytes:
+                    raise ValueError(f"Asset exceeds {max_bytes} byte safety limit")
+                hasher.update(chunk)
+                stream.write(chunk)
+        partial.replace(target)
+    except Exception:
+        partial.unlink(missing_ok=True)
+        raise
+    finally:
+        response.close()
+    return {
+        "content_acquired": True,
+        "content_path": str(target),
+        "content_sha256": hasher.hexdigest(),
+        "content_bytes": total,
+        "content_type": content_type
+    }
 
 def discover_commons(source: dict, query: str, limit: int, acquire: bool, output: Path) -> list[dict]:
     payload = get_json(source['api_url'], {'action':'query','format':'json','generator':'search','gsrsearch':query,'gsrnamespace':6,'gsrlimit':min(limit,50),'prop':'imageinfo','iiprop':'url|extmetadata'})
@@ -175,6 +195,7 @@ def discover_commons(source: dict, query: str, limit: int, acquire: bool, output
         meta = info.get('extmetadata') or {}
         license_name = (meta.get('LicenseShortName') or {}).get('value','').strip()
         if 'public domain' not in license_name.lower() and 'cc0' not in license_name.lower(): continue
+        if not str(info.get('mime') or '').lower().startswith('image/'): continue
         rec = {'asset_type':'image_or_media_asset','source_id':source['source_id'],'source_record_id':str(page.get('pageid')),'title':page.get('title'),'source_url':info.get('descriptionurl'),'media_url':info.get('url'),'mime_type':info.get('mime'),'license_label':license_name,'license_url':(meta.get('LicenseUrl') or {}).get('value'),'creator':(meta.get('Artist') or {}).get('value'),'rights_status':'PD_OR_CC0_LABEL_CANDIDATE','reuse_status':'HOLD_FOR_REVIEW','content_acquired':False,'query':query,'discovered_at':datetime.now(timezone.utc).isoformat()}
         if acquire and info.get('url'):
             ext = Path(urlparse(info['url']).path).suffix[:10] or '.bin'
