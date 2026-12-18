@@ -1,0 +1,10 @@
+{
+  "registry_id": "AT-EXTERNAL-SOURCE-REGISTRY-001",
+  "title": "Atomic Taxonomy External Source Registry",
+  "version": "0.1.0",
+  "status": "initial_empty_registry",
+  "operating_rule": "Register external source identity and metadata independently of ingestion. Empty records array is intentional; no source volume is implied to have been verified or acquired.",
+  "schema_ref": "governance/schemas/external-source-record.schema.json",
+  "records": [],
+  "updated_at": "2026-12-18"
+}
