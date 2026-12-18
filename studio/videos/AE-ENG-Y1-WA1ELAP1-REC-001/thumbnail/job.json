@@ -1,0 +1,37 @@
+{
+  "job_id": "AE-THUMB-Y1-LESSON-001",
+  "video_id": "AE-ENG-Y1-WA1ELAP1-REC-001",
+  "video_version": "1.0.0",
+  "destination": "youtube",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "format": "png"
+  },
+  "objective": "Identify and segment each phoneme in a spoken word in the correct order.",
+  "headline": "HEAR EVERY SOUND",
+  "concept": "Four separate simple counters representing spoken sounds.",
+  "composition": "Large counters on one side; concise headline on the other; high contrast; no written target words.",
+  "variants": [
+    {
+      "id": "A",
+      "hypothesis": "Baseline: four counters and direct outcome headline."
+    },
+    {
+      "id": "B",
+      "hypothesis": "Tighter crop and larger counter group; same learning claim."
+    }
+  ],
+  "visual_asset_policy": "Original graphics only; no stock or third-party imagery.",
+  "rights_status": "PENDING",
+  "privacy_status": "NO_IDENTIFIABLE_LEARNERS",
+  "state": "DRAFT",
+  "exports": [],
+  "qa": {
+    "mobile_legibility": false,
+    "dimensions": false,
+    "claim_accuracy": false,
+    "rights": false,
+    "brand": false
+  }
+}
