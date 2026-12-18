@@ -108,6 +108,25 @@ def main():
             results.append(old)
         elif not old.get("script_id") and old.get("project_key") == "assetos":
             results.append(old)
+    hashes = {}
+    for record in results:
+        digest = record.get("source_sha256")
+        if digest:
+            hashes.setdefault(digest, []).append({
+                "project_key": record.get("project_key"),
+                "display_name": record.get("display_name"),
+                "script_id": record.get("script_id"),
+                "snapshot_path": record.get("snapshot_path")
+            })
+    duplicate_groups = [items for items in hashes.values() if len(items) > 1]
+    duplicate_report = {
+        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "method": "SHA-256 of relative source paths and file bytes; clasp metadata excluded",
+        "groups": duplicate_groups,
+        "note": "Identical source hashes are review candidates, not authorization to merge or retire projects."
+    }
+    (INVENTORY_DIR / "duplicate-candidates.json").write_text(
+        json.dumps(duplicate_report, indent=2) + "\\n", encoding="utf-8")
     manifest["projects"] = results
     manifest["status"] = "SOURCE_CAPTURED_REVIEW_REQUIRED"
     manifest["last_reconciled_at"] = datetime.now(timezone.utc).isoformat()
