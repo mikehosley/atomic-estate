@@ -107,6 +107,7 @@ jobs:
             echo "acquire_files=$acquire_files"
           } >> "$GITHUB_OUTPUT"
       - name: Run Substrate Miner
+        if: github.event_name != 'push'
         env:
           QUERIES: ${{ steps.batch.outputs.queries }}
           SOURCES: ${{ steps.batch.outputs.sources }}
