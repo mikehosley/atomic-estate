@@ -1,6 +1,6 @@
 # Primary Acquisition Target: Add MS 23387 — al-Ṭūsī's Annotated Euclid
 
-**Status:** Selected; indexed; acquisition pending transport validation  
+**Status:** Selected as research target; indexed; commercial-use hold; acquisition pending transport and permissions validation  
 **Holding institution:** British Library, Oriental Manuscripts  
 **Digital host:** Qatar Digital Library (QDL)  
 **QDL shelfmark:** Add MS 23387  
@@ -113,9 +113,11 @@ For every page:
 - A manuscript evidence layer for comparing different witnesses of al-Ṭūsī's edition.
 - A reusable source package for the YouTube Production Studio and Atomic Estate curriculum research.
 
-## Rights and publication boundary
+## Rights and publication boundary — commercial-use hold
 
-QDL labels this item Public Domain. Preserve that exact record-level evidence and the source citation with every asset. Public Domain status of the historical manuscript does not automatically clear modern catalog text, editorial descriptions, derivative transcriptions, translations, or third-party additions. The original images remain quarantined until rights and source provenance are reviewed for the intended use and jurisdiction. No automatic Atom admission, lesson generation or publication.
+QDL labels this item Public Domain at the item/page level. That is evidence that QDL believes the content is in the public domain in most territories; it is **not a blanket commercial-use authorization**. QDL's Copyright & Ethical Terms of Reuse policy says prior informed consent from QDL, host institutions/contributing third parties and traditional custodians is required for commercial use of all or part of these materials. See https://www.qdl.qa/en/copyright-ethical-terms-reuse.
+
+Therefore this manuscript is approved as a research/discovery target, not yet as a monetized studio asset. Do not place its page images, QDL-supplied metadata, derivative transcriptions or crops into the commercial production pool until the required written consent is obtained and archived, or an independently cleared source for the same public-domain mathematical content is found. Separate modern catalog prose, editorial contributions, translations and transcriptions remain excluded unless separately cleared. No automatic Atom admission, lesson generation or publication.
 
 ## Current technical status
 
