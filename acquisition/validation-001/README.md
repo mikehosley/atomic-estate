@@ -41,23 +41,12 @@ NDLI labels the Walsh items as open-access resources and provides their bibliogr
 
 The intake utility at `acquisition/tools/ia_collection_intake.py` retrieves Internet Archive item metadata and eligible original scan/OCR/index files, preserves each item in its own directory, builds a private `.tar.gz`, and computes SHA-256. Run it only in the private source-library environment. It does not upload source binaries to GitHub.
 
-Example:
-
-```bash
-python acquisition/tools/ia_collection_intake.py \
-  --collection math-walsh-elementary-1895 \
-  --items aprimaryarithme00walsgoog ane lementaryari02walsgoog \
-  --output /private/source-library/incoming
-``
-
-Correct the item spelling in the example if copying: the identifier is `anelementaryari02walsgoog` (no space).
-
 ```bash
 python acquisition/tools/ia_collection_intake.py \
   --collection math-walsh-elementary-1895 \
   --items aprimaryarithme00walsgoog anelementaryari02walsgoog \
   --output /private/source-library/incoming
-``
+```
 
 The Heath package is run separately after checking each item's metadata and volume identity. No public collection manifest is emitted by the downloader: the manifest is created only after the archive hash and rights review are complete.
 
