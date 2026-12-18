@@ -21,6 +21,11 @@ on:
         required: true
         default: false
         type: boolean
+      acquire_media:
+        description: "Acquire only PD/CC0-labelled media into quarantine"
+        required: true
+        default: false
+        type: boolean
   schedule:
     - cron: "35 3 * * *"
 
@@ -51,6 +56,7 @@ jobs:
           INPUT_SOURCES: ${{ inputs.sources }}
           INPUT_LIMIT: ${{ inputs.limit }}
           INPUT_ACQUIRE: ${{ inputs.acquire_text }}
+          INPUT_ACQUIRE_MEDIA: ${{ inputs.acquire_media }}
         shell: bash
         run: |
           set -euo pipefail
@@ -59,11 +65,13 @@ jobs:
             sources=$'gutendex-pg\nen-wikisource\nar-wikisource'
             limit="10"
             acquire="false"
+            acquire_media="false"
           else
             queries="$INPUT_QUERIES"
             sources="$INPUT_SOURCES"
             limit="$INPUT_LIMIT"
             acquire="$INPUT_ACQUIRE"
+            acquire_media="$INPUT_ACQUIRE_MEDIA"
           fi
           if [[ ! "$limit" =~ ^[0-9]+$ ]] || (( limit < 1 || limit > 50 )); then
             echo "Limit must be an integer from 1 to 50" >&2
@@ -85,6 +93,9 @@ jobs:
           args+=(--limit "$limit" --out studio-substrate-miner-output)
           if [[ "$acquire" == "true" ]]; then
             args+=(--acquire-text)
+          fi
+          if [[ "$acquire_media" == "true" ]]; then
+            args+=(--acquire-media)
           fi
           python product/youtube-production-studio/assets/substrate-miner/mine.py "${args[@]}"
       - name: Preserve studio source batch
