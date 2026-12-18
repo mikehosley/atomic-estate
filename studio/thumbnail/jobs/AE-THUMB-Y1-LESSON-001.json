@@ -1,0 +1,41 @@
+{
+  "job_id": "AE-THUMB-Y1-LESSON-001",
+  "video_packet_id": "AE-ENG-Y1-WA1ELAP1-REC-001",
+  "video_packet_version": "1.0.0",
+  "series": "English Masterclass",
+  "lesson_title": "Break a spoken word into its sounds",
+  "grade": "Year 1",
+  "destination": "youtube",
+  "canvas": {
+    "width": 1280,
+    "height": 720,
+    "format": "png"
+  },
+  "brief": {
+    "objective": "Identify and segment each phoneme in a spoken word in the correct order.",
+    "headline": "HEAR EVERY SOUND",
+    "focal_concept": "A row of four distinct simple counters representing separate spoken sounds.",
+    "composition": "Large counters on one side; concise headline on the other; high contrast; no written target words.",
+    "mobile_legibility_check": false
+  },
+  "visual_assets": [
+    {
+      "asset_id": "ORIGINAL-COUNTER-GRAPHIC-001",
+      "origin": "original",
+      "usage_scope": "Atomic Estate commercial media; original studio graphic"
+    }
+  ],
+  "rights_status": "pending",
+  "privacy_status": "no_identifiable_learners",
+  "state": "DRAFT",
+  "variants": [
+    {
+      "variant_id": "A",
+      "hypothesis": "Baseline composition: four counters and direct outcome headline."
+    },
+    {
+      "variant_id": "B",
+      "hypothesis": "Test tighter crop and larger counter group; retain the same learning claim."
+    }
+  ]
+}
