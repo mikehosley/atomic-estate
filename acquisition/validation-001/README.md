@@ -4,14 +4,15 @@
 
 ## Selected source packages
 
-### MAT-001A — Walsh elementary arithmetic
+### MAT-001A — Walsh graded arithmetic set
 - Collection ID: `math-walsh-elementary-1895`
 - Planned private archive reference: `SL-MATH-0001`
 - Scope: early number representation and numeration, whole-number operations, oral/written exercises, fractions and applied arithmetic. This is a historical instructional source, not a modern Grades 1–6 coverage claim.
 - Internet Archive items:
   - `aprimaryarithme00walsgoog` — John Henry Walsh, *A Primary Arithmetic*, D. C. Heath, 1895. [NDLI catalogue record](https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/aprimaryarithme00walsgoog)
   - `anelementaryari02walsgoog` — John Henry Walsh, *An Elementary Arithmetic*, D. C. Heath, 1894. [NDLI catalogue record](https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/anelementaryari02walsgoog)
-- Acquisition rationale: complementary primary and elementary instructional levels, full book objects rather than isolated pages, Internet Archive-hosted text resources, and catalogue records identifying Harvard as the holding organization.
+  - `intermediateari00walsgoog` — John Henry Walsh, *Intermediate Arithmetic*, D. C. Heath, 1893. [NDLI catalogue record](https://ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/intermediateari00walsgoog) · [Google Books contents/index record](https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC)
+- Acquisition rationale: complementary primary, elementary and intermediate instructional levels; the intermediate volume has an indexed contents record for fractions, decimals, measures, percentage, area, volume and elementary geometry, full book objects rather than isolated pages, Internet Archive-hosted text resources, and catalogue records identifying Harvard as the holding organization.
 
 ### MAT-001B — Heath edition of Euclid
 - Collection ID: `math-heath-euclid-1908`
@@ -44,7 +45,7 @@ The intake utility at `acquisition/tools/ia_collection_intake.py` retrieves Inte
 ```bash
 python acquisition/tools/ia_collection_intake.py \
   --collection math-walsh-elementary-1895 \
-  --items aprimaryarithme00walsgoog anelementaryari02walsgoog \
+  --items aprimaryarithme00walsgoog anelementaryari02walsgoog intermediateari00walsgoog \
   --output /private/source-library/incoming
 ```
 
