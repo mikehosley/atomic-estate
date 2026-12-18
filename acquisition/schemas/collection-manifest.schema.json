@@ -15,7 +15,8 @@
     "hash_scope",
     "source_provenance",
     "rights",
-    "publication_gate"
+    "publication_gate",
+    "target_selection"
   ],
   "properties": {
     "usas_version": {
