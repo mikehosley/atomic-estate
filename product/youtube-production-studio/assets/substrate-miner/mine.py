@@ -248,6 +248,7 @@ def main() -> int:
     parser.add_argument("--limit", type=int, default=15, help="Maximum results per source and query (1-50)")
     parser.add_argument("--acquire-text", action="store_true", help="Fetch eligible Gutendex plain text into quarantine")
     parser.add_argument("--acquire-media", action="store_true", help="Fetch PD/CC0-labelled media candidates into quarantine")
+    parser.add_argument("--acquire-source-files", action="store_true", help="Acquire catalogued QDL manuscript PDFs into quarantine")
     parser.add_argument("--out", default="studio-substrate-miner-output", help="Batch output directory")
     args = parser.parse_args()
     if not 1 <= args.limit <= 50:
