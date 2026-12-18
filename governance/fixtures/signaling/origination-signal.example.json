@@ -1,0 +1,32 @@
+{
+  "signal_id": "SIG-TEST-000001",
+  "signal_version": "0.1.0",
+  "signal_plane": "origination",
+  "signal_type": "learner.help.requested",
+  "occurred_at": "2026-12-18T10:00:00Z",
+  "origin": {
+    "ref_type": "LEARNER_SESSION",
+    "ref_id": "SESSION-TEST-001"
+  },
+  "subject": {
+    "ref_type": "SNIPPET",
+    "ref_id": "SNP-TEST-000001"
+  },
+  "intention": {
+    "verb": "respond",
+    "purpose": "Route learner request for instructional help",
+    "requested_outcome": "Provide an explanation"
+  },
+  "correlation_id": "CORR-TEST-001",
+  "idempotency_key": "IDEM-TEST-001",
+  "authorization_context": {
+    "requester_ref": {
+      "ref_type": "AGENT",
+      "ref_id": "TEST-INGRESS"
+    },
+    "capability_refs": []
+  },
+  "payload": {
+    "utterance_class": "help_request"
+  }
+}
