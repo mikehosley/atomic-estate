@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:atomic-estate:schema:snippet:0.2.0",
+  "$id": "urn:atomic-estate:schema:snippet:0.3.0",
   "title": "Atomic Taxonomy Snippet",
-  "description": "A first-class typed and addressable object with explicit attribution assessment. A snippet is not automatically an Atom, Asset, executable command, or message.",
+  "description": "A first-class typed and addressable object with explicit attribution assessment and mandatory signaling declaration. A snippet is not automatically an Atom, Asset, executable command, or message.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -12,7 +12,8 @@
     "status",
     "created_at",
     "payload_ref",
-    "attribution"
+    "attribution",
+    "signaling"
   ],
   "properties": {
     "snippet_id": {
@@ -255,6 +256,92 @@
           }
         },
         "assessment_note": {
+          "type": "string"
+        }
+      }
+    },
+    "signaling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "origin_signal_ref",
+        "intention",
+        "routing_disposition"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "passive",
+            "active"
+          ]
+        },
+        "origin_signal_ref": {
+          "$ref": "#/$defs/typed_ref"
+        },
+        "intention": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "verb",
+            "purpose"
+          ],
+          "properties": {
+            "verb": {
+              "type": "string",
+              "minLength": 1
+            },
+            "purpose": {
+              "type": "string",
+              "minLength": 1
+            },
+            "requested_outcome": {
+              "type": "string"
+            },
+            "constraints": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "routing_disposition": {
+          "enum": [
+            "observe",
+            "route",
+            "respond",
+            "schedule",
+            "hold",
+            "escalate",
+            "suppress"
+          ]
+        },
+        "destination_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typed_ref"
+          }
+        },
+        "response_series_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typed_ref"
+          }
+        },
+        "correlation_id": {
+          "type": "string"
+        },
+        "policy_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typed_ref"
+          }
+        },
+        "schedule_ref": {
+          "type": "string"
+        },
+        "signal_note": {
           "type": "string"
         }
       }
