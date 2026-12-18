@@ -66,7 +66,7 @@ def main() -> None:
                 if legacy_field.group(1).strip() != legacy_id:
                     fail(f"Existing legacy_id conflicts with allocation: {path_text}")
             else:
-                line_end = fm.find("\n", id_match.start())
+                line_end = new_fm.find("\n", new_fm.find("id:"))
                 if line_end < 0:
                     fail(f"Cannot locate id line end: {path_text}")
                 new_fm = new_fm[:line_end+1] + f'legacy_id: "{legacy_id}"\n' + new_fm[line_end+1:]
