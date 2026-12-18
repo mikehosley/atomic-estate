@@ -1,0 +1,36 @@
+name: Atomic Taxonomy packet lifecycle audit
+
+on:
+  push:
+    branches:
+      - atomic-taxonomy-cutover
+    paths:
+      - 'canonical/atoms/cambridge_k6/**'
+      - 'canonical/schemas/asb_packet_envelope.schema.json'
+      - 'scripts/validation/audit_packet_lifecycle.py'
+      - '.github/workflows/atomic-taxonomy-packet-lifecycle.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lifecycle-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check jsonschema
+      - name: Audit source records and packet envelopes
+        run: |
+          mkdir -p build/taxonomy-audit
+          python scripts/validation/audit_packet_lifecycle.py > build/taxonomy-audit/packet-lifecycle-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atomic-taxonomy-packet-lifecycle-audit
+          path: build/taxonomy-audit/packet-lifecycle-audit.json
+          if-no-files-found: warn
+          retention-days: 30
