@@ -5,6 +5,8 @@ on:
     paths:
       - "governance/**"
       - "scripts/validation/validate_governance_contracts.py"
+      - "scripts/validation/validate_snippet_attribution.py"
+      - "tests/test_snippet_attribution.py"
       - ".github/workflows/governance-contract-audit.yml"
   pull_request:
     paths:
