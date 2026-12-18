@@ -44,11 +44,13 @@ def main():
     manifest_id_paths = defaultdict(list)
     cross_type = []
     for item in manifest.get('files', []):
-        legacy_id = str(item.get('id') or '')
+        current_id = str(item.get('id') or '')
+        legacy_id = str(item.get('legacy_id') or current_id)
         path_text = str(item.get('path') or '')
         manifest_id_paths[legacy_id].append(path_text)
         path = ROOT / path_text
         row = {
+            'container_id': current_id or None,
             'legacy_container_id': legacy_id or None,
             'manifest_path': path_text,
             'kind': item.get('kind'),
@@ -66,6 +68,7 @@ def main():
         try:
             meta, header_bytes, body_bytes = split_frontmatter(raw)
             row['frontmatter_id'] = str(meta.get('id')) if meta.get('id') is not None else None
+            row['frontmatter_legacy_id'] = str(meta.get('legacy_id')) if meta.get('legacy_id') is not None else None
             row['frontmatter_source_container_id'] = meta.get('source_container_id')
             row['frontmatter_source_doc_id'] = meta.get('source_doc_id')
             row['body_sha256_actual'] = sha256(body_bytes)
@@ -76,9 +79,15 @@ def main():
             row['body_sha256_matches_manifest'] = (row['body_sha256_actual'] == item.get('body_sha256')) if local_source_scope else None
             row['whole_file_bytes'] = len(raw)
             row['body_bytes'] = len(body_bytes)
-            if row['frontmatter_id'] != legacy_id:
+            row['whole_file_sha256_matches_manifest'] = (sha256(raw) == item.get('whole_file_sha256')) if item.get('whole_file_sha256') else None
+            if row['whole_file_sha256_matches_manifest'] is False:
+                errors.append({'path': path_text, 'error': 'whole_file_sha256_mismatch', 'expected': item.get('whole_file_sha256'), 'actual': sha256(raw)})
+            if row['frontmatter_id'] != current_id:
                 errors.append({'path': path_text, 'error': 'manifest_frontmatter_id_mismatch',
-                               'manifest_id': legacy_id, 'frontmatter_id': row['frontmatter_id']})
+                               'manifest_id': current_id, 'frontmatter_id': row['frontmatter_id']})
+            if row['frontmatter_legacy_id'] != legacy_id:
+                errors.append({'path': path_text, 'error': 'manifest_frontmatter_legacy_id_mismatch',
+                               'manifest_legacy_id': legacy_id, 'frontmatter_legacy_id': row['frontmatter_legacy_id']})
             if row['body_sha256_matches_manifest'] is False:
                 errors.append({'path': path_text, 'error': 'manifest_body_sha256_mismatch',
                                'expected': item.get('body_sha256'), 'actual': row['body_sha256_actual']})
