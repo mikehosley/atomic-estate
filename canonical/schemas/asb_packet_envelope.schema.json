@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-taxonomy.example/schemas/asb-packet-envelope-1.schema.json",
+  "title": "ASB-PACKET-1 Envelope",
+  "description": "Packet envelope contract. This schema is applied only at packetization/release; source-native Atom records may remain PRE_PACKET under their source-record profile.",
+  "type": "object",
+  "required": [
+    "atom_id",
+    "packet_header"
+  ],
+  "properties": {
+    "atom_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "The existing canonical Atom ID, unchanged. No universal prefix or surrogate identity is introduced."
+    },
+    "packet_header": {
+      "type": "object",
+      "required": [
+        "format",
+        "verification",
+        "rests_on",
+        "sequence",
+        "priority_class",
+        "priority_basis",
+        "review_by"
+      ],
+      "properties": {
+        "format": {
+          "const": "ASB-PACKET-1"
+        },
+        "verification": {
+          "type": "object",
+          "required": [
+            "substrate_ref",
+            "substrate_ref_field",
+            "substance_sha256",
+            "substance_definition",
+            "verified_on",
+            "verified_by"
+          ],
+          "properties": {
+            "substrate_ref": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "substrate_ref_field": {
+              "type": "string",
+              "minLength": 1
+            },
+            "substance_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "substance_definition": {
+              "type": "string",
+              "minLength": 1
+            },
+            "verified_on": {
+              "type": "string",
+              "format": "date"
+            },
+            "verified_by": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": true
+        },
+        "rests_on": {
+          "type": "object",
+          "required": [
+            "prerequisite_atom_ids",
+            "necessity",
+            "doctrine"
+          ],
+          "properties": {
+            "prerequisite_atom_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "necessity": {
+              "enum": [
+                "NECESSARY",
+                "NONE_DECLARED"
+              ]
+            },
+            "doctrine": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": true
+        },
+        "sequence": {
+          "type": "object",
+          "required": [
+            "family",
+            "ordinal",
+            "advancement_atom_id",
+            "remedial_atom_id",
+            "reinforcement_atom_id"
+          ],
+          "properties": {
+            "stage": {
+              "type": [
+                "integer",
+                "string",
+                "null"
+              ]
+            },
+            "family": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ordinal": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "advancement_atom_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "remedial_atom_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "reinforcement_atom_id": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        },
+        "priority_class": {
+          "enum": [
+            "EXAM_LOAD_BEARING",
+            "STANDARD",
+            "SUPPLEMENTAL"
+          ]
+        },
+        "priority_basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_by": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
