@@ -545,6 +545,10 @@
         {
           "path": "governance/architecture/LEGACY_PACKET_HEADER_MIGRATION_CROSSWALK.md",
           "detail": "Field-by-field crosswalk separates Atom prerequisites, taxonomy sequence, instructional priority and review dates from packet transport controls; no source records rewritten."
+        },
+        {
+          "path": "governance/architecture/VOICE_AND_ARCHIVE_PACKET_ADAPTERS.md",
+          "detail": "Maps the observed Stage 8 voice manifest and planned clip fields to Asset/Packet records; specifies tarball inventory and safety controls. Workshop tree scan found no tracked archive payloads in the inspected snapshot."
         }
       ],
       "dependencies": [
@@ -555,7 +559,7 @@
         "archive safety validation"
       ],
       "disposition": "RECONCILE",
-      "next_action": "Census legacy ASB-PACKET-1 records; implement separate Atom provenance/dependency and packet/asset validators; map voice and archive pipelines; run shadow audits before cutover."
+      "next_action": "Census legacy ASB-PACKET-1 records; build packet/asset emitters and validators; run one voice pilot in shadow mode; locate external tarballs and inventory them before any extraction or migration."
     }
   ],
   "repositories_observed": [
