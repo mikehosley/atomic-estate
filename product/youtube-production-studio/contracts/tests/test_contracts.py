@@ -25,6 +25,7 @@ class StudioContractTests(unittest.TestCase):
         cls.project_schema = load_schema("studio-project.schema.json")
         cls.asset_schema = load_schema("production-asset.schema.json")
         cls.event_schema = load_schema("workflow-event.schema.json")
+        cls.voice_schema = load_schema("voice-workflow.schema.json")
 
     def test_valid_project(self):
         project = {
@@ -104,6 +105,66 @@ class StudioContractTests(unittest.TestCase):
             "event_sha256": "b" * 64
         }
         validate(self.event_schema, event)
+
+
+    def test_voice_ingestion_and_synthesis_contracts(self):
+        batch = {
+            "record_type": "voice_ingestion_batch",
+            "batch_id": "batch-owner-reference-001",
+            "created_at": "2026-12-18T06:00:00Z",
+            "purpose": "voice_internalization",
+            "status": "quality_review",
+            "privacy_boundary": "production_voice_restricted",
+            "recordings": [{
+                "recording_id": "recording-reference-001",
+                "recording_class": "owner_reference",
+                "filename": "reference-001.wav",
+                "media_type": "audio/wav",
+                "duration_seconds": 42.5,
+                "sample_rate_hz": 48000,
+                "channels": 1,
+                "bit_depth": 24,
+                "sha256": "a" * 64,
+                "storage_ref": "restricted://production-voice/reference-001",
+                "captured_at": "2026-12-17T06:00:00Z",
+                "synthesis_eligible": True,
+                "authorization": {
+                    "basis": "self_recorded_owner_voice",
+                    "evidence_ref": "authorization-owner-voice-001",
+                    "verified_by_human": True,
+                    "verified_at": "2026-12-18T06:00:00Z",
+                    "scope": ["recording_storage", "transcription", "segmentation", "voice_model_training", "voice_synthesis"]
+                }
+            }]
+        }
+        validate(self.voice_schema, batch)
+
+        learner_batch = json.loads(json.dumps(batch))
+        learner_batch["recordings"][0]["recording_class"] = "learner_restricted"
+        learner_batch["recordings"][0]["synthesis_eligible"] = False
+        learner_batch["recordings"][0]["authorization"]["basis"] = "not_authorized"
+        learner_batch["recordings"][0]["authorization"]["verified_by_human"] = False
+        learner_batch["recordings"][0]["authorization"]["scope"] = ["recording_storage"]
+        with self.assertRaises(Exception):
+            validate(self.voice_schema, learner_batch)
+
+    def test_synthesis_job_must_disclose_unconnected_engine(self):
+        job = {
+            "record_type": "voice_synthesis_job",
+            "job_id": "synthesis-job-pilot-001",
+            "created_at": "2026-12-18T06:00:00Z",
+            "project_id": "studio-project-voice-pilot-001",
+            "script_ref": "script://voice-pilot-001",
+            "script_sha256": "c" * 64,
+            "voice_profile_id": "voice-profile-owner-001",
+            "engine": "gpt_sovits_v2",
+            "engine_version": "6d51ffc",
+            "configuration": {"language": "en-US", "accent": "General American / West Coast", "pace_wpm": 150, "rhoticity": "full"},
+            "status": "engine_not_connected",
+            "authorization_ref": "authorization-owner-voice-001",
+            "privacy_boundary": "production_voice_restricted"
+        }
+        validate(self.voice_schema, job)
 
 
 if __name__ == "__main__":
