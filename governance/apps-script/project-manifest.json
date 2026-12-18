@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "organization": "Atomic Taxonomy",
+  "code_source_of_truth": "GitHub",
+  "runtime": "Google Apps Script / Google Workspace",
+  "status": "BASELINE_PENDING_WORKSPACE_INVENTORY",
+  "inventory_source": "clasp list from the authenticated Workspace account",
+  "last_reconciled_at": null,
+  "projects": [
+    {
+      "project_key": "assetos",
+      "display_name": "AssetOS",
+      "script_id": null,
+      "domain": "Personal Asset Operations",
+      "purpose": "Standalone personal asset-operations ledger and dead-man's-vault functionality",
+      "lifecycle_state": "PRESERVE_DO_NOT_RETIRE",
+      "retirement_eligible": false,
+      "shared_code_extraction": "SAFE_UTILITIES_ONLY_AFTER_DEPENDENCY_REVIEW",
+      "preservation_controls": [
+        "Preserve standalone project and independent operation",
+        "Preserve existing Sheets, structure, records, and dead-man's-vault behavior",
+        "Never replace with a thin wrapper or retire as a consequence of Core extraction",
+        "Require explicit owner decision to change disposition"
+      ],
+      "inventory_verification": "PENDING_INVENTORY",
+      "source_capture": "PENDING",
+      "triggers_audited": "PENDING",
+      "dependencies_audited": "PENDING",
+      "runtime_parity": "PENDING"
+    },
+    {
+      "project_key": "chumreap-os",
+      "display_name": "Chumreap OS",
+      "script_id": null,
+      "domain": "Independent Living / Safety",
+      "purpose": "Forms, Sheets, and Apps Script check-in and QR-code safety alert workflow",
+      "lifecycle_state": "PENDING_INVENTORY",
+      "retirement_eligible": "UNDETERMINED",
+      "shared_code_extraction": "REVIEW_AFTER_SOURCE_CAPTURE",
+      "inventory_verification": "PENDING_INVENTORY",
+      "source_capture": "PENDING",
+      "triggers_audited": "PENDING",
+      "dependencies_audited": "PENDING",
+      "runtime_parity": "PENDING"
+    }
+  ],
+  "inventory_policy": {
+    "every_discovered_script_id_must_have_exactly_one_project_record": true,
+    "unknown_projects_must_be_added_not_ignored": true,
+    "no_script_id_may_be_inferred": true,
+    "no_project_may_be_retired_without_explicit_archive_approval": true,
+    "assetos_retirement_prohibited": true
+  }
+}
