@@ -305,7 +305,7 @@ def discover_qdl(source: dict, query: str, limit: int, acquire: bool, output: Pa
                         continue
                     image_url = service + "/full/1600,/0/default.jpg"
                     target = output / "quarantine" / "qdl" / slug(seed["record_id"]) / f"page-{page_index+1:04d}.jpg"
-                    saved = download_asset(image_url, target, {"www.qdl.qa", "qdl.qa"}, max_bytes=20_000_000)
+                    saved = download_asset(image_url, target, {"www.qdl.qa", "qdl.qa", "iiif.qdl.qa"}, max_bytes=20_000_000)
                     rec["acquired_pages"].append({
                         "canvas_id": canvas.get("id") or canvas.get("@id"),
                         "page_index": page_index + 1,
