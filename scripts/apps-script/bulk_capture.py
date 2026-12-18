@@ -102,12 +102,18 @@ def main():
             record["retirement_eligible"] = False
         results.append(record)
     discovered_ids = {p["script_id"] for p in projects}
+    represented_keys = {p.get("project_key") for p in results}
     for old in manifest.get("projects", []):
         if old.get("script_id") and old["script_id"] not in discovered_ids:
-            old["inventory_verification"] = "NOT_VISIBLE_IN_CURRENT_CLASP_ACCOUNT"
+            if old.get("project_key") not in represented_keys:
+                old["inventory_verification"] = "NOT_VISIBLE_IN_CURRENT_CLASP_ACCOUNT"
+                results.append(old)
+                represented_keys.add(old.get("project_key"))
+        elif not old.get("script_id") and old.get("project_key") not in represented_keys:
+            # Retain unverified seed records, but never duplicate a record
+            # already matched by display name to a discovered Script ID.
             results.append(old)
-        elif not old.get("script_id") and old.get("project_key") == "assetos":
-            results.append(old)
+            represented_keys.add(old.get("project_key"))
     hashes = {}
     for record in results:
         digest = record.get("source_sha256")
