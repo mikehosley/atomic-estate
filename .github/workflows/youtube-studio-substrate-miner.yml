@@ -14,7 +14,7 @@ on:
         required: true
         type: string
       sources:
-        description: "Optional source IDs, one per line; blank selects all enabled sources"
+        description: "Optional source IDs, one per line"
         required: false
         type: string
       limit:
@@ -33,7 +33,7 @@ on:
         default: false
         type: boolean
       acquire_source_files:
-        description: "Acquire QDL Arabic manuscript PDFs into quarantine"
+        description: "Acquire bounded QDL IIIF manuscript page images into quarantine"
         required: true
         default: false
         type: boolean
@@ -46,7 +46,7 @@ permissions:
 jobs:
   mine:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     steps:
       - name: Check out source
         uses: actions/checkout@v4
@@ -60,7 +60,8 @@ jobs:
         run: |
           python -m py_compile product/youtube-production-studio/assets/substrate-miner/mine.py
           python -m unittest discover -s product/youtube-production-studio/assets/substrate-miner/tests -v
-      - name: Run scheduled discovery or manual acquisition
+      - name: Configure bounded pilot or requested batch
+        id: batch
         env:
           EVENT_NAME: ${{ github.event_name }}
           INPUT_QUERIES: ${{ inputs.queries }}
@@ -80,7 +81,13 @@ jobs:
             acquire_media="false"
             acquire_files="false"
           elif [[ "$EVENT_NAME" == "push" ]]; then
-            queries=
+            queries=$'Arabic mathematics'
+            sources=$'qdl-arabic-math'
+            limit="20"
+            acquire="false"
+            acquire_media="false"
+            acquire_files="true"
+          else
             queries="$INPUT_QUERIES"
             sources="$INPUT_SOURCES"
             limit="$INPUT_LIMIT"
@@ -92,115 +99,42 @@ jobs:
             echo "Limit must be an integer from 1 to 50" >&2
             exit 2
           fi
+          {
+            echo "queries<<EOF"
+            printf '%s\n' "$queries"
+            echo "EOF"
+            echo "sources<<EOF"
+            printf '%s\n' "$sources"
+            echo "EOF"
+            echo "limit=$limit"
+            echo "acquire=$acquire"
+            echo "acquire_media=$acquire_media"
+            echo "acquire_files=$acquire_files"
+          } >> "$GITHUB_OUTPUT"
+      - name: Run Substrate Miner
+        env:
+          QUERIES: ${{ steps.batch.outputs.queries }}
+          SOURCES: ${{ steps.batch.outputs.sources }}
+          LIMIT: ${{ steps.batch.outputs.limit }}
+          ACQUIRE: ${{ steps.batch.outputs.acquire }}
+          ACQUIRE_MEDIA: ${{ steps.batch.outputs.acquire_media }}
+          ACQUIRE_FILES: ${{ steps.batch.outputs.acquire_files }}
+        shell: bash
+        run: |
+          set -euo pipefail
           args=()
           while IFS= read -r q; do
             [[ -z "$q" ]] && continue
             args+=(--query "$q")
-          done <<< "$queries"
-          if [[ ${#args[@]} -eq 0 ]]; then
-            echo "At least one non-empty topic is required" >&2
-            exit 2
-          fi
+          done <<< "$QUERIES"
           while IFS= read -r s; do
             [[ -z "$s" ]] && continue
             args+=(--source "$s")
-          done <<< "$sources"
-          args+=(--limit "$limit" --out studio-substrate-miner-output)
-          if [[ "$acquire" == "true" ]]; then
-            args+=(--acquire-text)
-          fi
-          if [[ "$acquire_media" == "true" ]]; then
-            args+=(--acquire-media)
-          fi
-          if [[ "$acquire_files" == "true" ]]; then
-            args+=(--acquire-source-files)
-          fi
-          python product/youtube-production-studio/assets/substrate-miner/mine.py "${args[@]}"
-      - name: Preserve studio source batch
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: youtube-studio-substrate-miner-${{ github.run_id }}
-          path: studio-substrate-miner-output/
-          if-no-files-found: warn
-          retention-days: 30
-Arabic mathematics'
-            sources=
-            queries="$INPUT_QUERIES"
-            sources="$INPUT_SOURCES"
-            limit="$INPUT_LIMIT"
-            acquire="$INPUT_ACQUIRE"
-            acquire_media="$INPUT_ACQUIRE_MEDIA"
-          fi
-          if [[ ! "$limit" =~ ^[0-9]+$ ]] || (( limit < 1 || limit > 50 )); then
-            echo "Limit must be an integer from 1 to 50" >&2
-            exit 2
-          fi
-          args=()
-          while IFS= read -r q; do
-            [[ -z "$q" ]] && continue
-            args+=(--query "$q")
-          done <<< "$queries"
-          if [[ ${#args[@]} -eq 0 ]]; then
-            echo "At least one non-empty topic is required" >&2
-            exit 2
-          fi
-          while IFS= read -r s; do
-            [[ -z "$s" ]] && continue
-            args+=(--source "$s")
-          done <<< "$sources"
-          args+=(--limit "$limit" --out studio-substrate-miner-output)
-          if [[ "$acquire" == "true" ]]; then
-            args+=(--acquire-text)
-          fi
-          if [[ "$acquire_media" == "true" ]]; then
-            args+=(--acquire-media)
-          fi
-          python product/youtube-production-studio/assets/substrate-miner/mine.py "${args[@]}"
-      - name: Preserve studio source batch
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: youtube-studio-substrate-miner-${{ github.run_id }}
-          path: studio-substrate-miner-output/
-          if-no-files-found: warn
-          retention-days: 30
-qdl-arabic-math'
-            limit="10"
-            acquire="false"
-            acquire_media="false"
-            acquire_files="true"
-          else
-            queries="$INPUT_QUERIES"
-            sources="$INPUT_SOURCES"
-            limit="$INPUT_LIMIT"
-            acquire="$INPUT_ACQUIRE"
-            acquire_media="$INPUT_ACQUIRE_MEDIA"
-          fi
-          if [[ ! "$limit" =~ ^[0-9]+$ ]] || (( limit < 1 || limit > 50 )); then
-            echo "Limit must be an integer from 1 to 50" >&2
-            exit 2
-          fi
-          args=()
-          while IFS= read -r q; do
-            [[ -z "$q" ]] && continue
-            args+=(--query "$q")
-          done <<< "$queries"
-          if [[ ${#args[@]} -eq 0 ]]; then
-            echo "At least one non-empty topic is required" >&2
-            exit 2
-          fi
-          while IFS= read -r s; do
-            [[ -z "$s" ]] && continue
-            args+=(--source "$s")
-          done <<< "$sources"
-          args+=(--limit "$limit" --out studio-substrate-miner-output)
-          if [[ "$acquire" == "true" ]]; then
-            args+=(--acquire-text)
-          fi
-          if [[ "$acquire_media" == "true" ]]; then
-            args+=(--acquire-media)
-          fi
+          done <<< "$SOURCES"
+          args+=(--limit "$LIMIT" --out studio-substrate-miner-output)
+          [[ "$ACQUIRE" == "true" ]] && args+=(--acquire-text)
+          [[ "$ACQUIRE_MEDIA" == "true" ]] && args+=(--acquire-media)
+          [[ "$ACQUIRE_FILES" == "true" ]] && args+=(--acquire-source-files)
           python product/youtube-production-studio/assets/substrate-miner/mine.py "${args[@]}"
       - name: Preserve studio source batch
         if: always()
