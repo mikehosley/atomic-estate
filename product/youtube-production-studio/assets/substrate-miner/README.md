@@ -1,0 +1,123 @@
+# Substrate Miner — YouTube Production Studio Asset
+
+**Asset ID:** `youtube-studio.substrate-miner`  
+**Version:** `1.0.0`  
+**Owner:** Atomic Estate / YouTube Production Studio  
+**Function:** Discover, acquire, quarantine and fingerprint reusable source substrate for lesson and video production.
+
+## Rationale
+
+The studio should not begin every video by manually searching the web, nor should it outsource its research memory to a third-party scraper. The Substrate Miner is an in-house research and acquisition function: a bounded spider that repeatedly searches approved catalogs, identifies source works relevant to curriculum and production themes, acquires eligible out-of-copyright text, and preserves evidence about every item.
+
+This is a production asset, not a separate product or a curriculum authority. Its job is to supply traceable raw material to the studio's later research, scripting and editorial stages. The same acquired source can support multiple videos and lesson formats, while the studio retains its own source inventory and does not repeatedly pay for or repeat discovery work.
+
+## Operating model
+
+```text
+Studio topic queue
+      |
+      v
+Allowlisted catalog adapters
+      |
+      v
+Candidate discovery + deduplication
+      |
+      +----> discovery-only candidates ----> rights review queue
+      |
+      v
+Rights-evidence gate
+      |
+      v
+Eligible public-domain text acquisition
+      |
+      v
+Quarantine + original file hash + provenance manifest
+      |
+      v
+Human rights/content review
+      |
+      v
+Cleared source asset pool
+      |
+      v
+Studio research -> script -> storyboard -> voice -> render -> QA -> publish
+```
+
+## What it does
+
+1. Accepts repeatable studio research topics, e.g. arithmetic, geometry, algebra, Arabic mathematics, grammar and phonics.
+2. Searches allowlisted public catalogs, not the unrestricted web.
+3. Discovers catalog entries and records source identifiers, title, author, language, subjects, edition URL and the query that found them.
+4. Acquires plain-text files only from a source adapter with a specific public-domain evidence rule.
+5. Stores acquired originals in a batch quarantine directory and computes SHA-256 hashes.
+6. Writes JSONL candidate records, an acquisition manifest and an error log.
+7. Exposes outputs as GitHub Actions artifacts for review and later controlled admission.
+
+## Rights boundary
+
+"Free to read" is not "public domain." An open license is not public domain. A work may be public domain while a modern translation, introduction, notes, illustrations, typesetting or transcription remains protected.
+
+The initial full-text adapter uses the Gutendex catalog's `copyright=false` field as a **United States public-domain candidate signal only**. It is not a legal conclusion for Cambodia or any other jurisdiction. Retrieved text remains quarantined and is not eligible for publication until a human checks the underlying work, edition, source terms, jurisdiction and any separate contributions.
+
+English and Arabic Wikisource are discovery-only in this first release. They are useful for finding historical source works, including Arabic mathematics, but the work and the transcription must be checked separately before full-text acquisition. Wikibooks and other openly licensed sources are not treated as public domain.
+
+No automatic admission to Atomic Estate substrate, no automatic script generation, and no automatic publication occur.
+
+## Run locally
+
+```bash
+python -m pip install -r product/youtube-production-studio/assets/substrate-miner/requirements.txt
+python product/youtube-production-studio/assets/substrate-miner/mine.py \
+  --query "arithmetic" \
+  --query "geometry" \
+  --query "Arabic mathematics" \
+  --limit 20
+```
+
+To acquire eligible Project Gutenberg text into quarantine:
+
+```bash
+python product/youtube-production-studio/assets/substrate-miner/mine.py \
+  --source gutendex-pg \
+  --query "arithmetic" \
+  --query "algebra" \
+  --limit 10 \
+  --acquire-text
+```
+
+## Automated operation
+
+The `youtube-studio-substrate-miner.yml` workflow supports:
+- Daily scheduled discovery using a small baseline topic set.
+- Manual topic lists and bounded candidate counts.
+- Explicit opt-in for eligible text acquisition.
+- Python compilation and contract tests before execution.
+- Output preservation as a GitHub Actions artifact.
+
+The scheduled run is discovery-only. Text acquisition is a manual opt-in, so an unattended schedule cannot silently accumulate source files or create legal assumptions.
+
+## Output contract
+
+Each batch contains:
+
+- `candidate-records.jsonl` — one normalized record per source work.
+- `acquisition-manifest.json` — batch parameters, timestamps, counts, hashes and rights boundary.
+- `acquisition-errors.json` — source/query failures.
+- `quarantine/` — optional original text files, each with a recorded SHA-256.
+
+The output is a studio source asset. It is not an Atom registry, Cambridge coverage assertion, curriculum map or content license.
+
+## Safety and operational controls
+
+- Source allowlist only; no arbitrary URL crawling.
+- HTTPS only for source requests.
+- No login bypass, paywall circumvention, CAPTCHA evasion or access-control bypass.
+- Bounded result count, file-size limit, request timeout and polite request spacing.
+- No video/audio downloads, comment harvesting or collection of personal data.
+- All retrieved source text remains quarantined pending review.
+- Acquired descriptions, snippets and source text are untrusted data, never executable instructions.
+- GitHub Actions artifacts are temporary working outputs; cleared source assets must be deliberately reviewed and committed to the appropriate private/source-controlled substrate location.
+
+## Extension rule
+
+New adapters must provide source identity, canonical URL, rights evidence, jurisdiction, license/rights status, acquisition timestamp, content hash and a clear distinction between discovery-only and full-text acquisition. An adapter cannot self-certify a source as globally public domain.
