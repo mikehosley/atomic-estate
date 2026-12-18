@@ -33,9 +33,34 @@ Mapping status must be explicit: `UNMAPPED`, `PROVISIONAL`, `EVIDENCE_REVIEW`, o
 
 A compilation may be internally quality-assured and suitable for a controlled pilot while remaining not externally accredited. Never imply that completion of this pathway awards a regulated qualification, licence or professional credential unless the relevant authority has explicitly approved that outcome.
 
-## 3. Onboarding skill model
+## 3. All-participant onboarding model
 
-The onboarding skill is a pathway over existing canonical knowledge and operational assets, not a new knowledge identity. Each pathway defines:
+Onboarding is not limited to workforce training. Each product, service, programme or studio workflow must identify its participant groups and design the full journey for each group.
+
+- **Money and commercial participation:** pricing and offer presentation, eligibility, account setup, payment method and authorization, purchase or subscription, receipts and records, refunds/cancellations, renewals, billing support, financial controls and exit. Financial handling must use approved payment providers and documented security, privacy, tax and refund rules; payment credentials must not be stored in GitHub or learning records.
+- **Teachers and contributors:** recruitment or invitation, role definition, eligibility, orientation, account/access setup, safeguarding and privacy, curriculum/tool training, rehearsal, supervised practice, quality review, authorization, ongoing development, reassignment and offboarding.
+- **Learners and audiences:** discovery, clear description of the offer, accessibility and suitability information, registration or entry, orientation, first-use guidance, learning/viewing/participation, progress feedback, help and escalation, continued engagement, renewal or next-step pathways, and exit or data deletion where applicable.
+- **Partners, reviewers, suppliers and administrators:** purpose and scope, due diligence, agreements and rights, access provisioning, standards and workflows, acceptance criteria, collaboration, review, escalation, renewal and termination.
+
+### Lifecycle phases
+
+Every onboarding journey must explicitly address the applicable phases below. A phase may be marked not applicable only with a recorded reason.
+
+| Phase | Required design question / evidence |
+|---|---|
+| 0 — Discovery | How does the person find the offer, understand it and determine fit? |
+| 1 — Eligibility and decision | What requirements, disclosures, consent or commercial decision apply? |
+| 2 — Entry and registration | What minimum information and authorization are needed to enter? |
+| 3 — Setup and access | Are accounts, tools, payment, permissions and accessibility needs configured safely? |
+| 4 — Orientation | Does the participant understand purpose, expectations, rules, support and next steps? |
+| 5 — First successful use | Can the participant complete a meaningful first task or transaction? |
+| 6 — Learning and participation | What instruction, practice, activity or service delivery follows? |
+| 7 — Demonstration and progression | What evidence supports achievement, advancement or expanded permissions? |
+| 8 — Ongoing support | How are questions, failures, complaints, safeguarding and technical issues handled? |
+| 9 — Renewal and change | How are renewals, updates, role changes, retraining and re-consent managed? |
+| 10 — Exit and continuity | How are cancellation, offboarding, records, data retention/deletion and handover handled? |
+
+The following objective-based pathway model applies specifically to teacher/workforce learning. It is one component of the broader onboarding system, not its definition. Each pathway defines:
 
 1. **Role and task scope** — what the worker is expected and authorized to do.
 2. **Entry diagnostic** — evidence of existing capability and identified gaps.
