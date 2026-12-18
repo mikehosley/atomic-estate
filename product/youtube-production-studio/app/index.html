@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171916">
+  <meta name="description" content="Atomic Estate — a connected creative production floor for teachers, producers and learners.">
+  <title>Atomic Estate Studio — The Floor</title>
+  <link rel="stylesheet" href="studio.css">
+  <script src="studio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to workspace</a>
+  <div class="studio-shell">
+    <aside class="rail" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Atomic Estate Studio home">
+        <span class="brand-mark">A<span>·</span>E</span>
+        <span class="brand-name">ATOMIC ESTATE<small>CREATIVE STUDIO</small></span>
+      </a>
+      <div class="rail-label">THE WORKSPACE</div>
+      <nav class="primary-nav">
+        <button class="nav-link active" data-view="home"><span>◈</span> The Floor</button>
+        <button class="nav-link" data-view="projects"><span>▦</span> Projects</button>
+        <button class="nav-link" data-view="discover"><span>⌕</span> Discover</button>
+        <button class="nav-link" data-view="library"><span>▤</span> Library</button>
+        <button class="nav-link" data-view="insights"><span>◷</span> Insights</button>
+      </nav>
+      <div class="rail-bottom">
+        <div class="rail-label">YOUR SPACE</div>
+        <button class="nav-link" data-view="help"><span>✳</span> Studio guide</button>
+        <div class="system-note"><i></i><span>Studio systems<br><b>Ready for creative work</b></span></div>
+        <div class="version">ATOMIC ESTATE 2.0 <span>·</span> STUDIO PREVIEW</div>
+      </div>
+    </aside>
+
+    <main id="main" class="main-area">
+      <header class="topbar">
+        <div class="breadcrumb"><span>ATOMIC ESTATE</span><b>/</b><strong id="crumb">THE FLOOR</strong></div>
+        <div class="top-actions">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Find a project, source, or asset" aria-label="Search Studio"></label>
+          <button class="avatar" aria-label="Current workspace profile">M</button>
+        </div>
+      </header>
+
+      <section class="view active" id="view-home" aria-labelledby="welcome-title">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> YOUR CREATIVE FLOOR</div>
+            <h1 id="welcome-title">Make something<br><em>worth watching.</em></h1>
+            <p>A good idea deserves a clear path to becoming something real. Pick up where you left off, or make room for a new one.</p>
+            <div class="hero-actions">
+              <button class="button button-copper" id="create-project">＋ Start a production</button>
+              <button class="button button-quiet" data-go="discover">Explore the source library <span>↗</span></button>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Abstract warm-lit creative studio artwork">
+            <div class="art-grid"></div><div class="art-disc"></div><div class="art-frame"><span>IDEAS<br>INTO<br><i>IMPACT.</i></span><small>ATOMIC ESTATE / 002</small></div>
+            <div class="art-caption">THE WORK IS THE ADVENTURE <b>01 — 04</b></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">CHOOSE YOUR WORKBENCH</div><h2>What are you here to make?</h2></div>
+          <span class="quiet-note">Three experiences. One connected studio.</span>
+        </div>
+        <div class="role-grid">
+          <button class="role-card teacher" data-role="teacher">
+            <span class="role-index">01 / TEACH</span><span class="role-symbol">✳</span>
+            <strong>Teacher</strong><span class="role-desc">Shape a clear, engaging lesson from learning goals to classroom-ready delivery.</span>
+            <span class="role-link">Open lesson workshop <b>↗</b></span>
+          </button>
+          <button class="role-card producer" data-role="producer">
+            <span class="role-index">02 / CREATE</span><span class="role-symbol">◒</span>
+            <strong>Content producer</strong><span class="role-desc">Research, write, storyboard, record and bring the next great story to life.</span>
+            <span class="role-link">Enter production studio <b>↗</b></span>
+          </button>
+          <button class="role-card student" data-role="student">
+            <span class="role-index">03 / LEARN</span><span class="role-symbol">✧</span>
+            <strong>Student</strong><span class="role-desc">Watch, listen, explore and practise in a focused learning space built around you.</span>
+            <span class="role-link">Enter learning room <b>↗</b></span>
+          </button>
+        </div>
+
+        <div class="section-heading lower-heading">
+          <div><div class="eyebrow">IN MOTION</div><h2>On the floor right now</h2></div>
+          <button class="text-link" data-go="projects">All projects <span>↗</span></button>
+        </div>
+        <div class="project-strip" id="home-projects">
+          <article class="project-feature">
+            <div class="project-art math-art"><span>01</span><b>THE<br>MATHEMATICS<br>MASTERCLASS</b><small>ATOMIC ESTATE / LEARNING SERIES</small></div>
+            <div class="project-meta"><span class="status status-active">IN DEVELOPMENT</span><span class="project-kind">CURRICULUM · K–12</span></div>
+            <h3>Mathematics Masterclass</h3><p>Atomic curriculum factory</p><button class="inline-action" data-project="math">Open workspace ↗</button>
+          </article>
+          <article class="project-feature">
+            <div class="project-art source-art"><span>02</span><b>FIND THE<br>ORIGINAL.<br><i>KEEP THE PROOF.</i></b><small>SUBSTRATE MINER / DISCOVERY</small></div>
+            <div class="project-meta"><span class="status status-review">RESEARCH ACTIVE</span><span class="project-kind">RESEARCH · MULTI-SUBJECT</span></div>
+            <h3>Substrate discovery</h3><p>Rights-aware source acquisition</p><button class="inline-action" data-go="discover">Open discovery desk ↗</button>
+          </article>
+          <article class="project-feature">
+            <div class="project-art voice-art"><span>03</span><b>GIVE THE<br>LESSON A<br><i>VOICE.</i></b><small>VOICE & SOUND / STAGE 08</small></div>
+            <div class="project-meta"><span class="status status-wait">PRE-PRODUCTION</span><span class="project-kind">VOICE · 226 OPENERS</span></div>
+            <h3>Voice production</h3><p>Reference recording and pilot</p><button class="inline-action" data-go="projects">View production queue ↗</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="view-projects" aria-labelledby="projects-title">
+        <div class="page-intro"><div class="eyebrow">YOUR BODY OF WORK</div><h1 id="projects-title">Projects<span class="period">.</span></h1><p>Every production, from first thought to approved release.</p><button class="button button-copper" id="create-project-secondary">＋ Create a production</button></div>
+        <div class="filter-row"><div class="filter-pills"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="active">In progress</button><button class="filter" data-filter="review">Needs review</button></div><span class="quiet-note" id="project-count">3 active workspaces</span></div>
+        <div class="project-list" id="project-list"></div>
+      </section>
+
+      <section class="view" id="view-discover" aria-labelledby="discover-title">
+        <div class="page-intro"><div class="eyebrow">SUBSTRATE MINER · RESEARCH DESK</div><h1 id="discover-title">Start with the source<span class="period">.</span></h1><p>Find the work. Map the collection. Preserve the evidence. Rights status stays visible at every step.</p></div>
+        <div class="discover-panel"><div class="discover-icon">⌕</div><div><h2>What are you researching?</h2><p>Search a subject, author, collection, catalogue or institution. Discovery leads should expand the map—not stop at the first matching document.</p><div class="discover-search"><input id="source-query" placeholder="e.g. Euclid, open mathematics collections, phonics..." aria-label="Research topic"><button class="button button-copper" id="source-search">Build a discovery brief</button></div></div></div>
+        <div class="section-heading"><div><div class="eyebrow">ACQUISITION PRINCIPLES</div><h2>Evidence before ingestion</h2></div></div>
+        <div class="principle-grid"><article><b>01</b><h3>Discover broadly</h3><p>Work, edition, collection, institutional holdings, catalogues, APIs and related leads.</p></article><article><b>02</b><h3>Check every layer</h3><p>Underlying work, digitization, transcription, translation and embedded material.</p></article><article><b>03</b><h3>Keep the trail</h3><p>Source identity, locator, rights evidence, acquisition method and integrity hash.</p></article></div>
+        <div class="notice"><span>!</span><p><b>Rights are not inferred from availability.</b> Unknown or uncertain material remains research-only or quarantined until reviewed. Only rights-cleared assets enter production.</p></div>
+      </section>
+
+      <section class="view" id="view-library" aria-labelledby="library-title">
+        <div class="page-intro"><div class="eyebrow">SHARED CREATIVE ASSETS</div><h1 id="library-title">The library<span class="period">.</span></h1><p>Reusable assets and source packs, with provenance and approval status attached.</p></div>
+        <div class="library-grid"><article><span class="library-icon">▧</span><h3>Source collections</h3><p>Acquired works, editions, source packs and discovery leads.</p><span class="status status-review">RIGHTS REVIEW REQUIRED</span></article><article><span class="library-icon">▤</span><h3>Scripts & storyboards</h3><p>Reusable narrative structures, scene plans and approved scripts.</p><span class="status status-active">WORKSPACE READY</span></article><article><span class="library-icon">◖</span><h3>Voice & sound</h3><p>Approved voice references, narration takes, sound and captions.</p><span class="status status-wait">CONTROLLED ACCESS</span></article><article><span class="library-icon">▣</span><h3>Visual assets</h3><p>Illustrations, footage, diagrams, thumbnails and render versions.</p><span class="status status-active">WORKSPACE READY</span></article></div>
+      </section>
+
+      <section class="view" id="view-insights" aria-labelledby="insights-title">
+        <div class="page-intro"><div class="eyebrow">THE HEALTH OF THE WORK</div><h1 id="insights-title">Studio insights<span class="period">.</span></h1><p>Useful signals for better decisions—not vanity metrics.</p></div>
+        <div class="insight-grid"><article><span>ACTIVE WORKSPACES</span><strong>03</strong><small>Across research, curriculum and voice</small></article><article><span>PRODUCTION STAGES</span><strong>09</strong><small>Brief through publication</small></article><article><span>APPROVAL RULE</span><strong>Human</strong><small>Consequential decisions stay reviewable</small></article></div>
+        <div class="notice"><span>i</span><p>Live throughput, cost and audience measures will appear here when connected to validated production and publication events. No synthetic metrics are displayed.</p></div>
+      </section>
+
+      <section class="view" id="view-help" aria-labelledby="help-title">
+        <div class="page-intro"><div class="eyebrow">A PLACE TO BEGIN</div><h1 id="help-title">The studio guide<span class="period">.</span></h1><p>One connected creative journey. The right tools for the work in front of you.</p></div>
+        <div class="guide-list"><article><b>01</b><div><h3>Choose your workbench</h3><p>Teacher, producer and student spaces are distinct by design. Each has a different job and controlled access to shared assets.</p></div></article><article><b>02</b><div><h3>Move through the stages</h3><p>Brief → Research → Story → Script → Storyboard → Voice & Sound → Edit → Review → Publish.</p></div></article><article><b>03</b><div><h3>Keep control of the work</h3><p>AI output is a proposal. Rights clearance, canonical Atom changes, learner safety and publication require explicit controls.</p></div></article></div>
+      </section>
+
+      <section class="view" id="view-workspace" aria-labelledby="workspace-title">
+        <div class="workspace-top"><button class="back-link" data-go="projects">← Back to projects</button><span class="status status-active">WORKSPACE OPEN</span></div>
+        <div class="workspace-heading"><div class="eyebrow" id="workspace-kicker">PRODUCTION WORKSPACE</div><h1 id="workspace-title">Mathematics Masterclass<span class="period">.</span></h1><p id="workspace-description">A connected workspace for building, checking and producing learning experiences.</p></div>
+        <div class="stage-rail" id="stage-rail"></div>
+        <div class="workspace-canvas"><div class="canvas-main"><div class="eyebrow" id="stage-label">CURRENT STAGE · BRIEF</div><h2 id="stage-title">Give the idea a shape.</h2><p id="stage-description">A clear brief gives every contributor the same starting point. Define the audience, learning purpose and evidence needed before production begins.</p><div class="workspace-checklist" id="stage-checklist"></div></div><aside class="context-panel"><div class="eyebrow">PROJECT CONTEXT</div><h3>Connected assets</h3><p>Canonical Atom references, source records, approved assets and decisions stay linked to this workspace.</p><div class="context-stat"><span>Atom identity</span><b>Canonical only</b></div><div class="context-stat"><span>Source rights</span><b>Review required</b></div><div class="context-stat"><span>Publication</span><b>Approval gated</b></div></aside></div>
+      </section>
+      <footer class="footer"><span>ATOMIC ESTATE <b>·</b> MAKE GOOD WORK.</span><span>CREATIVE CONTROL. TRACEABLE EVIDENCE. HUMAN APPROVAL.</span></footer>
+    </main>
+  </div>
+  <dialog id="create-dialog" class="create-dialog"><form method="dialog" id="create-form"><button class="dialog-close" aria-label="Close">×</button><div class="eyebrow">NEW WORK, FRESH PAGE</div><h2>Start a production.</h2><p>Give the idea a working title. You can shape the brief as you go.</p><label for="new-title">Project title</label><input id="new-title" required maxlength="100" placeholder="A name worth remembering"><label for="new-type">What are you making?</label><select id="new-type"><option value="video">Video / episode</option><option value="lesson">Lesson / learning experience</option><option value="research">Research project</option><option value="course">Course / series</option></select><div class="dialog-actions"><button class="button button-quiet" value="cancel">Not yet</button><button class="button button-copper" id="save-project" value="default">Create workspace</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
