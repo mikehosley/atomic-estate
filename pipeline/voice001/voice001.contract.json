@@ -1,0 +1,63 @@
+{
+  "contract_id": "VOICE-001",
+  "version": "1.0.0",
+  "status": "execution_package_prepared_training_not_run",
+  "upstream": {
+    "repository": "https://github.com/RVC-Boss/GPT-SoVITS",
+    "commit": "6d51ffceafbf240145619af4c92408a6e54b7924",
+    "target": "GPT-SoVITS v2"
+  },
+  "dataset_expectations": {
+    "source_recordings": 30,
+    "segments": 170,
+    "approximate_duration_minutes": 17.92,
+    "raw_audio_must_remain_private": true
+  },
+  "runtime": {
+    "cuda_required_for_training": true,
+    "checks": [
+      "exact_package_metadata",
+      "pip_check",
+      "pip_freeze",
+      "CUDA device metadata",
+      "real CUDA tensor matmul",
+      "VRAM smoke batch 1 then optional 2 then optional 4"
+    ]
+  },
+  "training": {
+    "start_batch_size": 1,
+    "escalation_order": [
+      1,
+      2,
+      4
+    ],
+    "retain_all_checkpoints": true,
+    "stop_on_oom": true,
+    "stop_on_unexpected_cost": true
+  },
+  "release_gates": {
+    "human_listening_approval_required": true,
+    "american_rhotic_r_required": true,
+    "container_word_required": true,
+    "word_final_or_er_required": true,
+    "target_speech_rate_wpm": 150,
+    "stage8_batch_release_blocked_until_voice_approval": true
+  },
+  "required_artifacts": [
+    "source_commit.txt",
+    "dataset_manifest.sha256",
+    "runtime-probe.json",
+    "pip-freeze.txt",
+    "training-config.yaml",
+    "training.log",
+    "checkpoint-sha256.json",
+    "evaluation-results.json",
+    "selection-rationale.md",
+    "inference-instructions.md"
+  ],
+  "cost_approval": {
+    "required_before_paid_compute": true,
+    "maximum_spend_usd": null,
+    "approval_status": "not_authorized_in_this_commit"
+  }
+}
