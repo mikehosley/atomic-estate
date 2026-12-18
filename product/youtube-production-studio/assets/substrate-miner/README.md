@@ -80,7 +80,7 @@ The controlling policy is [SELECTION-DECISION-TREE.json](SELECTION-DECISION-TREE
 
 Rights must be evaluated separately for the underlying work, digitized file, transcription/OCR, translation, editorial notes, diagrams, illustrations, recordings and embedded third-party material. A catalogue's CC0 metadata does not make its linked images CC0. A Public Domain label does not erase separate contractual consent conditions. A modern edition of an ancient work is not automatically public domain in every component or jurisdiction.
 
-Every adapter and acquisition manifest must carry the shared selection fields and rights vocabulary in the decision-tree file. This rule governs discovery, deduplication, ranking, acquisition, quarantine and promotion—not just final publication review.
+Every adapter and acquisition manifest must carry the shared selection fields and rights vocabulary in the decision-tree file. This rule governs discovery, deduplication, ranking, acquisition, quarantine and promotion—not just final publication review. The runtime evaluator in `selection.py` is called for every normalized miner candidate in `mine.py` and writes a `selection_evaluation` object to `candidate-records.jsonl`, including hard-gate outcomes, known weighted dimensions and score confidence. Candidates without explicit candidate-specific commercial clearance are held and receive no ranking score. This is workflow enforcement, not an automated legal opinion; human review remains mandatory.
 
 ## What it does
 
