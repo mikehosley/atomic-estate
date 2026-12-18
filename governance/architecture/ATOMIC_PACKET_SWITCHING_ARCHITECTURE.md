@@ -148,3 +148,14 @@ Integrity, rights, privacy and learner-safety failures block release. Missing ev
 - Treating a hash as proof of copyright permission, provenance truth or storage availability.
 - Allowing packet priority to bypass validation, rights, privacy or safety gates.
 - Automatically promoting quarantined or expired packets.
+
+
+## 12. First-class snippets and response-series signaling
+
+A snippet is a first-class, independently identifiable, typed, addressable object. It may be content, information, an event, request, instruction, question, answer, evidence, decision, transaction, media segment, or another declared object kind. It is not automatically an Atom, Asset, Message, Packet, or executable command. See `governance/architecture/ATOMIC_FIRST_CLASS_SNIPPET_MODEL.md` and `governance/schemas/snippet.schema.json`.
+
+Messages may contain multiple snippets. Each snippet retains its own identity, type, version, lineage, and applicable rights/privacy/safety controls. Signals may address a message or an individual snippet. Snippet-level intention and destination may override inherited message context only when explicitly declared; context inheritance must be deterministic and auditable.
+
+Every response-series instance requires an execution signaling layer. Origination signaling declares the initiating intention and context; execution signaling coordinates acceptance, scheduling, readiness, routing, execution, progress, results, branching, retry, escalation, quarantine, cancellation, and completion. The orchestrator resolves intention to a versioned approved response-series definition. Signals express events or requests and never grant authority by themselves.
+
+A snippet may originate a response series, participate in one, or be produced by one. The response series may operate on a snippet independently of other snippets in the same message or Asset, provided the relevant source boundaries, lineage, and assembly requirements are preserved.
