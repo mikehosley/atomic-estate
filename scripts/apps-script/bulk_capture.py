@@ -126,7 +126,7 @@ def main():
         "note": "Identical source hashes are review candidates, not authorization to merge or retire projects."
     }
     (INVENTORY_DIR / "duplicate-candidates.json").write_text(
-        json.dumps(duplicate_report, indent=2) + "\\n", encoding="utf-8")
+        json.dumps(duplicate_report, indent=2) + "\n", encoding="utf-8")
     manifest["projects"] = results
     manifest["status"] = "SOURCE_CAPTURED_REVIEW_REQUIRED"
     manifest["last_reconciled_at"] = datetime.now(timezone.utc).isoformat()
