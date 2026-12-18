@@ -69,6 +69,19 @@ For each work, store:
 
 This is a core acquisition rule, not an optional research note. The goal is to acquire the **best usable source for the same document**, not merely the easiest or earliest result found.
 
+
+## Studio-wide, cross-domain selection decision tree
+
+The same-work, best-source comparison applies across **all studio domains**, not only Arabic mathematics: mathematics, science, technology, engineering, languages, literature, history, geography, maps, civics, arts, music, reference works and educational media.
+
+The controlling policy is [SELECTION-DECISION-TREE.json](SELECTION-DECISION-TREE.json). It establishes a rights-first sequence: identify the work and exact copy; define intended commercial uses and territories; apply hard rights/access/provenance gates; compare alternate repositories and witnesses; score eligible candidates; acquire to quarantine; then index and review.
+
+**Commercial rights are a hard gate and a heavy selection factor.** A candidate with unresolved consent, noncommercial-only terms, unclear rights or an unverified claim cannot win because it has better scans, richer annotations or superior metadata. It is held as a research reference or rejected for the intended production use until the condition is resolved. The score then gives 25/100 to rights-evidence confidence, followed by completeness (20), fidelity (15), authority (10), metadata (10), processing suitability (10), acquisition reliability (5) and cross-domain reuse value (5). The hard gate cannot be offset by the score.
+
+Rights must be evaluated separately for the underlying work, digitized file, transcription/OCR, translation, editorial notes, diagrams, illustrations, recordings and embedded third-party material. A catalogue's CC0 metadata does not make its linked images CC0. A Public Domain label does not erase separate contractual consent conditions. A modern edition of an ancient work is not automatically public domain in every component or jurisdiction.
+
+Every adapter and acquisition manifest must carry the shared selection fields and rights vocabulary in the decision-tree file. This rule governs discovery, deduplication, ranking, acquisition, quarantine and promotion—not just final publication review.
+
 ## What it does
 
 1. Accepts repeatable studio research topics, e.g. arithmetic, geometry, algebra, Arabic mathematics, grammar and phonics.
