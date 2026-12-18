@@ -31,10 +31,9 @@ OCR, or private tarballs into the public repository or GitHub Actions artifacts.
 
 ## Run
 
-From Actions, dispatch **USAS-001 Private Source Intake** on the reviewed
-`feat/math-source-bulk-intake` branch after this workflow has been merged to
-the default branch (GitHub requires workflow_dispatch to exist on the default
-branch for reliable manual dispatch).
+From Actions, dispatch **USAS-001 Private Source Intake** from the default branch after this
+workflow has been merged there. The workflow checks out the exact dispatched
+commit, so it does not depend on the feature branch remaining available.
 
 The job performs a metadata preflight, then downloads all six selected items,
 checks each downloaded file against Internet Archive's reported byte size,
