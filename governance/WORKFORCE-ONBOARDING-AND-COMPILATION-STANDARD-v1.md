@@ -1,0 +1,167 @@
+# Workforce Onboarding and Accredited-Compilation Standard v1
+
+**Status:** Operating standard — initial issue; implementation and external accreditation evidence remain in progress.  
+**Authority:** Subordinate to `architecture/ATOMIC_ESTATE_2.0_CANONICAL_ARCHITECTURE.md`, existing canonical Atom schemas, source-specific governance and explicit owner rulings.  
+**Purpose:** Stabilize the existing asset collection as a traceable, scalable workforce learning and onboarding system.
+
+## 1. Governing decision
+
+The existing repositories and Skills Bank remain the source of truth. This standard defines how existing assets are selected, compiled, taught, assessed and maintained for workforce onboarding. It does not establish a parallel Skills Bank, create replacement Atom identities, duplicate published content, or turn a curriculum mapping into an accreditation claim.
+
+A pathway is a versioned compilation of existing Atom IDs, blocks, containers, lessons, assessments and operational procedures. Every compiled item retains its source path, version/commit, rights state and review state.
+
+**No source record, no compilation claim. No evidence, no competency claim. No external approval, no claim of external accreditation.**
+
+## 2. Compilation and accreditation evidence
+
+Each compilation must carry a release dossier with:
+
+- compilation ID and version;
+- intended workforce role, entry requirements and scope;
+- source repositories, exact paths, stable Atom IDs and source commit;
+- source provenance, ownership and rights disposition;
+- measurable learning objectives and prerequisite relationships;
+- learning activities, guided practice and workplace application;
+- assessment blueprint, rubric versions and answer/evidence keys;
+- assessor requirements and independent review record;
+- accessibility, language and reasonable-adjustment provisions;
+- learner completion and reassessment rules;
+- mapping to the named occupational, professional or awarding-body standard, including its exact version and evidence locator;
+- change history, unresolved exceptions and release decision.
+
+Mapping status must be explicit: `UNMAPPED`, `PROVISIONAL`, `EVIDENCE_REVIEW`, or `VERIFIED`. External accreditation status must be recorded separately as `NOT_SUBMITTED`, `SUBMITTED`, `APPROVED`, `CONDITIONAL`, or `REJECTED`, with the awarding body, decision date, scope, conditions and documentary evidence. Internal review cannot set external status to `APPROVED`.
+
+A compilation may be internally quality-assured and suitable for a controlled pilot while remaining not externally accredited. Never imply that completion of this pathway awards a regulated qualification, licence or professional credential unless the relevant authority has explicitly approved that outcome.
+
+## 3. Onboarding skill model
+
+The onboarding skill is a pathway over existing canonical knowledge and operational assets, not a new knowledge identity. Each pathway defines:
+
+1. **Role and task scope** — what the worker is expected and authorized to do.
+2. **Entry diagnostic** — evidence of existing capability and identified gaps.
+3. **Learning objectives** — observable actions, conditions and success criteria.
+4. **Prerequisites** — references to existing Atom IDs and required prior evidence.
+5. **Instruction** — sequenced source-backed learning, examples and demonstrations.
+6. **Practice** — supported exercises and realistic work simulations.
+7. **Assessment** — criterion-referenced checks, practical demonstration and assessor decision.
+8. **Workplace transfer** — supervised application to an authentic task.
+9. **Authorization** — separate role/permission approval by an authorized person.
+10. **Maintenance** — refresher, reassessment and change-triggered retraining.
+
+Completion of learning does not itself grant access, employment authority, safety authorization or permission to approve other workers.
+
+### Objective format
+
+Every objective must state:
+
+- **Action:** observable verb and task;
+- **Conditions:** tools, inputs, constraints and operating context;
+- **Standard:** measurable accuracy, quality, time or safety criterion;
+- **Evidence:** artifact, observation, test result or verified system event;
+- **Assessor:** authorized role and independence requirement;
+- **Reassessment:** what happens after a not-yet-met result.
+
+Objectives such as “understand the system” or “be familiar with the process” are insufficient unless converted into observable performance.
+
+## 4. Workforce progression
+
+Use these stages as a common progression. A source programme may add role-specific stages without changing the canonical knowledge layer.
+
+| Stage | Worker state | Required evidence |
+|---|---|---|
+| 0 — Intake | Identity/role and access checks completed | Authorized onboarding record; minimum necessary data |
+| 1 — Diagnose | Entry capability and gaps established | Diagnostic results and pathway placement |
+| 2 — Learn | Required instruction completed | Versioned learning events and acknowledgements |
+| 3 — Practise | Skills rehearsed in a controlled setting | Practice artifacts and feedback |
+| 4 — Demonstrate | Objectives assessed against criteria | Assessment events and assessor decision |
+| 5 — Apply | Work performed under supervision | Workplace observation and sign-off |
+| 6 — Maintain | Competence kept current | Refresher/reassessment evidence and version awareness |
+
+Allowed competency states are `NOT_ASSESSED`, `NOT_YET_MET`, `IN_PRACTICE`, `DEMONSTRATED`, `REASSESSMENT_REQUIRED`, and `EXPIRED`. Delivery, attendance, engagement and completion must never be treated as proof of competence.
+
+## 5. 24/7 learning and operations schedule
+
+### Continuous learner access
+
+- Learning materials, diagnostics, practice and help documentation are available on demand, 24 hours a day, subject to platform availability.
+- Learners may start, pause and resume without losing validated progress.
+- Automated checks may validate structure, required fields, version compatibility and objective completion rules; they may not make decisions reserved for a qualified human assessor.
+- Each activity displays its expected duration, prerequisite, objective, evidence requirement and next step.
+- All timestamps are stored in a defined canonical timezone (UTC recommended) and rendered in the learner's local timezone.
+
+### Human coverage
+
+A 24/7 learner service does not imply a 24/7 staffed assessor desk. Publish a real coverage rota for human support, moderation, safeguarding, technical escalation and assessment approval. A scalable operating pattern is three 8-hour coverage windows per day, with named primary and backup roles, handover notes and escalation contacts. Actual staffing, holidays, response targets and regional coverage must be recorded before a service-level commitment is advertised.
+
+### Repeatable operating cadence
+
+| Cadence | Activity | Output |
+|---|---|---|
+| Continuous | Self-paced learning, practice, platform monitoring and automated validation | Timestamped events; exceptions queued |
+| Each coverage handover | Review open learner issues, safety/privacy escalations, failed jobs and pending assessments | Signed handover record |
+| Daily | Triage blocked learners, failed validations, overdue assessments and platform incidents | Prioritized work queue |
+| Weekly | Assessor calibration, sample evidence review, content defect triage and cohort progress review | Calibration and quality records |
+| Monthly | Review objective attainment, accessibility, completion barriers, service coverage and source drift | Performance and improvement report |
+| Each release | Revalidate source links, IDs, rights, mappings, objectives, assessments and rollback path | Versioned release dossier |
+| On material change | Identify affected pathways and learners; assign retraining or reassessment | Impact assessment and notices |
+
+No schedule may invent staffing or guarantee response times that have not been operationally funded and tested.
+
+## 6. Scale and collection management
+
+The collection scales by adding validated source-backed compilations and role pathways, not by copying source content into new repositories.
+
+- Keep canonical knowledge in its owning repository and reference it by stable identity.
+- Keep English, Mathematics and other subject domains distinct where their schemas and evidence differ.
+- Reuse common governance, assessment and delivery contracts only where validation proves compatibility.
+- Build compilations as manifests of source references and versions; do not duplicate full source bodies.
+- Preserve source gaps, provisional mappings, unresolved conflicts and rights restrictions as visible blockers.
+- Separate public learning content from private learner records, assessment evidence, identity data and workforce performance files.
+- Do not place personal learner or employee records, raw voice, credentials or sensitive performance data in public GitHub repositories.
+- AI agents may propose or check work but are not assessors, accreditation authorities or release approvers.
+
+## 7. Minimum quality gates
+
+A compilation cannot be released to a workforce cohort until all applicable gates are recorded:
+
+1. Source integrity — every referenced source exists at the declared version.
+2. Identity integrity — all canonical Atom IDs resolve; no duplicate or invented identity.
+3. Provenance and rights — every included item has a documented permitted-use decision.
+4. Objective quality — objectives are observable and assessable.
+5. Sequence quality — prerequisites and progression are evidenced.
+6. Instructional quality — an independent reviewer confirms that the material supports the stated objectives.
+7. Assessment quality — criteria, scoring, assessor role and reassessment route are defined.
+8. Accessibility — applicable access and adjustment requirements are addressed.
+9. Privacy/security — learner data is held in the authorized private runtime.
+10. Operational readiness — support rota, escalation, monitoring and rollback are tested.
+11. Accreditation mapping — exact standard/version and evidence are recorded; external status is not overstated.
+12. Release approval — authorized reviewer approves the exact immutable compilation version.
+
+A failed or unresolved gate blocks the affected release scope. A waiver is valid only where the governing policy explicitly permits it and the authorized waiver evidence is retained.
+
+## 8. Evidence and audit
+
+Record learning delivery, acknowledgement, assessment, workplace observation, authorization and refresher as distinct event types. Events must identify the relevant asset/version, objective or Atom references, timestamp, actor role, evidence locator and decision. Access to identifiable workforce records is restricted to the private learner/workforce system.
+
+Retain only the evidence required for the declared purpose and applicable law or contract. Define retention, correction, access and deletion rules before collecting personal data. Public GitHub stores schemas, generic learning content and non-identifying audit fixtures—not live personnel records.
+
+## 9. Initial implementation sequence
+
+1. Inventory the current source repositories and record their default branches and current commits.
+2. Identify existing pathway, objective, assessment, rights and release records; reuse them.
+3. Select one bounded onboarding role and compilation as the pilot; do not claim the entire collection is ready.
+4. Resolve source references and rights for that compilation.
+5. Define objective-level assessment and workplace evidence.
+6. Configure the 24/7 self-service schedule and publish the actual human coverage rota.
+7. Run an independent instructional and operational review.
+8. Pilot with a defined cohort; capture real evidence and revise.
+9. Submit to an external awarding/accreditation body only after its requirements and application process are verified.
+10. Expand by repeating the evidence-backed compilation process across additional roles and domains.
+
+## 10. Current status and limitations
+
+This document establishes the operating standard; it does not certify that the repositories, all content, a learning platform, workforce, support rota or accreditation relationship are already operational.
+
+The existing Atomic Estate governance register records production blockers and keeps release status at `HOLD`. Existing subject repositories also disclose incomplete mappings, content gaps and review requirements. Those facts remain binding. Each compilation must inherit the relevant blockers from its source assets and may narrow scope only through an evidence-backed decision.
+
+**Initial target:** establish one internally quality-assured, source-traceable onboarding compilation and prove the 24/7 operating model before scaling the collection.
