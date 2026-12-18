@@ -1,0 +1,35 @@
+{
+  "snippet_id": "SNP-TEST-000001",
+  "snippet_type": "learner_utterance",
+  "schema_version": "0.3.0",
+  "status": "draft",
+  "created_at": "2026-12-18T10:00:00Z",
+  "payload_ref": {
+    "ref_type": "ASSET",
+    "ref_id": "ASSET-TEST-AUDIO-001"
+  },
+  "attribution": {
+    "assessment_state": "unknown",
+    "assessment_note": "Synthetic validation fixture."
+  },
+  "signaling": {
+    "mode": "active",
+    "origin_signal_ref": {
+      "ref_type": "SIGNAL",
+      "ref_id": "SIG-TEST-000001"
+    },
+    "intention": {
+      "verb": "respond",
+      "purpose": "Request instructional assistance"
+    },
+    "routing_disposition": "respond",
+    "response_series_refs": [
+      {
+        "ref_type": "RESPONSE_SERIES",
+        "ref_id": "RS-LEARNER-HELP",
+        "version": "1.0.0"
+      }
+    ],
+    "correlation_id": "CORR-TEST-001"
+  }
+}
