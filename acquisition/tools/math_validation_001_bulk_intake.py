@@ -98,6 +98,7 @@ def build_slot_candidates(collection: dict, item: dict, item_dir: Path) -> list:
                     "source_locator":{"line":line_no,"label":raw},
                     "subject":"mathematics",
                     "component_class":classify_component(raw),
+                    "skills_bank_slot":("MATHEMATICS.COMPONENTS.COMPLETE" if classify_component(raw)=="complete_component_candidate" else "MATHEMATICS.ELEMENTS.PURE"),
                     "slot_status":"staged_unverified",
                     "rights_status":"provisional_pending_item_level_review",
                     "candidate_content":raw,
@@ -130,7 +131,7 @@ def main():
                 continue
             result=fetch_item(ident,cdir)
             item_results.append(result)
-            slot_candidates.extend(build_slot_candidates(collection,result,cdir))
+            slot_candidates.extend(build_slot_candidates(collection,result,cdir / result["identifier"]))
         if args.metadata_only:
             (cdir/"metadata-inventory.json").write_text(json.dumps(item_results,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
             run["collections"].append({"collection_id":collection["collection_id"],"archive_ref":collection["archive_ref"],"state":"metadata_retrieved_only","items":len(item_results)})
