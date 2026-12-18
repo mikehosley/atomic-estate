@@ -20,10 +20,13 @@ def validate_snippet(record: dict, schema: dict, source: str = "<record>") -> No
     state = attribution["assessment_state"]
     assertions = attribution.get("assertions", [])
     legacy_refs = attribution.get("legacy_author_refs", [])
-    if state == "attributed" and not (assertions or legacy_refs):
-        raise ValueError(f"{source}: attributed state requires an attribution assertion or legacy author reference")
-    if state in {"unattributed", "unknown"} and (assertions or legacy_refs):
-        raise ValueError(f"{source}: {state} state cannot carry resolved attribution assertions or legacy code references")
+    verified_legacy_refs = [item for item in legacy_refs if item.get("semantic_status") == "verified"]
+    if state == "attributed" and not (assertions or verified_legacy_refs):
+        raise ValueError(f"{source}: attributed state requires an attribution assertion or a semantically verified legacy author reference")
+    if state == "unattributed" and (assertions or legacy_refs):
+        raise ValueError(f"{source}: unattributed state cannot carry author assertions or legacy author codes")
+    if state == "unknown" and (assertions or verified_legacy_refs):
+        raise ValueError(f"{source}: unknown state cannot carry resolved author assertions or verified legacy codes")
     if state == "disputed" and not attribution.get("assessment_note") and not attribution.get("evidence_refs"):
         raise ValueError(f"{source}: disputed attribution requires an assessment note or evidence reference")
     # The legacy code is intentionally opaque. Exact string value is preserved.
