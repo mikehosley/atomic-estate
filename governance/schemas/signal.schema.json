@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:atomic-estate:schema:signal:0.1.0",
+  "title": "Atomic Origination and Execution Signal",
+  "description": "A typed, auditable signal that declares intention or records workflow execution. A signal requests or reports an action; it does not grant authority.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "signal_id",
+    "signal_version",
+    "signal_plane",
+    "signal_type",
+    "occurred_at",
+    "origin",
+    "subject",
+    "intention",
+    "correlation_id",
+    "idempotency_key",
+    "authorization_context",
+    "payload"
+  ],
+  "properties": {
+    "signal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signal_version": {
+      "type": "string",
+      "const": "0.1.0"
+    },
+    "signal_plane": {
+      "enum": [
+        "origination",
+        "execution"
+      ]
+    },
+    "signal_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "origin": {
+      "$ref": "#/$defs/ref"
+    },
+    "subject": {
+      "$ref": "#/$defs/ref"
+    },
+    "intention": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verb",
+        "purpose"
+      ],
+      "properties": {
+        "verb": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requested_outcome": {
+          "type": "string"
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "trigger_basis": {
+          "type": "string"
+        }
+      }
+    },
+    "destination": {
+      "$ref": "#/$defs/ref"
+    },
+    "response_series_ref": {
+      "$ref": "#/$defs/ref"
+    },
+    "correlation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "causation_id": {
+      "type": "string"
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "authorization_context": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requester_ref",
+        "capability_refs"
+      ],
+      "properties": {
+        "requester_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "capability_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        },
+        "policy_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        },
+        "approval_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        }
+      }
+    },
+    "schedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "not_before": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deadline": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "timezone": {
+          "type": "string"
+        },
+        "recurrence_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "routing": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "route_key": {
+          "type": "string"
+        },
+        "service_class": {
+          "enum": [
+            "interactive",
+            "scheduled",
+            "bulk",
+            "background",
+            "safety_critical"
+          ]
+        },
+        "target_contract_ref": {
+          "$ref": "#/$defs/ref"
+        },
+        "fallback_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        }
+      }
+    },
+    "payload": {
+      "type": "object"
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "outcome": {
+          "enum": [
+            "accepted",
+            "rejected",
+            "routed",
+            "scheduled",
+            "ready",
+            "started",
+            "progress",
+            "succeeded",
+            "failed",
+            "branched",
+            "retried",
+            "escalated",
+            "quarantined",
+            "cancelled",
+            "completed",
+            "expired"
+          ]
+        },
+        "reason_code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "output_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref"
+          }
+        },
+        "retry_after": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "privacy_classification": {
+      "type": "string"
+    },
+    "rights_ref": {
+      "$ref": "#/$defs/ref"
+    },
+    "integrity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithm",
+        "digest"
+      ],
+      "properties": {
+        "algorithm": {
+          "const": "sha-256"
+        },
+        "digest": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref_type",
+        "ref_id"
+      ],
+      "properties": {
+        "ref_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ref_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
