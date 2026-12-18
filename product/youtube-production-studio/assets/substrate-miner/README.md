@@ -43,6 +43,32 @@ Cleared source asset pool
 Studio research -> script -> storyboard -> voice -> render -> QA -> publish
 ```
 
+## Same-work, best-source selection policy
+
+For every target work, the miner must compare multiple repositories and digitizations of the **same underlying source document** before choosing an acquisition source. Do not default to the first catalogue result or treat separate manuscript witnesses as interchangeable.
+
+Rank candidate copies using this order:
+
+1. **Rights and intended-use clearance:** explicit Public Domain/CC0 or a license that permits the studio's intended commercial reuse, including the digitized images and any separate modern contributions. A Public Domain label paired with commercial-consent conditions is not an automatically cleared production source.
+2. **Completeness and fidelity:** complete work, all relevant books/folios, legible high-resolution page images, diagrams, marginalia and supplements.
+3. **Acquisition suitability:** official, stable, machine-accessible download or IIIF route; bulk/resumable access; no access-control circumvention; practical file sizes and documented limits.
+4. **Scholarly metadata:** authoritative catalogue record, shelfmark, provenance, dating, contents/folio ranges, language/script and codicological notes.
+5. **Processing suitability:** OCR/transcription potential, page sequence, stable page identifiers, image quality and machine-readable metadata.
+6. **Operational resilience:** durable host, checksums or reproducible source identifiers, clear terms and low risk of endpoint failure.
+
+Record the comparison and the reason the selected source wins. Keep alternate copies as linked witnesses with their own rights and provenance records. If one copy has the best scholarship but another has the best commercially reusable digital reproduction, distinguish the **research reference** from the **production acquisition source**. Do not transfer rights status from one copy, edition, repository or witness to another.
+
+For each work, store:
+- canonical work identity and alternate titles/transliterations;
+- all located repository records and exact file/manifest URLs;
+- manuscript/edition identity and relationship (same witness, alternate witness, later edition, translation or commentary);
+- per-copy rights evidence and commercial-use status;
+- completeness, image count/resolution and metadata richness;
+- access test result and acquisition constraints;
+- selected source, rejected alternatives and selection rationale.
+
+This is a core acquisition rule, not an optional research note. The goal is to acquire the **best usable source for the same document**, not merely the easiest or earliest result found.
+
 ## What it does
 
 1. Accepts repeatable studio research topics, e.g. arithmetic, geometry, algebra, Arabic mathematics, grammar and phonics.
