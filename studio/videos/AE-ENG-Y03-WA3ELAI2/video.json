@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y03-WA3ELAI2",
+  "lesson_id": "WA3ELAI2",
+  "lesson_title": "WA3ELAI2 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 3",
+  "year": 3,
+  "curriculum_family": "elai",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-03/elai/container--year-03--elai--bank--wa3elai2.md",
+    "sha256": "f5a861eaefbafa6ae9292e559afbd1969a341c53ddb57250063cf5bffc46453e",
+    "source_document_id": "1zyVYmoSCmYiPSnc_aBZnolgtDp5525nIbiA79Bjm4DY"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "video_id": "AE-ENG-G12-SCSA-LM14-L06",
+  "lesson_id": "G12:M14-L06",
+  "lesson_title": "G12 lesson M14-L06 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 12",
+  "year": 12,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G12:M14-L06:CAPA:01",
+      "G12:M14-L06:CAPC:01",
+      "G12:M14-L06:CRIT:01",
+      "G12:M14-L06:CRIT:02",
+      "G12:M14-L06:CRIT:03",
+      "G12:M14-L06:CRIT:04",
+      "G12:M14-L06:OBJ:01",
+      "G12:M14-L06:OBJ:02",
+      "G12:M14-L06:STD:01",
+      "G12:M14-L06:TASK:01",
+      "G12:M14-L06:TASK:02",
+      "G12:M14-L06:TASK:03",
+      "G12:M14-L06:TASK:04",
+      "G12:M14-L06:TASK:05"
+    ],
+    "anchor_atom_ids": [
+      null
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--capa--carried--m14-l06-capa-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--capc--carried--m14-l06-capc-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--crit--carried--m14-l06-crit-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--crit--carried--m14-l06-crit-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--crit--carried--m14-l06-crit-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--crit--carried--m14-l06-crit-04.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--obj--carried-in-rewrite--m14-l06-obj-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--obj--carried-in-rewrite--m14-l06-obj-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--std--carried-in-rewrite--m14-l06-std-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--task--carried--m14-l06-task-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--task--carried--m14-l06-task-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--task--carried--m14-l06-task-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--task--carried--m14-l06-task-04.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M14-L06/atom--grade-12--lesson-m14-l06--task--carried--m14-l06-task-05.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_ANCHORS",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "14 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "14 occurrence anchors unresolved; blocked pending evidence."
+  ]
+}

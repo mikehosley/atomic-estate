@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y10-WA10ELAW1",
+  "lesson_id": "WA10ELAW1",
+  "lesson_title": "WA10ELAW1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 10",
+  "year": 10,
+  "curriculum_family": "elaw",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-10/elaw/container--year-10--elaw--draft--wa10elaw1.md",
+    "sha256": "e25b1f8008208122a976b3385959fcc785c509d4ec88c0b20de7c9f4a38d7d4d",
+    "source_document_id": "1miTGP8NzyaE0Ftgc2IYXr4_0NXUwO5urrnyulTNi8f0"
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_REVIEW",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

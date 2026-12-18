@@ -1,0 +1,58 @@
+{
+  "video_id": "AE-ENG-G11-SCSA-LM5-L23",
+  "lesson_id": "G11:M5-L23",
+  "lesson_title": "G11 lesson M5-L23 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 11",
+  "year": 11,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G11:M5-L23:CAPA:01",
+      "G11:M5-L23:CAPC:01",
+      "G11:M5-L23:CRIT:01",
+      "G11:M5-L23:OBJ:01",
+      "G11:M5-L23:STD:01",
+      "G11:M5-L23:TASK:01",
+      "G11:M5-L23:TASK:02",
+      "G11:M5-L23:TASK:03"
+    ],
+    "anchor_atom_ids": [
+      null
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--capa--carried--m5-l23-capa-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--capc--carried--m5-l23-capc-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--crit--carried--m5-l23-crit-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--obj--carried-in-rewrite--m5-l23-obj-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--std--carried-in-rewrite--m5-l23-std-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--task--carried--m5-l23-task-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--task--carried--m5-l23-task-02.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M5-L23/atom--grade-11--lesson-m5-l23--task--carried--m5-l23-task-03.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_ANCHORS",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "8 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "8 occurrence anchors unresolved; blocked pending evidence."
+  ]
+}

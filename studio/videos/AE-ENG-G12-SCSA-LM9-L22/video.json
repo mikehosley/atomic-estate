@@ -1,0 +1,66 @@
+{
+  "video_id": "AE-ENG-G12-SCSA-LM9-L22",
+  "lesson_id": "G12:M9-L22",
+  "lesson_title": "G12 lesson M9-L22 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 12",
+  "year": 12,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G12:M9-L22:CAPA:01",
+      "G12:M9-L22:CAPC:01",
+      "G12:M9-L22:CRIT:01",
+      "G12:M9-L22:CRIT:02",
+      "G12:M9-L22:CRIT:03",
+      "G12:M9-L22:CRIT:04",
+      "G12:M9-L22:OBJ:01",
+      "G12:M9-L22:OBJ:02",
+      "G12:M9-L22:OBJ:03",
+      "G12:M9-L22:STD:01",
+      "G12:M9-L22:STD:02",
+      "G12:M9-L22:STD:03"
+    ],
+    "anchor_atom_ids": [
+      null
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--capa--carried--m9-l22-capa-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--capc--carried--m9-l22-capc-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--crit--carried--m9-l22-crit-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--crit--carried--m9-l22-crit-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--crit--carried--m9-l22-crit-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--crit--carried--m9-l22-crit-04.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--obj--carried-in-rewrite--m9-l22-obj-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--obj--carried-in-rewrite--m9-l22-obj-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--obj--carried-in-rewrite--m9-l22-obj-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--std--carried-in-rewrite--m9-l22-std-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--std--carried-in-rewrite--m9-l22-std-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L22/atom--grade-12--lesson-m9-l22--std--carried-in-rewrite--m9-l22-std-03.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_ANCHORS",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "12 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "12 occurrence anchors unresolved; blocked pending evidence."
+  ]
+}

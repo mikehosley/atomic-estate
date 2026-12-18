@@ -1,0 +1,60 @@
+{
+  "video_id": "AE-ENG-G12-SCSA-LM10-L21",
+  "lesson_id": "G12:M10-L21",
+  "lesson_title": "G12 lesson M10-L21 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 12",
+  "year": 12,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G12:M10-L21:CAPA:01",
+      "G12:M10-L21:CAPC:01",
+      "G12:M10-L21:CRIT:01",
+      "G12:M10-L21:CRIT:02",
+      "G12:M10-L21:CRIT:03",
+      "G12:M10-L21:OBJ:01",
+      "G12:M10-L21:OBJ:02",
+      "G12:M10-L21:STD:01",
+      "G12:M10-L21:STD:02"
+    ],
+    "anchor_atom_ids": [
+      null
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--capa--carried--m10-l21-capa-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--capc--carried--m10-l21-capc-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--crit--carried--m10-l21-crit-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--crit--carried--m10-l21-crit-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--crit--carried--m10-l21-crit-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--obj--carried-in-rewrite--m10-l21-obj-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--obj--carried-in-rewrite--m10-l21-obj-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--std--carried-in-rewrite--m10-l21-std-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M10-L21/atom--grade-12--lesson-m10-l21--std--carried-in-rewrite--m10-l21-std-02.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_ANCHORS",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "9 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "9 occurrence anchors unresolved; blocked pending evidence."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "series_id": "k12-grade-K-english",
+  "product": "K–12 Masterclass",
+  "grade": "Kindergarten",
+  "subject": "English",
+  "state": "SOURCE_INVENTORY_GAP",
+  "lesson_shell_count": 0,
+  "lesson_shells": [],
+  "next_action": "Reconcile authoritative grade lesson inventory.",
+  "guardrail": "Do not invent lesson IDs, titles, objectives, source references or completion status."
+}

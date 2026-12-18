@@ -1,0 +1,62 @@
+{
+  "video_id": "AE-ENG-G11-SCSA-LM2-L15",
+  "lesson_id": "G11:M2-L15",
+  "lesson_title": "G11 lesson M2-L15 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 11",
+  "year": 11,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G11:M2-L15:CAPA:01",
+      "G11:M2-L15:CAPC:01",
+      "G11:M2-L15:CRIT:01",
+      "G11:M2-L15:CRIT:02",
+      "G11:M2-L15:CRIT:03",
+      "G11:M2-L15:CRIT:04",
+      "G11:M2-L15:OBJ:01",
+      "G11:M2-L15:OBJ:02",
+      "G11:M2-L15:STD:01",
+      "G11:M2-L15:STD:02"
+    ],
+    "anchor_atom_ids": [
+      null
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--capa--carried--m2-l15-capa-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--capc--carried--m2-l15-capc-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--crit--carried--m2-l15-crit-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--crit--carried--m2-l15-crit-02.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--crit--carried--m2-l15-crit-03.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--crit--carried--m2-l15-crit-04.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--obj--carried-in-rewrite--m2-l15-obj-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--obj--carried-in-rewrite--m2-l15-obj-02.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--std--carried-in-rewrite--m2-l15-std-01.md",
+      "canonical/scsa_g10_12/g11/records/lesson-M2-L15/atom--grade-11--lesson-m2-l15--std--carried-in-rewrite--m2-l15-std-02.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_ANCHORS",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "10 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "10 occurrence anchors unresolved; blocked pending evidence."
+  ]
+}

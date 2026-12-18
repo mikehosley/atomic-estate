@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y09-WA9ELAT1",
+  "lesson_id": "WA9ELAT1",
+  "lesson_title": "WA9ELAT1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 9",
+  "year": 9,
+  "curriculum_family": "elat",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-09/elat/container--year-09--elat--bank--wa9elat1.md",
+    "sha256": "1f5912886f40c988a22299dd661155f6f61aca45ab80532d95c989b35a3c96c0",
+    "source_document_id": "1y4PkNMWTE71t9kt7xu1fKV-A7kFJDsLTALJDItilQIE"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

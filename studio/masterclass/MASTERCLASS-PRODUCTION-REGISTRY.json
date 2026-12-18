@@ -1,0 +1,36 @@
+{
+  "product": "K–12 Masterclass",
+  "grades": [
+    "Kindergarten",
+    "Grade 1",
+    "Grade 2",
+    "Grade 3",
+    "Grade 4",
+    "Grade 5",
+    "Grade 6",
+    "Grade 7",
+    "Grade 8",
+    "Grade 9",
+    "Grade 10",
+    "Grade 11",
+    "Grade 12"
+  ],
+  "subjects": [
+    "English",
+    "Mathematics",
+    "Arabic"
+  ],
+  "shell_model": "one permanent GitHub shell per actual lesson/video; stations live inside each shell",
+  "english_lesson_shells": 809,
+  "series_records": 39,
+  "source_basis": [
+    "containers/manifest.json",
+    "index/senior-lesson-occurrence-registry-2026-12-17.json"
+  ],
+  "limitations": [
+    "Math and Arabic lesson inventories are absent from the inspected source manifest/tree; grade-level series records are intake targets, not fake lesson shells.",
+    "Kindergarten English lesson identities were not found in the inspected inventories.",
+    "Senior English lesson shells group lesson-scoped occurrence records by explicit grade+lesson key; occurrence IDs are not treated as Atom IDs."
+  ],
+  "operating_rule": "Cleared lessons enter rolling recording batches immediately while assembly continues on other shells."
+}

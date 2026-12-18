@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y02-WA2ELICO1",
+  "lesson_id": "WA2ELICO1",
+  "lesson_title": "WA2ELICO1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 2",
+  "year": 2,
+  "curriculum_family": "elico",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-02/elico/container--year-02--elico--bank--wa2elico1.md",
+    "sha256": "44a4a7d2b51df90a9ee194dc4561548ea8b1676810cb91916de26c58a2de7c88",
+    "source_document_id": "1ri0c4lSA_X0AxR8Q_xddLcfYnmSOomqY9vHJ-T7MyQc"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}
