@@ -25,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: feat/math-source-bulk-intake
+          ref: ${{ github.sha }}
       - name: Verify private destination is configured
         shell: bash
         env:
@@ -93,10 +93,13 @@ jobs:
               if not archive.is_file() or archive.stat().st_size==0:
                   raise SystemExit("required collection archive missing or empty: "+ref)
               with tarfile.open(archive,"r:gz") as tf:
-                  bad=tf.testzip() if hasattr(tf,"testzip") else None
-                  if bad: raise SystemExit("archive CRC failure: "+ref+"/"+bad)
                   members=tf.getmembers()
                   if not members: raise SystemExit("empty archive: "+ref)
+                  for member in members:
+                      if member.isfile():
+                          stream=tf.extractfile(member)
+                          if stream is None: raise SystemExit("unreadable archive member: "+ref+"/"+member.name)
+                          while stream.read(1024*1024): pass
               h=hashlib.sha256()
               with archive.open("rb") as f:
                   for chunk in iter(lambda:f.read(1024*1024),b""): h.update(chunk)
