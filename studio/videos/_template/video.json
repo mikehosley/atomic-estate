@@ -1,0 +1,42 @@
+{
+  "video_id": "REPLACE-WITH-VERIFIED-VIDEO-ID",
+  "title": "REQUIRED",
+  "version": 1,
+  "status": "in_development",
+  "created_at": null,
+  "updated_at": null,
+  "owner_role": "producer",
+  "video_type": "lesson",
+  "source_refs": [],
+  "atom_ids": [],
+  "production": {
+    "brief": "brief/brief.md",
+    "script": "script/script.md",
+    "storyboard": "storyboard/storyboard.json",
+    "recording_plan": "recording/recording-plan.json",
+    "thumbnail_brief": "thumbnail/thumbnail-brief.md",
+    "edit_plan": "edit/edit-plan.json",
+    "captions": "captions/captions.vtt",
+    "assets": "assets/asset-manifest.json",
+    "qa": "qa/qa-record.json",
+    "release": "release/release-record.json"
+  },
+  "voice": {
+    "voice_profile_id": null,
+    "ingestion_batch_ids": [],
+    "synthesis_job_ids": [],
+    "approved_narration_asset_ids": []
+  },
+  "stages": {
+    "brief": "not_started",
+    "script": "not_started",
+    "storyboard": "not_started",
+    "voice": "not_started",
+    "thumbnail": "not_started",
+    "edit": "not_started",
+    "captions": "not_started",
+    "qa": "not_started",
+    "release": "not_started"
+  },
+  "history": []
+}
