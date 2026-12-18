@@ -1,7 +1,7 @@
 # QDL Arabic Mathematics Substrate Miner Pilot
 
 **Run date:** 2026-12-18  
-**Workflow:** [YouTube Studio — Substrate Miner, run 13](https://github.com/mikehosley/atomic-estate/actions/runs/50228016770)  
+**Workflow:** [YouTube Studio — Substrate Miner, run 14](https://github.com/mikehosley/atomic-estate/actions/runs/50228148978)  
 **Branch:** `feat/youtube-studio-substrate-miner`  
 **Pull request:** [#14](https://github.com/mikehosley/atomic-estate/pull/14)
 
@@ -18,7 +18,7 @@
 | Python compilation | Passed |
 | Workflow conclusion | Success |
 
-The miner successfully ran its discovery/indexing path, generated normalized candidate records and a batch manifest, and passed all contract tests. The source acquisition path did not succeed: each QDL IIIF manifest request from the GitHub-hosted runner returned HTTP 403 Forbidden. The output artifact consequently contains only metadata files and no acquired source images.
+The miner successfully ran its discovery/indexing path, generated normalized candidate records and a batch manifest, and passed all contract tests. The source acquisition path did not succeed: each of the seven QDL IIIF manifest requests from the GitHub-hosted runner returned HTTP 403 Forbidden. The run-14 manifest explicitly records seven acquisition failures and seven access-denied responses. The output artifact consequently contains only metadata files and no acquired source images. A QDL item page exposes an official image service on `iiif.qdl.qa`; the miner allowlist now recognizes that host, but it has not yet been validated for a bulk page run because the manifest request itself is blocked.
 
 ## Indexed QDL portfolio
 
@@ -40,4 +40,4 @@ Next acquisition path: obtain an approved bulk/IIIF access method from QDL or th
 
 ## Artifact
 
-GitHub Actions artifact: `youtube-studio-substrate-miner-50228016770`. It contains `candidate-records.jsonl`, `acquisition-manifest.json` and `acquisition-errors.json`; it contains no manuscript image files. The artifact is subject to GitHub's 30-day retention window.
+GitHub Actions artifact: `youtube-studio-substrate-miner-50228148978`. It contains `candidate-records.jsonl`, `acquisition-manifest.json` and `acquisition-errors.json`; it contains no manuscript image files. The artifact is subject to GitHub's 30-day retention window.
