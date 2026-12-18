@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Report-only audit of legacy container identity, provenance, and hash scope."""
+from __future__ import annotations
+import argparse
+import hashlib
+import json
+import re
+from collections import defaultdict
+from pathlib import Path
+import yaml
+
+ROOT = Path(__file__).resolve().parents[2]
+MANIFEST = ROOT / 'containers/manifest.json'
+ATOM_REGISTRY = ROOT / 'index/atom-address-registry-2026-12-17.json'
+
+def sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+def split_frontmatter(raw: bytes):
+    text = raw.decode('utf-8')
+    match = re.match(r'\A---\s*\n(.*?)\n---\s*(?:\n|\Z)', text, re.S)
+    if not match:
+        raise ValueError('missing_or_unparseable_frontmatter')
+    meta = yaml.safe_load(match.group(1))
+    if not isinstance(meta, dict):
+        raise ValueError('frontmatter_not_mapping')
+    body_start = match.end()
+    return meta, text[:body_start].encode('utf-8'), text[body_start:].encode('utf-8')
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--json-out', type=Path)
+    args = parser.parse_args()
+    manifest = json.loads(MANIFEST.read_text(encoding='utf-8'))
+    atom_registry = json.loads(ATOM_REGISTRY.read_text(encoding='utf-8'))
+    atom_ids = {str(row.get('atom_id')) for row in atom_registry.get('records', []) if row.get('atom_id')}
+    rows, errors = [], []
+    manifest_id_paths = defaultdict(list)
+    cross_type = []
+    for item in manifest.get('files', []):
+        legacy_id = str(item.get('id') or '')
+        path_text = str(item.get('path') or '')
+        manifest_id_paths[legacy_id].append(path_text)
+        path = ROOT / path_text
+        row = {
+            'legacy_container_id': legacy_id or None,
+            'manifest_path': path_text,
+            'kind': item.get('kind'),
+            'source_doc_id': item.get('source_doc_id'),
+            'source_container_id': item.get('source_container_id'),
+            'manifest_body_sha256': item.get('body_sha256'),
+            'file_exists': path.is_file(),
+        }
+        if not path.is_file():
+            errors.append({'path': path_text, 'error': 'manifest_file_missing'})
+            rows.append(row)
+            continue
+        raw = path.read_bytes()
+        row['whole_file_sha256'] = sha256(raw)
+        try:
+            meta, header_bytes, body_bytes = split_frontmatter(raw)
+            row['frontmatter_id'] = str(meta.get('id')) if meta.get('id') is not None else None
+            row['frontmatter_source_container_id'] = meta.get('source_container_id')
+            row['frontmatter_source_doc_id'] = meta.get('source_doc_id')
+            row['body_sha256_actual'] = sha256(body_bytes)
+            row['body_sha256_matches_manifest'] = row['body_sha256_actual'] == item.get('body_sha256')
+            row['whole_file_bytes'] = len(raw)
+            row['body_bytes'] = len(body_bytes)
+            if row['frontmatter_id'] != legacy_id:
+                errors.append({'path': path_text, 'error': 'manifest_frontmatter_id_mismatch',
+                               'manifest_id': legacy_id, 'frontmatter_id': row['frontmatter_id']})
+            if not row['body_sha256_matches_manifest']:
+                errors.append({'path': path_text, 'error': 'manifest_body_sha256_mismatch',
+                               'expected': item.get('body_sha256'), 'actual': row['body_sha256_actual']})
+            if legacy_id in atom_ids:
+                cross_type.append({'legacy_container_id': legacy_id, 'path': path_text,
+                                   'also_canonical_atom_id': True,
+                                   'note': 'Typed adjudication required; do not resolve by string equality.'})
+            if not item.get('source_doc_id'):
+                row['source_provenance_state'] = 'LOCAL_OR_UNRESOLVED_SOURCE_REQUIRES_EVIDENCE'
+            elif item.get('kind', '').endswith('(DRAFT)'):
+                row['source_provenance_state'] = 'SOURCE_LOCATOR_PRESENT_DRAFT'
+            else:
+                row['source_provenance_state'] = 'SOURCE_LOCATOR_PRESENT'
+        except Exception as exc:
+            errors.append({'path': path_text, 'error': 'frontmatter_or_hash_audit_error', 'detail': str(exc)})
+        rows.append(row)
+    duplicate_manifest_ids = {k: v for k, v in manifest_id_paths.items() if len(v) > 1}
+    result = {
+        'audit': 'atomic-taxonomy-container-identity-audit-v1',
+        'source_manifest': 'containers/manifest.json',
+        'atom_registry': 'index/atom-address-registry-2026-12-17.json',
+        'manifest_record_count': len(manifest.get('files', [])),
+        'audited_file_count': sum(1 for row in rows if row.get('file_exists')),
+        'missing_file_count': sum(1 for row in rows if not row.get('file_exists')),
+        'duplicate_manifest_ids': duplicate_manifest_ids,
+        'cross_type_atom_id_overlaps': cross_type,
+        'source_doc_id_missing_count': sum(1 for row in rows if row.get('source_provenance_state') == 'LOCAL_OR_UNRESOLVED_SOURCE_REQUIRES_EVIDENCE'),
+        'body_hash_mismatch_count': sum(1 for row in rows if row.get('body_sha256_matches_manifest') is False),
+        'whole_file_hashes_computed': sum(1 for row in rows if row.get('whole_file_sha256')),
+        'errors': errors,
+        'records': rows,
+        'writes_performed': False,
+        'identity_allocation_performed': False
+    }
+    output = json.dumps(result, ensure_ascii=False, indent=2) + '\n'
+    if args.json_out:
+        args.json_out.write_text(output, encoding='utf-8')
+    print(json.dumps({k: result[k] for k in ('manifest_record_count','audited_file_count','missing_file_count',
+          'duplicate_manifest_ids','cross_type_atom_id_overlaps','source_doc_id_missing_count',
+          'body_hash_mismatch_count','whole_file_hashes_computed','errors','writes_performed',
+          'identity_allocation_performed')}, ensure_ascii=False, indent=2))
+    return 1 if errors else 0
+
+if __name__ == '__main__':
+    raise SystemExit(main())
