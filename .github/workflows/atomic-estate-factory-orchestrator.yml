@@ -1,0 +1,99 @@
+name: Atomic Estate Factory Orchestrator
+
+on:
+  push:
+    branches:
+      - feat/youtube-studio-substrate-miner
+    paths:
+      - "atoms/**"
+      - "canonical/**"
+      - "governance/**"
+      - "research/**"
+      - "product/youtube-production-studio/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - "atoms/**"
+      - "canonical/**"
+      - "governance/**"
+      - "research/**"
+      - "product/youtube-production-studio/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/**"
+  workflow_dispatch:
+  schedule:
+    - cron: "15 2 * * *"
+
+concurrency:
+  group: atomic-estate-factory-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  governance:
+    name: Governance and substrate integrity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: python -m pip install --disable-pip-version-check PyYAML jsonschema
+      - name: Validate governance contracts
+        run: python scripts/validation/validate_governance_contracts.py
+      - name: Validate independent substrate boundary
+        run: python scripts/validation/validate_independent_substrate.py
+      - name: Validate canonical Atom population
+        run: python scripts/validation/validate_canonical_atom_population.py
+      - name: Validate curriculum integration contracts
+        run: python scripts/validation/validate_integration_contracts.py
+      - name: Validate master schema controller
+        run: python scripts/validation/validate_master_schema_controller.py
+
+  production:
+    name: Curriculum and studio production tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run video packet builder tests
+        run: python -m unittest tests.test_video_packet_builder -v
+      - name: Run Skills Bank tests
+        run: python -m unittest tests.test_skills_bank_mvp -v
+      - name: Build Skills Bank source silos
+        run: python scripts/build_skills_bank_mvp.py
+      - name: Compile Substrate Miner
+        run: python -m py_compile product/youtube-production-studio/assets/substrate-miner/mine.py
+      - name: Run Substrate Miner contract tests
+        run: python -m unittest discover -s product/youtube-production-studio/assets/substrate-miner/tests -v
+      - name: Run Studio operating contract tests
+        run: python -m unittest discover -s product/youtube-production-studio/contracts/tests -v
+
+  corpus:
+    name: Corpus audit and rebuild preview
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install corpus dependencies
+        run: python -m pip install --disable-pip-version-check PyYAML jsonschema
+      - name: Audit Atom and Packet corpus
+        run: python scripts/validation/audit_atom_packet_corpus.py --json-out atom-packet-corpus-audit.json
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atomic-estate-corpus-audit-${{ github.run_id }}
+          path: atom-packet-corpus-audit.json
+          if-no-files-found: warn
+          retention-days: 30
