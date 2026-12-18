@@ -7,7 +7,7 @@
       "collection_id": "math-walsh-elementary-1895",
       "archive_ref": "SL-MATH-0001",
       "subject": "mathematics",
-      "title": "Walsh primary and elementary arithmetic source set",
+      "title": "Walsh graded arithmetic source set",
       "items": [
         {
           "internet_archive_identifier": "aprimaryarithme00walsgoog",
@@ -24,6 +24,29 @@
           "publisher": "D. C. Heath",
           "publication_year": 1894,
           "catalogue_url": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/anelementaryari02walsgoog"
+        },
+        {
+          "internet_archive_identifier": "intermediateari00walsgoog",
+          "title": "Intermediate Arithmetic: Including Exercises in Solving Simple Algebraic Equations Containing One Unknown Quantity",
+          "author": "John Henry Walsh",
+          "publisher": "D. C. Heath & Company",
+          "publication_year": 1893,
+          "catalogue_url": "https://ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/intermediateari00walsgoog",
+          "table_of_contents_evidence_url": "https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC",
+          "indexed_topics": [
+            "notation and numeration",
+            "federal money",
+            "denominate numbers",
+            "measurements",
+            "common fractions",
+            "decimals",
+            "percentage",
+            "areas",
+            "volumes",
+            "angles",
+            "triangles",
+            "quadrilaterals"
+          ]
         }
       ],
       "rights_assessment": {
