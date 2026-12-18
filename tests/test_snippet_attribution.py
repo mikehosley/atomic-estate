@@ -11,11 +11,17 @@ def base_record():
     return {
         "snippet_id":"SNP-TST-000001",
         "snippet_type":"text",
-        "schema_version":"0.1.0",
+        "schema_version":"0.3.1",
         "status":"draft",
         "created_at":"2026-12-18T00:00:00Z",
         "payload_ref":{"ref_type":"OTHER","ref_id":"fixture:payload"},
-        "attribution":{"assessment_state":"unknown"}
+        "attribution":{"assessment_state":"unknown"},
+        "signaling":{
+            "mode":"passive",
+            "origin_signal_ref":{"ref_type":"SIGNAL","ref_id":"SIG-TST-000001"},
+            "intention":{"verb":"observe","purpose":"Synthetic test fixture"},
+            "routing_disposition":"observe"
+        }
     }
 
 class SnippetAttributionTests(unittest.TestCase):
