@@ -4,6 +4,10 @@
 **Status:** Initial machine-validated contract layer  
 **Identity rule:** Existing canonical Atom IDs are the only knowledge identities.
 
+## Workforce onboarding and compilation
+
+- `WORKFORCE-ONBOARDING-AND-COMPILATION-STANDARD-v1.md` defines the evidence-backed onboarding pathway, compilation dossier, objective format, workforce progression, 24/7 learner-access model, human coverage cadence, scale controls and accreditation-claim boundaries. It is an operating standard over existing Atom IDs and source assets, not a parallel Skills Bank or an external accreditation award.
+
 ## Contracts
 
 - `manifest.schema.json`: governance manifest; `lineage.atom_ids` points directly to existing Atom IDs.
