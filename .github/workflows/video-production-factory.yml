@@ -1,0 +1,67 @@
+name: Atomic Estate — Video Production Control Plane
+
+on:
+  push:
+    branches: [feat/youtube-studio-substrate-miner]
+    paths:
+      - "studio/videos/**"
+      - "scripts/studio_video_factory.py"
+      - ".github/workflows/video-production-factory.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: video-production-control-plane
+  cancel-in-progress: false
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      count: ${{ steps.matrix.outputs.registered_video_count }}
+      inventory_status: ${{ steps.matrix.outputs.inventory_status }}
+      inventory_target: ${{ steps.matrix.outputs.inventory_target_reported }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: matrix
+        name: Build matrix from real registry
+        run: python scripts/studio_video_factory.py matrix
+      - name: Publish inventory report
+        run: |
+          echo "Registered shells: ${{ steps.matrix.outputs.registered_video_count }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Reported inventory target: ${{ steps.matrix.outputs.inventory_target_reported }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Reconciliation status: ${{ steps.matrix.outputs.inventory_status }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "No placeholder IDs are generated." >> "$GITHUB_STEP_SUMMARY"
+
+  reconcile:
+    needs: inventory
+    if: needs.inventory.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.inventory.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate permanent production shell
+        run: python scripts/studio_video_factory.py validate-shell --video-id "${{ matrix.video_id }}"
+      - name: Report execution boundary
+        run: |
+          {
+            echo "## ${{ matrix.video_id }}"
+            echo "- Shell: ${{ matrix.shell_path }}"
+            echo "- Metadata contract: validated"
+            echo "- Rendering / voice / YouTube / deletion: not executed by this metadata-only controller"
+            echo "- Specialized media adapters remain to be connected and tested."
+          } >> "$GITHUB_STEP_SUMMARY"
