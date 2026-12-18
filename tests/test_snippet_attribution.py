@@ -42,6 +42,19 @@ class SnippetAttributionTests(unittest.TestCase):
         with self.assertRaises(Exception):
             validate_snippet(record, SCHEMA)
 
+    def test_explicit_author_assertion_is_valid(self):
+        record = base_record()
+        record["attribution"] = {
+            "assessment_state":"attributed",
+            "assertions":[{
+                "agent_ref":{"ref_type":"PERSON","ref_id":"person:fixture"},
+                "role":"author",
+                "basis":"explicit_source_statement",
+                "confidence":"high"
+            }]
+        }
+        validate_snippet(record, SCHEMA)
+
     def test_legacy_code_cannot_be_snippet_identity(self):
         record = base_record()
         record["attribution"] = {
@@ -49,6 +62,7 @@ class SnippetAttributionTests(unittest.TestCase):
             "legacy_author_refs":[{
                 "system_namespace":"legacy",
                 "code_value":"SNP-TST-000001",
+                "semantic_status":"verified",
                 "source_ref":{"ref_type":"OTHER","ref_id":"fixture:source"}
             }]
         }
