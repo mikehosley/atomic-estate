@@ -1,0 +1,98 @@
+{
+  "response_series_id": "RS-LEARNER-HELP",
+  "version": "1.0.0",
+  "status": "approved",
+  "trigger_contract": {
+    "accepted_signal_types": [
+      "learner.help.requested"
+    ],
+    "subject_types": [
+      "SNIPPET"
+    ],
+    "intention_verbs": [
+      "respond"
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "classify",
+      "processor_contract_ref": "processor://learner-intent-classifier/v1",
+      "input_contract_ref": "contract://snippet/v1",
+      "on_success": [
+        "select_instruction"
+      ],
+      "on_failure": [
+        "human_review"
+      ],
+      "retry": {
+        "max_attempts": 2,
+        "backoff_seconds": 30,
+        "retryable_reason_codes": [
+          "TEMPORARY_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "step_id": "select_instruction",
+      "processor_contract_ref": "processor://instruction-router/v1",
+      "input_contract_ref": "contract://instruction-request/v1",
+      "on_success": [
+        "deliver"
+      ],
+      "on_failure": [
+        "human_review"
+      ]
+    },
+    {
+      "step_id": "deliver",
+      "processor_contract_ref": "processor://instruction-delivery/v1",
+      "input_contract_ref": "contract://instruction-response/v1",
+      "on_success": [],
+      "on_failure": [
+        "human_review"
+      ]
+    },
+    {
+      "step_id": "human_review",
+      "processor_contract_ref": "processor://human-review-queue/v1",
+      "input_contract_ref": "contract://review-item/v1",
+      "on_success": [],
+      "on_failure": []
+    }
+  ],
+  "transition_policy": {
+    "allowed_transitions": [
+      {
+        "from": "received",
+        "to": "accepted",
+        "signal_type": "execution.accepted"
+      },
+      {
+        "from": "accepted",
+        "to": "completed",
+        "signal_type": "execution.completed"
+      }
+    ],
+    "terminal_states": [
+      "completed",
+      "failed",
+      "cancelled",
+      "quarantined",
+      "expired"
+    ],
+    "max_concurrent_steps": 2,
+    "max_total_attempts": 5
+  },
+  "safety_controls": {
+    "authorization_required": true,
+    "rights_check_required": true,
+    "privacy_check_required": true,
+    "learner_safety_check_required": true,
+    "fail_closed": true
+  },
+  "audit_policy": {
+    "append_only": true,
+    "record_inputs": true,
+    "record_outputs": true
+  }
+}
