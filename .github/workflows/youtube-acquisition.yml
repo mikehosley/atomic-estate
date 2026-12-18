@@ -34,6 +34,10 @@ jobs:
           python-version: "3.12"
       - name: Install acquisition dependency
         run: python -m pip install -r acquisition/youtube/requirements.txt
+      - name: Compile and test acquisition contract
+        run: |
+          python -m py_compile acquisition/youtube/scripts/youtube_acquire.py
+          python -m unittest discover -s acquisition/youtube/tests -v
       - name: Run bounded metadata acquisition
         env:
           QUERIES: ${{ inputs.queries }}
