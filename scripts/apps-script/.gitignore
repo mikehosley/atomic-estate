@@ -1,0 +1,17 @@
+# Google clasp credentials and local auth
+.clasprc.json
+**/.clasprc.json
+.claspignore.local
+.env
+.env.*
+*.pem
+*.p12
+*.key
+
+# Local runtime and secret exports
+node_modules/
+.DS_Store
+*.log
+script-properties*.json
+*secrets*
+*credentials*
