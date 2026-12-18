@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:atomic-estate:schema:response-series:0.1.0",
+  "title": "Atomic Response Series Definition and Instance",
+  "description": "A versioned workflow definition and its execution policy. Origination signals select a definition; execution signals report each transition.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "response_series_id",
+    "version",
+    "status",
+    "trigger_contract",
+    "steps",
+    "transition_policy",
+    "safety_controls",
+    "audit_policy"
+  ],
+  "properties": {
+    "response_series_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "approved",
+        "active",
+        "suspended",
+        "retired"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "trigger_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "accepted_signal_types",
+        "subject_types",
+        "intention_verbs"
+      ],
+      "properties": {
+        "accepted_signal_types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "subject_types": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "intention_verbs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "preconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "deduplication_window_seconds": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "step_id",
+          "processor_contract_ref",
+          "input_contract_ref",
+          "on_success",
+          "on_failure"
+        ],
+        "properties": {
+          "step_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "processor_contract_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "input_contract_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "schedule": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "delay_seconds": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "not_before": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "deadline": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "on_success": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "on_failure": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "retry": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "max_attempts": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "backoff_seconds": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "retryable_reason_codes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "branch_rules": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "condition_ref",
+                "target_step_ids"
+              ],
+              "properties": {
+                "condition_ref": {
+                  "type": "string"
+                },
+                "target_step_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "human_approval_required": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    },
+    "transition_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allowed_transitions",
+        "terminal_states"
+      ],
+      "properties": {
+        "allowed_transitions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "from",
+              "to",
+              "signal_type"
+            ],
+            "properties": {
+              "from": {
+                "type": "string"
+              },
+              "to": {
+                "type": "string"
+              },
+              "signal_type": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "terminal_states": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "completed",
+              "failed",
+              "cancelled",
+              "quarantined",
+              "expired"
+            ]
+          }
+        },
+        "max_concurrent_steps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_total_attempts": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "safety_controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authorization_required",
+        "rights_check_required",
+        "privacy_check_required",
+        "fail_closed"
+      ],
+      "properties": {
+        "authorization_required": {
+          "const": true
+        },
+        "rights_check_required": {
+          "type": "boolean"
+        },
+        "privacy_check_required": {
+          "type": "boolean"
+        },
+        "learner_safety_check_required": {
+          "type": "boolean"
+        },
+        "fail_closed": {
+          "const": true
+        },
+        "prohibited_actions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "audit_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "append_only",
+        "record_inputs",
+        "record_outputs"
+      ],
+      "properties": {
+        "append_only": {
+          "const": true
+        },
+        "record_inputs": {
+          "const": true
+        },
+        "record_outputs": {
+          "const": true
+        },
+        "retention_policy_ref": {
+          "type": "string"
+        }
+      }
+    },
+    "owner_ref": {
+      "type": "string"
+    },
+    "approval_ref": {
+      "type": "string"
+    },
+    "effective_from": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "effective_to": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
