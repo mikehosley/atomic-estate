@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.example/schemas/thumbnail-job.schema.json",
+  "title": "Atomic Estate Thumbnail Job",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "job_id",
+    "video_packet_id",
+    "video_packet_version",
+    "series",
+    "lesson_title",
+    "grade",
+    "destination",
+    "canvas",
+    "brief",
+    "visual_assets",
+    "rights_status",
+    "privacy_status",
+    "state",
+    "variants"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "video_packet_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "video_packet_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "series": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lesson_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "grade": {
+      "type": "string",
+      "minLength": 1
+    },
+    "destination": {
+      "type": "string",
+      "enum": [
+        "youtube",
+        "course_platform",
+        "internal_preview"
+      ]
+    },
+    "canvas": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "width",
+        "height",
+        "format"
+      ],
+      "properties": {
+        "width": {
+          "const": 1280
+        },
+        "height": {
+          "const": 720
+        },
+        "format": {
+          "type": "string",
+          "enum": [
+            "png",
+            "jpeg"
+          ]
+        }
+      }
+    },
+    "brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "objective",
+        "headline",
+        "focal_concept",
+        "composition",
+        "mobile_legibility_check"
+      ],
+      "properties": {
+        "objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "headline": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 48
+        },
+        "focal_concept": {
+          "type": "string",
+          "minLength": 1
+        },
+        "composition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mobile_legibility_check": {
+          "type": "boolean"
+        }
+      }
+    },
+    "visual_assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "origin",
+          "usage_scope"
+        ],
+        "properties": {
+          "asset_id": {
+            "type": "string"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "original",
+              "ai_generated",
+              "licensed"
+            ]
+          },
+          "usage_scope": {
+            "type": "string"
+          },
+          "license_evidence": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "cleared",
+        "blocked"
+      ]
+    },
+    "privacy_status": {
+      "type": "string",
+      "enum": [
+        "no_identifiable_learners",
+        "consent_documented",
+        "blocked"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "DESIGN_REVIEW",
+        "RIGHTS_REVIEW",
+        "APPROVED",
+        "RENDERED",
+        "QA_PASSED",
+        "ATTACHED_TO_VIDEO",
+        "BLOCKED"
+      ]
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "variant_id",
+          "hypothesis"
+        ],
+        "properties": {
+          "variant_id": {
+            "type": "string"
+          },
+          "hypothesis": {
+            "type": "string"
+          },
+          "export_path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
