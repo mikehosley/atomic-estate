@@ -286,7 +286,11 @@
             "SUBSTRATE",
             "POLICY",
             "RESPONSE_SERIES",
-            "OTHER"
+            "OTHER",
+            "PERSON",
+            "ORGANIZATION",
+            "AGENT",
+            "CONTRIBUTOR"
           ]
         },
         "ref_id": {
