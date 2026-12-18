@@ -37,8 +37,23 @@
         "atoms/ contains 511 descendant entries.",
         "containers/ contains 384 descendant entries.",
         "Current architecture documents one canonical Atom ID and forbids duplicate skill/node identity.",
-        "A sampled atom/container pair reuses WA1ELAI1 as atom id, container id, and framework code; requires adjudication."
-      ]
+        "A sampled legacy Atom-path record and its corresponding container both use WA1ELAI1 in the id field; this is a curriculum-code label collision, not a canonical Atom-registry duplicate."
+      ],
+      "atom_registry_snapshot": {
+        "registry_path": "index/atom-address-registry-2026-12-17.json",
+        "unique_atom_ids": 1022,
+        "records": 1022,
+        "physical_record_counts": {
+          "source_native_markdown": 368,
+          "canonical_scsa_y10_markdown": 29,
+          "canonical_scsa_y1_y9_mirror_markdown": 275,
+          "structured_lexical_json": 627
+        },
+        "unresolved_identity_conflicts": [
+          "WA10ELAW1(a)",
+          "WA10ELAW1(b)"
+        ]
+      }
     },
     {
       "repository": "mikehosley/atomic-estate-workshop",
