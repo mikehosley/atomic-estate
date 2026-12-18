@@ -59,10 +59,10 @@ class StudioSubstrateMinerTests(unittest.TestCase):
             {"images": [{"resource": {"service": {"@id": "https://www.qdl.qa/iiif/a"}}}]},
             {"images": [{"resource": {"service": {"@id": "https://www.qdl.qa/iiif/b"}}}]}
         ]}]}
-        download_asset.side_effect = [
-            {"content_acquired": True, "content_path": "/tmp/page-1.jpg", "content_sha256": "a"*64, "content_bytes": 123},
-            {"content_acquired": True, "content_path": "/tmp/page-2.jpg", "content_sha256": "b"*64, "content_bytes": 456}
-        ]
+        def fake_download(url, target, allowed_hosts, max_bytes=0):
+            return {"content_acquired": True, "content_path": str(target),
+                    "content_sha256": "a"*64, "content_bytes": 123}
+        download_asset.side_effect = fake_download
         source = {"source_id": "qdl-arabic-math", "pilot_pages_per_record": 2, "seed_records": [{
             "record_id": "test", "title": "Arabic arithmetic", "record_url": "https://www.qdl.qa/record",
             "manifest_url": "https://www.qdl.qa/manifest", "subjects": ["arithmetic"],
