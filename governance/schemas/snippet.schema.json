@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:atomic-estate:schema:snippet:0.1.0",
+  "$id": "urn:atomic-estate:schema:snippet:0.2.0",
   "title": "Atomic Taxonomy Snippet",
-  "description": "A first-class typed and addressable object. A snippet is not automatically an Atom, Asset, executable command, or message.",
+  "description": "A first-class typed and addressable object with explicit attribution assessment. A snippet is not automatically an Atom, Asset, executable command, or message.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -11,7 +11,8 @@
     "schema_version",
     "status",
     "created_at",
-    "payload_ref"
+    "payload_ref",
+    "attribution"
   ],
   "properties": {
     "snippet_id": {
@@ -212,6 +213,51 @@
     },
     "payload_metadata": {
       "type": "object"
+    },
+    "attribution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assessment_state"
+      ],
+      "properties": {
+        "assessment_state": {
+          "type": "string",
+          "enum": [
+            "attributed",
+            "unattributed",
+            "unknown",
+            "disputed"
+          ]
+        },
+        "assertions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/attribution_assertion"
+          }
+        },
+        "legacy_author_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/legacy_author_ref"
+          }
+        },
+        "inherited_from": {
+          "$ref": "#/$defs/typed_ref"
+        },
+        "inheritance_rule_ref": {
+          "type": "string"
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/typed_ref"
+          }
+        },
+        "assessment_note": {
+          "type": "string"
+        }
+      }
     }
   },
   "$defs": {
@@ -249,6 +295,98 @@
         },
         "version": {
           "type": "string"
+        }
+      }
+    },
+    "legacy_author_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "system_namespace",
+        "code_value",
+        "source_ref"
+      ],
+      "properties": {
+        "system_namespace": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code_value": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Exact opaque legacy value. Preserve original spelling and formatting; do not parse or normalize until the source specification is verified."
+        },
+        "source_ref": {
+          "$ref": "#/$defs/typed_ref"
+        },
+        "source_locator": {
+          "type": "string"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "semantic_status": {
+          "type": "string",
+          "enum": [
+            "unverified",
+            "verified",
+            "ambiguous",
+            "disputed",
+            "retired"
+          ]
+        }
+      }
+    },
+    "attribution_assertion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agent_ref",
+        "role",
+        "basis"
+      ],
+      "properties": {
+        "agent_ref": {
+          "$ref": "#/$defs/typed_ref"
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "basis": {
+          "type": "string",
+          "enum": [
+            "explicit_source_statement",
+            "legacy_code_resolution",
+            "contractual_record",
+            "editorial_record",
+            "self_asserted",
+            "other"
+          ]
+        },
+        "statement": {
+          "type": "string"
+        },
+        "source_ref": {
+          "$ref": "#/$defs/typed_ref"
+        },
+        "confidence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unassessed"
+          ]
+        },
+        "valid_from": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "valid_to": {
+          "type": "string",
+          "format": "date-time"
         }
       }
     }
