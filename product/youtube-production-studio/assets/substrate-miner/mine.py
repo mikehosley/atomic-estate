@@ -144,9 +144,9 @@ def discover_mediawiki(source: dict, query: str, limit: int) -> list[dict]:
     return records
 
 
-def download_asset(url: str, target: Path) -> dict:
+def download_asset(url: str, target: Path, allowed_hosts: set[str]) -> dict:
     parsed = urlparse(url)
-    if parsed.scheme != 'https' or not parsed.hostname:
+    if parsed.scheme != 'https' or (parsed.hostname or '').lower() not in allowed_hosts:
         raise ValueError('Asset URL must be HTTPS')
     response = SESSION.get(url, timeout=TIMEOUT_SECONDS, stream=True)
     response.raise_for_status()
@@ -175,7 +175,7 @@ def discover_commons(source: dict, query: str, limit: int, acquire: bool, output
         if acquire and info.get('url'):
             ext = Path(urlparse(info['url']).path).suffix[:10] or '.bin'
             try:
-                saved = download_asset(info['url'], output/'quarantine'/'commons'/(str(page.get('pageid'))+ext))
+                saved = download_asset(info['url'], output/'quarantine'/'commons'/(str(page.get('pageid'))+ext), {'upload.wikimedia.org'})
                 rec.update(saved)
                 rec['content_path'] = str(Path(saved['content_path']).relative_to(output))
                 rec['rights_status'] = 'QUARANTINED_PD_OR_CC0_CANDIDATE'
@@ -200,7 +200,7 @@ def discover_smithsonian(source: dict, query: str, limit: int, acquire: bool, ou
         if acquire and rec['media_url']:
             ext = Path(urlparse(rec['media_url']).path).suffix[:10] or '.bin'
             try:
-                saved = download_asset(rec['media_url'],output/'quarantine'/'smithsonian'/(slug(str(row.get('id')))+ext))
+                saved = download_asset(rec['media_url'],output/'quarantine'/'smithsonian'/(slug(str(row.get('id')))+ext), {'ids.si.edu','si.edu'})
                 rec.update(saved)
                 rec['content_path'] = str(Path(saved['content_path']).relative_to(output))
                 rec['rights_status'] = 'QUARANTINED_SMITHSONIAN_CC0'
