@@ -47,9 +47,10 @@ Studio production acts on instructions from the American publishing operation. T
 - No separate human, AI, department, or regional boards.
 - Messages use ordinary language and one message identity and status across Markdown and JSON representations.
 - The message schema now requires business function, decision owner, plain-language subject, action, and next step.
-- Board rules: `ops/message-routing/BOARD.md`.
+- Generated board view: `ops/message-routing/BOARD.md`.
+- Human board rules: `ops/message-routing/BOARD_RULES.md`.
 - Routing rules: `ops/message-routing/ROUTING_CONTRACT.md`.
-- AT-MSG-001 implementation is in progress on branch feat/at-msg-001-control-plane. The first slice adds workers.json, engine.py, events.jsonl, a generated BOARD.md, tests, and GitHub Actions validation/reconciliation. CI has not yet been verified; no automatic external delivery is claimed.
+- AT-MSG-001 implementation is in progress on branch feat/at-msg-001-control-plane. The first slice adds workers.json, engine.py, events.jsonl, a generated BOARD.md, tests, and GitHub Actions validation/reconciliation. CI run 50428376289 (push) passed compilation, 11 unit tests, and generated-board verification; PR validation run 50428380465 passed the same tests plus base-branch queue/event transition checks. The PR remains open; no automatic external delivery is claimed.
 
 ## Shared board signal-quality rule
 
