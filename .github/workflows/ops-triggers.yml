@@ -1,5 +1,9 @@
 name: AT-OPS-001 Trigger Control
 on:
+  push:
+    paths: ["ops/triggers/**", ".github/workflows/ops-triggers.yml"]
+  pull_request:
+    paths: ["ops/triggers/**", ".github/workflows/ops-triggers.yml", "ops/message-routing/**"]
   repository_dispatch:
     types: [MESSAGE_RECEIVED, FILE_RECEIVED, ATOM_REQUESTED, VOICE_REQUESTED, AUDIT_PASSED, PRODUCTION_COMPLETED]
   workflow_run:
