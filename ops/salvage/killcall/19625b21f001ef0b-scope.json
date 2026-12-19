@@ -1,0 +1,170 @@
+{
+  "status": "candidate-extraction",
+  "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+  "atoms": [
+    {
+      "candidate_id": "KC-SOW-001",
+      "key": "multi-format-intake",
+      "statement": "Normalize JSON, CSV and XML inputs",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-002",
+      "key": "ocn-format",
+      "statement": "Validate operating company number syntax",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-003",
+      "key": "ocn-registry",
+      "statement": "Cross-check operator identifiers against authoritative registries",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-004",
+      "key": "historical-risk",
+      "statement": "Use historical observations as risk features",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-005",
+      "key": "live-risk",
+      "statement": "Update risk using current behavior",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-006",
+      "key": "hybrid-scoring",
+      "statement": "Combine explicit rules with statistical scoring",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-007",
+      "key": "threshold-admin",
+      "statement": "Allow authorized administrators to revise thresholds",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-008",
+      "key": "heuristic-tuning",
+      "statement": "Evaluate proposed rule changes against new evidence before approval",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-009",
+      "key": "manual-override",
+      "statement": "Provide authenticated human intervention",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-010",
+      "key": "decision-context",
+      "statement": "Record score and context with each intervention",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-011",
+      "key": "alert-channel",
+      "statement": "Route alerts through configurable delivery channels",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-012",
+      "key": "risk-query",
+      "statement": "Expose risk assessment through a service interface",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-013",
+      "key": "latency-budget",
+      "statement": "Measure end-to-end processing latency",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-014",
+      "key": "model-replacement",
+      "statement": "Update models independently of service lifecycle",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-015",
+      "key": "audit-coverage",
+      "statement": "Record ingestion, scoring and intervention decisions",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    },
+    {
+      "candidate_id": "KC-SOW-016",
+      "key": "operator-dashboard",
+      "statement": "Expose current risk, alerts and authorized controls",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b",
+      "maturity": "historical-requirement",
+      "integration": "pending-reconciliation"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Screen counterparties before onboarding using relevant verified evidence.",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b"
+    },
+    {
+      "statement": "Evaluate competing products through demonstrations before committing to architecture.",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b"
+    },
+    {
+      "statement": "Treat regulatory compliance as an explicit acceptance requirement, not an assumed property.",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b21f001ef0b"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Source ends mid architecture section; forwarded marketing is third-party claim, not verified evidence.",
+    "No automatic call intervention authorized; risk scores are not proof of fraud.",
+    "Attachments not examined; canonical deduplication pending."
+  ]
+}
