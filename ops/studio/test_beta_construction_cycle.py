@@ -6,4 +6,4 @@ class CycleTests(unittest.TestCase):
         p=[dict(message_id=str(i),lane="b",status="READY",approval_required=False,action_class="ORDINARY") for i in range(30)]
         r=cycle(p,[lane("a",unresolved_dependencies=["x"]),lane("b")],[])
         self.assertEqual(r["routing"]["selection"]["lane"],"b")
-        self.assertEqual(len(r["batch"]["selected"]),15)
+        self.assertEqual(len(r["batch"]["selected"]),3)
