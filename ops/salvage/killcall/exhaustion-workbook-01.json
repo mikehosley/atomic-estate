@@ -1,0 +1,82 @@
+{
+  "source": "1973732448a09028",
+  "attachment": "Test Block list for KillCall Library.xlsx",
+  "status": "source-inspected",
+  "supersedes_limitation": "1973732448a09028-test-library.json attachment unavailable; actual workbook retrieved and inspected",
+  "atoms": [
+    {
+      "id": "KC-EXH-WB-01",
+      "key": "precedence",
+      "purpose": "Evaluate typed rules in explicitly declared order",
+      "acceptance": "Multiple matches resolve according to versioned policy; ambiguity fails closed.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-02",
+      "key": "typed-domain",
+      "purpose": "Match identifiers only within their declared domain",
+      "acceptance": "Identical strings in different domains cannot cross-match.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-03",
+      "key": "effective-date",
+      "purpose": "Gate rules by effective date",
+      "acceptance": "Future rules cannot activate; define timezone and boundary.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-04",
+      "key": "missing-expiry",
+      "purpose": "Distinguish unspecified expiry from explicitly indefinite validity",
+      "acceptance": "Missing expiry never silently becomes permanent.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-05",
+      "key": "creation-time",
+      "purpose": "Preserve creation time independently of effective time",
+      "acceptance": "Backdated effective date retains actual creation timestamp.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-06",
+      "key": "response-map",
+      "purpose": "Map category to outcome code",
+      "acceptance": "Different categories may share code; preserve matched category separately.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-07",
+      "key": "evidence-note",
+      "purpose": "Associate contextual evidence with reference record",
+      "acceptance": "Evidence notes remain attributable and are not treated as proof.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    },
+    {
+      "id": "KC-EXH-WB-08",
+      "key": "category-schema",
+      "purpose": "Validate fields according to category",
+      "acceptance": "Missing required fields and ambiguous phrase semantics flagged before activation.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate",
+      "target": "ops/message-routing and ops/validators"
+    }
+  ],
+  "overlap": "Compare expiry and response mapping with existing KC-DEEP-015, KC-TEST-3 and prior reference-expiration candidates; do not count as unique until reconciled.",
+  "limitations": "Workbook is historical test data, not executable implementation. No identifiers or original data copied. No activation."
+}
