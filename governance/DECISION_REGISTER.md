@@ -41,8 +41,8 @@ This register records durable operating decisions. Add new entries; do not silen
 
 ## DEC-AT-005 — Continuous work; two consolidated reporting checkpoints
 
-- **Status:** ACTIVE
-- **Decision:** The user may initiate, redirect, or approve work at any time. Authorized automation and workers should advance tasks between the 4:00 AM and 4:00 PM Asia/Phnom_Penh reporting checkpoints.
+- **Status:** SUPERSEDED IN PART by DEC-AT-008
+- **Decision:** The user may initiate, redirect, or approve work at any time. Authorized automation and workers should advance tasks between the 4:00 AM and 4:00 PM reporting checkpoints.
 - **Rationale:** Reporting times should reduce interruption, not restrict operating hours.
 - **Consequences:** Consolidate routine reporting at the two checkpoints; surface urgent blockers or approvals promptly. Do not imply that scheduled reports alone provide a continuously running worker.
 
@@ -60,6 +60,21 @@ This register records durable operating decisions. Add new entries; do not silen
 - **Rationale:** Historical context must not be mistaken for current work. Example: W1-VERIFY-001 must not continue to be reported as open if it has been superseded.
 - **Evidence note:** The user identified W1-VERIFY-001 as a stale example. The exact replacement identifier and superseding evidence have not yet been verified in this repository; do not invent them.
 - **Consequences:** Queue reconciliation is required during worker boot. Old chat messages cannot reopen a superseded task.
+
+## DEC-AT-008 — Three business clocks and one global publishing operation
+
+- **Status:** ACTIVE
+- **Date:** 2026-12-19
+- **Supersedes:** The location-specific reporting label in DEC-AT-005. The two daily reporting checkpoints remain in force.
+- **Decision:** Atomic Taxonomy operates through three distinct business clocks and one shared message board:
+  1. **American publishing clock — Eastern Time, New York and Detroit:** owns editorial direction, publishing priorities, studio instructions, YouTube release priorities, and acceptance of publishing deliverables.
+  2. **Holding company clock — Pacific Time, Los Angeles:** owns holding company oversight, advisory board matters, subsidiary reporting, business performance, and strategic decisions.
+  3. **Asia operative and clearinghouse desk — Asia operations time:** receives and routes instructions, coordinates execution, tracks work, checks outputs, manages handoffs, and prepares the two daily reports.
+- **Reporting decision:** The 4:00 AM Asia operations desk report is the American evening wrap. The 4:00 PM Asia operations desk report is the American morning orientation, leading with verified studio and YouTube production outputs available to New York and Detroit.
+- **Studio direction:** Studio production acts on American publishing instructions. The studio does not independently invent publishing priorities or release decisions.
+- **Time handling:** Store event times in UTC and display them in Eastern Time (`America/New_York`), Pacific Time (`America/Los_Angeles`), and Asia operations time (`Asia/Phnom_Penh`). The Asia desk is named by its operating function, not by a city-clock label. Apply daylight saving changes automatically to American clock displays.
+- **Rationale:** A global publishing operation needs clear ownership across publishing, holding company governance, and daily execution. The Asia desk must operate as the clearinghouse rather than a separate publisher or a passive reporting location.
+- **Consequences:** One message board serves the operator, publishing operation, holding company, studio, Asia desk, and AI workers. The two reports are standardized in `ops/reports/`. A production output marked ready for review is not automatically approved for publication.
 
 ## Change control
 
