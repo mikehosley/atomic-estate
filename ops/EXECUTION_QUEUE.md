@@ -14,6 +14,10 @@
 - Queue updates are durable GitHub changes, not chat-only status.
 - The operator, publishing operation, holding company, studio, Asia operations desk, and AI workers use one shared message board. Do not create separate boards.
 
+## Executive closeout window
+
+The Los Angeles holding company clock remains available for approximately three additional business hours after the New York publishing day closes on most business days. It closes open business from New York, reviews escalations, and handles executive decisions reserved to authorized humans. Capital outlay, budgets, major purchases, hiring, and commercial commitments must be presented with the amount, business reason, alternatives, impact, and required decision. AI workers may prepare analysis but cannot approve spending or make reserved human decisions. The Asia desk records the decision and routes the approved action.
+
 ## Active queue
 
 | Priority | ID | Action / expected outcome | Execution route | Status | Acceptance evidence |
