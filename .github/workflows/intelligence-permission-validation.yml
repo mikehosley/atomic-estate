@@ -1,0 +1,21 @@
+name: Intelligence Permission Contract
+on:
+  push:
+    paths: ["ops/intelligence/**", "ops/message-routing/workers.json", ".github/workflows/intelligence-permission-validation.yml"]
+  pull_request:
+    paths: ["ops/intelligence/**", "ops/message-routing/workers.json", ".github/workflows/intelligence-permission-validation.yml"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate paired permission registry
+        run: python ops/intelligence/validate_permissions.py
+      - name: Run separation-of-duties tests
+        working-directory: ops/intelligence
+        run: python -m unittest -v
