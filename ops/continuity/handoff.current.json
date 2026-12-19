@@ -12,8 +12,8 @@
   "branch": "feat/ai-provider-continuity-contract",
   "source_commit": "5c8a22c8bc497c93d3796d9df3960c104966df1a",
   "started_at": "2026-12-19T05:19:39Z",
-  "updated_at": "2026-12-19T05:20:15Z",
-  "stop_point": "Cross-provider continuity contract, structured handoff, validator and tests committed. Both continuity-specific CI and integrated governance CI completed successfully. PR #31 remains draft and unmerged.",
+  "updated_at": "2026-12-19T13:00:00Z",
+  "stop_point": "Cross-provider continuity contract, structured handoff, validator and tests committed. The integrated governance-contract-audit workflow is the authoritative CI entry point. PR #31 remains draft and unmerged.",
   "completed": [
     "Read five canonical continuity records and connection registry.",
     "Verified AT-MSG-001 runtime commit states authenticated actor binding is still next.",
@@ -24,10 +24,10 @@
   ],
   "remaining": [
     "Owner review of PR #31 before any merge.",
-    "Authenticated actor binding and enforceable cross-provider claim concurrency remain follow-up implementation work."
+    "Authenticated actor binding and enforceable cross-provider claim concurrency remain separate follow-up work."
   ],
   "blockers": [],
-  "next_action": "Review PR #31 and decide whether to merge the continuity contract; do not merge automatically.",
+  "next_action": "Owner reviews PR #31 and explicitly decides whether to merge; no AI provider may merge it without explicit owner authorization.",
   "evidence": [
     "main@ac7a839ca99eba05120bef493f8184501252c82f",
     "ops/HANDOFF.md",
