@@ -29,7 +29,9 @@
         "DEAD_LETTERED",
         "CANCELLED",
         "LEASE_EXPIRED",
-        "RETRY_RELEASED"
+        "RETRY_RELEASED",
+        "ARTIFACT_SUBMITTED",
+        "QUALITY_AUDIT_PASSED"
       ]
     },
     "occurred_at": {
@@ -218,6 +220,45 @@
       "then": {
         "required": [
           "attempt"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ARTIFACT_SUBMITTED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "action",
+          "artifact_ref",
+          "artifact_version"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "QUALITY_AUDIT_PASSED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "action",
+          "artifact_ref",
+          "artifact_version",
+          "verdict"
         ]
       }
     }
