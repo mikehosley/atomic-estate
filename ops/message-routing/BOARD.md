@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Shared Message Board
 
 **Queue:** atomic-taxonomy-primary  
-**Revision:** 0  
+**Revision:** 1  
 **Messages:** 0 total · 0 active · 0 terminal
 
 Generated from queue.json and events.jsonl. Manual edits fail CI.
