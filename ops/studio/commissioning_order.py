@@ -28,3 +28,12 @@ def next_bench(statuses, changed_dependencies=()):
             return {"bench":bench,"pass":"repair","deferred":deferred}
     return {"bench":None,"pass":"waiting_for_dependency" if deferred else "complete",
             "deferred":deferred}
+
+
+def pass_order(pass_number, reviewed=()):
+    """Every pass starts with engineering and visits every bench once."""
+    if not isinstance(pass_number,int) or pass_number<1:
+        raise ValueError("positive pass number required")
+    if set(reviewed)-set(ORDER):
+        raise ValueError("unknown reviewed bench")
+    return next((bench for bench in ORDER if bench not in reviewed),None)
