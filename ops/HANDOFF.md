@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Worker Handoff
 
 **Last handoff update:** 2026-12-19  
-**Current phase:** Establishing durable AI continuity records and Apps Script migration controls.
+**Current phase:** Build one shared message board for the operator and all AI workers.
 
 ## Boot contract
 
@@ -27,7 +27,9 @@ Then:
 - Browser capture scope is standalone Apps Script projects visible to the authorized account. Container-bound Apps Script projects attached to Sheets or Docs remain outside its discovery scope.
 - No live Workspace capture, complete Workspace script inventory, trigger/deployment audit, or runtime parity is claimed.
 - AssetOS remains **PRESERVE_DO_NOT_RETIRE** and is excluded from forced migration or retirement.
-- CI is verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17). All seven substantive workflow steps passed: compile tooling, syntax-check browser capture utility, test inventory parser, and validate manifest/preservation controls (plus setup/teardown).
+- CI is verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17). All seven substantive workflow steps passed.
+- One shared message board is now the required design for the operator and all AI workers. Its plain-language rules are in `ops/message-routing/BOARD.md`; its structured message and routing records are in `ops/message-routing/`.
+- The board definition is committed, but the live board display and automatic message delivery are not built or tested. Do not claim messages are automatically routed.
 
 ## Supersession check
 
@@ -35,12 +37,15 @@ Then:
 
 ## Next action to resume
 
-**AT-APPS-002 — Verify a safe discovery route for container-bound Apps Script projects.**
+**AT-MSG-001 — Build the shared message board.**
 
 Execution:
-1. Verify the Apps Script API's supported discovery behavior for container-bound projects and what identifiers can be enumerated from parent Sheets/Docs.
-2. Design a read-only, operator-authorized discovery path that records parent container IDs and bound Script IDs without modifying production projects.
-3. Test the approach on a controlled sample before broad inventory.
+1. Choose the simplest GitHub-backed interface that lets the operator and every authorized AI worker read and post to the same board.
+2. Make each message appear in ordinary language, with sender, recipient, requested action, status, next step, and evidence.
+3. Keep one message identity and one status across the readable board and structured records. Do not create separate human and AI versions.
+4. Add validation so the board view and stored message records cannot disagree.
+5. Test posting, accepting, updating, completing, requesting approval, and reporting a blocker.
+6. Only then implement automatic delivery. Do not describe a board display as a delivery service.
 
 ## Close contract
 
