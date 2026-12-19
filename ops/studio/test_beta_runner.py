@@ -20,6 +20,9 @@ class BetaRunnerTests(unittest.TestCase):
         acquire.assert_called_once_with("plugin framework", limit=5)
     def test_acquisition_opt_in(self):
         self.assertEqual(run(self.request("acquisition.github.discover", payload="test"))["status"], "rejected")
+    def test_registered_capabilities(self):
+        names = {tool["name"] for silo in run(self.request("studio.discover"))["output"] for tool in silo["tools"]}
+        self.assertTrue({"studio.echo", "studio.discover", "acquisition.github.discover"}.issubset(names))
     def test_unknown(self):
         self.assertEqual(run(self.request("unknown"))["status"], "rejected")
     def test_live_denied(self):
