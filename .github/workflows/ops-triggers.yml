@@ -1,0 +1,72 @@
+name: AT-OPS-001 Trigger Control
+on:
+  repository_dispatch:
+    types: [MESSAGE_RECEIVED, FILE_RECEIVED, ATOM_REQUESTED, VOICE_REQUESTED, AUDIT_PASSED, PRODUCTION_COMPLETED]
+  workflow_run:
+    workflows: [Message Routing Validation, Curriculum Validation, Voice Ingestion Validation, Cross-Pipeline Provenance Check]
+    types: [completed]
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: at-ops-001-main
+  cancel-in-progress: false
+jobs:
+  intake:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile and test runtime
+        run: |
+          python -m py_compile ops/triggers/dispatcher.py ops/triggers/test_dispatcher.py
+          cd ops/triggers && python -m unittest -v
+      - name: Dispatch repository event
+        if: github.event_name == 'repository_dispatch'
+        env:
+          EVENT_TYPE: ${{ github.event.action }}
+          EVENT_PATH: ${{ github.event_path }}
+        run: |
+          python -c "import json,os; p=json.load(open(os.environ['EVENT_PATH'])); open('/tmp/payload.json','w').write(json.dumps(p.get('client_payload',{})))"
+          python ops/triggers/dispatcher.py dispatch "$EVENT_TYPE" --payload @/tmp/payload.json
+      - name: Convert failed workflow to exception task
+        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure'
+        env:
+          EVENT_PATH: ${{ github.event_path }}
+        run: |
+          python -c "import json,os; w=json.load(open(os.environ['EVENT_PATH']))['workflow_run']; p={'run_id':str(w['id']),'subject':'CI failure: '+w['name'],'summary':'Workflow run failed: '+w['html_url'],'event_id':str(w['id'])}; open('/tmp/payload.json','w').write(json.dumps(p))"
+          python ops/triggers/dispatcher.py dispatch CI_FAILED --payload @/tmp/payload.json
+      - name: Convert expired leases to reconciliation tasks
+        if: github.event_name == 'schedule'
+        run: |
+          python - <<'PY'
+          import json,datetime,pathlib,subprocess,sys
+          q=json.load(open('ops/message-routing/queue.json')); now=datetime.datetime.now(datetime.timezone.utc)
+          for m in q['messages']:
+              lease=m.get('lease',{})
+              if m.get('status')=='LEASED' and lease.get('lease_expires_at'):
+                  expiry=datetime.datetime.fromisoformat(lease['lease_expires_at'].replace('Z','+00:00'))
+                  if expiry < now:
+                      p={'task_id':m['message_id'],'lease_expires_at':lease['lease_expires_at'],'subject':'Expired worker lease: '+m['message_id'],'summary':'Scheduled reconciliation detected an expired lease.'}
+                      pathlib.Path('/tmp/payload.json').write_text(json.dumps(p))
+                      subprocess.run([sys.executable,'ops/triggers/dispatcher.py','dispatch','TASK_OVERDUE','--payload','@/tmp/payload.json'],check=True)
+          PY
+      - name: Validate and regenerate board
+        run: python ops/message-routing/engine.py
+      - name: Commit queue, ledger, board and job shells
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ops/message-routing/queue.json ops/message-routing/events.jsonl ops/message-routing/BOARD.md ops/jobs
+            git commit -m "ops: dispatch triggered work into execution queue"
+            git push origin HEAD:main
+          fi

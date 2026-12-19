@@ -1,9 +1,9 @@
 name: Message Routing Validation
 on:
   push:
-    paths: ["ops/message-routing/**", ".github/workflows/message-routing-validation.yml"]
+    paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml", ".github/workflows/ops-triggers.yml"]
   pull_request:
-    paths: ["ops/message-routing/**", ".github/workflows/message-routing-validation.yml"]
+    paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml"]
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
@@ -27,6 +27,10 @@ jobs:
       - name: Unit tests
         working-directory: ops/message-routing
         run: python -m unittest -v
+      - name: AT-OPS-001 runtime tests
+        run: |
+          python -m py_compile ops/triggers/dispatcher.py ops/triggers/test_dispatcher.py
+          cd ops/triggers && python -m unittest -v
       - name: Validate pull request against base queue and event history
         if: github.event_name == 'pull_request'
         run: python ops/message-routing/engine.py --check-board --base-ref origin/main

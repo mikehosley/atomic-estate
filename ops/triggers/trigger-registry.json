@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "initiative": "AT-OPS-001",
+  "isolated_paths": [
+    "assetos/**",
+    "AssetOS/**"
+  ],
+  "execution_contract": {
+    "queue": "ops/message-routing/queue.json",
+    "event_ledger": "ops/message-routing/events.jsonl",
+    "worker_id": "ai-worker",
+    "note": "Role labels are policy metadata, not authenticated identities; GitHub write permissions remain the authority boundary."
+  },
+  "triggers": {
+    "MESSAGE_RECEIVED": {
+      "source": "repository_dispatch",
+      "handler": "enqueue",
+      "default_role": "operations_controller",
+      "idempotency_key": "message_id",
+      "max_retries": 3,
+      "retry_backoff_sec": 60,
+      "evidence_required": "event_ledger_entry",
+      "business_function": "ASIA_OPERATIONS"
+    },
+    "FILE_RECEIVED": {
+      "source": "repository_dispatch",
+      "handler": "enqueue",
+      "default_role": "research_analyst",
+      "idempotency_key": "sha256",
+      "max_retries": 2,
+      "retry_backoff_sec": 30,
+      "evidence_required": "sha256_manifest",
+      "business_function": "PUBLISHING"
+    },
+    "ATOM_REQUESTED": {
+      "source": "repository_dispatch",
+      "handler": "enqueue",
+      "default_role": "technical_engineer",
+      "idempotency_key": "atom_id",
+      "max_retries": 2,
+      "retry_backoff_sec": 60,
+      "evidence_required": "execution_shell_manifest",
+      "business_function": "PUBLISHING"
+    },
+    "VOICE_REQUESTED": {
+      "source": "repository_dispatch",
+      "handler": "enqueue",
+      "default_role": "operations_controller",
+      "idempotency_key": "job_id",
+      "max_retries": 3,
+      "retry_backoff_sec": 120,
+      "evidence_required": "voice_manifest_sha256",
+      "business_function": "STUDIO"
+    },
+    "CI_FAILED": {
+      "source": "github_actions.workflow_run",
+      "handler": "enqueue",
+      "default_role": "technical_engineer",
+      "idempotency_key": "run_id",
+      "max_retries": 1,
+      "retry_backoff_sec": 0,
+      "evidence_required": "exception_record",
+      "business_function": "ASIA_OPERATIONS"
+    },
+    "TASK_OVERDUE": {
+      "source": "schedule.reconcile",
+      "handler": "enqueue",
+      "default_role": "operations_controller",
+      "idempotency_key": "task_id_and_lease_expiry",
+      "max_retries": 1,
+      "retry_backoff_sec": 0,
+      "evidence_required": "reconciliation_event",
+      "business_function": "ASIA_OPERATIONS"
+    },
+    "AUDIT_PASSED": {
+      "source": "repository_dispatch",
+      "handler": "enqueue",
+      "default_role": "operations_controller",
+      "idempotency_key": "audit_event_id",
+      "max_retries": 2,
+      "retry_backoff_sec": 30,
+      "evidence_required": "stage_transition_event",
+      "business_function": "PUBLISHING"
+    },
+    "PRODUCTION_COMPLETED": {
+      "source": "repository_dispatch",
+      "handler": "enqueue",
+      "default_role": "quality_auditor",
+      "idempotency_key": "artifact_sha256",
+      "max_retries": 2,
+      "retry_backoff_sec": 60,
+      "evidence_required": "verified_artifact_checksum",
+      "business_function": "STUDIO"
+    }
+  }
+}
