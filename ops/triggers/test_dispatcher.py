@@ -45,24 +45,8 @@ class DispatcherTests(unittest.TestCase):
                 self.assertTrue((shell/"outputs").is_dir())
                 self.assertTrue((shell/"evidence").is_dir())
 
-    def test_acknowledgement_uses_message_routing_transitions(self):
-        workers = {"workers":[
-            {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
-            {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
-        ]}
-        queue={"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","updated_at":"2026-12-19T00:00:00Z","revision":0,"messages":[]}
-        with tempfile.TemporaryDirectory() as tmp:
-            root=pathlib.Path(tmp); registry=root/"trigger-registry.json"; registry.write_text(dispatcher.REGISTRY.read_text())
-            q=root/"queue.json"; q.write_text(json.dumps(queue)); w=root/"workers.json"; w.write_text(json.dumps(workers))
-            events=root/"events.jsonl"; board=root/"BOARD.md"; jobs=root/"jobs"
-            with patch.multiple(dispatcher, REGISTRY=registry, QUEUE=q, WORKERS=w, EVENTS=events, BOARD=board, JOBS=jobs):
-                result=dispatcher.dispatch("ATOM_REQUESTED", {"atom_id":"atom-0001"})
-                mid=result["message_id"]
-                leased=dispatcher.acknowledge(mid,"LEASED","ai-worker")
-                completed=dispatcher.acknowledge(mid,"ACKNOWLEDGED","ai-worker","ops/jobs/"+mid+"/evidence/verification.json")
-                self.assertEqual(leased["status"],"LEASED")
-                self.assertEqual(completed["status"],"ACKNOWLEDGED")
-                self.assertEqual(json.loads(q.read_text())["messages"][0]["status"],"ACKNOWLEDGED")
-                self.assertEqual(len(dispatcher.read_events()),3)
+    def test_direct_acknowledgement_fails_closed(self):
+        with self.assertRaisesRegex(ValueError, "direct local acknowledgement disabled"):
+            dispatcher.acknowledge("ATMSG-TEST-0001", "LEASED", "ai-worker")
 
 if __name__=="__main__": unittest.main()
