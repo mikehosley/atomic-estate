@@ -28,15 +28,20 @@ The studio receives production work at the direction of the American publishing 
 **Primary location:** Los Angeles  
 **Responsible function:** Holding company and advisory board
 
-This clock is responsible for:
-- Holding company oversight.
-- Advisory board meetings, papers, decisions, and follow-up.
+This clock is an extended executive decision window after the New York publishing day. On most business days, it remains active for approximately three additional business hours after the New York business day closes. This is an operating target, not a guarantee that a decision-maker is available every day.
+
+It is responsible for:
+- Closing open business carried forward from New York.
+- Reviewing matters escalated by the publishing operation and Asia desk.
+- Advisory board matters, papers, decisions, and follow-up.
 - Subsidiary performance and reporting.
 - Financial and operational review.
-- Business risks, ownership matters, and strategic direction.
-- Accountability for decisions assigned to subsidiary operations.
+- Capital outlay decisions, budget approvals, and other executive decisions reserved to authorized humans.
+- Business risks, ownership matters, strategic direction, and accountability.
 
-The holding company clock governs its own meeting calendar and decision deadlines. It does not replace the publishing clock or the Asia operations desk.
+The Asia desk prepares decision requests with the business reason, amount or commitment, alternatives, impact, recommendation where requested, and the exact approval needed. AI workers may analyze and prepare a request, but may not approve capital expenditure or make a decision reserved to a human.
+
+The holding company clock does not replace the publishing clock or the Asia operations desk. Its extended window is intended to prevent important business from waiting another full day simply because the New York publishing day has ended.
 
 ### Asia operative and clearinghouse desk — Asia operations time
 
