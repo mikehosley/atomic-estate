@@ -8,6 +8,8 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "ops/validators"))
+sys.path.insert(0, str(ROOT / "ops/control-plane"))
+from managerial_intelligence import executive_metadata
 POLICY_PATH = ROOT / "ops/control-plane/capacity-policy.json"
 EVENTS_PATH = ROOT / "ops/message-routing/events.jsonl"
 EVENT_TYPES = {"opportunity.discovered","opportunity.qualified","opportunity.execution_authorized","opportunity.revenue_verified","opportunity.completed","opportunity.rejected","resource.consumed","cost.recorded"}
@@ -109,6 +111,7 @@ def build_report(policy: Any, raw: str, now: datetime | None = None) -> dict:
 
 def main() -> int:
     report=build_report(json.loads(POLICY_PATH.read_text()),EVENTS_PATH.read_text())
+    report["managerial_intelligence"]=executive_metadata(report)
     rendered=json.dumps(report,indent=2,sort_keys=True)
     print(rendered)
     summary=os.environ.get("GITHUB_STEP_SUMMARY")
