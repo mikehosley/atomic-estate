@@ -1,0 +1,43 @@
+name: Packet Validation
+
+on:
+  pull_request:
+    paths:
+      - "ops/packets/packet.schema.json"
+      - "ops/validators/**"
+      - "ops/control-plane/**"
+      - "ops/dashboard/index.html"
+      - ".github/workflows/packet-validation.yml"
+      - ".github/workflows/bi-reporting-cycle.yml"
+  push:
+    branches: [main]
+    paths:
+      - "ops/packets/packet.schema.json"
+      - "ops/validators/**"
+      - "ops/control-plane/**"
+      - "ops/dashboard/index.html"
+      - ".github/workflows/packet-validation.yml"
+      - ".github/workflows/bi-reporting-cycle.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile validators and reporting code
+        run: python -m compileall -q ops/validators ops/control-plane
+      - name: Check dashboard JavaScript syntax
+        run: |
+          python3 -c "from pathlib import Path; s=Path('ops/dashboard/index.html').read_text(); Path('/tmp/ops-dashboard.js').write_text(s.split('<script>',1)[1].split('</script>',1)[0])"
+          node --check /tmp/ops-dashboard.js
+      - name: Run all operations unit tests
+        run: python -m unittest discover -s ops/validators -p "test_*.py" -v
+      - name: Execute reporting dry run
+        run: python3 ops/control-plane/control_plane.py
