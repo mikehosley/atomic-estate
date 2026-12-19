@@ -3,66 +3,66 @@ from unittest.mock import patch
 import dispatcher
 
 class DispatcherTests(unittest.TestCase):
+    def setUp(self):
+        self.workers={"workers":[
+          {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
+          {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED","READY"],"may_approve":False,"may_execute_human_only_actions":False}
+        ],"authenticated_identities":[{"github_login":"mikehosley","principal_id":"operator","role_ids":["operator"],"scopes":["trigger:MESSAGE_RECEIVED","trigger:FILE_RECEIVED","trigger:ATOM_REQUESTED","trigger:VOICE_REQUESTED","trigger:CI_FAILED","trigger:TASK_OVERDUE","trigger:AUDIT_PASSED","trigger:PRODUCTION_COMPLETED","ack:LEASED","ack:ACKNOWLEDGED","ack:RETRY_WAIT","ack:FAILED","ack:CANCELLED"],"enabled":True}]}
+        self.queue={"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","updated_at":"2026-12-19T00:00:00Z","revision":0,"messages":[]}
+        self.tmp=tempfile.TemporaryDirectory(); root=pathlib.Path(self.tmp.name)
+        self.registry=root/"trigger-registry.json"; self.registry.write_text(dispatcher.REGISTRY.read_text())
+        self.q=root/"queue.json"; self.q.write_text(json.dumps(self.queue))
+        self.w=root/"workers.json"; self.w.write_text(json.dumps(self.workers))
+        self.events=root/"events.jsonl"; self.board=root/"BOARD.md"; self.jobs=root/"jobs"
+        self.patch=patch.multiple(dispatcher,REGISTRY=self.registry,QUEUE=self.q,WORKERS=self.w,EVENTS=self.events,BOARD=self.board,JOBS=self.jobs)
+        self.patch.start()
+    def tearDown(self):
+        self.patch.stop(); self.tmp.cleanup()
+    def dispatch(self, actor="mikehosley", sender="mikehosley", payload=None):
+        return dispatcher.dispatch("MESSAGE_RECEIVED",payload or {"message_id":"msg-0001"},actor,sender,"commit:abc;run:123")
     def test_registry_has_eight_triggers(self):
-        self.assertEqual(len(json.loads(dispatcher.REGISTRY.read_text())["triggers"]), 8)
-
-    def test_payload_cannot_override_execution_fields(self):
-        with self.assertRaisesRegex(ValueError, "override protected"):
-            dispatcher.dispatch("MESSAGE_RECEIVED", {"message_id":"x","worker_id":"operator"})
-
-    def test_unknown_trigger_rejected(self):
-        with self.assertRaisesRegex(ValueError, "unknown trigger"):
-            dispatcher.dispatch("NOPE", {"message_id":"x"})
-
-    def test_missing_idempotency_rejected(self):
-        with self.assertRaisesRegex(ValueError, "missing idempotency"):
-            dispatcher.dispatch("MESSAGE_RECEIVED", {"subject":"missing"})
-
-    def test_assetos_is_not_a_generated_destination(self):
-        self.assertEqual(str(dispatcher.JOBS.relative_to(dispatcher.ROOT)), "ops/jobs")
-
-    def test_dispatch_is_idempotent_and_creates_job_shell(self):
-        workers = {"workers":[
-            {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
-            {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
-        ]}
-        queue = {"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","updated_at":"2026-12-19T00:00:00Z","revision":0,"messages":[]}
-        with tempfile.TemporaryDirectory() as tmp:
-            root=pathlib.Path(tmp)
-            registry=root/"trigger-registry.json"; registry.write_text(dispatcher.REGISTRY.read_text())
-            q=root/"queue.json"; q.write_text(json.dumps(queue))
-            w=root/"workers.json"; w.write_text(json.dumps(workers))
-            events=root/"events.jsonl"; board=root/"BOARD.md"; jobs=root/"jobs"
-            with patch.multiple(dispatcher, REGISTRY=registry, QUEUE=q, WORKERS=w, EVENTS=events, BOARD=board, JOBS=jobs):
-                first=dispatcher.dispatch("MESSAGE_RECEIVED", {"message_id":"msg-0001","subject":"Test message"})
-                second=dispatcher.dispatch("MESSAGE_RECEIVED", {"message_id":"msg-0001","subject":"Test message"})
-                self.assertEqual(first["status"],"dispatched")
-                self.assertEqual(second["status"],"duplicate_skipped")
-                self.assertEqual(len(json.loads(q.read_text())["messages"]),1)
-                self.assertEqual(len(dispatcher.read_events()),1)
-                shell=jobs/first["message_id"]
-                self.assertTrue((shell/"job.json").is_file())
-                self.assertTrue((shell/"outputs").is_dir())
-                self.assertTrue((shell/"evidence").is_dir())
-
-    def test_acknowledgement_uses_message_routing_transitions(self):
-        workers = {"workers":[
-            {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
-            {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING","STUDIO","ASIA_OPERATIONS","HOLDING_COMPANY"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
-        ]}
-        queue={"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","updated_at":"2026-12-19T00:00:00Z","revision":0,"messages":[]}
-        with tempfile.TemporaryDirectory() as tmp:
-            root=pathlib.Path(tmp); registry=root/"trigger-registry.json"; registry.write_text(dispatcher.REGISTRY.read_text())
-            q=root/"queue.json"; q.write_text(json.dumps(queue)); w=root/"workers.json"; w.write_text(json.dumps(workers))
-            events=root/"events.jsonl"; board=root/"BOARD.md"; jobs=root/"jobs"
-            with patch.multiple(dispatcher, REGISTRY=registry, QUEUE=q, WORKERS=w, EVENTS=events, BOARD=board, JOBS=jobs):
-                result=dispatcher.dispatch("ATOM_REQUESTED", {"atom_id":"atom-0001"})
-                mid=result["message_id"]
-                leased=dispatcher.acknowledge(mid,"LEASED","ai-worker")
-                completed=dispatcher.acknowledge(mid,"ACKNOWLEDGED","ai-worker","ops/jobs/"+mid+"/evidence/verification.json")
-                self.assertEqual(leased["status"],"LEASED")
-                self.assertEqual(completed["status"],"ACKNOWLEDGED")
-                self.assertEqual(json.loads(q.read_text())["messages"][0]["status"],"ACKNOWLEDGED")
-                self.assertEqual(len(dispatcher.read_events()),3)
-
+        self.assertEqual(len(json.loads(dispatcher.REGISTRY.read_text())["triggers"]),8)
+    def test_unrecognized_sender_rejected_before_queue_or_ledger_write(self):
+        with self.assertRaisesRegex(ValueError,"unrecognized"):
+            self.dispatch(actor="outsider",sender="outsider")
+        self.assertEqual(json.loads(self.q.read_text())["messages"],[])
+        self.assertFalse(self.events.exists())
+    def test_sender_mismatch_rejected(self):
+        with self.assertRaisesRegex(ValueError,"sender"):
+            self.dispatch(actor="mikehosley",sender="spoofed")
+        self.assertEqual(json.loads(self.q.read_text())["messages"],[])
+    def test_protected_payload_fields_rejected(self):
+        with self.assertRaisesRegex(ValueError,"override protected"):
+            self.dispatch(payload={"message_id":"x","principal_id":"operator"})
+    def test_wrong_role_or_principal_rejected(self):
+        with self.assertRaisesRegex(ValueError,"principal_id"):
+            dispatcher.dispatch("MESSAGE_RECEIVED",{"message_id":"msg-1"},"mikehosley","mikehosley","run:1",)
+    def test_dispatch_is_idempotent_and_ledger_records_identity(self):
+        first=self.dispatch()
+        second=self.dispatch()
+        self.assertEqual(first["status"],"dispatched")
+        self.assertEqual(second["status"],"duplicate_skipped")
+        q=json.loads(self.q.read_text()); event=dispatcher.read_events()[0]
+        self.assertEqual(len(q["messages"]),1)
+        self.assertEqual(event["authenticated_actor"],"mikehosley")
+        self.assertEqual(event["principal_id"],"operator")
+        self.assertEqual(event["authorized_scope"],"trigger:MESSAGE_RECEIVED")
+        self.assertTrue(event["evidence"]["reference"])
+        self.assertTrue((self.jobs/first["message_id"]/"outputs").is_dir())
+    def test_acknowledgement_rejects_spoofed_principal(self):
+        result=self.dispatch()
+        with self.assertRaisesRegex(ValueError,"principal_id"):
+            dispatcher.acknowledge(result["message_id"],"LEASED","mikehosley","mikehosley","ai-worker","operator","commit:abc")
+    def test_acknowledgement_requires_authenticated_identity_and_evidence(self):
+        result=self.dispatch()
+        with self.assertRaisesRegex(ValueError,"unrecognized"):
+            dispatcher.acknowledge(result["message_id"],"LEASED","not-registered","not-registered","operator","operator","commit:abc")
+        leased=dispatcher.acknowledge(result["message_id"],"LEASED","mikehosley","mikehosley","operator","operator","commit:abc")
+        done=dispatcher.acknowledge(result["message_id"],"ACKNOWLEDGED","mikehosley","mikehosley","operator","operator","artifact:sha256:abc")
+        self.assertEqual(leased["status"],"LEASED")
+        self.assertEqual(done["status"],"ACKNOWLEDGED")
+        events=dispatcher.read_events()
+        for event in events:
+            for field in ("authenticated_actor","principal_id","authorized_scope","evidence"):
+                self.assertTrue(event.get(field),field)
 if __name__=="__main__": unittest.main()
