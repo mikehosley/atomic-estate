@@ -50,7 +50,7 @@ Studio production acts on instructions from the American publishing operation. T
 - Generated board view: `ops/message-routing/BOARD.md`.
 - Human board rules: `ops/message-routing/BOARD_RULES.md`.
 - Routing rules: `ops/message-routing/ROUTING_CONTRACT.md`.
-- AT-MSG-001 foundation is merged into main as commit 71bdc726aa109bb591d9813f409f95adbc5cd158. PR validation run 50428477689 passed 11 unit tests, generated-board drift check, and base-branch queue/event checks. Post-merge push CI is pending run 50428547176. No automatic external delivery is claimed.
+- AT-MSG-001 foundation is merged into main as commit 71bdc726aa109bb591d9813f409f95adbc5cd158. PR validation run 50428477689 passed 11 unit tests and base-branch queue/event checks. Post-merge push CI run 50428547176 SUCCESS: compilation, 13 unit tests, previous-commit queue/event transition validation, and generated-board check. No automatic external delivery is claimed.
 
 ## Shared board signal-quality rule
 
