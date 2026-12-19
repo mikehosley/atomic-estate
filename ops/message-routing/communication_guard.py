@@ -2,10 +2,13 @@
 import datetime as dt
 import json
 import re
+import sys
 from pathlib import Path
 import engine
 
 ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT.parent / "control-plane"))
+from managerial_intelligence import classify_authority
 ID = re.compile(r"[A-Z0-9][A-Z0-9._:-]{7,127}")
 SHA = re.compile(r"[0-9a-f]{40}")
 FIXED = {"schema_version":"1.0.0","policy_id":"AT-MGMT-001-COMMUNICATION",
@@ -57,7 +60,7 @@ def plan_notices(policy,queue,workers,events,sent_ids,now):
         if m.get("destination")!="gemini" or m.get("task_ref")!=route["task_ref"]: continue
         worker=next((w for w in workers["workers"] if w["worker_id"]=="gemini"),{})
         if worker.get("kind")!="AI" or worker.get("enabled") is not True or m["business_function"] not in worker.get("business_functions",[]): continue
-        if m.get("action_class")!="ORDINARY" or m.get("approval_required") is not False: continue
+        if classify_authority("authorized_gmail_dispatch",m.get("action_class"),workers)!="AUTOMATIC" or m.get("approval_required") is not False: continue
         if m.get("blocker") or m.get("board_signal") in {"BLOCKED","NEEDS_APPROVAL"}: continue
         if STATES.get(e["event_type"])!=m["status"]: continue
         if engine.parse_time(e["occurred_at"])>now: continue
