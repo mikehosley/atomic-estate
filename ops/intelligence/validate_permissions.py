@@ -16,8 +16,17 @@ def validate(roles_doc, workers_doc):
     if set(by_role) != EXPECTED or len(roles) != len(EXPECTED):
         errors.append("role registry must contain each of the six unique role IDs exactly once")
     workers = {w.get("worker_id"): w for w in workers_doc.get("workers", [])}
+    principals = {p.get("principal_id"): p for p in workers_doc.get("principals", [])}
+    if set(principals) != {"at-ai-worker-01", "mike-hosley"}:
+        errors.append("principal registry must contain shared AI and human operator exactly")
+    if set(principals.get("at-ai-worker-01", {}).get("allowed_roles", [])) != EXPECTED:
+        errors.append("shared AI principal must bind to all six roles")
+    if principals.get("mike-hosley", {}).get("allowed_roles") != ["human_operator"]:
+        errors.append("human principal must be reserved to human_operator")
     for role in roles:
         worker = workers.get(role.get("worker_id"))
+        if role.get("principal_id") != "at-ai-worker-01":
+            errors.append("Layer 1 roles must bind to at-ai-worker-01")
         if not worker or not worker.get("enabled"):
             errors.append(f"{role.get('role_id')}: worker_id must resolve to an enabled worker")
         elif worker.get("kind") != "AI":
@@ -34,6 +43,8 @@ def validate(roles_doc, workers_doc):
         errors.append("mandatory review must require evidence from quality_auditor")
     if set(review.get("roles", [])) != EXPECTED - {"quality_auditor"}:
         errors.append("all non-auditor roles must be subject to auditor review")
+    if roles_doc.get("human_operator", {}).get("principal_id") != "mike-hosley":
+        errors.append("human_operator role must bind to mike-hosley")
     if roles_doc.get("isolation", {}).get("assetos") != "PRESERVE_DO_NOT_RETIRE" or roles_doc.get("isolation", {}).get("excluded") is not True:
         errors.append("AssetOS must remain explicitly excluded")
     if set(roles_doc.get("human_only_approval", [])) != set(workers_doc.get("human_only_actions", [])):
