@@ -43,14 +43,8 @@ def dispatch(trigger, payload):
     write(d/"job.json",job); (d/"README.md").write_text("# Execution shell — "+mid+"\n\nOutputs go in outputs/. Verification records go in evidence/. AssetOS is out of scope. Completion requires an evidence reference in the AT-MSG-001 ledger.\n",encoding="utf-8")
     write(QUEUE,q); append(event); BOARD.write_text(engine.render(q,ev),encoding="utf-8")
     return {"status":"dispatched","message_id":mid,"task_path":path,"queue_revision":q["revision"]}
-def acknowledge(mid,status,actor,evidence=None,error_code=None,error_summary=None):
-    q=read(QUEUE); w=read(WORKERS); ev=read_events(); sys.path.insert(0,str(ROOT/"ops/message-routing")); import engine
-    expiry=(dt.datetime.now(dt.timezone.utc)+dt.timedelta(minutes=60)).replace(microsecond=0).isoformat().replace("+00:00","Z")
-    updated,event=engine.transition(q,w,mid,status,actor,q["revision"],evidence_ref=evidence,lease_expires_at=expiry,error_code=error_code,error_summary=error_summary)
-    errors=engine.validate(updated,w,ev+[event],q,ev)
-    if errors: raise ValueError("AT-MSG-001 rejected acknowledgement: "+"; ".join(errors))
-    write(QUEUE,updated); append(event); BOARD.write_text(engine.render(updated,ev+[event]),encoding="utf-8")
-    return {"status":status,"message_id":mid,"queue_revision":updated["revision"],"evidence_ref":evidence}
+def acknowledge(*args, **kwargs):
+    raise ValueError("direct local acknowledgement disabled; authenticated caller must use claim_transaction")
 def main():
     p=argparse.ArgumentParser(); s=p.add_subparsers(dest="cmd",required=True)
     d=s.add_parser("dispatch"); d.add_argument("trigger"); d.add_argument("--payload",required=True)
