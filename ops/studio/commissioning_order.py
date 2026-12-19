@@ -13,7 +13,9 @@ def next_bench(statuses, changed_dependencies=()):
             if not record.get("evidence_ref"):
                 raise ValueError("verified bench requires evidence")
             continue
-        if status=="blocked":
+        if status in ("blocked","partial"):
+            if status=="partial" and not record.get("evidence_ref"):
+                raise ValueError("partial bench requires usable capability evidence")
             if not record.get("blocker"):
                 raise ValueError("blocked bench requires concrete blocker")
             deferred.append(bench)
