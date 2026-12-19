@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "policy_id": "AT-MGMT-001",
+  "management_functions": [
+    "planning",
+    "organizing",
+    "staffing",
+    "directing",
+    "controlling"
+  ],
+  "intelligence_functions": [
+    "observation",
+    "independent_deliberation",
+    "decision",
+    "execution_verification",
+    "learning",
+    "adaptation"
+  ],
+  "beneficiary_channels": [
+    "family_succession",
+    "humanity",
+    "clients_and_audiences",
+    "founder_legacy",
+    "extended_beneficiaries"
+  ],
+  "authority_mode": "HUMAN_RESERVED",
+  "execution_mode": "AUTHORIZED_CONCURRENT",
+  "reporting_checkpoints": [
+    "04:00",
+    "16:00"
+  ],
+  "timezone": "Asia/Phnom_Penh",
+  "protected_boundary": "PRESERVE_DO_NOT_RETIRE",
+  "metric_status": "EVIDENCE_ONLY",
+  "benchmark": {
+    "hypothetical": true,
+    "assets_usd": 50000000000,
+    "annual_overhead_usd": 1000000,
+    "spending_authority": false
+  }
+}
