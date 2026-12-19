@@ -12,9 +12,10 @@
     "Internal mailbox outbound notice and matching return message independently retrieved through Gmail connector. Return self-reports human-initiated retrieval, not automated polling.",
     "Return reports no direct GitHub access in that provider session. Shared mailbox identity does not authenticate a provider principal.",
     "No direct Gemini or Drive connector exposed in this execution session. Existing routing contract requires authenticated binding before live claims; no route or permission changes made.",
-    "2026-12-19T09:19:32Z: matching RETURN — AT-NET-004 received via Gmail API. Return reports two restricted Drive assets (23,885 and 3,749 bytes); no attachments, no verified payload bytes, no provider-authenticated execution acknowledgement. Mailbox receipt is transport evidence only."
+    "2026-12-19T09:19:32Z: matching RETURN — AT-NET-004 received via Gmail API. Return reports two restricted Drive assets (23,885 and 3,749 bytes); no attachments, no verified payload bytes, no provider-authenticated execution acknowledgement. Mailbox receipt is transport evidence only.",
+    "Owner authorized direct connector deployment. Gmail receipt message ID 1a28d996f43485da corresponds to the existing 09:19:32Z observation; use this immutable ID for deduplication. Scheduled relay configuration uses bounded batches of 20, maximum two conflict retries, deferred rate-limit recovery and acknowledgement after durable commit. Runtime enforcement and private byte retrieval remain unverified."
   ],
-  "next_action": "Automate bounded Gmail return retrieval and deduplication against this job; obtain authorized read-only Drive API access for private byte retrieval and integrity verification. No payload publication, permission changes or execution claim until verified.",
+  "next_action": "Use direct GitHub and Gmail connectors for incremental relay; reconcile acknowledgement against Sent before retrying. Obtain authorized read-only Drive access, verify private bytes and integrity before eligible execution. Preserve existing execution authorization gate.",
   "acceptance": [
     "Provider-authenticated task receipt without human relay",
     "Verified private payload access and integrity",
