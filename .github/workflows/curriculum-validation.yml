@@ -1,0 +1,27 @@
+name: Curriculum Validation
+
+on:
+  push:
+    paths:
+      - "curriculum/**"
+      - ".github/workflows/curriculum-validation.yml"
+  pull_request:
+    paths:
+      - "curriculum/**"
+      - ".github/workflows/curriculum-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-curriculum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile validator
+        run: python3 -m py_compile curriculum/packaging/validate_manifest.py
+      - name: Validate curriculum manifests
+        run: python3 curriculum/packaging/validate_manifest.py
