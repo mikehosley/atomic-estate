@@ -1,0 +1,22 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/1963b964d248639d",
+    "https://mail.google.com/mail/u/0/#all/19646ebfce0c95ad"
+  ],
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Obtain interface clarification directly from the responsible switch engineer before implementation",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/1963b964d248639d",
+        "https://mail.google.com/mail/u/0/#all/19646ebfce0c95ad"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Conceptual SIP code repeats earlier extraction; no new code recovered."
+  ],
+  "integration": "pending-reconciliation"
+}
