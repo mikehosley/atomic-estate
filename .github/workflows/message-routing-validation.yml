@@ -1,7 +1,7 @@
 name: Message Routing Validation
 on:
   push:
-    paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml"]
+    paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml", ".github/workflows/ops-triggers.yml"]
   pull_request:
     paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml"]
   schedule:
