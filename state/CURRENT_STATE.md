@@ -113,12 +113,15 @@ Studio production acts on instructions from the American publishing operation. T
 
 ## Current operating priorities
 
-1. **AT-CURR-PAYLOAD-001 — BLOCKED:** ingest and verify the canonical K–12 curriculum archive. One bounded search across the checked GitHub repositories and Library did not surface the payload; Google Drive is administrator-disabled. The current manifest is still a zero-byte placeholder and has not been changed. Single unblock action: make the archive available through one authorized source location. Do not re-request separate metadata if the archive itself is accessible.
-2. **AT-MSG-001 — IN_PROGRESS:** validate and harden the first GitHub-controlled message-routing implementation slice; then add authenticated operator controls and a separately authorized delivery adapter.
-3. Connect American publishing instructions to studio production requests and verified YouTube delivery packages.
-4. Close the standalone-versus-container-bound Apps Script discovery gap.
-5. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.
-6. Preserve AssetOS independently throughout.
+1. **AT-CONT-003 — ACTIVE:** implement authenticated actor binding using verified runtime identity, not a self-reported worker label. Define the trust boundary, actor-to-provider/session binding, authorization checks, negative tests, and CI evidence.
+2. **AT-CONT-004 — QUEUED:** implement machine-enforced task leases and atomic collision prevention after authenticated actor binding.
+3. **AT-SURFACE-API-001 — QUEUED:** define formal, versioned API contracts for the Compendium surfaces, beginning with the canonical core and proposal boundary. The Compendium architecture document remains PROPOSED until separately approved.
+4. **AT-CURR-PAYLOAD-001 — BLOCKED:** ingest and verify the canonical K–12 curriculum archive. One bounded search across the checked GitHub repositories and Library did not surface the payload; Google Drive is administrator-disabled. The current manifest is still a zero-byte placeholder and has not been changed. Single unblock action: make the archive available through one authorized source location. Do not re-request separate metadata if the archive itself is accessible.
+5. **AT-MSG-001 — IN_PROGRESS:** validate and harden the first GitHub-controlled message-routing implementation slice; then add authenticated operator controls and a separately authorized delivery adapter.
+6. Connect American publishing instructions to studio production requests and verified YouTube delivery packages.
+7. Close the standalone-versus-container-bound Apps Script discovery gap.
+8. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.
+9. Preserve AssetOS independently throughout.
 
 ## Truthfulness rule
 

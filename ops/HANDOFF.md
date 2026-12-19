@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Worker Handoff
 
 **Last handoff update:** 2026-12-19  
-**Current phase:** AT-MSG-001 controlled message board implementation; AT-CURR-PAYLOAD-001 remains parked as BLOCKED.
+**Current phase:** AT-CONT-003 authenticated runtime actor binding; AT-CURR-PAYLOAD-001 remains parked as BLOCKED.
 
 ## Cross-provider continuity contract
 
@@ -53,6 +53,14 @@ Then:
 - The report templates are in `ops/reports/`.
 - The board interface and automatic delivery service are not yet implemented or tested. Do not claim that messages are automatically delivered.
 
+## Foundation merge reconciliation — 2026-12-19
+
+- PR #31 (AT-CONT-002) is merged into `main` at `1143e688ccc25afbf7ed4ad4a6e25dd171f646d0`; Governance Contract Audit run `50450682621` passed on its exact head.
+- PR #30 is squash-merged into `main` at `de62c0096502150bb99fbf46e604229f3bd02eae`; Packet Validation run `50451566631` passed on exact pre-merge head `991c29856b4bcbe6e6b10510890ec68f260f6669`.
+- The PR #30 reporting ledger and entity capacity policy are intentionally empty. No costs, revenue, or entity limits are inferred.
+- `docs/architecture/COMPENDIUM_OS_ARCHITECTURE.md` remains PROPOSED on its separate branch; it is not promoted by these merges.
+- AssetOS remains PRESERVE_DO_NOT_RETIRE and untouched.
+
 ## Other current verified position
 
 - Apps Script governance standard, project manifest, local bulk-capture tooling, and browser-based standalone capture utility exist in the repository.
@@ -68,7 +76,11 @@ Then:
 
 ## Next action to resume
 
-**AT-MSG-001 — Complete CI verification and harden the transition/event enforcement before building the operator interface or delivery adapter.**
+**AT-CONT-003 — Implement authenticated actor binding.** Verify the actual initiating actor from the runtime's authenticated identity context; do not trust a self-reported worker/provider label. Define the identity source and trust boundary first, then implement binding, authorization checks, spoof/mismatch/missing-identity negative tests, and CI. Do not claim authentication based only on a string supplied by the worker.
+
+Queued immediately behind AT-CONT-003:
+1. **AT-CONT-004 —** machine-enforced task leases and atomic collision prevention.
+2. **AT-SURFACE-API-001 —** formal, versioned Compendium surface API contracts. The architecture remains PROPOSED until separately approved.
 
 AT-CURR-PAYLOAD-001 remains BLOCKED and parked. Resume it only when the actual archive becomes accessible through one authorized source location.
 
