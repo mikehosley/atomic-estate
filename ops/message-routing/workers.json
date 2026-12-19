@@ -34,7 +34,8 @@
         "READY"
       ],
       "may_approve": true,
-      "may_execute_human_only_actions": true
+      "may_execute_human_only_actions": true,
+      "principal_id": "mike-hosley"
     },
     {
       "worker_id": "ai-worker",
@@ -54,12 +55,47 @@
         "READY"
       ],
       "may_approve": false,
-      "may_execute_human_only_actions": false
+      "may_execute_human_only_actions": false,
+      "principal_id": "at-ai-worker-01"
     }
   ],
   "notes": [
     "Registry defines policy principals, not authenticated identities; GitHub permissions enforce write authority.",
     "Human-only actions require explicit human approval.",
     "No delivery credentials or external adapter are configured."
+  ],
+  "principals": [
+    {
+      "principal_id": "at-ai-worker-01",
+      "type": "ai_worker",
+      "auth_mode": "shared_github_token",
+      "status": "active",
+      "allowed_roles": [
+        "strategic_analyst",
+        "technical_engineer",
+        "research_analyst",
+        "quality_auditor",
+        "operations_controller",
+        "financial_analyst"
+      ],
+      "can_execute": true,
+      "can_approve_reserved": false,
+      "blocked_paths": [
+        "assetos/**",
+        "AssetOS/**"
+      ]
+    },
+    {
+      "principal_id": "mike-hosley",
+      "type": "human_operator",
+      "auth_mode": "github_owner",
+      "status": "active",
+      "allowed_roles": [
+        "human_operator"
+      ],
+      "can_execute": true,
+      "can_approve_reserved": true,
+      "blocked_paths": []
+    }
   ]
 }
