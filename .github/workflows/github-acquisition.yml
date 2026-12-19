@@ -22,8 +22,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Acquisition regression tests
         run: python3 -m unittest discover -s ops/acquisition -p 'test_*.py'
-      - name: Studio beta regression tests
-        run: python3 -m unittest discover -s ops/studio -p 'test_beta*.py'
+      - name: All Studio regression tests
+        run: python3 -m unittest discover -s ops/studio -p 'test_*.py'
 
       - name: Execute repository dogfood fixture
         run: python3 ops/studio/beta_smoke.py
