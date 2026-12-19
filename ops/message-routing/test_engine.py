@@ -2,7 +2,7 @@ import copy, unittest
 from engine import validate, render, transition
 
 def fixture():
-    workers={"workers":[
+    workers={"principals":[{"principal_id":"at-ai-worker-01","status":"active","allowed_roles":["strategic_analyst","technical_engineer","research_analyst","quality_auditor","operations_controller","financial_analyst"]},{"principal_id":"mike-hosley","status":"active","allowed_roles":["human_operator"]}],"workers":[
       {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
       {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
     ]}
