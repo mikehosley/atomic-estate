@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Atomic Taxonomy Capacity Policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "timezone",
+    "entities"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "timezone": {
+      "const": "Asia/Phnom_Penh"
+    },
+    "entities": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "discovery_ceiling",
+          "backlog_ceiling",
+          "processing_budget_usd",
+          "min_conversion_efficiency",
+          "pause_condition"
+        ],
+        "properties": {
+          "discovery_ceiling": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "backlog_ceiling": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "processing_budget_usd": {
+            "type": "number",
+            "minimum": 0
+          },
+          "min_conversion_efficiency": {
+            "type": "number",
+            "minimum": 0
+          },
+          "pause_condition": {
+            "const": "ANY_CEILING_REACHED"
+          }
+        }
+      }
+    }
+  }
+}

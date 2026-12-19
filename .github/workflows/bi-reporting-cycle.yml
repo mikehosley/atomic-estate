@@ -1,0 +1,24 @@
+name: BI Reporting Cycle
+
+on:
+  schedule:
+    - cron: "0 21 * * *"
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bi-reporting-cycle
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository evidence
+        uses: actions/checkout@v4
+      - name: Generate evidence-only BI report
+        run: python3 ops/control-plane/control_plane.py
