@@ -31,3 +31,7 @@ jobs:
       - name: Execute live public Studio supply discovery
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: python3 ops/acquisition/studio_supply.py
+
+      - name: Execute native Studio worker
+        if: always() && !cancelled()
+        run: python3 ops/studio/native_worker.py
