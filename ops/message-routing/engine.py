@@ -81,6 +81,13 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   et=event.get("event_type")
   if et not in {"ENQUEUED","LEASED","ACKNOWLEDGED","RETRY_SCHEDULED","RETRY_RELEASED","FAILED","DEAD_LETTERED","CANCELLED"}: errors.append(f"{eid}: invalid event_type")
   actor=registry.get(event.get("actor"),{})
+  principal_id=event.get("principal_id"); role_id=event.get("role_id")
+  identities={p["principal_id"]:p for p in workers.get("principals",[])}
+  identity=identities.get(principal_id,{})
+  if not principal_id or not role_id or not event.get("evidence"): errors.append(f"{eid}: principal_id, role_id, and evidence are required")
+  if not identity or identity.get("status")!="active" or role_id not in identity.get("allowed_roles",[]): errors.append(f"{eid}: principal is not authorized for role_id")
+  if event.get("actor")=="operator" and principal_id!="mike-hosley": errors.append(f"{eid}: operator principal mismatch")
+  if event.get("actor")=="ai-worker" and principal_id!="at-ai-worker-01": errors.append(f"{eid}: AI principal mismatch")
   if not actor or not actor.get("enabled"): errors.append(f"{eid}: actor is not an enabled registered worker")
   target={"ENQUEUED":"READY","RETRY_RELEASED":"READY","LEASED":"LEASED","ACKNOWLEDGED":"ACKNOWLEDGED","RETRY_SCHEDULED":"RETRY_WAIT","FAILED":"FAILED","DEAD_LETTERED":"DEAD_LETTER","CANCELLED":"CANCELLED"}.get(et)
   if actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
@@ -105,11 +112,16 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   changed=queue!=old_queue
   if rev!=old_queue.get("revision",0)+(1 if changed else 0): errors.append("revision must increment exactly once for changed queue")
  return errors
-def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None):
+def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None,role_id=None):
  if queue.get("revision")!=expected_revision: raise ValueError(f"stale queue version: expected {expected_revision}, current {queue.get('revision')}")
  registry={w["worker_id"]:w for w in workers.get("workers",[])}
  principal=registry.get(actor)
  if not principal or not principal.get("enabled"): raise ValueError(f"unauthorized or disabled worker: {actor}")
+ principal_id=principal.get("principal_id")
+ role_id=role_id or ("human_operator" if principal.get("kind")=="HUMAN" else "technical_engineer")
+ identities={p["principal_id"]:p for p in workers.get("principals",[])}
+ identity=identities.get(principal_id,{})
+ if not identity or identity.get("status")!="active" or role_id not in identity.get("allowed_roles",[]): raise ValueError("principal is not authorized for role_id")
  updated=copy.deepcopy(queue)
  message=next((m for m in updated.get("messages",[]) if m.get("message_id")==message_id),None)
  if message is None: raise ValueError(f"unknown message_id: {message_id}")
@@ -139,7 +151,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
  updated["revision"]=expected_revision+1
  updated["updated_at"]=occurred_at or utcnow()
  et=event_type_for(before,target)
- event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor}
+ event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor,"principal_id":principal_id,"role_id":role_id,"evidence":evidence_ref or "task_ref:"+message.get("task_ref",{}).get("path","unspecified")}
  if target=="ACKNOWLEDGED": event.update({"acknowledgement":"COMPLETED","evidence_ref":evidence_ref})
  if target in {"FAILED","RETRY_WAIT","DEAD_LETTER"}: event.update({"error_code":error_code or "WORKER_REPORTED_FAILURE","error_summary":error_summary or evidence_ref,"evidence_ref":evidence_ref})
  return updated,event
