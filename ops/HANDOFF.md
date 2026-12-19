@@ -77,7 +77,7 @@ Current manifest `curriculum/manifests/k12-english-core.manifest.json` still poi
 
 **Single unblock action:** the operator must make the canonical archive available through one authorized source location (for example, an accessible GitHub path or enabled storage connection). Once available, the next worker must ingest the actual bytes, calculate SHA-256 and byte size, record canonical URI/version, update the manifest, and run curriculum validation plus cross-pipeline provenance CI. Do not ask separately for hash, size, and URI when the actual archive can be read.
 
-AT-MSG-001 remains READY but is not the active lane. AssetOS remains PRESERVE_DO_NOT_RETIRE and untouched.
+AT-MSG-001 is IN_PROGRESS on feat/at-msg-001-control-plane. The initial commit series does not touch AssetOS; AssetOS remains PRESERVE_DO_NOT_RETIRE. No automatic delivery is live.
 
 ## Close contract
 
