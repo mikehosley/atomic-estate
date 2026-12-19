@@ -1,0 +1,50 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196d0dd447297701",
+    "https://mail.google.com/mail/u/0/#all/196f30af196c9b56"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-VERSION-ALIGNMENT-1",
+      "statement": "Record model and tool versions in collaboration handoffs",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196d0dd447297701",
+        "https://mail.google.com/mail/u/0/#all/196f30af196c9b56"
+      ]
+    },
+    {
+      "candidate_id": "KC-VERSION-ALIGNMENT-2",
+      "statement": "Separate reference-list categories by evidence semantics",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196d0dd447297701",
+        "https://mail.google.com/mail/u/0/#all/196f30af196c9b56"
+      ]
+    },
+    {
+      "candidate_id": "KC-VERSION-ALIGNMENT-3",
+      "statement": "Evaluate synthetic-speech detection independently of speaker recognition",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196d0dd447297701",
+        "https://mail.google.com/mail/u/0/#all/196f30af196c9b56"
+      ]
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Verify collaboration compatibility before exchanging executable work",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196d0dd447297701",
+        "https://mail.google.com/mail/u/0/#all/196f30af196c9b56"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical access claims not verified; no biometric enrollment or recording authorized."
+  ],
+  "integration": "pending-reconciliation"
+}
