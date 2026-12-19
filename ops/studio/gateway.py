@@ -9,6 +9,16 @@ def discover():
     return [{"silo": s["id"], "status": s["status"], "tools": s["tools"]}
             for s in data["silos"]]
 
+def evaluate_candidate(tool):
+    """Admit unfamiliar tools to evaluation, never grant execution authority."""
+    if not isinstance(tool, str) or not tool.strip():
+        return {"status": "rejected", "reason": "Tool name required."}
+    registered = any(t["name"] == tool for s in discover() for t in s["tools"])
+    return {"status": "evaluation_eligible", "tool": tool,
+            "registered": registered, "execution_authorized": False,
+            "criteria": ["verified_utility", "reliability", "latency",
+                         "cost", "integration_friction", "license"]}
+
 def preflight(request):
     if not isinstance(request, dict):
         return {"status": "rejected", "reason": "Submit a JSON object."}
@@ -18,7 +28,8 @@ def preflight(request):
     # Caller-provided identity and scope are not authentication.
     return {"status": "blocked",
             "reason": "Authenticated actor adapter and execution binding required.",
-            "task_id": request["canonical_task_id"]}
+            "task_id": request["canonical_task_id"],
+            "evaluation": evaluate_candidate(request["tool"])}
 
 if __name__ == "__main__":
     import sys
