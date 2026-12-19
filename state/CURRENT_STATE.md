@@ -51,6 +51,14 @@ Studio production acts on instructions from the American publishing operation. T
 - Routing rules: `ops/message-routing/ROUTING_CONTRACT.md`.
 - The live board interface and automatic delivery service are not yet implemented or tested.
 
+## Shared board signal-quality rule
+
+- The common bulletin board is an action and decision interface, not a transcript archive.
+- Every active message has one owner, one action, one status, one next step, and one evidence reference or exact blocker.
+- Missing inputs trigger one bounded authorized discovery pass, followed by either verified execution or one precise blocker and its single owner/action. No repeated requests or unchanged failed searches.
+- Humans and AI workers follow the same rules; detailed content stays in linked records.
+- Durable rule: DEC-AT-009. Operating instructions: ops/message-routing/BOARD.md and ops/message-routing/ROUTING_CONTRACT.md.
+
 ## AI continuity and work controls
 
 - AI workers must boot from current GitHub records, not reconstruct project state from long conversation histories.
