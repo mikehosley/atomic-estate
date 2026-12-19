@@ -21,6 +21,15 @@ Then:
 - Do not treat conversation history as current project truth.
 - Do not repeat a previously attempted inaccessible route when the Connection Registry records it as unavailable.
 
+## Shared board operating rule — DEC-AT-009
+
+- The board is an action/decision interface, not a transcript archive.
+- Every active message has one owner, one action, one status, one next step, and one evidence reference or exact blocker.
+- For missing inputs: perform one bounded search of authorized sources, record results, then either verify and proceed or issue one blocker with the exact missing item and one owner/action. Do not repeat requests or unchanged searches.
+- Humans and AI workers use the same rules. Detailed analysis and logs stay in linked records; update existing message IDs rather than creating duplicates.
+- Bulletin notice: ops/message-routing/notices/2026-12-19-board-signal-rule.md.
+- The live board display and automatic delivery remain unimplemented; this commit establishes operating rules and the bulletin notice only.
+
 ## Global operating model now recorded
 
 - Three business clocks are defined in `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md`:
