@@ -18,6 +18,8 @@ Atomic Taxonomy operates through three business clocks:
 2. **Holding company clock — Pacific Time, Los Angeles.** Owns holding company oversight, advisory board matters, subsidiary reporting, business performance, and strategic decisions.
 3. **Asia operative and clearinghouse desk — Asia operations time.** Receives and routes instructions, coordinates execution, tracks work, checks outputs, manages handoffs, and prepares reports for the American functions.
 
+The Los Angeles holding company clock is also an extended executive decision window. On most business days it remains active for approximately three additional business hours after the New York publishing day closes. It closes open business from New York and handles escalated executive decisions reserved to authorized humans, including capital outlay and budget approvals. AI workers may prepare analysis but cannot approve spending or make decisions reserved to humans. The Asia desk prepares decision requests, records the human decision, and routes approved actions.
+
 The Asia desk is the central coordination and clearinghouse operation. It does not take editorial, commercial, legal, ownership, or holding-company decisions away from their authorized owners.
 
 ### Daily reporting
