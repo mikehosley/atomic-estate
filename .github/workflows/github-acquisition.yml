@@ -84,6 +84,9 @@ jobs:
               results.append({"id":f"{channel}-{i}","exit_code":code,"started_at":started_at,"finished_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"duration_seconds":round(time.monotonic()-started,3)})
           pathlib.Path("channel.json").write_text(json.dumps({"channel":channel,"sha":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"results":results}))
           PY
+      - name: Fail channel immediately on failed fixture evidence
+        run: |
+          python3 -c 'import json; r=json.load(open("channel.json")); assert len(r["results"])==3 and all(x["exit_code"]==0 for x in r["results"])'
       - uses: actions/upload-artifact@v4
         if: always() && !cancelled()
         with:
