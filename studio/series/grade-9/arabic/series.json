@@ -1,0 +1,11 @@
+{
+  "series_id": "k12-grade-9-arabic",
+  "product": "K–12 Masterclass",
+  "grade": "Grade 9",
+  "subject": "Arabic",
+  "state": "SOURCE_INVENTORY_REQUIRED",
+  "lesson_shell_count": 0,
+  "lesson_shells": [],
+  "next_action": "Import the authoritative arabic lesson inventory and instantiate a shell per verified lesson identity.",
+  "guardrail": "Do not invent lesson IDs, titles, objectives, source references or completion status."
+}

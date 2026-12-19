@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y05-WA5ELYC1",
+  "lesson_id": "WA5ELYC1",
+  "lesson_title": "WA5ELYC1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 5",
+  "year": 5,
+  "curriculum_family": "elyc",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-05/elyc/container--year-05--elyc--bank--wa5elyc1.md",
+    "sha256": "63349d40d8b1e7ada294fc652017a9d2b5411f59ef06b0374209ccd0d3017891",
+    "source_document_id": "1Ekfp0AYf_VoG_L7Z4i1wl2McTKDvlALeoFzwJi4_SzA"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

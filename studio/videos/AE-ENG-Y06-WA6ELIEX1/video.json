@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y06-WA6ELIEX1",
+  "lesson_id": "WA6ELIEX1",
+  "lesson_title": "WA6ELIEX1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 6",
+  "year": 6,
+  "curriculum_family": "eliex",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-06/eliex/container--year-06--eliex--bank--wa6eliex1.md",
+    "sha256": "4b6982d53d48c483dbbef4d5976d7fbb3e323e4a9318d7cd5649c17504f72b92",
+    "source_document_id": "1HR9snIsIRQVQSwiE5TzMBj2GhvtdUlp0xrE5QagX_-0"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

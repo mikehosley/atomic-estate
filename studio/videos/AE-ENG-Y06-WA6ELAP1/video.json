@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y06-WA6ELAP1",
+  "lesson_id": "WA6ELAP1",
+  "lesson_title": "WA6ELAP1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 6",
+  "year": 6,
+  "curriculum_family": "elap",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-06/elap/container--year-06--elap--bank--wa6elap1.md",
+    "sha256": "7a7a3ac92505bee105e6c85537c06720e4d4ba42e395f1260daf7dcf826494da",
+    "source_document_id": "1fGVNKgjh7UiNe8EpZlvhX_EYk-r_9CvtP3gF35BBBkc"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

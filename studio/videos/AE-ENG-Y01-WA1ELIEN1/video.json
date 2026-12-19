@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y01-WA1ELIEN1",
+  "lesson_id": "WA1ELIEN1",
+  "lesson_title": "WA1ELIEN1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 1",
+  "year": 1,
+  "curriculum_family": "elien",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-01/elien/container--year-01--elien--bank--wa1elien1.md",
+    "sha256": "355fd998ef6ba17cc1637a7e5943415f4b19fefa9ab34397acf663ce4b262f87",
+    "source_document_id": "1I3dbWfUqRN73PBJGHHE3ta7d__m7RxCoNZqkUkRLSf8"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

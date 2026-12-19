@@ -1,0 +1,82 @@
+{
+  "video_id": "AE-ENG-G12-SCSA-LM9-L25",
+  "lesson_id": "G12:M9-L25",
+  "lesson_title": "G12 lesson M9-L25 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 12",
+  "year": 12,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G12:M9-L25:CAPA:01",
+      "G12:M9-L25:CAPC:01",
+      "G12:M9-L25:CRIT:01",
+      "G12:M9-L25:CRIT:02",
+      "G12:M9-L25:CRIT:03",
+      "G12:M9-L25:CRIT:04",
+      "G12:M9-L25:OBJ:01",
+      "G12:M9-L25:STD:01",
+      "G12:M9-L25:TASK:01",
+      "G12:M9-L25:TASK:02",
+      "G12:M9-L25:TASK:03",
+      "G12:M9-L25:TASK:04",
+      "G12:M9-L25:TASK:05",
+      "G12:M9-L25:TASK:07",
+      "G12:M9-L25:TASK:51",
+      "G12:M9-L25:TASK:52",
+      "G12:M9-L25:TASK:53",
+      "G12:M9-L25:TASK:54",
+      "G12:M9-L25:TASK:55",
+      "G12:M9-L25:TASK:97"
+    ],
+    "anchor_atom_ids": [
+      null
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--capa--carried--m9-l25-capa-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--capc--carried--m9-l25-capc-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--crit--carried--m9-l25-crit-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--crit--carried--m9-l25-crit-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--crit--carried--m9-l25-crit-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--crit--carried--m9-l25-crit-04.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--obj--carried-in-rewrite--m9-l25-obj-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--std--carried-in-rewrite--m9-l25-std-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-01.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-02.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-03.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-04.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-05.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-07.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-51.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-52.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-53.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-54.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-55.md",
+      "canonical/scsa_g10_12/g12/records/lesson-M9-L25/atom--grade-12--lesson-m9-l25--task--carried--m9-l25-task-97.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_ANCHORS",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "20 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "20 occurrence anchors unresolved; blocked pending evidence."
+  ]
+}

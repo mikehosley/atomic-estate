@@ -1,0 +1,46 @@
+{
+  "factory_id": "AE-ENGLISH-PRODUCTION-FACTORY",
+  "model": "rolling_parallel_batches",
+  "lanes": {
+    "assembly_line": [
+      "SOURCE_INTAKE",
+      "CONTENT_ASSEMBLY",
+      "INSTRUCTIONAL_REVIEW",
+      "RIGHTS_REVIEW",
+      "STUDIO_READY"
+    ],
+    "production_factory": [
+      "BATCH_INTAKE",
+      "RECORDING",
+      "EDITING",
+      "CAPTIONING",
+      "THUMBNAIL_STATION",
+      "MEDIA_QA",
+      "RELEASE_READY",
+      "RELEASED"
+    ]
+  },
+  "batch_policy": {
+    "volume_completion_required": false,
+    "minimum_unit": "individually cleared lesson packet",
+    "batch_membership_is_version_pinned": true,
+    "allow_parallel_batch_and_assembly_work": true,
+    "stop_scope": "affected_lesson_or_asset_only_unless_shared_hard_blocker",
+    "require_pre_session_performer_consent": true,
+    "commercial_release_requires_separate_rights_and_media_qa": true
+  },
+  "active_batch": {
+    "batch_id": "AE-ENGLISH-STUDIO-BATCH-001",
+    "packet_ids": [
+      "AE-ENG-Y1-WA1ELAP1-REC-001"
+    ],
+    "scope": "INTERNAL_PILOT_ONLY",
+    "status": "READY_FOR_PRESESSION_CONSENT_AND_RECORDING"
+  },
+  "thumbnail_station": {
+    "station_id": "AE-THUMBNAIL-STATION-001",
+    "status": "OPEN_FOR_BRIEFING",
+    "job_manifest_schema": "studio/thumbnail/thumbnail-job.schema.json",
+    "first_job": "studio/thumbnail/jobs/AE-THUMB-Y1-LESSON-001.json"
+  }
+}

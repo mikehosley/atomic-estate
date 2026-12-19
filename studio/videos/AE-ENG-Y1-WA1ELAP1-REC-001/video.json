@@ -1,0 +1,71 @@
+{
+  "video_id": "AE-ENG-Y1-WA1ELAP1-REC-001",
+  "title": "Break a spoken word into its sounds",
+  "product": "Atomic Estate English Masterclass",
+  "subject": "English",
+  "grade": "Year 1",
+  "lesson_id": "WA1ELAP1",
+  "atom_ids": [
+    "WA1ELAP1"
+  ],
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "commit": "b76d2f94bc11c88dfa562c6dd801d5babc721450",
+    "lesson_packet": "studio/english/packets/WA1ELAP1/packet.json",
+    "script": "studio/english/packets/WA1ELAP1/recording-script.md"
+  },
+  "batch_id": "AE-ENGLISH-STUDIO-BATCH-001",
+  "version": "1.0.0",
+  "state": "STUDIO_READY",
+  "recording_scope": "INTERNAL_PILOT_ONLY",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": {
+      "state": "READY",
+      "path": "script/"
+    },
+    "storyboard": {
+      "state": "READY",
+      "path": "storyboard/"
+    },
+    "recording": {
+      "state": "QUEUED_FOR_PRESESSION_CONSENT",
+      "path": "recording/"
+    },
+    "thumbnail": {
+      "state": "BRIEF_DRAFT",
+      "path": "thumbnail/",
+      "job": "thumbnail/job.json"
+    },
+    "edit": {
+      "state": "NOT_STARTED",
+      "path": "edit/"
+    },
+    "captions": {
+      "state": "SOURCE_TRANSCRIPT_READY",
+      "path": "captions/"
+    },
+    "assets": {
+      "state": "MANIFEST_OPEN",
+      "path": "assets/manifest.json"
+    },
+    "qa": {
+      "state": "PENDING",
+      "path": "qa/"
+    },
+    "release": {
+      "state": "HELD",
+      "path": "release/"
+    }
+  },
+  "media_storage": {
+    "policy": "GitHub stores control records and hashes; binary masters reside in approved object storage or Git LFS.",
+    "binary_assets_created": false
+  },
+  "blockers": [
+    "Performer consent must be recorded before the pilot session.",
+    "Independent instructional sign-off and commercial rights review required before public release.",
+    "Captions and final media QA occur after recording."
+  ],
+  "updated": "2026-12-18"
+}

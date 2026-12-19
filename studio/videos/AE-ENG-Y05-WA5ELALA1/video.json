@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y05-WA5ELALA1",
+  "lesson_id": "WA5ELALA1",
+  "lesson_title": "WA5ELALA1 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 5",
+  "year": 5,
+  "curriculum_family": "elala",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-05/elala/container--year-05--elala--bank--wa5elala1.md",
+    "sha256": "9aaed94b5c8d1a3174e9b34ca292e60b4a91f58b5fcbf9ea1129fee04ea86d22",
+    "source_document_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

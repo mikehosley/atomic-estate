@@ -1,0 +1,22 @@
+name: Video production shells
+on:
+  push:
+    paths:
+      - "studio/videos/**"
+      - "scripts/validate_video_shells.py"
+      - ".github/workflows/video-production-shells.yml"
+  pull_request:
+    paths:
+      - "studio/videos/**"
+      - "scripts/validate_video_shells.py"
+      - ".github/workflows/video-production-shells.yml"
+jobs:
+  validate-video-shells:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate all persistent video shells
+        run: python scripts/validate_video_shells.py

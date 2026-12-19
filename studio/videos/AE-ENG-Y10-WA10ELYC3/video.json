@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y10-WA10ELYC3",
+  "lesson_id": "WA10ELYC3",
+  "lesson_title": "WA10ELYC3 — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 10",
+  "year": 10,
+  "curriculum_family": "elyc",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-10/elyc/container--year-10--elyc--draft--wa10elyc3.md",
+    "sha256": "1066170fc92ec6feaf51fdf3e6a8ff3df1a37c725437c35a3847cd3dd021c1ee",
+    "source_document_id": null
+  },
+  "version": "0.1.0",
+  "state": "BLOCKED_SOURCE_REVIEW",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

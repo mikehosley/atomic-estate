@@ -1,0 +1,38 @@
+{
+  "video_id": "AE-ENG-Y05-WA5ELAP1-RUNG-SPELLING",
+  "lesson_id": "WA5ELAP1-RUNG-SPELLING",
+  "lesson_title": "WA5ELAP1-RUNG-SPELLING — source title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 5",
+  "year": 5,
+  "curriculum_family": "elap",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "path": "containers/year-05/elap/container--year-05--elap--bank--wa5elap1-rung-spelling.md",
+    "sha256": "7f3764c53573384e4691d0c7eebedf6dc3e2aeb1d17c3e85e130b0bc1477a09a",
+    "source_document_id": "1JP8wtgBOR83LstUHX1k4W_usiBMPZtphNxgZgJeDkFg"
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "Persistent lesson/video shell seeded from a registered source container.",
+    "Not a completed lesson or studio-ready packet.",
+    "Title, instructional package, rights and production gates remain to be completed."
+  ]
+}

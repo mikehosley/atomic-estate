@@ -1,0 +1,47 @@
+{
+  "video_id": "AE-ENG-G10-SCSA-L2-17",
+  "lesson_id": "G10:2.17",
+  "lesson_title": "G10 lesson 2.17 — title extraction pending",
+  "product": "K–12 Masterclass",
+  "track": "English",
+  "subject": "English",
+  "grade": "Grade 10",
+  "year": 10,
+  "curriculum_family": "SCSA senior lesson grouping",
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "ref": "main",
+    "registry": "index/senior-lesson-occurrence-registry-2026-12-17.json",
+    "occurrence_keys": [
+      "G10:2.17:STD:01",
+      "G10:2.17:STD:02"
+    ],
+    "anchor_atom_ids": [
+      "WA10ELIEN1",
+      "WA10ELYA1"
+    ],
+    "source_paths": [
+      "canonical/scsa_g10_12/g10/records/lesson-2.17/atom--grade-10--lesson-2-17--std--carried--2-17-std-01.md",
+      "canonical/scsa_g10_12/g10/records/lesson-2.17/atom--grade-10--lesson-2-17--std--carried--2-17-std-02.md"
+    ]
+  },
+  "version": "0.1.0",
+  "state": "SOURCE_INTAKE",
+  "recording_scope": "NOT_AUTHORIZED",
+  "commercial_release": "HOLD",
+  "stations": {
+    "script": "NOT_STARTED",
+    "storyboard": "NOT_STARTED",
+    "recording": "NOT_STARTED",
+    "thumbnail": "NOT_STARTED",
+    "edit": "NOT_STARTED",
+    "captions": "NOT_STARTED",
+    "assets": "NOT_STARTED",
+    "qa": "NOT_STARTED",
+    "release": "HELD"
+  },
+  "notes": [
+    "2 lesson-scoped Atom occurrences grouped under one lesson shell; occurrence IDs are not Atom identities.",
+    "Anchors structurally resolve; instructional and production review still required."
+  ]
+}
