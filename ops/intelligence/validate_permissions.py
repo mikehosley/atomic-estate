@@ -23,6 +23,10 @@ def validate(roles_doc, workers_doc):
         errors.append("shared AI principal must bind to all six roles")
     if principals.get("mike-hosley", {}).get("allowed_roles") != ["human_operator"]:
         errors.append("human principal must be reserved to human_operator")
+    for worker in workers_doc.get("workers", []):
+        expected_principal = "mike-hosley" if worker.get("worker_id") == "operator" else "at-ai-worker-01"
+        if worker.get("principal_id") != expected_principal:
+            errors.append("worker principal_id binding is invalid: " + str(worker.get("worker_id")))
     for role in roles:
         worker = workers.get(role.get("worker_id"))
         if role.get("principal_id") != "at-ai-worker-01":
