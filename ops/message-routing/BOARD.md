@@ -14,10 +14,10 @@
 ## The three business clocks
 
 1. **Publishing clock — Eastern Time:** New York and Detroit. Owns editorial direction, publishing priorities, studio instructions, YouTube release priorities, and acceptance of publishing deliverables.
-2. **Holding company clock — Pacific Time:** Los Angeles. Owns holding company oversight, advisory board matters, subsidiary reporting, business performance, and strategic decisions.
+2. **Holding company clock — Pacific Time:** Los Angeles. Owns holding company oversight, advisory board matters, subsidiary reporting, business performance, and strategic decisions. On most business days it remains active for approximately three additional business hours after the New York publishing day closes. It closes open New York business and handles executive decisions reserved to authorized humans.
 3. **Asia operative and clearinghouse desk — Asia operations time:** Receives and routes instructions, coordinates execution, tracks work, checks outputs, manages handoffs, and prepares the two daily reports.
 
-The Asia desk coordinates execution. It does not take publishing or holding company decisions away from their authorized owners.
+The Asia desk coordinates execution. It prepares executive decision requests with the business reason, amount, alternatives, impact, and exact approval needed. AI workers may prepare analysis but cannot approve capital outlay, budgets, major purchases, hiring, or commercial commitments reserved to humans. The Asia desk records the human decision and routes the approved action. It does not take publishing or holding company decisions away from their authorized owners.
 
 ## What every message must say
 
