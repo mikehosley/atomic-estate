@@ -20,4 +20,4 @@ No events recorded.
 
 ---
 
-Operating rules: BOARD_RULES.md.
+Operating rules: [BOARD_RULES.md](BOARD_RULES.md).
