@@ -28,7 +28,7 @@ Then:
 - For missing inputs: perform one bounded search of authorized sources, record results, then either verify and proceed or issue one blocker with the exact missing item and one owner/action. Do not repeat requests or unchanged searches.
 - Humans and AI workers use the same rules. Detailed analysis and logs stay in linked records; update existing message IDs rather than creating duplicates.
 - Bulletin notice: ops/message-routing/notices/2026-12-19-board-signal-rule.md.
-- The first executable board slice is committed on feat/at-msg-001-control-plane. Push CI run 50428376289 passed; PR validation run 50428380465 passed 11 unit tests and base-branch queue/event checks. The PR remains open; automatic dispatch is not live.
+- The control-plane foundation is merged into main as 71bdc726aa109bb591d9813f409f95adbc5cd158. PR validation run 50428477689 passed 11 unit tests and base-branch queue/event checks. Post-merge push CI run 50428547176 is pending; automatic dispatch is not live.
 
 ## Global operating model now recorded
 
