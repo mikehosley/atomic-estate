@@ -2,7 +2,8 @@
 
 **Status:** V1 design baseline  
 **Authority:** GitHub repository state  
-**Human-readable board:** `ops/message-routing/BOARD.md`  
+**Generated board view:** `ops/message-routing/BOARD.md`  
+**Human operating rules:** `ops/message-routing/BOARD_RULES.md`  
 **Queue:** `ops/message-routing/queue.json`
 
 ## 1. Purpose
@@ -11,7 +12,7 @@ Provide one shared place for the operator and every AI worker to send, receive, 
 
 ## 2. One board, two representations
 
-- `BOARD.md` defines how the shared board is read and used.
+- `BOARD.md` is generated from queue and event state; `BOARD_RULES.md` defines how the shared board is read and used.
 - Each message is one record. It may be stored in Markdown for people or JSON for software, but both formats represent the same message and must share the same message identifier and status.
 - The readable board must show the same messages and current statuses that the routing system uses. It must not become a second, competing record.
 - Every message uses ordinary language. Do not use unexplained technical terms, abbreviations, shorthand, slogans, or decorative descriptions.
@@ -26,7 +27,8 @@ Provide one shared place for the operator and every AI worker to send, receive, 
 - `message.schema.json`: validates each queued message.
 - `event.schema.json`: validates immutable routing events.
 - `events.jsonl`: append-only delivery, acknowledgement, retry, and failure history. Create this ledger when the first event is emitted.
-- `BOARD.md`: plain-language rules for the one shared board.
+- `BOARD.md`: deterministic plain-language view generated from queue and events.
+- `BOARD_RULES.md`: human operating rules for the one shared board.
 - Task instructions and outputs remain in their authoritative repository files. A message references them with `task_ref`.
 
 ## 4. Message lifecycle
