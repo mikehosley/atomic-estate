@@ -1,0 +1,43 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196a939483917337",
+    "https://mail.google.com/mail/u/0/#all/196aaf7dfa4808be"
+  ],
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Define measurable project success criteria before development",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196a939483917337",
+        "https://mail.google.com/mail/u/0/#all/196aaf7dfa4808be"
+      ]
+    },
+    {
+      "statement": "Treat failed first attempts as learning evidence rather than completed deliverables",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196a939483917337",
+        "https://mail.google.com/mail/u/0/#all/196aaf7dfa4808be"
+      ]
+    },
+    {
+      "statement": "Separate architectural oversight from day-to-day implementation responsibility",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196a939483917337",
+        "https://mail.google.com/mail/u/0/#all/196aaf7dfa4808be"
+      ]
+    },
+    {
+      "statement": "Distinguish technical completion from commercial monetization",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196a939483917337",
+        "https://mail.google.com/mail/u/0/#all/196aaf7dfa4808be"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Private equity and family details excluded; no financial action."
+  ],
+  "integration": "pending-reconciliation"
+}
