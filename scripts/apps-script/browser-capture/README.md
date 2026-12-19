@@ -30,7 +30,8 @@ When complete, download the capture folder from Google Drive as a ZIP and attach
 ## Scope and safety limits
 
 - Read-only with respect to discovered Apps Script projects: no source, triggers, deployments, properties, or runtime settings are changed.
-- The utility lists Apps Script files visible through the signed-in user's Drive. It cannot capture projects that account cannot access.
+- The utility lists standalone Apps Script files visible through the signed-in user's Drive. It cannot capture projects that account cannot access.
+- Container-bound Apps Script projects attached to Sheets or Docs are outside this utility's discovery scope. Their Script IDs must be acquired through a separate container inventory and supplied to a dedicated capture pass; do not treat this export as a complete inventory of all Workspace scripts.
 - Source retrieval requires the Apps Script API to be enabled in the utility's associated Google Cloud project.
 - It captures project source and source-file hashes only. It does **not** claim to capture triggers, deployments, library runtime versions, bound-container relationships, Script Properties, owners, or runtime behavior. Those remain separate audit evidence.
 - AssetOS remains `PRESERVE_DO_NOT_RETIRE`. No merge, migration, or retirement action is performed.
