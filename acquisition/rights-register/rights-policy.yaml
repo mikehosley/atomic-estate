@@ -1,0 +1,20 @@
+policy_version: "USAS-001"
+default_action: "fail_closed"
+
+collection_gates:
+  public_domain: "approved_redistribution"
+  open_license: "attribution_required"
+  restricted_reference: "metadata_only"
+  unverified: "quarantined"
+
+prohibited_combinations:
+  - authorship_type: "direct_pd_extract"
+    forbidden_source_status: ["open_license", "restricted_reference", "unverified"]
+  - authorship_type: "adapted_open_license"
+    forbidden_source_status: ["restricted_reference", "unverified"]
+  - authorship_type: "independently_authored"
+    forbidden_source_status: ["unverified"]
+
+share_alike_controls:
+  flagged_licenses: ["CC-BY-SA-3.0", "CC-BY-SA-4.0", "GPL-3.0"]
+  require_explicit_downstream_tag: true
