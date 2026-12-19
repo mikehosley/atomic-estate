@@ -41,7 +41,7 @@ Atomic Taxonomy is the operating organization. Atomic Estate is its content, kno
 - Apps Script control standard and project manifest are present.
 - Browser capture utility and fail-closed capture/failure-ledger behavior are present.
 - CI was previously verified green for commit `3222d483014219514836930c06e87a3c26ad088b` (workflow run `50414959407`).
-- Later browser-capture hardening commits are recorded in repository history: `f8dae707`, `a24bd426`, `03e7fdb`, and `14d56257`. Their latest CI status must be checked before describing the current head as green.
+- Later browser-capture hardening commits are recorded in repository history: `f8dae707`, `a24bd426`, `03e7fdb`, and `14d56257`. CI was verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17), including compile, browser utility syntax check, parser tests, and manifest/preservation validation.
 - Workspace inventory, container-bound discovery, source export completion, and runtime parity remain **PENDING / NOT VERIFIED**.
 
 ## Known integration boundaries
