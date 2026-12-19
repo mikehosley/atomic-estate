@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikehosley/atomic-estate/blob/main/ops/continuity/handoff.schema.json",
+  "title": "Atomic Taxonomy AI Worker Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_id",
+    "schema_version",
+    "status",
+    "task_id",
+    "owner",
+    "worker",
+    "repository",
+    "branch",
+    "source_commit",
+    "started_at",
+    "updated_at",
+    "stop_point",
+    "completed",
+    "remaining",
+    "blockers",
+    "next_action",
+    "evidence",
+    "intended_output"
+  ],
+  "properties": {
+    "contract_id": {
+      "const": "AT-CONT-002"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "enum": [
+        "IN_PROGRESS",
+        "BLOCKED",
+        "PENDING",
+        "DONE"
+      ]
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "worker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "provider",
+        "session_label"
+      ],
+      "properties": {
+        "provider": {
+          "enum": [
+            "ChatGPT",
+            "Gemini",
+            "Claude",
+            "Grok",
+            "Muse",
+            "Human",
+            "Other"
+          ]
+        },
+        "session_label": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "repository": {
+      "const": "mikehosley/atomic-estate"
+    },
+    "branch": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "stop_point": {
+      "type": "string",
+      "minLength": 1
+    },
+    "completed": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "remaining": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "intended_output": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
