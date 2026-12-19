@@ -110,3 +110,7 @@ Verified main at build start: `de62c0096502150bb99fbf46e604229f3bd02eae` (PR #30
 ## Deployment closeout
 
 PR #33 merged at `c15b7f536a8d8b99c8b0cecbb3d22e02ac2c5fb5`; exact-head Governance Contract Audit 50456768554 and Packet Validation 50456768555 passed. Next action: implement authenticated actor binding and collision-safe atomic task claims on an isolated branch, after checking main and existing branches. No automatic release or spending. AssetOS untouched.
+
+## Atomic claims slice
+
+AT-CONT-002: `ops/message-routing/claim_transaction.py` atomically publishes queue, ledger and board with a pinned expected ref. Claim fencing and race tests are in the routing suite. Verify exact-head CI before promotion; then implement authenticated actor binding and wire trusted execution adapter. No external side effects or live claims authorized by this slice.
