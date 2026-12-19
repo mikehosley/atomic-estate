@@ -121,7 +121,7 @@ Studio production acts on instructions from the American publishing operation. T
 6. Connect American publishing instructions to studio production requests and verified YouTube delivery packages.
 7. Close the standalone-versus-container-bound Apps Script discovery gap.
 8. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.
-6. Preserve AssetOS independently throughout.
+9. Preserve AssetOS independently throughout.
 
 ## Truthfulness rule
 
