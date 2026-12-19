@@ -3,8 +3,8 @@ from engine import validate, render, transition
 
 def fixture():
     workers={"principals":[{"principal_id":"at-ai-worker-01","status":"active","allowed_roles":["strategic_analyst","technical_engineer","research_analyst","quality_auditor","operations_controller","financial_analyst"]},{"principal_id":"mike-hosley","status":"active","allowed_roles":["human_operator"]}],"workers":[
-      {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
-      {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
+      {"worker_id":"operator","principal_id":"mike-hosley","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
+      {"worker_id":"ai-worker","principal_id":"at-ai-worker-01","kind":"AI","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
     ]}
     message={"message_id":"ATMSG-TEST-0001","created_at":"2026-12-19T00:00:00Z","source":"operator","destination":"ai-worker","business_function":"PUBLISHING","decision_owner":"operator","subject":"Fixture","action":"Test","next_step":"Run tests","task_ref":{"repository":"mikehosley/atomic-estate","path":"README.md"},"idempotency_key":"test-key-0001","priority":"P2","status":"READY","attempt_count":0,"max_attempts":3,"not_before":"2026-12-19T00:00:00Z","approval_required":False}
     return workers,{"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","revision":0,"messages":[message]}
