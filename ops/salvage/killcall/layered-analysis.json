@@ -1,0 +1,109 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe",
+    "https://mail.google.com/mail/u/0/#all/1969f6c51f2138b9"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-1",
+      "statement": "Establish entity-specific statistical baselines",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-2",
+      "statement": "Measure feature completeness and freshness before inference",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-3",
+      "statement": "Evaluate cold-start behavior separately from established entities",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-4",
+      "statement": "Measure precision and recall independently",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-5",
+      "statement": "Measure recognition quality across accents and languages",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-6",
+      "statement": "Separate low-cost metadata screening from expensive content analysis",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-7",
+      "statement": "Measure peak arrival rates independently of average arrival rates",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-8",
+      "statement": "Derive transaction counts from duration and volume assumptions",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-9",
+      "statement": "Benchmark resource intensity by processing stage",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-10",
+      "statement": "Evaluate external intelligence freshness and coverage",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-11",
+      "statement": "Use redundant processing paths to avoid single points of failure",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    },
+    {
+      "candidate_id": "KC-LAYERED-ANALYSIS-12",
+      "statement": "Measure media quality independently of signaling quality",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Compare build versus buy using lifecycle cost, expertise, control and maintenance",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe",
+        "https://mail.google.com/mail/u/0/#all/1969f6c51f2138b9"
+      ]
+    },
+    {
+      "statement": "Escalate to expensive analysis selectively using validated criteria",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe",
+        "https://mail.google.com/mail/u/0/#all/1969f6c51f2138b9"
+      ]
+    },
+    {
+      "statement": "Require lawful authority and privacy review before content processing",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe",
+        "https://mail.google.com/mail/u/0/#all/1969f6c51f2138b9"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical report and quoted duplicate; vendor claims, pricing, sizing and legal assertions not verified. Full report needs detailed second-pass source audit."
+  ],
+  "integration": "pending-reconciliation"
+}
