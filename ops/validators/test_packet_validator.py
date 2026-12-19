@@ -78,7 +78,19 @@ class PreservedRegressionTests(unittest.TestCase):
     def test_existing_queue_vocabulary_not_redefined(self):
         queue=json.loads((ROOT/"ops/message-routing/queue.json").read_text())
         self.assertEqual(set(queue),{"schema_version","queue_id","updated_at","revision","messages"})
-        self.assertEqual(queue["messages"],[])
+        self.assertEqual(queue["schema_version"],"1.0.0")
+        self.assertEqual(queue["queue_id"],"atomic-taxonomy-primary")
+        self.assertIs(type(queue["revision"]),int)
+        self.assertGreaterEqual(queue["revision"],0)
+        self.assertIsInstance(queue["messages"],list)
+        # Live work must not fail CI merely because the queue is populated.
+        schema=json.loads((ROOT/"ops/message-routing/message.schema.json").read_text())
+        statuses={"READY","LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED","DEAD_LETTER","CANCELLED"}
+        self.assertEqual(set(schema["properties"]["status"]["enum"]),statuses)
+        for message in queue["messages"]:
+            self.assertTrue(set(schema["required"])<=set(message))
+            self.assertIn(message["status"],statuses)
+            validate_task_ref({k:message["task_ref"][k] for k in ("repository","path")})
     def test_existing_worker_ids_and_kinds_preserved(self):
         self.assertEqual([(w["worker_id"],w["kind"]) for w in WORKERS["workers"]],[("operator","HUMAN"),("ai-worker","AI")])
     def test_human_only_actions_preserved(self): self.assertIn("ASSETOS_CHANGE",WORKERS["human_only_actions"])
