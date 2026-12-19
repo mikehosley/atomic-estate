@@ -76,6 +76,18 @@ This register records durable operating decisions. Add new entries; do not silen
 - **Rationale:** A global publishing operation needs clear ownership across publishing, holding company governance, and daily execution. The Asia desk must operate as the clearinghouse rather than a separate publisher or a passive reporting location.
 - **Consequences:** One message board serves the operator, publishing operation, holding company, studio, Asia desk, and AI workers. The two reports are standardized in `ops/reports/`. A production output marked ready for review is not automatically approved for publication.
 
+
+## DEC-AT-009 — One-action shared board and anti-loop operating rule
+
+- **Status:** ACTIVE
+- **Date:** 2026-12-19
+- **Decision:** The common bulletin board is an action and decision interface, not a transcript archive. Every active message must have one accountable owner, one testable action, one status, one next step, and one evidence reference or exact blocker. Detailed material stays in linked task records.
+- **Decision:** For missing inputs and dependencies, workers perform one bounded search across authorized sources, record the sources and results, then either verify and proceed or issue one precise blocker with the single access/acquisition action and its owner. They must not repeat the same request or failed search unless a material condition changes.
+- **Decision:** Humans and AI workers use the same board rules. Existing message IDs are updated; duplicate requests and low-information progress posts are not created. Completed work leaves the active view but remains in durable history.
+- **Rationale:** Repeated input requests, duplicate messages, and verbose status narration create loops and bury decisions and work that needs action.
+- **Consequences:** ops/message-routing/BOARD.md and ops/message-routing/ROUTING_CONTRACT.md define the operating rule. This decision does not claim that the live board display or automatic delivery service is implemented; it governs board use now and informs AT-MSG-001 implementation.
+- **Scope boundary:** AssetOS remains PRESERVE_DO_NOT_RETIRE and is not modified by this decision.
+
 ## Change control
 
 Append new decisions below with a unique ID, status, date, decision, rationale, supersedes/superseded-by links, and implementation consequences. Do not change the meaning of an active decision without a superseding entry.
