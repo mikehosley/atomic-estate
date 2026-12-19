@@ -82,42 +82,16 @@ jobs:
               except subprocess.TimeoutExpired:
                   code = 124
               results.append({"id":f"{channel}-{i}","exit_code":code,"started_at":started_at,"finished_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"duration_seconds":round(time.monotonic()-started,3)})
-          pathlib.Path("channel.json").write_text(json.dumps({"channel":channel,"sha":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"results":results}))
+          record={"channel":channel,"sha":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"attempt":os.environ["GITHUB_RUN_ATTEMPT"],"results":results}
+          assert {x["id"] for x in results}=={f"{channel}-{i}" for i in range(1,4)}
+          assert len(results)==3
+          pathlib.Path("channel.json").write_text(json.dumps(record))
+          print(json.dumps(record))
+          sys.exit(int(any(x["exit_code"] for x in results)))
           PY
-      - name: Fail channel immediately on failed fixture evidence
-        run: |
-          python3 -c 'import json; r=json.load(open("channel.json")); assert len(r["results"])==3 and all(x["exit_code"]==0 for x in r["results"])'
       - uses: actions/upload-artifact@v4
         if: always() && !cancelled()
         with:
           name: production-channel-${{ matrix.channel }}
           path: channel.json
-  production-reassemble:
-    needs: production-channel
-    if: always() && !cancelled()
-    runs-on: ubuntu-latest
-    timeout-minutes: 2
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: production-channel-*
-          path: evidence
-      - name: Verify six independent fixture outcomes
-        run: |
-          python3 - <<'PY'
-          import json, os, pathlib
-          records = [json.loads(p.read_text()) for p in pathlib.Path("evidence").rglob("channel.json")]
-          assert len(records)==2 and {r["channel"] for r in records}=={"a","b"}
-          for r in records:
-              assert r["sha"]==os.environ["GITHUB_SHA"] and r["run"]==os.environ["GITHUB_RUN_ID"]
-              assert {x["id"] for x in r["results"]}=={f'{r["channel"]}-{i}' for i in range(1,4)}
-              assert len(r["results"])==3
-          results=[x for r in records for x in r["results"]]
-          import datetime
-          stamp=lambda s: datetime.datetime.fromisoformat(s)
-          finished=max(stamp(x["finished_at"]) for x in results)
-          started=min(stamp(x["started_at"]) for x in results)
-          now=datetime.datetime.now(datetime.timezone.utc)
-          print(json.dumps({"fixture_blocks":6,"passed":sum(x["exit_code"]==0 for x in results),"test_span_seconds":(finished-started).total_seconds(),"reassembly_lag_seconds":(now-finished).total_seconds(),"test_seconds":sum(x["duration_seconds"] for x in results),"results":results}))
-          assert all(x["exit_code"]==0 for x in results)
-          PY
+          if-no-files-found: error
