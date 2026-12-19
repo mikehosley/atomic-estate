@@ -1,0 +1,24 @@
+name: Gemini API Authentication Probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test probe without network
+        run: python -m unittest discover -s ops/validators -p "test_gemini_api_probe.py" -v
+      - name: Check existing Gemini credential without inference
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python ops/validators/gemini_api_probe.py
