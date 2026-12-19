@@ -42,7 +42,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
  messages=queue.get("messages")
  if not isinstance(messages,list): return errors+["messages must be an array"]
  registry={w["worker_id"]:w for w in workers.get("workers",[])}
- ids=set(); keys=set()
+ ids=set(); keys=set(); active_paths=[]; active_claims=set()
  for m in messages:
   missing=REQUIRED-set(m)
   if missing: errors.append(f"{m.get('message_id','?')}: missing fields {sorted(missing)}"); continue
@@ -67,6 +67,16 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
     if not start<end<=start+dt.timedelta(hours=1): errors.append(f"{mid}: invalid lease interval")
    except (ValueError,TypeError): errors.append(f"{mid}: invalid lease timestamps")
    if worker and m["business_function"] not in worker.get("business_functions",[]): errors.append(f"{mid}: worker outside business-function scope")
+   if lease.get("worker_id")!=m.get("destination"): errors.append(f"{mid}: lease owner differs from assigned destination")
+   if lease.get("claim_id") in active_claims: errors.append(f"{mid}: duplicate active claim_id")
+   active_claims.add(lease.get("claim_id"))
+   p=pathlib.PurePosixPath(m.get("task_ref",{}).get("path",""))
+   if any(p==other or p in other.parents or other in p.parents for other in active_paths): errors.append(f"{mid}: overlapping active lease")
+   active_paths.append(p)
+   try:
+    if parse_time(lease.get("leased_at"))<parse_time(m["not_before"]): errors.append(f"{mid}: lease before eligibility")
+    if m.get("expires_at") and parse_time(lease.get("leased_at"))>=parse_time(m["expires_at"]): errors.append(f"{mid}: lease after task expiry")
+   except (ValueError,TypeError): errors.append(f"{mid}: invalid eligibility timestamp")
   if m["approval_required"]:
    approver=registry.get(m.get("approved_by"),{})
    if not m.get("approval_ref") or not approver.get("may_approve") or approver.get("kind")!="HUMAN": errors.append(f"{mid}: approval requires authorized human approver and approval_ref")
@@ -75,7 +85,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   task=m.get("task_ref",{}); path=task.get("path","")
   if task.get("repository")!="mikehosley/atomic-estate" or not path or path.startswith("/") or ".." in pathlib.PurePosixPath(path).parts: errors.append(f"{mid}: invalid task_ref")
   if "assetos" in path.lower() or m.get("action_class")=="ASSETOS_CHANGE": errors.append(f"{mid}: AssetOS isolation violation")
-  if m.get("action_class") in HUMAN_ONLY and m["status"] in {"LEASED","ACKNOWLEDGED"} and not ((worker or registry.get(m.get("destination"),{})).get("may_execute_human_only_actions")): errors.append(f"{mid}: human-only action assigned to unauthorized worker")
+  if m.get("action_class") in HUMAN_ONLY and m["status"] in {"LEASED","ACKNOWLEDGED"} and not (worker and worker.get("may_execute_human_only_actions")): errors.append(f"{mid}: human-only action assigned to unauthorized worker")
  event_ids=set()
  for event in events:
   for key in ("event_id","event_type","occurred_at","message_id","actor"):
@@ -89,6 +99,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   if not actor or not actor.get("enabled"): errors.append(f"{eid}: actor is not an enabled registered worker")
   target={"ENQUEUED":"READY","RETRY_RELEASED":"READY","LEASED":"LEASED","ACKNOWLEDGED":"ACKNOWLEDGED","RETRY_SCHEDULED":"RETRY_WAIT","FAILED":"FAILED","DEAD_LETTERED":"DEAD_LETTER","CANCELLED":"CANCELLED"}.get(et)
   if actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
+  if et in {"LEASED","ACKNOWLEDGED","RETRY_SCHEDULED","FAILED"} and not re.fullmatch(r"[0-9a-f]{32}",str(event.get("claim_id",""))): errors.append(f"{eid}: valid claim_id required")
   if et=="ACKNOWLEDGED" and (not event.get("evidence_ref") or event.get("acknowledgement")!="COMPLETED"): errors.append(f"{eid}: completion event requires evidence_ref and COMPLETED acknowledgement")
   if et=="FAILED" and not all(event.get(k) for k in ("error_code","error_summary")): errors.append(f"{eid}: FAILED event requires error_code and error_summary")
  if old_events is not None and events[:len(old_events)]!=old_events: errors.append("events.jsonl history was rewritten or reordered")
@@ -120,6 +131,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
       if (recovery and not expired) or (not recovery and (expired or event.get("actor")!=lease.get("worker_id"))): errors.append(f"{mid}: invalid lease owner or expiry")
      except (ValueError,TypeError): errors.append(f"{mid}: invalid claim event timestamp")
   for mid,after in new.items():
+   if mid not in old and after.get("status")!="READY": errors.append(f"{mid}: new message must start READY")
    if mid not in old and not any(e.get("message_id")==mid and e.get("event_type")=="ENQUEUED" for e in added): errors.append(f"{mid}: new message requires ENQUEUED event")
   changed=queue!=old_queue
   if rev!=old_queue.get("revision",0)+(1 if changed else 0): errors.append("revision must increment exactly once for changed queue")
@@ -185,7 +197,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
   message["not_before"]=lease_expires_at
  if target=="READY" and before=="RETRY_WAIT":
   if now<parse_time(message["not_before"]) or message["attempt_count"]>=message["max_attempts"]: raise ValueError("retry not eligible or attempts exhausted")
- if before=="LEASED" and target!="LEASED": message.pop("lease",None)
+ if before=="LEASED" and target not in {"LEASED","ACKNOWLEDGED"}: message.pop("lease",None)
  if target in {"READY","LEASED","RETRY_WAIT"}: message["board_signal"]=target
  else: message.pop("board_signal",None)
  message["status"]=target
