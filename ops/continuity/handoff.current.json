@@ -2,42 +2,33 @@
   "contract_id": "AT-CONT-002",
   "schema_version": "1.0.0",
   "status": "IN_PROGRESS",
-  "task_id": "AT-CONT-002",
+  "task_id": "AT-MGMT-001",
   "owner": "Atomic Taxonomy operator",
   "worker": {
     "provider": "ChatGPT",
-    "session_label": "continuity-contract-bootstrap"
+    "session_label": "managerial-intelligence-build"
   },
   "repository": "mikehosley/atomic-estate",
-  "branch": "feat/at-cont-002-identity-claims",
-  "source_commit": "1143e688ccc25afbf7ed4ad4a6e25dd171f646d0",
+  "branch": "feat/at-mgmt-001-managerial-intelligence",
+  "source_commit": "de62c0096502150bb99fbf46e604229f3bd02eae",
   "started_at": "2026-12-19T05:19:39Z",
   "updated_at": "2026-12-19T20:00:00+07:00",
-  "stop_point": "AT-CONT-002 v1.0.0 merged into main; baseline contract is active.",
+  "stop_point": "Management operating standard and initial BI metadata integration committed on task branch; CI and promotion pending.",
   "completed": [
-    "Read five canonical continuity records and connection registry.",
-    "Verified AT-MSG-001 runtime commit states authenticated actor binding is still next.",
-    "Confirmed PR #30 is draft and must remain unmerged.",
-    "Committed AT-CONT-002 implementation as b25efcdfd42aaada65a78e09e73106e195abf5f1.",
-    "Continuity-specific GitHub Actions run 50448233169 passed packet validation and unit tests.",
-    "Integrated Governance Contract Audit run 50448263934 passed governance checks, handoff validation, and continuity tests.",
-    "Merged PR #31 after explicit Owner authorization; merge commit 1143e688ccc25afbf7ed4ad4a6e25dd171f646d0.",
-    "Verified Governance Contract Audit run 50450682621 passed on the exact PR head."
+    "Verified main contains PR #30 and GitHub write permission.",
+    "Committed owner-directed management standard, policy, tests and BI integration."
   ],
   "remaining": [
-    "Implement authenticated worker identity and atomic/concurrent task-claim controls as a separately scoped follow-up."
+    "Verify exact-head PR CI and promote if green and authorized.",
+    "Resume authenticated worker identity and atomic task claims; then instrument deliberation and beneficiary outcomes."
   ],
   "blockers": [],
-  "next_action": "Implement authenticated worker identity and collision-safe atomic task claims on feat/at-cont-002-identity-claims.",
+  "next_action": "Verify AT-MGMT-001 PR CI and promote if green and authorized.",
   "evidence": [
-    "main@ac7a839ca99eba05120bef493f8184501252c82f",
-    "ops/HANDOFF.md",
-    "ops/CONNECTION_REGISTRY.md",
-    "state/CURRENT_STATE.md",
-    "ops/EXECUTION_QUEUE.md",
-    "https://github.com/mikehosley/atomic-estate/pull/31",
-    "https://github.com/mikehosley/atomic-estate/commit/1143e688ccc25afbf7ed4ad4a6e25dd171f646d0",
-    "https://github.com/mikehosley/atomic-estate/actions/runs/50450682621"
+    "main@de62c0096502150bb99fbf46e604229f3bd02eae",
+    "governance/MANAGERIAL_INTELLIGENCE_OPERATING_STANDARD.md",
+    "ops/control-plane/managerial-policy.json",
+    "ops/validators/test_managerial_intelligence.py"
   ],
-  "intended_output": "Close the remaining AT-CONT-002 identity and concurrency-control gaps with schema, validator, tests, and CI evidence."
+  "intended_output": "Deploy validated management policy and executive metadata through existing BI; preserve all execution gates."
 }

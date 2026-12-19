@@ -40,3 +40,7 @@ Include only matters requiring advisory board or holding company attention, with
 
 ## Completion rule
 Every reported completion must link to evidence. If no verified output exists, report it as not delivered.
+
+## 8. Managerial intelligence and beneficiary metadata (AT-MGMT-001)
+
+Use the existing BI Reporting Cycle output `managerial_intelligence` section. Report verified economic throughput, material exceptions, objective alignment and beneficiary outcomes, with source links. Unknown metrics remain unknown. Surface material disagreement and exact owner decision required; distinguish human acceleration from administrative intervention. Do not expose private beneficiary identities or proprietary substrate. Report urgent exceptions immediately rather than waiting for this checkpoint.

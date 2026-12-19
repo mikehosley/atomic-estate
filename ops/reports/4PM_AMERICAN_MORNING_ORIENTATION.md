@@ -41,3 +41,7 @@ List any advisory board or holding company item that requires attention, with it
 
 ## Completion rule
 Every reported output must link to the actual file or delivery record. A planned output is not a completed output. A production output ready for review is not automatically approved for publication.
+
+## 8. Managerial intelligence and beneficiary metadata (AT-MGMT-001)
+
+Use the existing BI Reporting Cycle output `managerial_intelligence` section. Report verified economic throughput, material exceptions, objective alignment and beneficiary outcomes, with source links. Unknown metrics remain unknown. Surface material disagreement and exact owner decision required; distinguish human acceleration from administrative intervention. Do not expose private beneficiary identities or proprietary substrate. Report urgent exceptions immediately rather than waiting for this checkpoint.
