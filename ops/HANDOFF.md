@@ -102,3 +102,7 @@ Before ending a work session:
 ## Approval boundary
 
 Obtain explicit operator approval before irreversible changes, external spending, legal commitments, production releases, permission changes, or modifications that could compromise protected systems. Routine repository documentation, tests, and reversible implementation within approved scope may proceed.
+
+## AT-MGMT-001 build handoff — supersedes stale PR #30 status above
+
+Verified main at build start: `de62c0096502150bb99fbf46e604229f3bd02eae` (PR #30 merged). Management architecture build on `feat/at-mgmt-001-managerial-intelligence`: operating standard, policy, reporting integration and tests. Next action: verify exact-head PR CI and promote only if green and authorized. Then resume authenticated identity and atomic task claims; no unattended execution before those controls. AssetOS untouched; curriculum archive blocker remains parked.
