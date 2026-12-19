@@ -28,3 +28,5 @@ jobs:
         run: python -m unittest -v
 
 # Audit prerequisite is enforced in the routing engine and tested in CI.
+
+# Revalidate the corrected audit-gate indentation.
