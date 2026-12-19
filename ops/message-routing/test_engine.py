@@ -1,27 +1,55 @@
-import copy,unittest
-from engine import validate,render
+import copy, unittest
+from engine import validate, render, transition
+
 def fixture():
- w={"workers":[{"worker_id":"operator","enabled":True,"business_functions":["PUBLISHING"],"may_approve":True,"may_execute_human_only_actions":True}]}
- m={"message_id":"ATMSG-TEST-0001","created_at":"2026-12-19T00:00:00Z","source":"operator","destination":"operator","business_function":"PUBLISHING","decision_owner":"operator","subject":"Fixture","action":"Test","next_step":"Run tests","task_ref":{"repository":"mikehosley/atomic-estate","path":"README.md"},"idempotency_key":"test-key-0001","priority":"P2","status":"READY","attempt_count":0,"max_attempts":3,"not_before":"2026-12-19T00:00:00Z","approval_required":False}
- return w,{"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","revision":0,"messages":[m]}
-class Tests(unittest.TestCase):
- def test_duplicate_ids_and_keys(self):
-  w,q=fixture(); q["messages"].append(copy.deepcopy(q["messages"][0])); e=validate(q,w,[])
-  self.assertTrue(any("duplicate permanent message_id" in x for x in e)); self.assertTrue(any("duplicate idempotency_key" in x for x in e))
- def test_assetos_isolation(self):
-  w,q=fixture(); q["messages"][0]["task_ref"]["path"]="AssetOS/file.md"
-  self.assertTrue(any("AssetOS isolation" in x for x in validate(q,w,[])))
- def test_completion_requires_evidence(self):
-  w,q=fixture(); q["messages"][0]["status"]="ACKNOWLEDGED"
-  self.assertTrue(any("completion requires result_ref" in x for x in validate(q,w,[])))
- def test_approval_requires_human(self):
-  w,q=fixture(); m=q["messages"][0]; m.update(approval_required=True,approval_ref="approval.md",approved_by="ai-worker")
-  self.assertTrue(any("authorized approver" in x for x in validate(q,w,[])))
- def test_lease_requires_registered_worker(self):
-  w,q=fixture(); m=q["messages"][0]; m.update(status="LEASED",lease={"worker_id":"ghost","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z"})
-  self.assertTrue(any("enabled registered worker" in x for x in validate(q,w,[])))
- def test_event_ledger_append_only(self):
-  w,q=fixture(); self.assertTrue(any("rewritten or reordered" in x for x in validate(q,w,[],q,[{"event_id":"EVT-OLD"}])))
- def test_board_deterministic(self):
-  w,q=fixture(); self.assertEqual(render(q,[]),render(copy.deepcopy(q),[]))
+    workers={"workers":[
+      {"worker_id":"operator","kind":"HUMAN","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["READY","LEASED","ACKNOWLEDGED","CANCELLED"],"may_approve":True,"may_execute_human_only_actions":True},
+      {"worker_id":"ai-worker","kind":"AI","enabled":True,"business_functions":["PUBLISHING"],"allowed_transitions":["LEASED","ACKNOWLEDGED","RETRY_WAIT","FAILED"],"may_approve":False,"may_execute_human_only_actions":False}
+    ]}
+    message={"message_id":"ATMSG-TEST-0001","created_at":"2026-12-19T00:00:00Z","source":"operator","destination":"ai-worker","business_function":"PUBLISHING","decision_owner":"operator","subject":"Fixture","action":"Test","next_step":"Run tests","task_ref":{"repository":"mikehosley/atomic-estate","path":"README.md"},"idempotency_key":"test-key-0001","priority":"P2","status":"READY","attempt_count":0,"max_attempts":3,"not_before":"2026-12-19T00:00:00Z","approval_required":False}
+    return workers,{"schema_version":"1.0.0","queue_id":"atomic-taxonomy-primary","revision":0,"messages":[message]}
+
+class ControlPlaneTests(unittest.TestCase):
+    def test_duplicate_ids_and_keys(self):
+        w,q=fixture(); q["messages"].append(copy.deepcopy(q["messages"][0])); errors=validate(q,w,[])
+        self.assertTrue(any("duplicate permanent message_id" in x for x in errors))
+        self.assertTrue(any("duplicate idempotency_key" in x for x in errors))
+    def test_assetos_isolation(self):
+        w,q=fixture(); q["messages"][0]["task_ref"]["path"]="AssetOS/file.md"
+        self.assertTrue(any("AssetOS isolation" in x for x in validate(q,w,[])))
+    def test_completion_requires_evidence(self):
+        w,q=fixture(); q["messages"][0]["status"]="ACKNOWLEDGED"
+        self.assertTrue(any("completion requires result_ref" in x for x in validate(q,w,[])))
+    def test_approval_requires_human(self):
+        w,q=fixture(); m=q["messages"][0]; m.update(approval_required=True,approval_ref="approval.md",approved_by="ai-worker")
+        self.assertTrue(any("authorized human approver" in x for x in validate(q,w,[])))
+    def test_lease_requires_registered_worker(self):
+        w,q=fixture(); m=q["messages"][0]; m.update(status="LEASED",lease={"worker_id":"ghost","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z"})
+        self.assertTrue(any("enabled registered worker" in x for x in validate(q,w,[])))
+    def test_event_ledger_append_only(self):
+        w,q=fixture(); self.assertTrue(any("rewritten or reordered" in x for x in validate(q,w,[],q,[{"event_id":"EVT-OLD"}])))
+    def test_board_deterministic(self):
+        w,q=fixture(); self.assertEqual(render(q,[]),render(copy.deepcopy(q),[]))
+    def test_stale_version_rejected(self):
+        w,q=fixture()
+        with self.assertRaisesRegex(ValueError,"stale queue version"):
+            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",9,lease_expires_at="2026-12-19T01:00:00Z")
+    def test_worker_scope_and_transition_permission(self):
+        w,q=fixture()
+        with self.assertRaisesRegex(ValueError,"not authorized"):
+            transition(q,w,"ATMSG-TEST-0001","CANCELLED","ai-worker",0)
+    def test_lease_then_completion_requires_evidence(self):
+        w,q=fixture()
+        leased,event=transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,lease_expires_at="2026-12-19T01:00:00Z")
+        self.assertEqual(leased["messages"][0]["status"],"LEASED")
+        with self.assertRaisesRegex(ValueError,"durable evidence"):
+            transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1)
+        done,ack=transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,evidence_ref="commit:abc123")
+        self.assertEqual(done["messages"][0]["result_ref"],"commit:abc123")
+        self.assertEqual(ack["event_type"],"ACKNOWLEDGED")
+    def test_human_only_action_denied_to_ai(self):
+        w,q=fixture(); q["messages"][0]["action_class"]="SPENDING"
+        with self.assertRaisesRegex(ValueError,"human-only"):
+            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,lease_expires_at="2026-12-19T01:00:00Z")
+
 if __name__=="__main__": unittest.main()
