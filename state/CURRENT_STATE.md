@@ -107,7 +107,7 @@ Studio production acts on instructions from the American publishing operation. T
 ## Current operating priorities
 
 1. **AT-CURR-PAYLOAD-001 — BLOCKED:** ingest and verify the canonical K–12 curriculum archive. One bounded search across the checked GitHub repositories and Library did not surface the payload; Google Drive is administrator-disabled. The current manifest is still a zero-byte placeholder and has not been changed. Single unblock action: make the archive available through one authorized source location. Do not re-request separate metadata if the archive itself is accessible.
-2. **AT-MSG-001 — READY, not active:** build the working shared message board and delivery process for all three clocks and every authorized worker.
+2. **AT-MSG-001 — IN_PROGRESS:** validate and harden the first GitHub-controlled message-routing implementation slice; then add authenticated operator controls and a separately authorized delivery adapter.
 3. Connect American publishing instructions to studio production requests and verified YouTube delivery packages.
 4. Close the standalone-versus-container-bound Apps Script discovery gap.
 5. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.
