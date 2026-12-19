@@ -148,7 +148,7 @@ def render(queue,events):
  if not active: out.append("No active messages.")
  for m in active:
   out += [f"### {m.get('subject')} — {m['message_id']}",f"- **Owner / recipient:** {m.get('destination')} · decision owner: {m.get('decision_owner')}",f"- **Function / priority:** {m.get('business_function')} / {m.get('priority')}",f"- **Action:** {m.get('action')}",f"- **Status:** {m.get('status')}",f"- **Next step:** {m.get('next_step')}",f"- **Due:** {m.get('due_at','Not set')}",f"- **Evidence / blocker:** {m.get('result_ref') or m.get('last_error_ref') or m.get('blocker','Not recorded')}",f"- **Task:** {m.get('task_ref',{}).get('path','')}",""]
- out += ["## Completed and terminal messages",""]
+ out += ["","## Completed and terminal messages",""]
  if not done: out.append("No completed or terminal messages.")
  for m in done: out.append(f"- {m['message_id']} — {m.get('subject')} — {m['status']} — {m.get('result_ref') or m.get('last_error_ref','No evidence reference')}")
  out += ["","## Recent event history",""]
