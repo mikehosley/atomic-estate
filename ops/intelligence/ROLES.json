@@ -26,7 +26,8 @@
       ],
       "queue_write": false,
       "review_only": false,
-      "hard_boundary": "Cannot alter queue directly; proposals require operator sign-off."
+      "hard_boundary": "Cannot alter queue directly; proposals require operator sign-off.",
+      "principal_id": "at-ai-worker-01"
     },
     {
       "role_id": "technical_engineer",
@@ -45,7 +46,8 @@
       ],
       "queue_write": false,
       "review_only": false,
-      "hard_boundary": "Cannot merge to main or approve releases."
+      "hard_boundary": "Cannot merge to main or approve releases.",
+      "principal_id": "at-ai-worker-01"
     },
     {
       "role_id": "research_analyst",
@@ -62,7 +64,8 @@
       ],
       "queue_write": false,
       "review_only": false,
-      "hard_boundary": "Cannot promote placeholders to verified evidence."
+      "hard_boundary": "Cannot promote placeholders to verified evidence.",
+      "principal_id": "at-ai-worker-01"
     },
     {
       "role_id": "quality_auditor",
@@ -79,7 +82,8 @@
       ],
       "queue_write": false,
       "review_only": true,
-      "hard_boundary": "Read/review only; cannot author and self-approve the same artifact."
+      "hard_boundary": "Read/review only; cannot author and self-approve the same artifact.",
+      "principal_id": "at-ai-worker-01"
     },
     {
       "role_id": "operations_controller",
@@ -97,7 +101,8 @@
       ],
       "queue_write": false,
       "review_only": false,
-      "hard_boundary": "Cannot bypass DEC-AT-009 single-action rule."
+      "hard_boundary": "Cannot bypass DEC-AT-009 single-action rule.",
+      "principal_id": "at-ai-worker-01"
     },
     {
       "role_id": "financial_analyst",
@@ -114,7 +119,8 @@
       ],
       "queue_write": false,
       "review_only": false,
-      "hard_boundary": "Cannot approve spend or API commitments."
+      "hard_boundary": "Cannot approve spend or API commitments.",
+      "principal_id": "at-ai-worker-01"
     }
   ],
   "mandatory_review": {
@@ -148,6 +154,21 @@
     "Role IDs are reasoning lenses, not authenticated principals or independent agents.",
     "All roles currently execute under the shared ai-worker policy principal; role separation is policy validation, not cryptographic identity separation.",
     "GitHub actor permissions and human approval remain the actual enforcement boundary.",
-    "Calendar and Slack triggers are not enabled by this registry."
+    "Calendar and Slack triggers are not enabled by this registry.",
+    "principal_id and role_id are separately recorded; principal attribution is policy metadata until an authenticated actor or signature binding is implemented."
+  ],
+  "governance_rule": "Every role can reason. Not every role can execute. Not every executor can approve.",
+  "human_operator": {
+    "authority": "approve_reserved_and_operate",
+    "principal_id": "mike-hosley",
+    "can_modify_repo": true,
+    "can_self_approve": false
+  },
+  "canonical_memory": [
+    "state/CURRENT_STATE.md",
+    "governance/DECISION_REGISTER.md",
+    "ops/EXECUTION_QUEUE.md",
+    "ops/CONNECTION_REGISTRY.md",
+    "ops/HANDOFF.md"
   ]
 }
