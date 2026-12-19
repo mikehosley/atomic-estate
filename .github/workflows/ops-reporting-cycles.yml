@@ -1,0 +1,59 @@
+name: Atomic Taxonomy — 04:00 / 16:00 Reporting Cycles
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # 16:00 Asia/Phnom_Penh
+    - cron: "0 21 * * *"  # 04:00 Asia/Phnom_Penh
+  workflow_dispatch:
+    inputs:
+      cycle:
+        description: Reporting cycle
+        required: true
+        type: choice
+        options: ["04:00", "16:00"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atomic-taxonomy-reporting-cycles
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile reporting code
+        run: python -m py_compile ops/reports/report_cycle.py
+      - name: Validate queue and reconcile exceptions
+        run: |
+          python ops/message-routing/engine.py --check-board --reconcile
+      - name: Generate 04:00 / 16:00 Asia report
+        env:
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          MANUAL_CYCLE: ${{ inputs.cycle }}
+        run: |
+          if [ "$MANUAL_CYCLE" = "04:00" ] || [ "$MANUAL_CYCLE" = "16:00" ]; then
+            CYCLE="$MANUAL_CYCLE"
+          elif [ "$EVENT_SCHEDULE" = "0 9 * * *" ]; then
+            CYCLE="16:00"
+          else
+            CYCLE="04:00"
+          fi
+          python ops/reports/report_cycle.py --cycle "$CYCLE"
+      - name: Commit report snapshots
+        run: |
+          if ! git diff --quiet -- ops/reports/generated; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ops/reports/generated
+            git commit -m "ops: publish scheduled Asia operations report"
+            git push origin HEAD:main
+          fi
