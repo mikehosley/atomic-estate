@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-taxonomy.org/schemas/packet.schema.json",
+  "title": "Atomic Taxonomy Work Packet",
+  "description": "A governed work packet compatible with the existing AT-MSG-001 message-routing vocabulary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["message_id","created_at","source","destination","business_function","decision_owner","subject","action","next_step","task_ref","idempotency_key","priority","status","attempt_count","max_attempts","not_before","approval_required"],
+  "properties": {
+    "message_id": {"type":"string","minLength":8,"maxLength":128,"pattern":"^[A-Z0-9][A-Z0-9._:-]{7,127}$"},
+    "created_at": {"$ref":"#/$defs/utcDateTime"},
+    "source": {"type":"string","minLength":1},
+    "destination": {"type":"string","minLength":1},
+    "business_function": {"enum":["PUBLISHING","HOLDING_COMPANY","STUDIO","ASIA_OPERATIONS"]},
+    "decision_owner": {"type":"string","minLength":1},
+    "subject": {"type":"string","minLength":1},
+    "action": {"type":"string","minLength":1},
+    "next_step": {"type":"string","minLength":1},
+    "task_ref": {
+      "type":"object","additionalProperties":false,"required":["repository","path"],
+      "properties":{
+        "repository":{"const":"mikehosley/atomic-estate"},
+        "path":{"type":"string","minLength":1,"pattern":"^(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)(?!.*[\\\\])(?!.*/$)[^\\r\\n]+$"}
+      }
+    },
+    "idempotency_key":{"type":"string","minLength":8,"maxLength":256},
+    "priority":{"enum":["P0","P1","P2","P3"]},
+    "status":{"enum":["READY","LEASED","RETRY_WAIT","ACKNOWLEDGED","FAILED","DEAD_LETTER","CANCELLED"]},
+    "attempt_count":{"type":"integer","minimum":0,"maximum":20},
+    "max_attempts":{"type":"integer","minimum":0,"maximum":20},
+    "not_before":{"$ref":"#/$defs/utcDateTime"},
+    "approval_required":{"type":"boolean"},
+    "action_class":{"type":"string","minLength":1},
+    "approved_by":{"type":"string","minLength":1},
+    "approval_ref":{"type":"string","minLength":1},
+    "result_ref":{"type":"string","minLength":1},
+    "last_error_ref":{"type":"string","minLength":1},
+    "blocker":{"type":"string"},
+    "due_at":{"$ref":"#/$defs/utcDateTime"},
+    "board_signal":{"enum":["NEEDS_APPROVAL","BLOCKED","READY","LEASED","RETRY_WAIT"]},
+    "lease":{"type":"object","additionalProperties":false,"required":["worker_id","leased_at","lease_expires_at"],"properties":{"worker_id":{"type":"string","minLength":1},"leased_at":{"$ref":"#/$defs/utcDateTime"},"lease_expires_at":{"$ref":"#/$defs/utcDateTime"}}}
+  },
+  "$defs":{"utcDateTime":{"type":"string","format":"date-time","pattern":"^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?Z$"}}
+}
