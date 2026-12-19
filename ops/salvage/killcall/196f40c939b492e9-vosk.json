@@ -1,0 +1,103 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-ASR-1",
+      "key": "offline-asr",
+      "statement": "Evaluate local speech recognition without a mandatory remote inference service",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-2",
+      "key": "model-loading",
+      "statement": "Load a separately versioned speech recognition model",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-3",
+      "key": "sample-rate-binding",
+      "statement": "Configure recognizer from validated audio sample rate",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-4",
+      "key": "chunked-audio",
+      "statement": "Read bounded audio chunks for incremental recognition",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-5",
+      "key": "segment-result",
+      "statement": "Collect finalized recognition segments",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-6",
+      "key": "end-of-stream",
+      "statement": "Flush recognizer output at end of input",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-7",
+      "key": "audio-normalization",
+      "statement": "Convert unsupported audio to validated recognizer input",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-8",
+      "key": "stream-adapter",
+      "statement": "Separate file input from live stream transport",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-9",
+      "key": "reference-classification",
+      "statement": "Keep distinct reference categories for policy evaluation",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    },
+    {
+      "candidate_id": "KC-ASR-10",
+      "key": "recording-minimization",
+      "statement": "Stop unnecessary recording when its authorized purpose is satisfied",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9",
+      "bank": "knowledge-bank",
+      "maturity": "historical-example-or-requirement"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Distinguish account provisioning from verified authenticated access.",
+      "source": "https://mail.google.com/mail/u/0/#all/196f40c939b492e9"
+    }
+  ],
+  "skills_bank": [],
+  "reconciliation": {
+    "target": [
+      "ops/studio/voice_analysis.py",
+      "shared-intelligence/README.md"
+    ],
+    "status": "proposed mapping only"
+  },
+  "limitations": [
+    "Vosk example not executed; cleanup methods and audio format requirements need verification. Model license and quality not checked. No biometric enrollment, recording or call intervention authorized. Historical domain and workspace access unverified."
+  ]
+}
