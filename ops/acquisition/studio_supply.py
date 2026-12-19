@@ -13,10 +13,13 @@ def sweep(search=discover):
     result = {}
     for lane, query in REQUIREMENTS.items():
         try:
-            result[lane] = {"status":"discovered","candidates":search(query,5)}
+            candidates = search(query,5)
+            result[lane] = {"status":"discovered" if candidates else "empty","candidates":candidates}
         except Exception as exc:
             result[lane] = {"status":"failed","error":type(exc).__name__}
-    return {"requirements":result,"installation_authorized":False}
+    return {"requirements":result,"installation_authorized":False,
+            "ready_lanes":[lane for lane, record in result.items() if record["status"]=="discovered"],
+            "repair_lanes":[lane for lane, record in result.items() if record["status"]!="discovered"]}
 
 if __name__ == "__main__":
     report = sweep()
