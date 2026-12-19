@@ -5,6 +5,12 @@ on:
       - 'ops/acquisition/**'
       - 'ops/studio/**'
       - '.github/workflows/github-acquisition.yml'
+  push:
+    branches: [chore/controlled-relaunch-baseline]
+    paths:
+      - 'ops/acquisition/**'
+      - 'ops/studio/**'
+      - '.github/workflows/github-acquisition.yml'
   workflow_dispatch:
 permissions:
   contents: read
