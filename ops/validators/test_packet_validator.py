@@ -127,3 +127,11 @@ class ExecutionPromotionGateTests(unittest.TestCase):
             item=dict(self.VALID); item["acceptance_criteria"]=value
             with self.subTest(value=value), self.assertRaises(PacketValidationError):
                 validate_execution_promotion(item)
+
+
+class PacketFiniteBudgetRegressionTests(unittest.TestCase):
+    def test_nonfinite_budget_rejected_at_intake(self):
+        for budget in (float("nan"), float("inf"), float("-inf")):
+            with self.subTest(budget=budget):
+                with self.assertRaises(ValueError):
+                    validate_packet(dict(BASE, budget_ceiling_usd=budget), WORKERS)
