@@ -17,7 +17,7 @@
 
 | Priority | ID | Action / expected outcome | Execution route | Status | Acceptance evidence |
 |---|---|---|---|---|---|
-| P0 | AT-CONT-001 | Adopt five-record AI continuity boot/close contract | GitHub | IN_PROGRESS | Five canonical records committed and cross-linked |
+| P0 | AT-CONT-001 | Adopt five-record AI continuity boot/close contract | GitHub | DONE | Five canonical records committed; see commits acb01ea8, e05e4b23, a19c994b, c7316e7f, 8a6ed74c |
 | P0 | AT-APPS-001 | Verify CI for latest Apps Script browser-capture changes | GitHub Actions | PENDING | Current workflow run and job results for latest relevant commit |
 | P1 | AT-APPS-002 | Design and implement container-bound Apps Script discovery/capture path | Research + Apps Script API + browser utility | BLOCKED_PENDING_VERIFICATION | Verified API scope and tested discovery/capture evidence; no completeness claim before then |
 | P1 | AT-APPS-003 | Run operator-authorized standalone Apps Script source capture | Google Apps Script browser editor | WAITING_ON_OPERATOR_AUTHORIZATION | Export summary reports capture_complete=true and zero outstanding failures |
