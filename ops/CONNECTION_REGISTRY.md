@@ -41,3 +41,7 @@ If a connection is unavailable, do not loop on it. Choose a supported route, rec
 - Computer startup failure is not GitHub access failure. Test the direct connector first when available.
 - Preserve prior successful evidence; distinguish current session availability, exact operation failure and authorization scope. Do not request passwords or repeat unchanged authorization.
 - Use the existing continuity record and job checkpoints before rediscovery. Record a precise exception only after authorized alternatives are exhausted.
+
+## Interoperability fallback during active trial
+
+Use the verified ChatGPT GitHub writer to record public-safe, explicitly attributed Workspace observations from Gemini as provisional evidence, never as authenticated Gemini execution. Preserve source provenance and distinguish transport receipt from execution acknowledgement. Direct provider write access remains the target; do not block independent GitHub work on its absence. Never copy private source payloads or mailbox identifiers into public Git. Existing queue and generated board remain authoritative; no manual board edits. Connector discovery on 2026-12-19 exposed workflow inspection and rerun operations but no credential provisioning or dispatch operation. Do not retry identical unsupported operations.
