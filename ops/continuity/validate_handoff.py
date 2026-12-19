@@ -10,7 +10,7 @@ PACKET = Path(__file__).with_name("handoff.current.json")
 REQUIRED = {
     "contract_id", "schema_version", "status", "task_id", "owner", "worker",
     "repository", "branch", "source_commit", "started_at", "updated_at",
-    "stop_point", "completed", "remaining", "blockers", "next_action", "evidence",
+    "stop_point", "completed", "remaining", "blockers", "next_action", "evidence", "intended_output",
 }
 def fail(message):
     print(f"FAIL: {message}")
@@ -42,7 +42,7 @@ def main():
             return fail(f"{key} must equal {expected!r}")
     if data["status"] not in {"IN_PROGRESS", "BLOCKED", "PENDING", "DONE"}:
         return fail("invalid status")
-    for key in ("task_id", "owner", "branch", "stop_point", "next_action"):
+    for key in ("task_id", "owner", "branch", "stop_point", "next_action", "intended_output"):
         if not isinstance(data[key], str) or not data[key].strip():
             return fail(f"{key} must be a non-empty string")
     if not re.fullmatch(r"[0-9a-f]{40}", str(data["source_commit"])):
