@@ -123,3 +123,7 @@ Studio production acts on instructions from the American publishing operation. T
 ## Truthfulness rule
 
 Use explicit states: **VERIFIED**, **PENDING**, **BLOCKED**, **SUPERSEDED**, or **UNKNOWN**. Never promote an intended action to completed status without evidence. When a newer record supersedes an older task, mark the old task SUPERSEDED and link the replacement; do not keep reporting it as open.
+
+## Management architecture build — AT-MGMT-001
+
+PR #30 is merged at `de62c0096502150bb99fbf46e604229f3bd02eae`: packet validation, capacity governor, evidence-only BI, scheduled reporting and operations front door. AT-MGMT-001 extends that baseline through `governance/MANAGERIAL_INTELLIGENCE_OPERATING_STANDARD.md`, machine-readable policy, executive metadata projection and tests. This slice is reporting and policy validation only; authenticated identity, atomic claims, competitive deliberation routing and beneficiary measurement remain unverified follow-ups. No new financial or publication authorization; AssetOS remains independent.
