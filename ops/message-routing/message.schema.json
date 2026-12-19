@@ -153,7 +153,8 @@
       "required": [
         "worker_id",
         "leased_at",
-        "lease_expires_at"
+        "lease_expires_at",
+        "claim_id"
       ],
       "properties": {
         "worker_id": {
@@ -168,6 +169,10 @@
         "lease_expires_at": {
           "type": "string",
           "format": "date-time"
+        },
+        "claim_id": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{32}$"
         }
       }
     },

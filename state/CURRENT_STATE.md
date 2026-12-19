@@ -129,3 +129,7 @@ Use explicit states: **VERIFIED**, **PENDING**, **BLOCKED**, **SUPERSEDED**, or 
 PR #30 is merged at `de62c0096502150bb99fbf46e604229f3bd02eae`: packet validation, capacity governor, evidence-only BI, scheduled reporting and operations front door. AT-MGMT-001 extends that baseline through `governance/MANAGERIAL_INTELLIGENCE_OPERATING_STANDARD.md`, machine-readable policy, executive metadata projection and tests. This slice is reporting and policy validation only; authenticated identity, atomic claims, competitive deliberation routing and beneficiary measurement remain unverified follow-ups. No new financial or publication authorization; AssetOS remains independent.
 
 **AT-MGMT-001 initial slice: VERIFIED MERGED.** PR #33 merged at `c15b7f536a8d8b99c8b0cecbb3d22e02ac2c5fb5`; exact-head Governance Contract Audit 50456768554 and Packet Validation 50456768555 passed. Post-merge push CI passed: Governance Contract Audit 50456848044 and Packet Validation 50456848015. Next engineering task: authenticated actor binding and atomic claims. Full competitive deliberation and beneficiary measurement are not deployed.
+
+## Atomic claims implementation slice
+
+AT-CONT-002 atomic claim transaction, unique fencing identifiers, lease eligibility and expiry checks, overlap prevention, and real two-clone Git contention tests are implemented on the task branch; exact-head CI required before promotion. The former local acknowledgement path is disabled. Authenticated actor binding and automatic execution adapter remain separate gates; no unattended live claims authorized.

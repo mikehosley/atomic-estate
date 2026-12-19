@@ -33,18 +33,18 @@ class ControlPlaneTests(unittest.TestCase):
     def test_stale_version_rejected(self):
         w,q=fixture()
         with self.assertRaisesRegex(ValueError,"stale queue version"):
-            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",9,lease_expires_at="2026-12-19T01:00:00Z")
+            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",9,occurred_at="2026-12-19T00:00:00Z",lease_expires_at="2026-12-19T01:00:00Z")
     def test_worker_scope_and_transition_permission(self):
         w,q=fixture()
         with self.assertRaisesRegex(ValueError,"not authorized"):
             transition(q,w,"ATMSG-TEST-0001","CANCELLED","ai-worker",0)
     def test_lease_then_completion_requires_evidence(self):
         w,q=fixture()
-        leased,event=transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,lease_expires_at="2026-12-19T01:00:00Z")
+        leased,event=transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,occurred_at="2026-12-19T00:00:00Z",lease_expires_at="2026-12-19T01:00:00Z")
         self.assertEqual(leased["messages"][0]["status"],"LEASED")
         with self.assertRaisesRegex(ValueError,"durable evidence"):
-            transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1)
-        done,ack=transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,evidence_ref="commit:abc123")
+            transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,occurred_at="2026-12-19T00:01:00Z",claim_id=leased["messages"][0]["lease"]["claim_id"])
+        done,ack=transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,occurred_at="2026-12-19T00:01:00Z",claim_id=leased["messages"][0]["lease"]["claim_id"],evidence_ref="commit:abc123")
         self.assertEqual(done["messages"][0]["result_ref"],"commit:abc123")
         self.assertEqual(ack["event_type"],"ACKNOWLEDGED")
     def test_state_change_requires_matching_append_event(self):
@@ -61,13 +61,14 @@ class ControlPlaneTests(unittest.TestCase):
         old=copy.deepcopy(q)
         q["revision"]=1
         q["messages"][0]["status"]="LEASED"
-        q["messages"][0]["lease"]={"worker_id":"ai-worker","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z"}
-        event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker"}
+        q["messages"][0]["lease"]={"worker_id":"ai-worker","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z","claim_id":"a"*32}
+        q["messages"][0]["attempt_count"]=1
+        event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker","claim_id":"a"*32}
         self.assertEqual(validate(q,w,[event],old,[]),[])
 
     def test_human_only_action_denied_to_ai(self):
         w,q=fixture(); q["messages"][0]["action_class"]="SPENDING"
         with self.assertRaisesRegex(ValueError,"human-only"):
-            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,lease_expires_at="2026-12-19T01:00:00Z")
+            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,occurred_at="2026-12-19T00:00:00Z",lease_expires_at="2026-12-19T01:00:00Z")
 
 if __name__=="__main__": unittest.main()
