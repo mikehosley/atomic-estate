@@ -1,0 +1,110 @@
+name: Atomic Estate — Video Production Control Plane
+
+on:
+  push:
+    branches: [feat/youtube-studio-substrate-miner]
+    paths:
+      - "studio/videos/**"
+      - "scripts/studio_video_factory.py"
+      - "scripts/render_video.py"
+      - ".github/workflows/video-production-factory.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: video-production-control-plane
+  cancel-in-progress: false
+
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.matrix.outputs.matrix }}
+      count: ${{ steps.matrix.outputs.registered_video_count }}
+      inventory_status: ${{ steps.matrix.outputs.inventory_status }}
+      inventory_target: ${{ steps.matrix.outputs.inventory_target_reported }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: matrix
+        name: Build matrix from real registry
+        run: python scripts/studio_video_factory.py matrix
+      - name: Publish inventory report
+        run: |
+          echo "Registered shells: ${{ steps.matrix.outputs.registered_video_count }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Reported inventory target: ${{ steps.matrix.outputs.inventory_target_reported }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "Reconciliation status: ${{ steps.matrix.outputs.inventory_status }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "No placeholder IDs are generated." >> "$GITHUB_STEP_SUMMARY"
+
+  renderer-smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Render synthetic acceptance video
+        run: python scripts/render_video.py smoke-test --output build/renderer-smoke-test.mp4
+      - name: Retain smoke-test output briefly
+        uses: actions/upload-artifact@v4
+        with:
+          name: atomic-estate-renderer-smoke-test
+          path: build/renderer-smoke-test.mp4
+          retention-days: 1
+          if-no-files-found: error
+      - name: Record render acceptance
+        run: |
+          echo "FFmpeg renderer executed on the GitHub Actions runner." >> "$GITHUB_STEP_SUMMARY"
+          echo "Output: 1920x1080 H.264 video with AAC audio; synthetic fixture only." >> "$GITHUB_STEP_SUMMARY"
+          echo "Artifact retention: 1 day. No production or learner media used." >> "$GITHUB_STEP_SUMMARY"
+
+  reconcile:
+    needs: inventory
+    if: needs.inventory.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.inventory.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install FFmpeg toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Validate permanent production shell
+        run: python scripts/studio_video_factory.py validate-shell --video-id "${{ matrix.video_id }}"
+      - name: Render when the edit is explicitly approved and ready
+        id: production_render
+        shell: bash
+        run: |
+          EDIT="studio/videos/${{ matrix.video_id }}/edit/edit-plan.json"
+          if [ -f "$EDIT" ] && python -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get("status") == "ready" else 1)' "$EDIT"; then
+            python scripts/render_video.py render --video-id "${{ matrix.video_id }}"
+            echo "result=rendered" >> "$GITHUB_OUTPUT"
+          else
+            echo "result=held" >> "$GITHUB_OUTPUT"
+            echo "Render held: edit-plan status is not ready. No assets were fabricated." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Report execution result
+        run: |
+          {
+            echo "## ${{ matrix.video_id }}"
+            echo "- Shell contract: validated"
+            echo "- Render result: ${{ steps.production_render.outputs.result }}"
+            echo "- Voice synthesis and YouTube publishing remain separate adapters; neither is implied by a successful render."
+          } >> "$GITHUB_STEP_SUMMARY"

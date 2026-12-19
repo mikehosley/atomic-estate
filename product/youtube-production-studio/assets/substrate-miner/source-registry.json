@@ -1,0 +1,458 @@
+{
+  "registry_version": "AE-STUDIO-SOURCE-REGISTRY-1.1",
+  "acquisition_policy": "allowlisted_sources_only",
+  "sources": [
+    {
+      "source_id": "gutendex-pg",
+      "name": "Gutendex / Project Gutenberg catalog",
+      "adapter": "gutendex",
+      "catalog_url": "https://gutendex.com/books/",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": true,
+      "rights_evidence": "Gutendex copyright=false",
+      "rights_status": "US_PUBLIC_DOMAIN_CANDIDATE_ONLY",
+      "jurisdiction": "United States",
+      "content_formats": [
+        "text/plain"
+      ],
+      "notes": "Candidate signal only. Retrieved text remains quarantined; verify work, edition, jurisdiction and Project Gutenberg terms before use."
+    },
+    {
+      "source_id": "en-wikisource",
+      "name": "English Wikisource",
+      "adapter": "mediawiki",
+      "api_url": "https://en.wikisource.org/w/api.php",
+      "article_base": "https://en.wikisource.org/wiki/",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_evidence": "Not evaluated by adapter",
+      "rights_status": "MANUAL_REVIEW_REQUIRED",
+      "jurisdiction": "Review by work and transcription",
+      "notes": "Discovery-only; verify underlying work and transcription separately."
+    },
+    {
+      "source_id": "ar-wikisource",
+      "name": "Arabic Wikisource",
+      "adapter": "mediawiki",
+      "api_url": "https://ar.wikisource.org/w/api.php",
+      "article_base": "https://ar.wikisource.org/wiki/",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_evidence": "Not evaluated by adapter",
+      "rights_status": "MANUAL_REVIEW_REQUIRED",
+      "jurisdiction": "Review by work and transcription",
+      "notes": "Priority discovery source for historical Arabic mathematics and science; no automatic full-text retrieval."
+    },
+    {
+      "source_id": "commons-media",
+      "name": "Wikimedia Commons",
+      "adapter": "commons",
+      "api_url": "https://commons.wikimedia.org/w/api.php",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "media_acquisition": true,
+      "rights_evidence": "Per-file Commons extmetadata license label",
+      "rights_status": "PD_OR_CC0_LABEL_CANDIDATE",
+      "jurisdiction": "Verify underlying work and relevant jurisdiction",
+      "content_formats": [
+        "image/*"
+      ],
+      "notes": "Bulk media discovery and optional quarantine retrieval only for files explicitly labelled Public domain or CC0. File-level evidence and underlying work review remain mandatory."
+    },
+    {
+      "source_id": "smithsonian-open-access",
+      "name": "Smithsonian Open Access",
+      "adapter": "smithsonian",
+      "api_url": "https://api.si.edu/openaccess/api/v1.0",
+      "enabled": false,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "media_acquisition": true,
+      "rights_evidence": "Smithsonian indexed usage_flag CC0",
+      "rights_status": "CC0_MARKED_CANDIDATE",
+      "jurisdiction": "Review record-specific rights and asset context",
+      "content_formats": [
+        "image/*"
+      ],
+      "notes": "Optional adapter; enable only after an API key is configured as the SMITHSONIAN_API_KEY Actions secret. CC0-marked items remain subject to record-level review."
+    },
+    {
+      "source_id": "qdl-arabic-math",
+      "name": "Qatar Digital Library / British Library Arabic manuscripts",
+      "adapter": "qdl",
+      "enabled": true,
+      "discovery": true,
+      "full_text_acquisition": false,
+      "source_file_acquisition": true,
+      "rights_evidence": "Individual Qatar Digital Library record explicitly states Public Domain / Usage terms Public Domain",
+      "rights_status": "RECORD_MARKED_PUBLIC_DOMAIN_CANDIDATE",
+      "jurisdiction": "Record-specific review required",
+      "content_formats": [
+        "image/jpeg",
+        "IIIF image service"
+      ],
+      "notes": "QDL records with item-level Public Domain usage terms. Miner retrieves bounded IIIF page-image samples, not enormous full-volume PDFs. All downloaded page images remain quarantined and are hash-indexed; rights review is required before promotion.",
+      "seed_records": [
+        {
+          "record_id": "Columbia-MS-Or-30-Euclid-1348",
+          "title": "Uṣūl al-handasah wa-al-ḥisāb — Arabic Euclid, al-Ṭūsī recension",
+          "date": "751 AH / 1348 CE",
+          "language": "Arabic",
+          "holding_institution": "Columbia University Libraries, Rare Book & Manuscript Library",
+          "shelfmark": "MS Or 30 - FOLIO/FLAT",
+          "source_url": "https://archive.org/download/ldpd_13604039_000/ldpd_13604039_000.pdf",
+          "record_url": "https://commons.wikimedia.org/wiki/File:U%E1%B9%A3%C5%ABl_al-handasah_wa-al-%E1%B8%A5is%C4%81b_(IA_ldpd_13604039_000).pdf",
+          "catalog_url": "https://openn.library.upenn.edu/html/0032.html",
+          "archive_identifier": "ldpd_13604039_000",
+          "file_format": "application/pdf",
+          "file_size_bytes": 49272627,
+          "page_count": 208,
+          "folio_count": 95,
+          "subjects": [
+            "Arabic mathematics",
+            "Euclid",
+            "Elements",
+            "geometry",
+            "proof",
+            "constructions",
+            "marginalia",
+            "mathematical diagrams",
+            "history of mathematics"
+          ],
+          "rights_evidence": "Wikimedia Commons file page applies Creative Commons Public Domain Mark 1.0 and states the file is free of known restrictions under copyright law, including related and neighboring rights. Source scan credited to Columbia University Libraries via Internet Archive. Underlying work is medieval and public domain.",
+          "rights_status": "PUBLIC_DOMAIN_MARKED_CANDIDATE",
+          "commercial_use_status": "ELIGIBLE_FOR_COMMERCIAL_REUSE_SUBJECT_TO_PROVENANCE_REVIEW",
+          "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "rights_evidence_url": "https://commons.wikimedia.org/wiki/File:U%E1%B9%A3%C5%ABl_al-handasah_wa-al-%E1%B8%A5is%C4%81b_(IA_ldpd_13604039_000).pdf",
+          "description": "Complete digitized Arabic Euclid manuscript through Book XV. 95 foliated leaves, 208-page PDF, 24–26 lines per page, extensive marginalia and geometrical shapes, Nasta'liq script, red diagrams/headings/overlines. Origin date 751 AH (1348 CE), stated on f. 95v. Cataloged by Columbia University Libraries and digitized in the Muslim World Manuscripts Project.",
+          "acquisition": {
+            "method": "direct_pdf",
+            "full_volume": true,
+            "target": "Download the 208-page, approximately 47 MB PDF as one original source file; preserve original and checksum.",
+            "validation": "Verify source response, content type, byte count, PDF page count, and source-published checksum where available. Compute SHA-256 independently.",
+            "indexing": "Extract folio sequence, OCR Arabic script, identify book/proposition headings, diagram regions, marginalia regions, and map printed PDF page to manuscript folio.",
+            "quarantine": "Store original PDF and derivatives in separate quarantine paths with provenance manifest; no automatic curriculum atom admission."
+          }
+        },
+        {
+          "record_id": "Add-MS-23570",
+          "title": "Mathematical compendium",
+          "date": "Copied 1605–1610",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100022582060.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100022582060.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "algebra",
+            "geometry",
+            "astronomy",
+            "mathematical diagrams"
+          ],
+          "rights_evidence": "QDL states Copyright for document: Public Domain; item pages state Copyright for this page: Public Domain.",
+          "description": "Compendium of seven treatises and related notes covering astronomy, arithmetic, algebra and geometry."
+        },
+        {
+          "record_id": "Or-5408",
+          "title": "Six treatises on arithmetic and use of the quadrant",
+          "date": "Copied 1659–1660",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100086325989.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100086325989.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "algebra",
+            "quadrant",
+            "calculation",
+            "geometry"
+          ],
+          "rights_evidence": "QDL record and all six listed constituent works state Usage terms: Public Domain.",
+          "description": "Six works: arithmetic instruction, algebra commentary, arithmetic, and three quadrant/instrument treatises."
+        },
+        {
+          "record_id": "Or-8416",
+          "title": "Three treatises on arithmetic",
+          "date": "Completed 1614",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100055934394.0x000001",
+          "manifest_url": "https://qdl.qa/en/iiif/81055/vdc_100055934394.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "dust numerals",
+            "calculation",
+            "decimal arithmetic"
+          ],
+          "rights_evidence": "QDL record and all three constituent works state Usage terms: Public Domain.",
+          "description": "Three substantial arithmetic texts, including Sharh Nuzhat al-Nuzzar and Umdat al-Tullab fi ilm al-hisab."
+        },
+        {
+          "record_id": "QNL-9542",
+          "title": "The Essentials of Arithmetic",
+          "date": "1547–1621",
+          "language": "Arabic and Farsi",
+          "holding_institution": "Qatar National Library",
+          "record_url": "https://www.qdl.qa/en/archive/qnlhc/9542",
+          "manifest_url": "https://www.qdl.qa/en/iiif/qnlhc/9542/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "arithmetic",
+            "practical calculation"
+          ],
+          "rights_evidence": "QDL record explicitly states Usage terms: Public Domain.",
+          "description": "58-item manuscript associated with Baha al-Din al-Amili."
+        },
+        {
+          "record_id": "Delhi-Arabic-1909",
+          "title": "Tahrir usul al-handasah wa-al-hisab (al-Tusi's Euclid)",
+          "date": "Dated 1214 AH",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100066471588.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100066471588.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "Euclid",
+            "geometry",
+            "proof",
+            "constructions"
+          ],
+          "rights_evidence": "QDL record's Public Domain usage statement; verify item-level terms in record before reuse.",
+          "description": "Al-Tusi's annotated Arabic edition of Euclid's Elements, fifteen books."
+        },
+        {
+          "record_id": "IO-Islamic-1270-Khayyam",
+          "title": "Maqalah fi al-jabr (Omar Khayyam)",
+          "date": "16th-century manuscript",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100023697729.0x00000a",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100023619742.0x000001/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "algebra",
+            "cubic equations",
+            "geometric diagrams"
+          ],
+          "rights_evidence": "QDL item record explicitly states Usage terms: Public Domain.",
+          "description": "Khayyam's treatise on proofs for algebra and al-muqabala; 17 images, many diagrams."
+        },
+        {
+          "record_id": "IO-Islamic-461-Muadalat",
+          "title": "al-Muadalat (cubic equations)",
+          "date": "1198 AH",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100025776458.0x000003",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100025776458.0x000003/manifest",
+          "subjects": [
+            "Arabic mathematics",
+            "algebra",
+            "cubic equations",
+            "algebraic geometry",
+            "diagrams"
+          ],
+          "rights_evidence": "QDL item record explicitly states Usage terms: Public Domain.",
+          "description": "Anonymous epitome of Sharaf al-Din al-Tusi's lost treatise on cubic equations; diagrams on foldout."
+        },
+        {
+          "record_id": "IO-Islamic-1249-Euclid-Optics",
+          "title": "Euclid's Optics (Arabic), edited by Naṣīr al-Dīn al-Ṭūsī",
+          "date": "Manuscript copied 1198 AH",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://www.qdl.qa/en/archive/81055/vdc_100023283032.0x000084",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100022536511.0x000001/manifest",
+          "smoke_test_image_url": "https://iiif.qdl.qa/iiif/images/81055/vdc_100022536511.0x000001/IO%20Islamic%201249_0131.jp2/full/!1200,1200/0/default.jpg",
+          "subjects": [
+            "Euclid",
+            "optics",
+            "Arabic mathematics",
+            "geometry",
+            "diagrams",
+            "al-Tusi"
+          ],
+          "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain.",
+          "description": "Arabic version of Euclid's Optica presented in Naṣīr al-Dīn al-Ṭūsī's edition; QDL item record and image endpoint are published by QDL."
+        },
+        {
+          "record_id": "Delhi-Arabic-1909-Euclid-Elements-Alternate",
+          "title": "Taḥrīr uṣūl al-handasah wa-al-ḥisāb — al-Tusi's Euclid Elements",
+          "date": "Manuscript completed 1799; text edition completed 1248",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100066471587.0x000043",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100032992749.0x000001/manifest",
+          "smoke_test_image_url": "https://iiif.qdl.qa/iiif/images/81055/vdc_100032992749.0x000001/Delhi%20Arabic%201909_0068.jp2/full/!1200,1200/0/default.jpg",
+          "subjects": [
+            "Euclid",
+            "Elements",
+            "Arabic mathematics",
+            "geometry",
+            "proof",
+            "constructions",
+            "al-Tusi"
+          ],
+          "rights_evidence": "QDL item page identifies Usage terms: Public Domain; the item is part of British Library Oriental Manuscripts.",
+          "description": "Alternative 313-image digitization of al-Tusi's Arabic annotated Euclid Elements. QDL page directly exposes an official IIIF image URL and a download-image link."
+        },
+        {
+          "record_id": "Add-MS-23387-Euclid-Primary",
+          "title": "Taḥrīr kitāb uṣūl al-handasah wa-al-ḥisāb — al-Ṭūsī's annotated Euclid",
+          "date": "Copy completed 21 April 1258; al-Ṭūsī edition completed 10 December 1248",
+          "language": "Arabic",
+          "holding_institution": "British Library: Oriental Manuscripts",
+          "shelfmark": "Add MS 23387",
+          "record_url": "https://qdl.qa/en/archive/81055/vdc_100023486658.0x000001",
+          "manifest_url": "https://www.qdl.qa/en/iiif/81055/vdc_100022599883.0x000001/manifest",
+          "smoke_test_image_url": "https://iiif.qdl.qa/iiif/images/81055/vdc_100022599883.0x000001/Add%20MS%2023387_0279.jp2/full/!1200,1200/0/default.jpg",
+          "image_count": 452,
+          "folio_count": 216,
+          "subjects": [
+            "Euclid",
+            "Elements",
+            "Arabic mathematics",
+            "geometry",
+            "proof",
+            "constructions",
+            "mathematical diagrams",
+            "history of mathematics",
+            "marginalia",
+            "translation history"
+          ],
+          "contents_index": [
+            {
+              "book": 1,
+              "arabic": "المقالة الأولى",
+              "folios": "2v-38r"
+            },
+            {
+              "book": 2,
+              "arabic": "المقالة الثانية",
+              "folios": "38r-48r"
+            },
+            {
+              "book": 3,
+              "arabic": "المقالة الثالثة",
+              "folios": "48r-66v"
+            },
+            {
+              "book": 4,
+              "arabic": "المقالة الرابعة",
+              "folios": "66v-77v"
+            },
+            {
+              "book": 5,
+              "arabic": "المقالة الخامسة",
+              "folios": "77v-89v"
+            },
+            {
+              "book": 6,
+              "arabic": "المقالة السادسة",
+              "folios": "89v-107r"
+            },
+            {
+              "book": 7,
+              "arabic": "المقالة السابعة",
+              "folios": "107r-117v"
+            },
+            {
+              "book": 8,
+              "arabic": "المقالة الثامنة",
+              "folios": "117v-126r"
+            },
+            {
+              "book": 9,
+              "arabic": "المقالة التاسعة",
+              "folios": "126r-134r"
+            },
+            {
+              "book": 10,
+              "arabic": "المقالة العاشرة",
+              "folios": "134r-163v"
+            },
+            {
+              "book": 11,
+              "arabic": "المقالة الحادية عاشر",
+              "folios": "163v-182r"
+            },
+            {
+              "book": 12,
+              "arabic": "المقالة الثانية عاشر",
+              "folios": "182r-194v"
+            },
+            {
+              "book": 13,
+              "arabic": "المقالة الثالثة عاشر",
+              "folios": "194v-208r"
+            },
+            {
+              "book": 14,
+              "arabic": "المقالة الرابعة عاشر",
+              "folios": "208r-214r"
+            },
+            {
+              "book": 15,
+              "arabic": "المقالة الخامسة عاشر",
+              "folios": "214r-216v"
+            }
+          ],
+          "annotation_profile": {
+            "marginalia": "Many notes by various hands",
+            "languages_scripts": [
+              "Arabic",
+              "Syriac note on f. 43r",
+              "Karshuni note on f. 78r"
+            ],
+            "diagrams": "Numerous diagrams; red ink diagrams and rubricated headings",
+            "seals_folios": [
+              "2r",
+              "4r",
+              "38r",
+              "48r",
+              "66v",
+              "77v",
+              "89v",
+              "107r",
+              "117v",
+              "126r",
+              "134r",
+              "163v",
+              "182r",
+              "194r",
+              "194v",
+              "208r",
+              "214r",
+              "216r"
+            ]
+          },
+          "rights_evidence": "QDL item page explicitly states Usage terms: Public Domain. QDL's Copyright & Ethical Terms of Reuse require prior informed consent from QDL, host institutions/contributors and traditional custodians for commercial use; do not treat the Public Domain label as unrestricted commercial clearance.",
+          "description": "452-image digitization of a 216-folio Arabic manuscript of al-Tusi's annotated Euclid. Complete fifteen-book folio index, extensive marginalia including Syriac and Karshuni notes, red-ink diagrams, colophon and seals. Selected as primary acquisition target over the later Delhi Arabic 1909 copy. Research/discovery target only until commercial reuse consent is obtained or a separate independently cleared source is used.",
+          "rights_status": "PUBLIC_DOMAIN_LABEL_COMMERCIAL_CONSENT_REQUIRED",
+          "commercial_use_status": "HOLD_PENDING_PRIOR_INFORMED_CONSENT"
+        }
+      ],
+      "pilot_pages_per_record": 6,
+      "primary_acquisition_target": "Columbia-MS-Or-30-Euclid-1348",
+      "acquisition_strategy": {
+        "mode": "staged_full_volume",
+        "target_images": 452,
+        "stage_1": "Acquire IIIF manifest and normalize every canvas, page label, image service URL and sequence position; persist a full page inventory before downloading.",
+        "stage_2": "Run a small transport pilot across cover, title page, representative text/diagram page, marginalia folios 43r and 78r, Book X, and colophon.",
+        "stage_3": "If approved endpoints and transfer behavior are confirmed, acquire all 452 image views in bounded resumable batches; preserve original sequence and page labels.",
+        "stage_4": "Generate page-level SHA-256 manifest, OCR/transcription candidates, diagram crops, marginalia annotations and human-review queue.",
+        "stage_5": "Build folio-to-book-to-proposition index; reconcile Arabic proposition headings and diagrams with an independently sourced Euclid reference edition.",
+        "safety": "No access-control bypass. HTTP 403 stops acquisition and routes the source to an approved-access request or alternate official source.",
+        "commercial_release_gate": "Do not promote to commercial-use substrate based only on QDL Public Domain label. Obtain and archive prior informed consent under QDL Copyright & Ethical Terms of Reuse, or source the underlying public-domain mathematical text and images from an independently cleared provider with explicit commercial reuse permission."
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "atomic-estate-video-production-registry",
+  "updated_at": "2026-12-18",
+  "inventory_target_reported": 1278,
+  "inventory_target_source": "CRASH-HANDOVER-2026-12-16",
+  "inventory_status": "reconciliation_required",
+  "registered_shell_count": 1,
+  "note": "The source handover reports 1,278 countable video units. The complete ID-level inventory has not yet been committed to this repository. Do not generate placeholder IDs or count the template as a video.",
+  "videos": [
+    {
+      "video_id": "AE-VOICE-PILOT-001",
+      "title": "General American voice synthesis pilot",
+      "category": "voice-production-pilot",
+      "status": "in_development",
+      "shell_path": "studio/videos/AE-VOICE-PILOT-001/",
+      "source_refs": [
+        "VOICE-PILOT-2026-12-15"
+      ],
+      "atom_ids": []
+    }
+  ]
+}

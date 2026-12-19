@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://atomic-estate.github.io/schemas/studio-workflow-event.schema.json",
+  "title": "Atomic Estate Studio Workflow Event",
+  "description": "Append-only attributable Studio event. Compute event_sha256 over canonical JSON excluding event_sha256; previous_event_sha256 links the prior event in the same project stream.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event_id", "project_id", "event_type", "occurred_at", "actor", "event_sha256"],
+  "properties": {
+    "event_id": {"type": "string", "pattern": "^studio-event-[a-z0-9][a-z0-9._-]*$"},
+    "project_id": {"type": "string", "pattern": "^studio-project-[a-z0-9][a-z0-9._-]*$"},
+    "event_type": {"enum": ["project_created", "project_updated", "stage_started", "stage_completed", "asset_created", "asset_updated", "asset_reviewed", "rights_decision", "comment_added", "approval_granted", "approval_rejected", "render_created", "publication_released", "exception_opened", "exception_resolved"]},
+    "occurred_at": {"type": "string", "format": "date-time"},
+    "actor": {"type": "object", "additionalProperties": false, "required": ["actor_type", "role"], "properties": {
+      "actor_type": {"enum": ["human", "service", "agent"]},
+      "actor_ref": {"type": "string"},
+      "role": {"enum": ["teacher", "producer", "researcher", "editor", "reviewer", "publisher", "rights_reviewer", "administrator", "system"]}
+    }},
+    "stage": {"enum": ["brief", "research", "story", "script", "storyboard", "voice_sound", "edit", "review", "publish"]},
+    "asset_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "atom_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "decision": {"enum": ["proposed", "accepted", "rejected", "approved", "blocked", "superseded"]},
+    "evidence_refs": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+    "previous_event_sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+    "event_sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+    "correlation_id": {"type": "string"},
+    "idempotency_key": {"type": "string"}
+  }
+}

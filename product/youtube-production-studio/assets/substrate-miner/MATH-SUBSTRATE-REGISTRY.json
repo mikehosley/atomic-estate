@@ -1,0 +1,846 @@
+{
+  "registry_version": "AE-MATH-SUBSTRATE-REGISTRY-1.0",
+  "status": "consolidated_discovery_registry",
+  "purpose": "One language-independent registry for mathematics source works and digitized witnesses discovered by the Substrate Miner. Language is a searchable attribute, never a separate acquisition or curriculum silo.",
+  "identity_rule": "One canonical_work_id per intellectual work; each repository record, manuscript witness, edition, translation, digitization and exact file remains a separate source manifestation linked by relationship. Do not collapse distinct witnesses.",
+  "tagging_policy": {
+    "tag_dimensions": [
+      "domain",
+      "topic",
+      "subtopic",
+      "mathematical_method",
+      "education_stage_candidate",
+      "source_language",
+      "source_form",
+      "historical_period",
+      "rights_state",
+      "acquisition_state",
+      "completeness_state",
+      "evidence_confidence"
+    ],
+    "stage_rule": "Stage tags are discovery hints only. They do not assert curriculum coverage, grade placement, mastery, or Cambridge alignment.",
+    "language_rule": "Language is metadata only. Search, clustering, comparison and selection operate across all languages.",
+    "rights_rule": "Every exact manifestation retains its own rights evidence and use decision. Public access or a public-domain label is not automatic commercial clearance.",
+    "unknown_rule": "Unknown attributes remain UNKNOWN; do not infer from title alone."
+  },
+  "taxonomy": {
+    "domains": [
+      "number_and_operations",
+      "fractions_decimals_percentages",
+      "ratio_proportion_and_rate",
+      "algebra",
+      "equations_and_inequalities",
+      "geometry",
+      "measurement",
+      "mensuration",
+      "trigonometry",
+      "functions_and_graphs",
+      "coordinate_geometry",
+      "statistics",
+      "probability",
+      "number_theory",
+      "combinatorics",
+      "calculus",
+      "linear_algebra",
+      "discrete_mathematics",
+      "mathematical_logic",
+      "mathematical_methods",
+      "mathematical_astronomy",
+      "mathematical_history"
+    ],
+    "cross_cutting": [
+      "proof_and_reasoning",
+      "worked_examples",
+      "problem_solving",
+      "mathematical_notation",
+      "historical_methods",
+      "teaching_sequence",
+      "assessment_potential"
+    ],
+    "stage_candidates": [
+      "early_years",
+      "primary",
+      "lower_secondary",
+      "upper_secondary",
+      "post_secondary",
+      "teacher_reference",
+      "historical_research"
+    ]
+  },
+  "records": [
+    {
+      "canonical_work_id": "WORK-LOC-2008401695",
+      "source_record_id": "LOC-2008401695",
+      "title": "Kitāb matn al-Lumaʻ fī ʻilm al-ḥisāb",
+      "creator": "Aḥmad ibn Muḥammad ibn al-Hāʼim",
+      "date": "15th century copy (catalogue circa 1500)",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2008401695/",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "arithmetic",
+          "number",
+          "multiplication",
+          "division"
+        ],
+        "subdomains": [
+          "number_and_operations"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "Short 10-leaf arithmetic manuscript; focused source, not a full curriculum spine."
+    },
+    {
+      "canonical_work_id": "WORK-LOC-2010471128",
+      "source_record_id": "LOC-2010471128",
+      "title": "al-Nuzhat al-ḥisāb li-Ibn al-Hāʼim",
+      "creator": "Aḥmad ibn Muḥammad al-Farāḍī ibn al-Hāʼim",
+      "date": "1185 AH / 1772 CE",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2010471128/",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "whole numbers",
+          "four operations",
+          "roots",
+          "fractions"
+        ],
+        "subdomains": [
+          "number_and_operations",
+          "fractions_decimals_percentages"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "24 images reported; systematic operations, examples, fractions and rubricated headings."
+    },
+    {
+      "canonical_work_id": "WORK-AL-LUMAH-MARIDINIYAH",
+      "source_record_id": "LOC-2008401688",
+      "title": "al-Lumʻah al-Māridīnīyah",
+      "creator": "Sibṭ al-Māridīnī",
+      "date": "manuscript record circa 15th century",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2008401688/",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "arithmetic",
+          "algebra",
+          "commentary",
+          "equations"
+        ],
+        "subdomains": [
+          "algebra",
+          "equations_and_inequalities",
+          "number_and_operations"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "Commentary on al-Yāsamīnīyah; compare related witnesses before selection."
+    },
+    {
+      "canonical_work_id": "WORK-AL-LUMAH-MARIDINIYAH",
+      "source_record_id": "LOC-2008401935",
+      "title": "al-Lumʻah al-Māridīnīyah fī sharḥ al-Yāsamīnīyah fī ʻilm al-jabr wa-al-muqābalah",
+      "creator": "Sibṭ al-Māridīnī; commentary on Ibn al-Yāsamīn",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2008401935/",
+      "source_relationship": "related_witness_or_title_unresolved",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "algebra",
+          "equations",
+          "algebraic operations"
+        ],
+        "subdomains": [
+          "algebra",
+          "equations_and_inequalities"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "catalogue_record"
+        ],
+        "rights_state": [
+          "ITEM_LEVEL_REVIEW_REQUIRED"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "Related title/witness to LOC-2008401688; identity and manifestation relationship unresolved."
+    },
+    {
+      "canonical_work_id": "WORK-LOC-2008401027",
+      "source_record_id": "LOC-2008401027",
+      "title": "Ḍawʼ al-lumaʻ fī al-ḥisāb",
+      "creator": "UNKNOWN",
+      "date": "997 AH / 1589 CE",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2008401027/",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "place value",
+          "multiplication",
+          "fractions",
+          "inheritance calculation"
+        ],
+        "subdomains": [
+          "number_and_operations",
+          "fractions_decimals_percentages"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "34 images reported; didactic arithmetic poem."
+    },
+    {
+      "canonical_work_id": "WORK-LOC-2008401700",
+      "source_record_id": "LOC-2008401700",
+      "title": "Qabas al-ḍawʼ fī al-ḥisāb",
+      "creator": "ʻAbd al-Raḥmān ibn Aḥmad ibn ʻAlī al-Ḥamīdī",
+      "date": "12 Rabīʻ al-Awwal 997 AH / 29 January 1589",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2008401700",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "whole numbers",
+          "fractions",
+          "inheritance calculation"
+        ],
+        "subdomains": [
+          "number_and_operations",
+          "fractions_decimals_percentages"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "16 images reported; mathematical poem with rubricated sections."
+    },
+    {
+      "canonical_work_id": "WORK-LOC-2021667146",
+      "source_record_id": "LOC-2021667146",
+      "title": "On the Calculation of Numbers in the Science of Astronomy",
+      "creator": "UNKNOWN",
+      "date": "1700–1799",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2021667146/",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "mathematical calculation",
+          "astronomy"
+        ],
+        "subdomains": [
+          "mathematical_astronomy",
+          "mathematical_methods"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "ITEM_LEVEL_REVIEW_REQUIRED"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "known_incomplete",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "Timbuktu manuscript; final portion missing; incomplete research witness."
+    },
+    {
+      "canonical_work_id": "WORK-LOC-2021666184",
+      "source_record_id": "LOC-2021666184",
+      "title": "The Compendious Book on Calculation by Completion and Balancing",
+      "creator": "Muḥammad ibn Mūsā al-Khwārizmī",
+      "date": "Cairo, 1937",
+      "language": "Arabic",
+      "source_institution": "LOC Arabic rare materials",
+      "repository_record_url": "https://www.loc.gov/item/2021666184/",
+      "source_relationship": "initial_discovery_record",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "algebra",
+          "trade",
+          "inheritance",
+          "surveying"
+        ],
+        "subdomains": [
+          "algebra",
+          "mathematical_methods"
+        ],
+        "mathematical_methods": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "modern_edition"
+        ],
+        "rights_state": [
+          "MODERN_EDITION_RIGHTS_REVIEW_REQUIRED"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "catalogue_metadata_seed"
+      },
+      "rights_status": "MODERN_EDITION_RIGHTS_REVIEW_REQUIRED",
+      "commercial_use_status": "NOT_CLEARED_PENDING_ITEM_AND_COMPONENT_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "DISCOVERY_ONLY",
+      "notes": "Underlying historical work is public domain; modern edition, editorial matter and scan are not presumed cleared."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-ADD-MS-23570",
+      "source_record_id": "QDL-ADD-MS-23570",
+      "title": "mathematical compendium",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "arithmetic",
+          "algebra",
+          "geometry",
+          "astronomy"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed Add MS 23570; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-OR-5408",
+      "source_record_id": "QDL-OR-5408",
+      "title": "six treatises",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "arithmetic",
+          "quadrant",
+          "mathematical instruments"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed Or 5408; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-OR-8416",
+      "source_record_id": "QDL-OR-8416",
+      "title": "three treatises",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "arithmetic"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed Or 8416; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-QNL-9542",
+      "source_record_id": "QDL-QNL-9542",
+      "title": "The Essentials of Arithmetic",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "arithmetic"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed QNL 9542; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-DELHI-ARABIC-1909",
+      "source_record_id": "QDL-DELHI-ARABIC-1909",
+      "title": "al-Tusi edition of Euclid",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "geometry",
+          "Euclid",
+          "commentary"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed Delhi Arabic 1909; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-IO-ISLAMIC-1270",
+      "source_record_id": "QDL-IO-ISLAMIC-1270",
+      "title": "Omar Khayyam algebra treatise",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "algebra",
+          "equations"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed IO Islamic 1270; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-QDL-IO-ISLAMIC-461",
+      "source_record_id": "QDL-IO-ISLAMIC-461",
+      "title": "al-Mu'adalat",
+      "creator": "UNKNOWN",
+      "date": "UNKNOWN",
+      "language": "Arabic",
+      "source_institution": "Qatar Digital Library / British Library",
+      "repository_record_url": "UNKNOWN",
+      "exact_file_or_manifest_url": "UNKNOWN",
+      "source_relationship": "manuscript_or_treatise_identity_to_be_verified",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "cubic equations",
+          "algebraic geometry"
+        ],
+        "subdomains": [],
+        "stage_candidates": [
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED"
+        ],
+        "acquisition_state": [
+          "metadata_discovery_only"
+        ],
+        "completeness_state": "not_verified",
+        "evidence_confidence": "portfolio_seed_only"
+      },
+      "rights_status": "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+      "commercial_use_status": "HOLD_PRIOR_INFORMED_CONSENT_AND_ITEM_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "HOLD_NO_PAGE_IMAGES_ACQUIRED",
+      "notes": "Portfolio seed IO Islamic 461; Qatar Digital Library consent and exact item conditions require review. The 2026-12-18 pilot returned HTTP 403 for all seven IIIF manifest requests; zero images acquired."
+    },
+    {
+      "canonical_work_id": "WORK-EUCLID-ELEMENTS-ARABIC-COLUMBIA-OR30",
+      "source_record_id": "COLUMBIA-MS-OR-30-IA-ldpd_13604039_000",
+      "title": "Euclid's Elements, Arabic manuscript witness (Books I–XV)",
+      "creator": "Euclid; Arabic translation tradition; manuscript scribe UNKNOWN",
+      "date": "751 AH / 1348 CE",
+      "language": "Arabic",
+      "source_institution": "Columbia University; digitized copy hosted by Internet Archive",
+      "repository_record_url": "https://archive.org/details/ldpd_13604039_000",
+      "exact_file_or_manifest_url": "https://archive.org/download/ldpd_13604039_000/ldpd_13604039_000.pdf",
+      "source_relationship": "alternate_manuscript_witness",
+      "tags": {
+        "domain": "mathematics",
+        "topics": [
+          "Euclidean geometry",
+          "axiomatic geometry",
+          "geometric constructions",
+          "proof_and_reasoning"
+        ],
+        "subdomains": [
+          "geometry"
+        ],
+        "stage_candidates": [
+          "lower_secondary",
+          "upper_secondary",
+          "post_secondary",
+          "historical_research"
+        ],
+        "source_language": [
+          "Arabic"
+        ],
+        "source_form": [
+          "manuscript",
+          "digitized_PDF"
+        ],
+        "rights_state": [
+          "PUBLIC_DOMAIN_MARKED_CANDIDATE"
+        ],
+        "acquisition_state": [
+          "not_acquired"
+        ],
+        "completeness_state": "reported_books_I_to_XV; verify page sequence",
+        "evidence_confidence": "catalogue_and_file_candidate"
+      },
+      "rights_status": "PUBLIC_DOMAIN_MARKED_CANDIDATE",
+      "commercial_use_status": "HOLD_EXACT_FILE_TERMS_AND_PROVENANCE_REVIEW",
+      "intended_use": [
+        "research",
+        "potential_commercial_education_after_clearance"
+      ],
+      "acquisition_status": "CANDIDATE_NOT_ACQUIRED",
+      "notes": "95 foliated leaves; 208-page PDF reported; Nastaʿlīq script, marginalia, red diagrams and headings. Verify exact scan rights, terms, completeness and checksum before acquisition."
+    }
+  ],
+  "current_scope_note": "This first consolidated pass includes the Arabic math seed records and Columbia Euclid candidate already identified in the Substrate Miner work. It is not yet a complete census of all mathematics records discoverable through every enabled adapter. New mathematics records from all languages and sources must be normalized into this registry and tagged using the same taxonomy.",
+  "next_actions": [
+    "Implement a language-neutral mathematics query profile across all enabled adapters.",
+    "Add cross-repository same-work clustering without collapsing distinct editions or witnesses.",
+    "Normalize exact file and rights evidence for every manifestation.",
+    "Add tags to all newly discovered mathematics records at ingestion time.",
+    "Build TOC/page/folio, equation, diagram, worked-example and prerequisite indexes only after source acquisition and OCR/transcription validation."
+  ]
+}

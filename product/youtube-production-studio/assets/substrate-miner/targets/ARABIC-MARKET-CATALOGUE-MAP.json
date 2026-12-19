@@ -1,0 +1,253 @@
+{
+  "registry_version": "AE-ARABIC-MARKET-CATALOGUE-MAP-1.0",
+  "purpose": "Catalogue-first discovery of Arabic-language historical mathematics and science sources. Discovery is not acquisition clearance.",
+  "acquisition_rule": "Compare copies of the same work across repositories. Record witness/edition identity and per-copy rights. Only acquire files after source-specific access and commercial reuse review.",
+  "sources": [
+    {
+      "source_id": "loc-arabic-rare-materials",
+      "name": "Library of Congress Arabic Language Rare Materials Collection",
+      "catalog_url": "https://www.loc.gov/collections/arabic-language-rare-materials-collection/",
+      "rights_policy_url": "https://www.loc.gov/collections/arabic-language-rare-materials-collection/about-this-collection/rights-and-access/",
+      "discovery_status": "PRIORITY",
+      "rights_signal": "Collection page states contents are public domain or have no known copyright restrictions and are free to use and reuse; confirm each item record and credit line.",
+      "acquisition_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "catalogue_features": [
+        "item pages",
+        "IIIF manifests",
+        "PDF/image formats",
+        "MARCXML",
+        "MODS",
+        "Dublin Core"
+      ],
+      "notes": "Best immediate manuscript source for Arabic mathematics; API/metadata harvesting adapter still needs implementation and bounded access tests."
+    },
+    {
+      "source_id": "arabic-collections-online",
+      "name": "Arabic Collections Online (NYU and partner libraries)",
+      "catalog_url": "https://web2.dlib.nyu.edu/",
+      "metadata_repository_url": "https://github.com/NYULibraries/aco-karms",
+      "about_url": "https://web2.dlib.nyu.edu/about",
+      "discovery_status": "PRIORITY_CATALOGUE_FIRST",
+      "rights_signal": "ACO says its digitized books are public domain and selected as out-of-copyright works. Verify item, jurisdiction, source terms and separate modern contributions.",
+      "acquisition_status": "METADATA_FIRST_DOWNLOAD_TERMS_REVIEW_REQUIRED",
+      "catalogue_features": [
+        "17,698 volumes reported",
+        "10,474 subjects reported",
+        "public MARC metadata",
+        "high-resolution PDF downloads",
+        "FADGI 400 ppi master imaging"
+      ],
+      "notes": "Mine public MARC metadata repository first; do not assume website scraping or bulk PDF acquisition is permitted. Some partner-library access terms may be more restrictive than the project's public-domain statement."
+    },
+    {
+      "source_id": "openn-manuscripts-muslim-world",
+      "name": "OPenn / Manuscripts of the Muslim World",
+      "catalog_url": "https://openn.library.upenn.edu/html/0032.html",
+      "discovery_status": "PRIORITY",
+      "rights_signal": "Per-item review; collection access and open data do not automatically grant commercial image reuse.",
+      "acquisition_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "catalogue_features": [
+        "TEI/XML metadata",
+        "manuscript descriptions",
+        "page images where available",
+        "institutional provenance"
+      ],
+      "notes": "Use TEI/XML to enumerate Arabic and Arabic-script mathematical witnesses. Compare each digitization against alternate copies."
+    },
+    {
+      "source_id": "qatar-national-library-repository",
+      "name": "Qatar National Library Digital Repository",
+      "catalog_url": "https://www.qnl.qa/en/explore/digital-collections",
+      "discovery_status": "PRIORITY_RESEARCH",
+      "rights_signal": "Per-item rights and QNL/QDL reuse conditions must be reviewed; QDL commercial prior-informed-consent policy is a hard hold where applicable.",
+      "acquisition_status": "RESEARCH_DISCOVERY_ONLY_UNTIL_ITEM_CLEARANCE",
+      "catalogue_features": [
+        "Arabic manuscripts",
+        "early printed books",
+        "journals and magazines",
+        "maps and archival records"
+      ],
+      "notes": "Do not conflate free online access or Public Domain metadata with commercial image reuse permission."
+    },
+    {
+      "source_id": "national-library-uae",
+      "name": "UAE National Library and Archives Digital Collections",
+      "catalog_url": "https://www.nla.ae/en/national-library/digital-collections",
+      "discovery_status": "SECONDARY_PRIORITY",
+      "rights_signal": "Open-access downloads only where rights allow; verify every item.",
+      "acquisition_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "catalogue_features": [
+        "high-resolution digitized items",
+        "manuscripts",
+        "maps",
+        "photographs",
+        "records"
+      ],
+      "notes": "Potential Gulf and Arabic manuscript expansion source."
+    }
+  ],
+  "seed_records": [
+    {
+      "record_id": "LOC-2008401695",
+      "work": "Kitāb matn al-Lumaʻ fī ʻilm al-ḥisāb",
+      "author": "Aḥmad ibn Muḥammad ibn al-Hāʼim",
+      "date": "15th century copy (catalogue circa 1500)",
+      "subject": [
+        "arithmetic",
+        "number",
+        "multiplication",
+        "division"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2008401695/",
+      "digital_id": "https://hdl.loc.gov/loc.amed/amedscd.2008401695",
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "formats": [
+        "image",
+        "PDF"
+      ],
+      "same_work_comparison_group": "IBN_AL_HAIM_LUMA_CALCULATION",
+      "notes": "Short 10-leaf manuscript; useful as a focused arithmetic source, not a full curriculum spine."
+    },
+    {
+      "record_id": "LOC-2010471128",
+      "work": "al-Nuzhat al-ḥisāb li-Ibn al-Hāʼim",
+      "author": "Aḥmad ibn Muḥammad al-Farāḍī ibn al-Hāʼim",
+      "copy_date": "1185 AH / 1772 CE",
+      "subject": [
+        "arithmetic",
+        "whole numbers",
+        "four operations",
+        "roots",
+        "fractions"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2010471128/",
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "formats": [
+        "images",
+        "download"
+      ],
+      "image_count": 24,
+      "notes": "Strong pedagogical candidate: systematic operations, examples, fractions and rubricated headings."
+    },
+    {
+      "record_id": "LOC-2008401688",
+      "work": "al-Lumʻah al-Māridīnīyah",
+      "author": "Sibṭ al-Māridīnī",
+      "copy_date": "manuscript record circa 15th century",
+      "subject": [
+        "arithmetic",
+        "algebra",
+        "commentary",
+        "equations"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2008401688",
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "formats": [
+        "images"
+      ],
+      "notes": "Commentary on al-Yāsamīnīyah; distinguishes poem and commentary with red ink. Compare related witnesses before selecting."
+    },
+    {
+      "record_id": "LOC-2008401935",
+      "work": "al-Lumʻah al-Māridīnīyah fī sharḥ al-Yāsamīnīyah fī ʻilm al-jabr wa-al-muqābalah",
+      "author": "Sibṭ al-Māridīnī; commentary on Ibn al-Yāsamīn",
+      "subject": [
+        "algebra",
+        "equations",
+        "algebraic operations"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2008401935",
+      "rights_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "formats": [
+        "catalogue record"
+      ],
+      "notes": "Related title/witness to LOC-2008401688; do not merge records until identity and copy relationship are checked."
+    },
+    {
+      "record_id": "LOC-2008401027",
+      "work": "Ḍawʼ al-lumaʻ fī al-ḥisāb",
+      "date": "Completed 997 AH / 1589 CE",
+      "subject": [
+        "arithmetic",
+        "place value",
+        "multiplication",
+        "fractions",
+        "inheritance calculation"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2008401027/",
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "formats": [
+        "images",
+        "PDF"
+      ],
+      "image_count": 34,
+      "notes": "Didactic arithmetic poem with place value, multi-digit multiplication and fractions."
+    },
+    {
+      "record_id": "LOC-2008401700",
+      "work": "Qabas al-ḍawʼ fī al-ḥisāb",
+      "author": "ʻAbd al-Raḥmān ibn Aḥmad ibn ʻAlī al-Ḥamīdī",
+      "date": "12 Rabīʻ al-Awwal 997 AH / 29 January 1589",
+      "subject": [
+        "arithmetic",
+        "whole numbers",
+        "fractions",
+        "inheritance calculation"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2008401700",
+      "rights_status": "LOC_COLLECTION_PUBLIC_DOMAIN_OR_NO_KNOWN_RESTRICTIONS_ITEM_REVIEW",
+      "formats": [
+        "images",
+        "PDF",
+        "MARCXML",
+        "MODS",
+        "Dublin Core"
+      ],
+      "image_count": 16,
+      "notes": "Mathematical poem; rubricated sections; compact teaching candidate."
+    },
+    {
+      "record_id": "LOC-2021667146",
+      "work": "On the Calculation of Numbers in the Science of Astronomy",
+      "date": "1700–1799",
+      "subject": [
+        "mathematical calculation",
+        "astronomy"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2021667146/",
+      "rights_status": "ITEM_LEVEL_REVIEW_REQUIRED",
+      "notes": "Timbuktu manuscript; final portion missing. Research witness only until completeness and rights verified."
+    },
+    {
+      "record_id": "LOC-2021666184",
+      "work": "The Compendious Book on Calculation by Completion and Balancing",
+      "author": "Muḥammad ibn Mūsā al-Khwārizmī",
+      "edition_date": "Cairo, 1937",
+      "subject": [
+        "algebra",
+        "trade",
+        "inheritance",
+        "surveying"
+      ],
+      "source_id": "loc-arabic-rare-materials",
+      "record_url": "https://www.loc.gov/item/2021666184/",
+      "rights_status": "MODERN_EDITION_RIGHTS_REVIEW_REQUIRED",
+      "notes": "Modern 1937 Arabic edition of a public-domain underlying work; do not assume the edition, editorial matter or scan is public domain. Compare against older manuscript witnesses and independently cleared editions."
+    }
+  ],
+  "next_actions": [
+    "Implement Library of Congress item/search API adapter with bounded queries, pagination, metadata normalization and IIIF manifest capture.",
+    "Clone or consume the public ACO MARC metadata repository and index subject/author/title fields without bulk-downloading PDFs.",
+    "Parse OPenn TEI/XML catalogue records and identify Arabic mathematics/science manuscripts.",
+    "Build same-work clustering across title variants, authors, incipits, shelfmarks and edition relationships.",
+    "For every candidate, test exact file/manifest availability, page count, completeness, resolution and rights terms before acquisition.",
+    "Generate a ranked Arabic mathematics acquisition shortlist; only then run bounded quarantine downloads for cleared items."
+  ]
+}

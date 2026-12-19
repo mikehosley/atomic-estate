@@ -1,0 +1,31 @@
+{
+  "status": "not_run",
+  "checks": [
+    {
+      "check": "script_word_count",
+      "expected": 213,
+      "result": "not_run"
+    },
+    {
+      "check": "duration_seconds",
+      "expected_approx": 85,
+      "result": "not_run"
+    },
+    {
+      "check": "rhotic_pronunciation",
+      "result": "not_run"
+    },
+    {
+      "check": "natural_conversational_delivery",
+      "result": "not_run"
+    },
+    {
+      "check": "audio_artifacts",
+      "result": "not_run"
+    },
+    {
+      "check": "human_listening_approval",
+      "result": "not_run"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "video_id": "AE-VOICE-PILOT-001",
+  "title": "General American voice synthesis pilot",
+  "version": 1,
+  "status": "in_development",
+  "created_at": "2026-12-18",
+  "updated_at": "2026-12-18",
+  "owner_role": "producer",
+  "video_type": "voice-production-pilot",
+  "source_refs": [
+    "VOICE-PILOT-2026-12-15",
+    "CRASH-HANDOVER-2026-12-16"
+  ],
+  "atom_ids": [],
+  "production": {
+    "brief": "brief/brief.md",
+    "script": "script/script.md",
+    "storyboard": "storyboard/storyboard.json",
+    "recording_plan": "recording/recording-plan.json",
+    "thumbnail_brief": "thumbnail/thumbnail-brief.md",
+    "edit_plan": "edit/edit-plan.json",
+    "captions": "captions/captions.vtt",
+    "assets": "assets/asset-manifest.json",
+    "qa": "qa/qa-record.json",
+    "release": "release/release-record.json"
+  },
+  "voice": {
+    "voice_profile_id": "voice-profile-owner-001",
+    "ingestion_batch_ids": [],
+    "synthesis_job_ids": [
+      "synthesis-job-pilot-001"
+    ],
+    "approved_narration_asset_ids": []
+  },
+  "stages": {
+    "brief": "draft",
+    "script": "draft",
+    "storyboard": "not_started",
+    "voice": "engine_not_connected",
+    "thumbnail": "not_started",
+    "edit": "not_started",
+    "captions": "not_started",
+    "qa": "not_started",
+    "release": "not_started"
+  },
+  "acceptance": {
+    "accent": "General American / West Coast",
+    "rhoticity": "full",
+    "pace_wpm": 150,
+    "delivery": "natural conversational, one-to-one",
+    "music_and_effects": "none",
+    "pilot_word_count": 213,
+    "target_duration_seconds": 85,
+    "reference_recording_supplied": false
+  },
+  "history": [
+    {
+      "date": "2026-12-18",
+      "event": "permanent_shell_created",
+      "note": "Created from the 15 Dec voice pilot brief; no media or engine completion implied."
+    }
+  ]
+}

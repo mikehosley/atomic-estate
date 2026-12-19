@@ -1,0 +1,268 @@
+{
+  "policy_id": "AE-STUDIO-SOURCE-SELECTION-001",
+  "version": "1.0.0",
+  "scope": [
+    "mathematics",
+    "science",
+    "technology",
+    "engineering",
+    "languages",
+    "literature",
+    "history",
+    "geography",
+    "maps",
+    "civics",
+    "arts",
+    "music",
+    "reference",
+    "educational_media",
+    "other_studio_domains"
+  ],
+  "purpose": "Select the strongest source representation of each underlying work for research and production, comparing alternate repositories, witnesses, editions, formats and digitizations.",
+  "governing_rule": "Rights and intended-use clearance are hard eligibility gates. Weighted quality scoring ranks only candidates that pass the relevant gate. A high quality score can never compensate for an unresolved commercial-use restriction.",
+  "decision_sequence": [
+    {
+      "step": 1,
+      "name": "Identify the work",
+      "actions": [
+        "Normalize canonical title, alternate titles, transliterations, author/creator, date, subject and identifiers.",
+        "Classify each result as same physical witness, alternate witness, edition, translation, commentary, adaptation, derivative or unrelated work.",
+        "Do not collapse distinct witnesses or editions into one source record."
+      ],
+      "outcome": "Canonical work cluster with individually identified source copies."
+    },
+    {
+      "step": 2,
+      "name": "Determine intended use",
+      "actions": [
+        "Record intended use: internal research, classroom instruction, commercial video, monetized publication, adaptation, voice/audio, image reuse, redistribution or derivative work.",
+        "Record intended territories and applicable terms.",
+        "Evaluate each component separately: underlying work, scan/photograph, transcription/OCR, translation, editorial notes, illustrations, annotations, metadata and embedded third-party material."
+      ],
+      "outcome": "Use-specific rights requirement."
+    },
+    {
+      "step": 3,
+      "name": "Apply rights hard gates",
+      "actions": [
+        "Reject or hold candidates whose commercial-use permission is prohibited, conditional but unfulfilled, unclear or unsupported by evidence.",
+        "Distinguish Public Domain Mark, CC0, open licenses, institutional rights statements, access terms and contractual consent requirements.",
+        "Verify that the rights statement covers the actual file and relevant components, not merely the underlying historical work or catalogue metadata.",
+        "Check jurisdiction, attribution, share-alike, noncommercial, no-derivatives, privacy, cultural heritage, traditional custodianship, donor and platform conditions.",
+        "Treat free-to-read, public access, API availability and downloadable files as non-equivalent to commercial reuse permission.",
+        "Do not bypass authentication, rate limits, paywalls, CAPTCHAs or access controls."
+      ],
+      "outcomes": {
+        "pass": "Eligible for weighted quality comparison, subject to provenance review.",
+        "hold": "Keep as research/discovery candidate; do not select for commercial production until condition is satisfied.",
+        "reject": "Exclude from intended-use acquisition pool."
+      }
+    },
+    {
+      "step": 4,
+      "name": "Compare same-work copies",
+      "actions": [
+        "Search multiple repositories and catalogues for the same work and related witnesses.",
+        "Compare the exact digital file or manifestation, not just the catalogue title.",
+        "Record completeness, page/image count, resolution, sequence, colour, diagrams, marginalia, supplements, OCR, structured metadata and acquisition reliability.",
+        "Prefer the best legally reusable representation; preserve a separate research reference where it is more authoritative but not commercially cleared."
+      ],
+      "outcome": "Ranked, evidence-backed candidate set."
+    },
+    {
+      "step": 5,
+      "name": "Score eligible candidates",
+      "actions": [
+        "Apply the weights below consistently across domains.",
+        "Score each dimension 0–5 with evidence and a short rationale.",
+        "Do not award points for unsupported assumptions or untested acquisition claims.",
+        "Mark unknown values as unknown; do not silently score them as full credit."
+      ],
+      "outcome": "Comparable candidate score and confidence."
+    },
+    {
+      "step": 6,
+      "name": "Acquire and verify",
+      "actions": [
+        "Use approved source adapters and documented endpoints.",
+        "Acquire into quarantine; preserve original bytes and source identity.",
+        "Verify MIME/signature, byte count, page/image count, sequence, checksum and retrieval response.",
+        "Record retrieval timestamp, rights evidence snapshot, exact source URLs and errors."
+      ],
+      "outcome": "Verified quarantined source asset."
+    },
+    {
+      "step": 7,
+      "name": "Index and review",
+      "actions": [
+        "Generate domain-appropriate table of contents, structure, page/folio map, text/OCR, diagrams, annotations, tables, equations, maps, figures, audio/video segments or other semantic indexes.",
+        "Preserve the distinction between original source content and modern catalogue/editorial content.",
+        "Record OCR/transcription confidence and human-review status.",
+        "Promote only after content, provenance and rights review."
+      ],
+      "outcome": "Reviewed source substrate with reusable indexes."
+    }
+  ],
+  "hard_gates": [
+    {
+      "gate": "commercial_reuse",
+      "rule": "Must explicitly permit the actual intended commercial use, or be supported by a defensible public-domain determination and no overriding contractual restriction.",
+      "failure": "HOLD_OR_REJECT"
+    },
+    {
+      "gate": "component_rights",
+      "rule": "Rights in scans, translations, editorial matter, annotations, illustrations, recordings and other added components must be independently considered.",
+      "failure": "HOLD_OR_EXCLUDE_COMPONENT"
+    },
+    {
+      "gate": "terms_and_access",
+      "rule": "No unresolved consent condition, noncommercial restriction, access restriction or prohibited acquisition method.",
+      "failure": "HOLD_OR_REJECT"
+    },
+    {
+      "gate": "provenance",
+      "rule": "Source identity, repository, exact file/manifest and rights evidence must be traceable.",
+      "failure": "HOLD"
+    },
+    {
+      "gate": "integrity",
+      "rule": "Acquired file must pass format, integrity and source-response validation.",
+      "failure": "QUARANTINE_FAILURE"
+    }
+  ],
+  "weighted_score": {
+    "maximum": 100,
+    "dimensions": [
+      {
+        "name": "rights_evidence_confidence",
+        "weight": 25,
+        "description": "Specificity, authority, currency and completeness of evidence for intended use; scored only after rights hard gates pass."
+      },
+      {
+        "name": "completeness_and_coverage",
+        "weight": 20,
+        "description": "Completeness of work, volumes, chapters, pages, folios, appendices, diagrams, datasets or other essential components."
+      },
+      {
+        "name": "source_fidelity_and_quality",
+        "weight": 15,
+        "description": "Legibility, resolution, colour fidelity, audio/video quality, mathematical/scientific integrity and preservation of original features."
+      },
+      {
+        "name": "scholarly_or_domain_authority",
+        "weight": 10,
+        "description": "Reliability of holding institution, creator, edition, provenance, editorial authority and domain relevance."
+      },
+      {
+        "name": "metadata_and_structure",
+        "weight": 10,
+        "description": "Availability of contents, page labels, identifiers, TEI/MARC/MODS/IIIF or equivalent structured metadata."
+      },
+      {
+        "name": "processing_and_indexability",
+        "weight": 10,
+        "description": "Suitability for OCR, transcription, segmentation, diagram/table/figure extraction, semantic indexing and human review."
+      },
+      {
+        "name": "acquisition_reliability",
+        "weight": 5,
+        "description": "Stable official endpoint, documented bulk access, resumability, reproducibility and operational limits."
+      },
+      {
+        "name": "cross_domain_reuse_value",
+        "weight": 5,
+        "description": "Potential to support multiple subjects, grade levels, lessons, formats or production assets without distorting the source."
+      }
+    ],
+    "calculation": "sum(weight * score_0_to_5 / 5).",
+    "unknowns": "Unknown or untested dimensions must be marked UNKNOWN and reduce confidence; they must not be assigned an assumed score of 5.",
+    "tie_break": "Prefer stronger commercial rights evidence, then greater completeness, then higher source fidelity, then more stable acquisition access."
+  },
+  "rights_status_vocabulary": [
+    "CC0_EXPLICIT",
+    "PUBLIC_DOMAIN_CONFIRMED",
+    "PUBLIC_DOMAIN_MARKED_CANDIDATE",
+    "OPEN_LICENSE_COMMERCIAL_USE_ALLOWED",
+    "RIGHTS_STATEMENT_COMMERCIAL_USE_ALLOWED_SUBJECT_TO_TERMS",
+    "PUBLIC_DOMAIN_LABEL_ADDITIONAL_CONSENT_REQUIRED",
+    "NONCOMMERCIAL_ONLY",
+    "NO_DERIVATIVES",
+    "IN_COPYRIGHT_PERMISSION_REQUIRED",
+    "ORPHAN_OR_UNCLEAR_RIGHTS",
+    "RIGHTS_UNKNOWN"
+  ],
+  "source_relationship_vocabulary": [
+    "same_digital_copy",
+    "same_physical_witness_alternate_digitization",
+    "alternate_manuscript_witness",
+    "alternate_edition",
+    "translation",
+    "commentary",
+    "adaptation",
+    "derivative",
+    "related_work",
+    "unresolved"
+  ],
+  "required_record_fields": [
+    "canonical_work_id",
+    "domain",
+    "canonical_title",
+    "alternate_titles",
+    "creator",
+    "date",
+    "language",
+    "source_institution",
+    "repository_record_url",
+    "exact_file_or_manifest_url",
+    "source_identifier",
+    "source_relationship",
+    "rights_status",
+    "rights_evidence_url",
+    "rights_evidence_snapshot",
+    "commercial_use_status",
+    "intended_use",
+    "territory_review",
+    "consent_conditions",
+    "component_rights_notes",
+    "completeness_evidence",
+    "quality_evidence",
+    "metadata_formats",
+    "acquisition_test_status",
+    "acquisition_constraints",
+    "weighted_score",
+    "score_confidence",
+    "selection_decision",
+    "selection_rationale",
+    "alternate_candidates"
+  ],
+  "examples": {
+    "qdl_public_domain_label_with_commercial_prior_consent": "HARD GATE HOLD until required prior informed consent is documented. High scholarly quality cannot override this.",
+    "public_domain_mark_on_exact_digitized_copy": "Potentially eligible; still verify underlying work, exact digital file, components, jurisdiction and any separate contractual conditions.",
+    "cc0_catalogue_metadata_but_restricted_images": "Metadata may be harvested under its CC0 terms; image files remain governed by their own rights statements and provider terms.",
+    "copyrighted_modern_translation_of_public_domain_work": "Underlying historical work may be reusable; translation and modern editorial content are separately excluded unless permission is secured.",
+    "best_research_witness_not_commercially_cleared": "Retain as research reference; select a different independently cleared copy for production."
+  },
+  "source_guidance": [
+    {
+      "source": "Europeana Terms of Use",
+      "url": "https://www.europeana.eu/en/rights/terms-of-use",
+      "relevance": "Metadata is CC0, while digital objects follow their individual rights information."
+    },
+    {
+      "source": "Europeana rights statement selection guidance",
+      "url": "https://pro.europeana.eu/index.php/page/selecting-a-rights-statement",
+      "relevance": "Rights statements must accurately reflect copyright and other legal/contractual restrictions."
+    },
+    {
+      "source": "RightsStatements.org FAQ",
+      "url": "https://rightsstatements.org/en/documentation/faq",
+      "relevance": "Rights statements are summaries and complement, rather than replace, detailed rights information."
+    },
+    {
+      "source": "Library of Congress understanding copyright",
+      "url": "https://www.loc.gov/legal/security-copyright-and-privacy/understanding-copyright/",
+      "relevance": "Item-level Rights Advisory is the best available starting point but records may be incomplete or inaccurate."
+    }
+  ],
+  "enforcement": "Applies to every source adapter, catalogue crawler, discovery queue, same-work comparison, acquisition decision, quarantine manifest, and promotion workflow in the YouTube Production Studio Substrate Miner."
+}
