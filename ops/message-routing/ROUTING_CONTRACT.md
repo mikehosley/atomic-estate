@@ -97,3 +97,21 @@ Routine authorized work continues between the 4 AM and 4 PM reporting checkpoint
 - Confirm the human-readable board and structured records show the same messages and statuses.
 
 V1 is a durable contract and data model. It is not yet a live board interface or automatic delivery service.
+
+
+## 12. Signal quality, blocker discovery, and anti-loop controls
+
+The shared board is an action/decision interface, not a transcript archive. Apply the following controls to every human and AI worker:
+
+- One active message represents one action or decision. Never create a second message to repeat an existing request; update the original message.
+- Each active message has one accountable owner, one verb-led action, one status, one next step with its owner, and one evidence reference or exact blocker.
+- Detailed instructions, analysis, raw logs, and history live in linked task records. The board carries a concise summary and the link.
+- Post only when ownership, action, status, next step, approval, blocker, or evidence materially changes. Acknowledgements and progress that do not change one of these fields do not create new board posts.
+- The active view prioritizes decisions/approvals, blockers, actions due next, then verified completions. Completed messages leave the active view but remain in durable history.
+- On a missing input or dependency, the assigned worker performs one bounded discovery pass across authorized sources and repositories. Record sources checked, access limitations, search time, and findings.
+- If the asset or dependency is found, verify identity and provenance and continue. If not found, mark BLOCKED and identify the exact missing item, the single access/acquisition action, and its owner.
+- Do not repeat a request for information already asked, retry an authorization failure, or re-run an unsuccessful search unless a material condition changes. Polling does not count as an execution attempt.
+- After issuing one clear blocker notice, stop. Resume only when the missing input, permission, or decision changes. No circular handoffs or repeated "waiting at input gate" updates.
+- A blocker record must not imply that discovery was attempted if it was not. Search evidence must identify repositories, branches/releases or connected services actually checked. State unavailable integrations explicitly.
+- At each handoff, the outgoing worker leaves one executable next action, not a list of speculative possibilities.
+
