@@ -1,0 +1,269 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe",
+  "source_character_range": [
+    35000,
+    71066
+  ],
+  "status": "deep-candidates",
+  "atoms": [
+    {
+      "id": "KC-DEEP-021",
+      "section": "4.3",
+      "statement": "Scope risk decisions to the affected entity and destination",
+      "capability": "policy",
+      "input": "decision scope",
+      "acceptance": "unrelated destinations unaffected",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-022",
+      "section": "4.3",
+      "statement": "Evaluate vendor domain fit independently of generic model accuracy",
+      "capability": "procurement",
+      "input": "domain test suite",
+      "acceptance": "domain-specific gaps documented",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-023",
+      "section": "4.5",
+      "statement": "Include integration labor in lifecycle cost",
+      "capability": "finance",
+      "input": "labor estimates and actuals",
+      "acceptance": "cost model includes integration",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-024",
+      "section": "4.5",
+      "statement": "Record vendor exit and data portability requirements",
+      "capability": "procurement",
+      "input": "contract and export format",
+      "acceptance": "export and replacement exercise",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-025",
+      "section": "5.1",
+      "statement": "Distinguish arrival rate from simultaneous active work",
+      "capability": "capacity",
+      "input": "arrival rate and service duration",
+      "acceptance": "units checked; concurrency equals rate times mean duration under steady conditions",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-026",
+      "section": "5.1",
+      "statement": "Model selection fraction separately from peak arrival rate",
+      "capability": "capacity",
+      "input": "selection observations",
+      "acceptance": "correlated selection stress scenario included",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-027",
+      "section": "5.1",
+      "statement": "Measure model memory separately from per-job working memory",
+      "capability": "capacity",
+      "input": "runtime telemetry",
+      "acceptance": "shared and incremental memory reported",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-028",
+      "section": "5.2",
+      "statement": "Account for cross-zone replication transfer",
+      "capability": "finance",
+      "input": "replication bytes and tariff",
+      "acceptance": "cost reconciles to metered traffic",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-029",
+      "section": "5.2",
+      "statement": "Separate API metering from instance uptime",
+      "capability": "finance",
+      "input": "request and uptime meters",
+      "acceptance": "no double counting",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-030",
+      "section": "5.6",
+      "statement": "Attach region, date, exclusions and assumptions to price estimates",
+      "capability": "finance",
+      "input": "price evidence",
+      "acceptance": "incomplete estimates marked provisional",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-031",
+      "section": "6.1",
+      "statement": "Measure queue delay independently of execution latency",
+      "capability": "performance",
+      "input": "enqueue and start timestamps",
+      "acceptance": "stage metrics reconcile",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-032",
+      "section": "6.2",
+      "statement": "Measure false-positive and false-negative consequences separately",
+      "capability": "quality",
+      "input": "labeled outcomes and impact",
+      "acceptance": "both error classes reported",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-033",
+      "section": "6.2",
+      "statement": "Compare online and offline evaluation on matched examples",
+      "capability": "quality",
+      "input": "paired outputs",
+      "acceptance": "quality difference measured",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-034",
+      "section": "6.2",
+      "statement": "Version decision thresholds with validation evidence",
+      "capability": "policy",
+      "input": "threshold revision and test results",
+      "acceptance": "rollback reproduces prior decisions",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-035",
+      "section": "6.3",
+      "statement": "Define health-based failover with single active authority",
+      "capability": "runtime",
+      "input": "health and lease state",
+      "acceptance": "partition fixture prevents dual ownership",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-036",
+      "section": "6.3",
+      "statement": "Verify replicated state before accepting work on standby",
+      "capability": "runtime",
+      "input": "state revision",
+      "acceptance": "stale standby rejected",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-037",
+      "section": "6.3",
+      "statement": "Test active-active conflict resolution independently of load balancing",
+      "capability": "runtime",
+      "input": "concurrent transactions",
+      "acceptance": "no duplicate completion",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-038",
+      "section": "6.4",
+      "statement": "Link confirmed incidents to billing adjustment review",
+      "capability": "finance",
+      "input": "incident evidence",
+      "acceptance": "no automatic adjustment without authority",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-039",
+      "section": "6.5",
+      "statement": "Track detection coverage gaps as explicit maintenance work",
+      "capability": "operations",
+      "input": "evaluation findings",
+      "acceptance": "gap has owner and acceptance test",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-040",
+      "section": "6.5",
+      "statement": "Separate model update generation from promotion",
+      "capability": "governance",
+      "input": "candidate revision",
+      "acceptance": "unvalidated revision cannot become active",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-041",
+      "section": "6.6",
+      "statement": "Record purpose and lawful basis for each sensitive processing activity",
+      "capability": "privacy",
+      "input": "approved processing record",
+      "acceptance": "missing authority blocks processing",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-042",
+      "section": "6.6",
+      "statement": "Enforce purpose limitation on downstream reuse",
+      "capability": "privacy",
+      "input": "purpose tags",
+      "acceptance": "unapproved secondary use rejected",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-043",
+      "section": "6.6",
+      "statement": "Assess cross-border data transfer before enabling external processing",
+      "capability": "privacy",
+      "input": "destination and authorization",
+      "acceptance": "unapproved destination blocked",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-044",
+      "section": "6.6",
+      "statement": "Require documented privacy impact review for high-risk processing",
+      "capability": "privacy",
+      "input": "review record",
+      "acceptance": "missing review blocks activation",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-045",
+      "section": "7",
+      "statement": "Gate phased expansion on observed benefit and verified readiness",
+      "capability": "governance",
+      "input": "acceptance evidence and cost",
+      "acceptance": "unmet gate prevents expansion",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    }
+  ],
+  "correction": {
+    "section": "5.1–5.6",
+    "finding": "Report confuses peak calls per second with simultaneous streams.",
+    "example": "At 8.1 arrivals/s and 120 s mean duration, sustained steady-state concurrency would be approximately 972, not 8.1. Actual peak concurrency requires arrival and duration traces.",
+    "disposition": "Reject historical high-intensity sizing and cost ranges as commissioning evidence."
+  },
+  "limitations": [
+    "Historical legal claims require jurisdiction-specific review; no spending or activation. Canonical overlap pending."
+  ]
+}
