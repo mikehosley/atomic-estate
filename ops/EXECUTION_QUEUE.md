@@ -60,6 +60,23 @@ Use the existing claim and routing mechanism before execution. This section orde
 
 Queue replenishment — just-in-time pull: at each claim, completion, blocker or existing reporting cycle, reconcile current evidence and prepare the next eligible block's inputs, dependencies and acceptance checks before the current block finishes. Maintain a small protective buffer of one to three independently actionable blocks across available workers where dependencies permit, not a fixed minimum or speculative inventory. Limit work in progress to one active claim per worker within the existing capacity governor. If a dependency stalls, record the blocker once and pull an eligible reserve block; resume blocked work only when its dependency changes. Replenish on consumption, not merely on the reporting clock. Track verified throughput, lead time, blocked time and rework from existing evidence; never fabricate readiness or completion. Do not bypass claims, quality gates or reserved approvals. Prioritize AT-NET-009 fixture implementation and AT-NET-003 hardening in separate claims; continue existing AT-NET-004 relay within its authorized scope.
 
+## Enterprise atomic reorganization — owner-authorized construction batches
+
+These are planning entries in the existing execution queue, not a second runtime queue. Reconcile existing job records and use canonical claims before live execution. Batches organize independent deliverables, not stop conditions. Preserve historical statuses and protected boundaries.
+
+| Priority | ID | Atomic outcome | Dependency / existing route | Status | Acceptance |
+|---|---|---|---|---|---|
+| P0 | AT-ORG-001 | Enterprise atomic operating standard | Studio operating directive | PARTIAL | Policy committed at 3b6408c; runtime adoption remains unverified |
+| P0 | AT-ORG-002 | Shared atom identity and interface contract | Existing curriculum manifest and packet contracts | NOT_STARTED | Stable IDs, typed inputs/outputs, provenance, risk, dependencies, recovery; reject malformed atoms |
+| P1 | AT-ORG-003 | SCSA requirement decomposition | AT-CURR-001; authorized source access | NOT_STARTED | Source-versioned requirements with exact locators and coverage; no fabricated source text |
+| P1 | AT-ORG-004 | Cambridge objective decomposition | AT-CURR-001; authorized source access | NOT_STARTED | Source-versioned objectives with exact locators and coverage; no fabricated source text |
+| P1 | AT-ORG-005 | Teachable/learnable atom pairing | AT-ORG-002; eligible source atoms | NOT_STARTED | Explicit pair, prerequisite edges, assessment evidence and retained source mapping |
+| P1 | AT-ORG-006 | Compound composition | AT-ORG-005; existing publishing and voice pipelines | NOT_STARTED | Compose without duplicating source atoms; validate interfaces and rights |
+| P0 | AT-NET-009 | Existing BI atom-level measurement refinement | Existing AT-NET-009 entry, not a new job | NOT_STARTED | Quality and accepted value separate from construction, fixture and CI throughput |
+| P1 | AT-STUDIO-003 | Existing institutional knowledge refinement | Existing AT-STUDIO-003 entry, not a new job | NOT_STARTED | Localized repair and reusable evidence; risk-proportionate verification |
+
+Independent source lanes may proceed concurrently when authorized source evidence is available. The blocked K–12 archive does not imply that other source lanes are blocked or available. Do not reopen archive discovery without new evidence. Reporting remains on the existing 04:00/16:00 cycle; dependent work unlocks on relevant evidence, not the reporting clock.
+
 ## Superseded / stale item handling
 
 - **W1-VERIFY-001:** User reports this as superseded and a prior example of stale state persisting in another assistant's history. Treat it as **SUPERSEDED / NOT ACTIVE** for operational reporting. The exact replacement ID is not yet verified here; reconcile against repository evidence before recording a replacement link. Do not reopen it from conversation history alone.
