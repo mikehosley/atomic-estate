@@ -13,7 +13,10 @@
     "mandatory_review",
     "human_only_approval",
     "isolation",
-    "limitations"
+    "limitations",
+    "governance_rule",
+    "canonical_memory",
+    "human_operator"
   ],
   "properties": {
     "schema_version": {
@@ -47,7 +50,8 @@
           "authorized_outputs",
           "queue_write",
           "review_only",
-          "hard_boundary"
+          "hard_boundary",
+          "principal_id"
         ],
         "properties": {
           "role_id": {
@@ -87,6 +91,9 @@
           "hard_boundary": {
             "type": "string",
             "minLength": 10
+          },
+          "principal_id": {
+            "const": "at-ai-worker-01"
           }
         }
       }
@@ -144,6 +151,42 @@
       "minItems": 1,
       "items": {
         "type": "string"
+      }
+    },
+    "governance_rule": {
+      "type": "string",
+      "minLength": 20
+    },
+    "canonical_memory": {
+      "type": "array",
+      "minItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_operator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "principal_id",
+        "can_modify_repo",
+        "can_self_approve"
+      ],
+      "properties": {
+        "authority": {
+          "type": "string"
+        },
+        "principal_id": {
+          "const": "mike-hosley"
+        },
+        "can_modify_repo": {
+          "type": "boolean"
+        },
+        "can_self_approve": {
+          "const": false
+        }
       }
     }
   }
