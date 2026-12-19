@@ -154,7 +154,7 @@ def render(queue,events):
  out += ["","## Recent event history",""]
  for e in events[-20:]: out.append(f"- {e.get('occurred_at')} · {e.get('event_type')} · {e.get('message_id')} · {e.get('actor')}")
  if not events: out.append("No events recorded.")
- out += ["","---","Operating rules: [BOARD_RULES.md](BOARD_RULES.md).",""]
+ out += ["","---","","Operating rules: [BOARD_RULES.md](BOARD_RULES.md).",""]
  return "\n".join(out)
 def main():
  p=argparse.ArgumentParser()
