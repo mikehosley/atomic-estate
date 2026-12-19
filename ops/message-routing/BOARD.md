@@ -39,6 +39,22 @@ These are reporting handoffs, not limits on working hours. Urgent issues are rai
 
 The reports show the equivalent local time for the Eastern publishing clock and Pacific holding company clock. Daylight saving changes are calculated automatically.
 
+## Executive decisions requiring a human
+
+When a project needs an executive decision, the Asia desk keeps the request on the shared board until an authorized human decides. The request must state:
+- The project and the business outcome.
+- The decision required.
+- The amount and currency, if money is involved.
+- Whether the cost is one-time or recurring.
+- The reason the decision is needed now.
+- Available alternatives, including doing nothing.
+- Expected benefit, risk, and effect on current commitments.
+- Proposed funding source or budget, if known.
+- The date by which a decision is needed.
+- The person authorized to approve or decline.
+
+AI workers may gather facts, compare alternatives, prepare forecasts, and identify risks. They must not approve spending, commit the company, or represent a recommendation as a decision. The human decision and its date must be recorded on the same message before the approved work is assigned.
+
 ## Board rules
 
 - A message is not complete just because it was sent or read.
