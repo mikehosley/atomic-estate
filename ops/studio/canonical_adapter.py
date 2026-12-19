@@ -9,12 +9,13 @@ from continuous_pull import drain
 
 
 class CanonicalAdapter:
-    def __init__(self, snapshot, transact, authenticate, bindings, now):
+    def __init__(self, snapshot, transact, authenticate, bindings, now, telemetry=None):
         self.snapshot = snapshot
         self.transact = transact
         self.authenticate = authenticate
         self.bindings = dict(bindings)
         self.now = now
+        self.telemetry = telemetry
 
     def load(self):
         actor = self.authenticate()
@@ -70,4 +71,5 @@ class CanonicalAdapter:
         return result.get("status") == "REMOTE_CONFIRMED"
 
     def run(self, execute, available):
-        return drain(self.load, self.claim, execute, self.finish, available, self.now)
+        return drain(self.load, self.claim, execute, self.finish, available, self.now,
+                     observe=self.telemetry)
