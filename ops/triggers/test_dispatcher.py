@@ -1,6 +1,6 @@
 import json, pathlib, tempfile, unittest
 from unittest.mock import patch
-import dispatcher
+import dispatcher, auth
 
 class DispatcherTests(unittest.TestCase):
     def setUp(self):
@@ -35,8 +35,10 @@ class DispatcherTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"override protected"):
             self.dispatch(payload={"message_id":"x","principal_id":"operator"})
     def test_wrong_role_or_principal_rejected(self):
+        with self.assertRaisesRegex(ValueError,"role_id"):
+            auth.resolve_identity(self.workers,"mikehosley","mikehosley","operator","quality_auditor","trigger:MESSAGE_RECEIVED")
         with self.assertRaisesRegex(ValueError,"principal_id"):
-            dispatcher.dispatch("MESSAGE_RECEIVED",{"message_id":"msg-1"},"mikehosley","mikehosley","run:1",)
+            auth.resolve_identity(self.workers,"mikehosley","mikehosley","ai-worker","operator","trigger:MESSAGE_RECEIVED")
     def test_dispatch_is_idempotent_and_ledger_records_identity(self):
         first=self.dispatch()
         second=self.dispatch()
