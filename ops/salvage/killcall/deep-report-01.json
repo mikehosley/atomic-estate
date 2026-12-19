@@ -1,0 +1,213 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/1969f6b6eb2754fe",
+  "source_character_range": [
+    0,
+    35000
+  ],
+  "status": "deep-candidates",
+  "atoms": [
+    {
+      "id": "KC-DEEP-001",
+      "section": "2.4",
+      "statement": "Separate direct losses, remediation costs, dispute costs and customer attrition in incident accounting",
+      "capability": "business intelligence",
+      "input": "incident cost records",
+      "acceptance": "cost breakdown reconciles to evidence",
+      "bank": "knowledge-base",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-002",
+      "section": "3.2",
+      "statement": "Distinguish event occurrence time from record availability time",
+      "capability": "event ingestion",
+      "input": "timestamped records",
+      "acceptance": "late arrival fixture preserves both timestamps",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-003",
+      "section": "3.2",
+      "statement": "Version deterministic detection rules independently of learned models",
+      "capability": "rules engine",
+      "input": "rule revision",
+      "acceptance": "replay identifies exact rule revision",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-004",
+      "section": "3.2",
+      "statement": "Compute destination diversity as a distinct feature",
+      "capability": "feature extraction",
+      "input": "normalized destination identifiers",
+      "acceptance": "fixture verifies distinct count and denominator",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-005",
+      "section": "3.2",
+      "statement": "Represent time-of-day distributions as explicit features",
+      "capability": "feature extraction",
+      "input": "timestamp and timezone",
+      "acceptance": "fixture covers timezone boundaries",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-006",
+      "section": "3.2",
+      "statement": "Preserve event sequence when constructing behavioral features",
+      "capability": "feature extraction",
+      "input": "ordered events",
+      "acceptance": "out-of-order fixture yields correct sequence",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-007",
+      "section": "3.3",
+      "statement": "Measure packet loss separately from jitter",
+      "capability": "media quality",
+      "input": "transport telemetry",
+      "acceptance": "independent metric outputs",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-008",
+      "section": "3.3",
+      "statement": "Measure directional audio availability independently",
+      "capability": "media quality",
+      "input": "authorized media telemetry",
+      "acceptance": "one-way fixture is flagged",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-009",
+      "section": "3.4",
+      "statement": "Measure end-to-end latency across capture, recognition and interpretation",
+      "capability": "performance",
+      "input": "stage timestamps",
+      "acceptance": "total latency reconciles with stage timings",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-010",
+      "section": "3.5",
+      "statement": "Distinguish abrupt behavior shifts from gradual drift",
+      "capability": "model monitoring",
+      "input": "historical feature series",
+      "acceptance": "fixtures cover both patterns",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-011",
+      "section": "3.5",
+      "statement": "Represent legitimate context changes in anomaly review",
+      "capability": "quality assurance",
+      "input": "review evidence",
+      "acceptance": "anomaly alone does not authorize adverse action",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-012",
+      "section": "3.6",
+      "statement": "Verify signature and certificate trust as separate checks",
+      "capability": "identity",
+      "input": "signed assertion and trust policy",
+      "acceptance": "invalid certificate rejected even with valid signature",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-013",
+      "section": "3.6",
+      "statement": "Represent identity assurance as scoped claims rather than a boolean",
+      "capability": "identity",
+      "input": "verified assertion",
+      "acceptance": "partial assurance cannot satisfy full-authority gate",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-014",
+      "section": "3.6",
+      "statement": "Preserve verification status across transport boundaries",
+      "capability": "routing",
+      "input": "signed evidence reference",
+      "acceptance": "handoff retains provenance without inventing verification",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-015",
+      "section": "3.7",
+      "statement": "Expire external indicators according to freshness policy",
+      "capability": "intelligence",
+      "input": "indicator timestamps",
+      "acceptance": "expired indicator cannot silently drive decisions",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-016",
+      "section": "3.7",
+      "statement": "Distinguish observed evidence coverage from population coverage",
+      "capability": "intelligence",
+      "input": "observation scope",
+      "acceptance": "report states uncovered population",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-017",
+      "section": "4.2",
+      "statement": "Maintain bounded in-memory counters for time-window measurements",
+      "capability": "runtime",
+      "input": "event stream and window",
+      "acceptance": "expiration and memory bounds tested",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-018",
+      "section": "4.2",
+      "statement": "Separate temporary restrictions from persistent policy records",
+      "capability": "governance",
+      "input": "restriction and expiry",
+      "acceptance": "temporary restriction expires without altering persistent policy",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-019",
+      "section": "4.2",
+      "statement": "Represent warning and critical events as distinct severity classes",
+      "capability": "event routing",
+      "input": "policy result",
+      "acceptance": "severity routing fixture",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    },
+    {
+      "id": "KC-DEEP-020",
+      "section": "4.2",
+      "statement": "Separate signaling-path components from media processing components",
+      "capability": "architecture",
+      "input": "interface contract",
+      "acceptance": "independent failure and capacity tests",
+      "bank": "knowledge-bank",
+      "maturity": "derived requirement; not tested"
+    }
+  ],
+  "limitations": [
+    "Candidate overlap with first pass requires canonical reconciliation. Historical vendor and regulatory assertions not certified. No operational code or sensitive data reproduced."
+  ]
+}
