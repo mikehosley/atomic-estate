@@ -9,7 +9,7 @@
     "session_label": "continuity-contract-bootstrap"
   },
   "repository": "mikehosley/atomic-estate",
-  "branch": "feat/ai-provider-continuity-contract",
+  "branch": "feat/at-cont-002-identity-claims",
   "source_commit": "1143e688ccc25afbf7ed4ad4a6e25dd171f646d0",
   "started_at": "2026-12-19T05:19:39Z",
   "updated_at": "2026-12-19T20:00:00+07:00",
@@ -28,7 +28,7 @@
     "Implement authenticated worker identity and atomic/concurrent task-claim controls as a separately scoped follow-up."
   ],
   "blockers": [],
-  "next_action": "Define and implement authenticated worker identity and collision-safe atomic task claims without weakening the Owner authority model.",
+  "next_action": "Implement authenticated worker identity and collision-safe atomic task claims on feat/at-cont-002-identity-claims.",
   "evidence": [
     "main@ac7a839ca99eba05120bef493f8184501252c82f",
     "ops/HANDOFF.md",
