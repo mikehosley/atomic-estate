@@ -72,6 +72,10 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 512
+    },
+    "claim_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{32}$"
     }
   },
   "allOf": [
@@ -146,6 +150,28 @@
       "then": {
         "required": [
           "attempt"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "enum": [
+              "LEASED",
+              "ACKNOWLEDGED",
+              "RETRY_SCHEDULED",
+              "FAILED"
+            ]
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "claim_id"
         ]
       }
     }
