@@ -1,5 +1,5 @@
 """Bounded construction packet scheduling; canonical queue remains authoritative."""
-def batch(packets, completed=(), active=(), capacity=15):
+def batch(packets, completed=(), active=(), capacity=3):
     if type(capacity) is not int or capacity<0: raise ValueError("capacity")
     done=set(completed); busy=set(active); seen=set(); ready=[]; deferred=[]
     for p in packets:
