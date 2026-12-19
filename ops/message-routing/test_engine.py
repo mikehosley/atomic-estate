@@ -62,7 +62,7 @@ class ControlPlaneTests(unittest.TestCase):
         q["revision"]=1
         q["messages"][0]["status"]="LEASED"
         q["messages"][0]["lease"]={"worker_id":"ai-worker","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z"}
-        event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker"}
+        event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker","authenticated_actor":"test-actor","principal_id":"ai-worker","role_id":"test-role","authorized_scope":"ack:LEASED","evidence":{"reference":"test:fixture"}}
         self.assertEqual(validate(q,w,[event],old,[]),[])
 
     def test_human_only_action_denied_to_ai(self):
