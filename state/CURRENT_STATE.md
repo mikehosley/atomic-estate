@@ -2,23 +2,59 @@
 
 **Last updated:** 2026-12-19  
 **Authority:** GitHub repository state and verified evidence  
-**Operating model:** Stateless AI workers; durable project records; human approval for consequential actions.
+**Operating model:** One global publishing operation, three business clocks, one shared board, stateless AI workers, and human approval for consequential actions.
 
 ## Mission
 
 Atomic Taxonomy is the operating organization. Atomic Estate is its content, knowledge, and architecture repository. GitHub is the authoritative control plane for source, specifications, decisions, work queues, and audit evidence. Google Workspace remains an execution runtime where required.
 
-## Active architecture and controls
+## Global publishing operation
 
-- AI Continuity and Context Architecture is defined by the five durable records in `state/`, `governance/`, and `ops/`.
+The authoritative operating model is `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md`.
+
+Atomic Taxonomy operates through three business clocks:
+
+1. **American publishing clock — Eastern Time, New York and Detroit.** Owns editorial direction, publishing priorities, studio instructions, YouTube release priorities, and acceptance of publishing deliverables.
+2. **Holding company clock — Pacific Time, Los Angeles.** Owns holding company oversight, advisory board matters, subsidiary reporting, business performance, and strategic decisions.
+3. **Asia operative and clearinghouse desk — Asia operations time.** Receives and routes instructions, coordinates execution, tracks work, checks outputs, manages handoffs, and prepares reports for the American functions.
+
+The Asia desk is the central coordination and clearinghouse operation. It does not take editorial, commercial, legal, ownership, or holding-company decisions away from their authorized owners.
+
+### Daily reporting
+
+- **4:00 AM Asia operations desk report:** American evening wrap for New York and Detroit. It reports instructions received, work completed, studio and YouTube outputs, deliveries, remaining work, blockers, decisions needed, and the next authorized priorities.
+- **4:00 PM Asia operations desk report:** American morning orientation for New York and Detroit. It leads with verified production outputs ready for review, scheduling, or release, with file links and quality-check status.
+
+The two report formats are:
+- `ops/reports/4AM_AMERICAN_EVENING_WRAP.md`
+- `ops/reports/4PM_AMERICAN_MORNING_ORIENTATION.md`
+
+Both scheduled reports have been updated successfully:
+- Morning report automation: `6b25ca55a92c8191874f88aff4d7ef8c`
+- Afternoon report automation: `6b25ca4f26648191bbede59f06669dee`
+
+The schedules remain at 4:00 AM and 4:00 PM Asia operations local time. The report instructions require UTC, Eastern, Pacific, and Asia operations display times with daylight-saving-aware conversion. These checkpoints do not limit work at other hours.
+
+### Studio direction
+
+Studio production acts on instructions from the American publishing operation. The Asia desk records the request, coordinates production, checks the actual files and required quality evidence, and reports delivery. A production output marked ready for review is not automatically approved for publication.
+
+## Shared message board
+
+- The operator, publishing operation, holding company, studio, Asia operations desk, and AI workers use one shared board.
+- No separate human, AI, department, or regional boards.
+- Messages use ordinary language and one message identity and status across Markdown and JSON representations.
+- The message schema now requires business function, decision owner, plain-language subject, action, and next step.
+- Board rules: `ops/message-routing/BOARD.md`.
+- Routing rules: `ops/message-routing/ROUTING_CONTRACT.md`.
+- The live board interface and automatic delivery service are not yet implemented or tested.
+
+## AI continuity and work controls
+
 - AI workers must boot from current GitHub records, not reconstruct project state from long conversation histories.
 - Work products and decisions must be written back to GitHub before a worker considers a session handed off.
 - AI providers are replaceable workers. No provider, conversation, MCP connection, or personal account history is the authoritative project database.
-- The 4:00 AM and 4:00 PM Asia/Phnom_Penh reports are user-facing checkpoints, not limits on when the user may initiate work or make decisions.
-- Routine authorized work should proceed between checkpoints. Escalate urgent blockers and approval-required actions without waiting for a scheduled report.
-- The operator and all AI workers use one shared message board. There are no separate human and AI boards. Board messages use ordinary language and have one shared identity and status, whether displayed as Markdown or represented as JSON.
-- The board rules are recorded in `ops/message-routing/BOARD.md`; the routing rules are in `ops/message-routing/ROUTING_CONTRACT.md`.
-- The board definition and message records are committed. A live board interface and automatic delivery service are not yet implemented.
+- Routine authorized work should proceed between report checkpoints. Escalate urgent blockers and approval-required actions without waiting for a scheduled report.
 
 ## Protected systems and boundaries
 
@@ -41,11 +77,14 @@ Atomic Taxonomy is the operating organization. Atomic Estate is its content, kno
 
 ## Verified repository evidence currently recorded
 
-- Apps Script control standard and project manifest are present.
-- Browser capture utility and fail-closed capture/failure-ledger behavior are present.
-- CI was previously verified green for commit `3222d483014219514836930c06e87a3c26ad088b` (workflow run `50414959407`).
-- Later browser-capture hardening commits are recorded in repository history: `f8dae707`, `a24bd426`, `03e7fdb`, and `14d56257`. CI was verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17), including compile, browser utility syntax check, parser tests, and manifest/preservation validation.
-- The message board definition is committed at `ops/message-routing/BOARD.md`; the shared-board routing contract is committed at `ops/message-routing/ROUTING_CONTRACT.md`. This is a design baseline, not a live board or automatic delivery service.
+- Global operating model committed: `0f878927`.
+- Shared board updated for the three clocks: `3bdb9570`.
+- 4:00 AM report template committed: `f041f28f`.
+- 4:00 PM report template committed: `6eae3de1`.
+- Message schema updated for business function, decision owner, subject, action, and next step: `aeb7c257`.
+- Decision DEC-AT-008 records the three-clock model and reporting ownership: `64886785`.
+- Both scheduled report instructions were updated successfully. The next scheduled runs remain 4:00 AM and 4:00 PM.
+- Apps Script browser-capture CI was verified green on commit `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`, workflow run `50415225529`.
 - Workspace inventory, container-bound discovery, source export completion, and runtime parity remain **PENDING / NOT VERIFIED**.
 
 ## Known integration boundaries
@@ -57,8 +96,8 @@ Atomic Taxonomy is the operating organization. Atomic Estate is its content, kno
 
 ## Current operating priorities
 
-1. Build the shared message board so the operator and AI workers can read and post to the same messages.
-2. Add the board view and routing validation; ensure readable messages and structured records always show the same content and status.
+1. Build the working shared message board and delivery process for all three clocks and every authorized worker.
+2. Connect American publishing instructions to studio production requests and verified YouTube delivery packages.
 3. Close the standalone-versus-container-bound Apps Script discovery gap.
 4. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.
 5. Preserve AssetOS independently throughout.
