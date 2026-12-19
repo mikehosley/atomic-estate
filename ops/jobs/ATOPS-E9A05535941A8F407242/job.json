@@ -1,0 +1,24 @@
+{
+  "evidence_directory": "evidence/",
+  "idempotency_key": "ATOPS:CI_FAILED:50457212755",
+  "initiative": "AT-OPS-001",
+  "message_id": "ATOPS-E9A05535941A8F407242",
+  "outputs_directory": "outputs/",
+  "received_at": "2026-12-19T06:59:17Z",
+  "required_evidence": "exception_record",
+  "retry_policy": {
+    "backoff_seconds": 0,
+    "max_retries": 1
+  },
+  "role_policy": "technical_engineer",
+  "schema_version": "1.0.0",
+  "source_event": {
+    "event_id": "50457212755",
+    "run_id": "50457212755",
+    "subject": "CI failure: Message Routing Validation",
+    "summary": "Workflow run failed: https://github.com/mikehosley/atomic-estate/actions/runs/50457212755"
+  },
+  "status": "READY",
+  "trigger": "CI_FAILED",
+  "worker_policy_id": "ai-worker"
+}

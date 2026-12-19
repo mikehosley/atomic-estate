@@ -1,7 +1,32 @@
 {
-  "schema_version": "1.0.0",
+  "messages": [
+    {
+      "action": "Workflow run failed: https://github.com/mikehosley/atomic-estate/actions/runs/50457212755",
+      "action_class": "ORDINARY",
+      "approval_required": false,
+      "attempt_count": 0,
+      "board_signal": "READY",
+      "business_function": "ASIA_OPERATIONS",
+      "created_at": "2026-12-19T06:59:17Z",
+      "decision_owner": "operator",
+      "destination": "ai-worker",
+      "idempotency_key": "ATOPS:CI_FAILED:50457212755",
+      "max_attempts": 2,
+      "message_id": "ATOPS-E9A05535941A8F407242",
+      "next_step": "Worker ai-worker: inspect ops/jobs/ATOPS-E9A05535941A8F407242/job.json, execute within scope, and submit evidence-backed acknowledgement.",
+      "not_before": "2026-12-19T06:59:17Z",
+      "priority": "P2",
+      "source": "github_actions.workflow_run",
+      "status": "READY",
+      "subject": "CI failure: Message Routing Validation",
+      "task_ref": {
+        "path": "ops/jobs/ATOPS-E9A05535941A8F407242",
+        "repository": "mikehosley/atomic-estate"
+      }
+    }
+  ],
   "queue_id": "atomic-taxonomy-primary",
-  "updated_at": "2026-12-19T00:00:00Z",
-  "revision": 1,
-  "messages": []
+  "revision": 2,
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-19T06:59:17Z"
 }
