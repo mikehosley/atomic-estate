@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "scope": {
+    "grades": [
+      "K",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "subjects": [
+      "mathematics",
+      "english",
+      "arabic"
+    ]
+  },
+  "policy": {
+    "unknown_subject": "quarantine",
+    "missing_source": "coverage_gap",
+    "never_invent_lessons": true,
+    "atom_identity": "atom_ids",
+    "shell_key": "lesson_id"
+  },
+  "lessons": [
+    {
+      "lesson_id": "WA1ELAP1",
+      "video_id": "AE-ENG-Y1-WA1ELAP1-REC-001",
+      "subject": "english",
+      "grade": "1",
+      "title": "Break a spoken word into its sounds",
+      "atom_ids": [
+        "WA1ELAP1"
+      ],
+      "source_paths": [
+        "containers/year-01/elap/container--year-01--elap--bank--wa1elap1.md",
+        "atoms/year-01/elap/atom--year-01--elap--separable--wa1elap1.md"
+      ],
+      "source_commit": "7dba735c23358a12576bef6c06e4482d0e1f5267",
+      "packet_path": "studio/english/packets/WA1ELAP1/packet.json",
+      "packet_version": "1.0.0",
+      "status": "existing_pilot"
+    }
+  ],
+  "coverage_gaps": [
+    {
+      "subject": "mathematics",
+      "grades": "K-12",
+      "status": "source_inventory_required",
+      "note": "Do not create lesson shells until canonical lesson records and source paths are resolved."
+    },
+    {
+      "subject": "arabic",
+      "grades": "K-12",
+      "status": "source_inventory_required",
+      "note": "Do not infer lesson scope from language tags or fabricate curriculum records."
+    },
+    {
+      "subject": "english",
+      "grades": "K-12",
+      "status": "catalog_expansion_required",
+      "note": "Existing lesson and Atom registries must be reconciled into lesson-level catalog entries."
+    }
+  ]
+}

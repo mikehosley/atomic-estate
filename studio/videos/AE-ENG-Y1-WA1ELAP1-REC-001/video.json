@@ -67,5 +67,20 @@
     "Independent instructional sign-off and commercial rights review required before public release.",
     "Captions and final media QA occur after recording."
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-18",
+  "schema_version": "1.0.0",
+  "current_version": "1.0.0",
+  "current_version_path": "versions/v0001/version.json",
+  "change_control": {
+    "next_version": 2,
+    "immutable_versions": true,
+    "active_batch_pins_version": true
+  },
+  "history": [
+    {
+      "event": "SHELL_VERSION_BASELINED",
+      "version": "1.0.0",
+      "source_commit": "b76d2f94bc11c88dfa562c6dd801d5babc721450"
+    }
+  ]
 }

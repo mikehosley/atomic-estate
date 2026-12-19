@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "version": "1.0.0",
+  "version_number": 1,
+  "immutable": true,
+  "video_id": "AE-ENG-Y1-WA1ELAP1-REC-001",
+  "lesson_id": "WA1ELAP1",
+  "subject": "english",
+  "grade": "1",
+  "title": "Break a spoken word into its sounds",
+  "atom_ids": [
+    "WA1ELAP1"
+  ],
+  "source": {
+    "repository": "mikehosley/atomic-estate",
+    "commit": "b76d2f94bc11c88dfa562c6dd801d5babc721450",
+    "lesson_packet": "studio/english/packets/WA1ELAP1/packet.json",
+    "script": "studio/english/packets/WA1ELAP1/recording-script.md"
+  },
+  "packet": {
+    "path": "studio/english/packets/WA1ELAP1/packet.json",
+    "version": "1.0.0"
+  },
+  "note": "Baseline snapshot migrated from the existing English pilot shell. Source hashes are added by the next verified source-manifest pass."
+}
