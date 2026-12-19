@@ -117,3 +117,11 @@ The shared board is an action/decision interface, not a transcript archive. Appl
 - A blocker record must not imply that discovery was attempted if it was not. Search evidence must identify repositories, branches/releases or connected services actually checked. State unavailable integrations explicitly.
 - At each handoff, the outgoing worker leaves one executable next action, not a list of speculative possibilities.
 
+
+## 13. Atomic task claims (AT-CONT-002)
+
+The authoritative claim transaction is one Git commit containing the queue, append-only event ledger and generated board. An isolated clean checkout prepares exactly one direct child of the pinned main SHA; publication uses an explicit expected old ref and verifies the resulting remote head. A rejected or uncertain publication grants no execution right. Never retry by force or replay stale state; reload and reconcile. No external side effects before a confirmed claim.
+
+Claims carry a unique public fencing identifier (not a credential), assigned worker, bounded expiry (maximum one hour), and attempt count. Completion/retry/failure must present the current identifier and unexpired owner lease. Overlapping task paths cannot be leased simultaneously. Expired leases are not silently reassigned; operator reconciliation records expiry, retry time and evidence, then a fresh claim receives a different identifier. A stale worker cannot complete a new claim. External side effects still need downstream idempotency/fencing.
+
+The previous local dispatcher acknowledgement path is disabled. The transaction module is a trusted-caller primitive, not an authentication service. The registry's worker labels do not prove identity; unattended live claims remain disabled until an authenticated actor adapter is implemented and tested. No changes to AssetOS or approval boundaries. CI exercises two independent clones racing for one remote ref, and checks the winning queue, event and board together. This is not a claim of live GitHub contention or production delivery.
