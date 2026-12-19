@@ -107,9 +107,9 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
     target=after.get("status"); expected=event_type_for(before.get("status"),target)
     if target not in TRANSITIONS.get(before.get("status"),set()): errors.append(f"{mid}: illegal transition {before.get('status')} -> {target}")
     if not any(e.get("message_id")==mid and e.get("event_type")==expected for e in added): errors.append(f"{mid}: state change missing matching event {expected}")
-     if target=="ACKNOWLEDGED":
-      try: require_independent_quality_pass(events,mid,after.get("result_ref"))
-      except ValueError as exc: errors.append(str(exc))
+    if target=="ACKNOWLEDGED":
+     try: require_independent_quality_pass(events,mid,after.get("result_ref"))
+     except ValueError as exc: errors.append(str(exc))
   for mid,after in new.items():
    if mid not in old and not any(e.get("message_id")==mid and e.get("event_type")=="ENQUEUED" for e in added): errors.append(f"{mid}: new message requires ENQUEUED event")
   changed=queue!=old_queue
