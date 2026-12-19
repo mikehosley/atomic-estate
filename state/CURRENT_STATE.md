@@ -133,3 +133,5 @@ PR #30 is merged at `de62c0096502150bb99fbf46e604229f3bd02eae`: packet validatio
 ## Atomic claims implementation slice
 
 AT-CONT-002 atomic claim transaction, unique fencing identifiers, lease eligibility and expiry checks, overlap prevention, and real two-clone Git contention tests are implemented on the task branch; exact-head CI required before promotion. The former local acknowledgement path is disabled. Authenticated actor binding and automatic execution adapter remain separate gates; no unattended live claims authorized.
+
+**Atomic claim slice: VERIFIED MERGED.** PR #35 merged at `17092a1b484908bf44564cdf9956d96bf0742ac4`; Message Routing Validation 50457378219 and Governance Contract Audit 50457378199 passed on exact PR head. The existing queue intake advanced main during implementation and its event was preserved. No live claims or automatic execution are enabled; authenticated actor binding and trusted adapter are next. Feature-branch CI failure intake requires scoping to main to avoid false production exceptions.
