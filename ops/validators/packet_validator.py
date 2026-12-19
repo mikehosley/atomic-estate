@@ -107,7 +107,7 @@ def validate_packet(packet: Any, workers_doc: Any) -> dict[str, Any]:
             _fail("worker_id must reference an enabled registered worker")
         if worker["kind"] != "HUMAN":
             _fail("only a HUMAN worker may own this packet")
-    if "budget_ceiling_usd" in packet and (type(packet["budget_ceiling_usd"]) not in (int, float) or packet["budget_ceiling_usd"] < 0):
+    if "budget_ceiling_usd" in packet and (type(packet["budget_ceiling_usd"]) not in (int, float) or not math.isfinite(packet["budget_ceiling_usd"]) or packet["budget_ceiling_usd"] < 0):
         _fail("budget_ceiling_usd must be a non-negative number")
     if "business_objective" in packet and not _is_string(packet["business_objective"]):
         _fail("business_objective must be non-empty")
