@@ -3,7 +3,7 @@ on:
   repository_dispatch:
     types: [MESSAGE_RECEIVED, FILE_RECEIVED, ATOM_REQUESTED, VOICE_REQUESTED, AUDIT_PASSED, PRODUCTION_COMPLETED]
   workflow_run:
-    workflows: [Message Routing Validation, Curriculum Validation, Voice Ingestion Validation, Cross-Pipeline Provenance Check]
+    workflows: [Message Routing Validation, Curriculum Validation, Voice Ingestion Validation, Cross-Pipeline Provenance Check, Atomic Taxonomy — 04:00 / 16:00 Reporting Cycles]
     types: [completed]
   schedule:
     - cron: "0 */4 * * *"
