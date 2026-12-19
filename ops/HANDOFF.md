@@ -62,7 +62,9 @@ Then:
 
 ## Next action to resume
 
-**AT-CURR-PAYLOAD-001 — Resume only when an authorized source location for the canonical K–12 curriculum archive is available.**
+**AT-MSG-001 — Complete CI verification and harden the transition/event enforcement before building the operator interface or delivery adapter.**
+
+AT-CURR-PAYLOAD-001 remains BLOCKED and parked. Resume it only when the actual archive becomes accessible through one authorized source location.
 
 One bounded discovery pass completed on 2026-12-19:
 - Inspected the recursive `main` tree of `mikehosley/atomic-estate` (7,721 paths; no curriculum archive, ZIP, or source-library payload present).
