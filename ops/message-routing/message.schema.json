@@ -1,19 +1,30 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/mikehosley/atomic-estate/blob/main/ops/message-routing/message.schema.json",
-  "title": "Atomic Taxonomy Routed Message",
+  "title": "Atomic Taxonomy Shared Board Message",
+  "description": "One plain-language message shared by the operator, publishing operation, holding company, studio, Asia operations desk, and AI workers.",
   "type": "object",
   "additionalProperties": false,
   "required": [
-    "message_id", "created_at", "source", "destination", "task_ref",
+    "message_id", "created_at", "source", "destination", "business_function",
+    "decision_owner", "subject", "action", "next_step", "task_ref",
     "idempotency_key", "priority", "status", "attempt_count",
     "max_attempts", "not_before", "approval_required"
   ],
   "properties": {
     "message_id": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9._:-]{7,127}$" },
-    "created_at": { "type": "string", "format": "date-time" },
+    "created_at": { "type": "string", "format": "date-time", "description": "UTC timestamp for the original message." },
     "source": { "type": "string", "minLength": 1, "maxLength": 128 },
     "destination": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "business_function": {
+      "enum": ["PUBLISHING", "HOLDING_COMPANY", "STUDIO", "ASIA_OPERATIONS"]
+    },
+    "decision_owner": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "subject": { "type": "string", "minLength": 1, "maxLength": 200, "description": "Short plain-language description of the message." },
+    "action": { "type": "string", "minLength": 1, "maxLength": 4000, "description": "The work or decision requested, written in ordinary language." },
+    "next_step": { "type": "string", "minLength": 1, "maxLength": 2000, "description": "The next action and the person or worker responsible." },
+    "due_at": { "type": "string", "format": "date-time", "description": "Optional UTC deadline. Display in the sender's and recipient's business clocks." },
+    "correlation_id": { "type": "string", "minLength": 1, "maxLength": 128 },
     "task_ref": {
       "type": "object",
       "additionalProperties": false,
@@ -24,7 +35,6 @@
         "commit_sha": { "type": "string", "pattern": "^[0-9a-f]{40}$" }
       }
     },
-    "correlation_id": { "type": "string", "minLength": 1, "maxLength": 128 },
     "idempotency_key": { "type": "string", "minLength": 8, "maxLength": 200 },
     "priority": { "enum": ["P0", "P1", "P2", "P3"] },
     "status": {
