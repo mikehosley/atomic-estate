@@ -2,6 +2,9 @@
 import json
 import sys
 from gateway import discover
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'acquisition'))
+from github_adapter import discover as acquire
 
 def run(request):
     if not isinstance(request, dict) or request.get("mode") != "synthetic":
@@ -10,9 +13,17 @@ def run(request):
     if not isinstance(task, str) or not task.strip():
         return {"status": "rejected", "reason": "task ID required"}
     tools = {"studio.discover": discover, "studio.echo": lambda: request.get("payload")}
+    def acquisition():
+        query = request.get("payload")
+        if not isinstance(query, str) or not query.strip():
+            raise ValueError("query required")
+        return acquire(query, limit=5)
+    tools["acquisition.github.discover"] = acquisition
     tool = request.get("tool")
     if not isinstance(tool, str) or tool not in tools:
         return {"status": "rejected", "reason": "unknown synthetic tool"}
+    if tool == "acquisition.github.discover" and request.get("allow_public_read") is not True:
+        return {"status": "rejected", "reason": "public read opt-in required"}
     try:
         return {"status": "completed", "mode": "synthetic", "actor": "mock",
                 "task_id": task, "tool": tool, "output": tools[tool]()}
