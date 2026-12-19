@@ -4,14 +4,33 @@
   "title": "Atomic Taxonomy Durable Message Queue",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "queue_id", "updated_at", "messages"],
+  "required": [
+    "schema_version",
+    "queue_id",
+    "updated_at",
+    "revision",
+    "messages"
+  ],
   "properties": {
-    "schema_version": { "const": "1.0.0" },
-    "queue_id": { "const": "atomic-taxonomy-primary" },
-    "updated_at": { "type": "string", "format": "date-time" },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "queue_id": {
+      "const": "atomic-taxonomy-primary"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0
+    },
     "messages": {
       "type": "array",
-      "items": { "$ref": "message.schema.json" }
+      "items": {
+        "$ref": "message.schema.json"
+      }
     }
   }
 }

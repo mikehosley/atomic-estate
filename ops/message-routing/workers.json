@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "atomic-taxonomy-message-workers",
+  "default_deny": true,
+  "human_only_actions": [
+    "SPENDING",
+    "BUDGET_APPROVAL",
+    "PURCHASE",
+    "HIRING",
+    "LEGAL_COMMITMENT",
+    "PERMISSION_CHANGE",
+    "PRODUCTION_RELEASE",
+    "IRREVERSIBLE_ACTION",
+    "ASSETOS_CHANGE"
+  ],
+  "workers": [
+    {
+      "worker_id": "operator",
+      "kind": "HUMAN",
+      "enabled": true,
+      "business_functions": [
+        "PUBLISHING",
+        "HOLDING_COMPANY",
+        "STUDIO",
+        "ASIA_OPERATIONS"
+      ],
+      "allowed_transitions": [
+        "LEASED",
+        "ACKNOWLEDGED",
+        "RETRY_WAIT",
+        "FAILED",
+        "DEAD_LETTER",
+        "CANCELLED",
+        "READY"
+      ],
+      "may_approve": true,
+      "may_execute_human_only_actions": true
+    },
+    {
+      "worker_id": "ai-worker",
+      "kind": "AI",
+      "enabled": true,
+      "business_functions": [
+        "PUBLISHING",
+        "HOLDING_COMPANY",
+        "STUDIO",
+        "ASIA_OPERATIONS"
+      ],
+      "allowed_transitions": [
+        "LEASED",
+        "ACKNOWLEDGED",
+        "RETRY_WAIT",
+        "FAILED",
+        "READY"
+      ],
+      "may_approve": false,
+      "may_execute_human_only_actions": false
+    }
+  ],
+  "notes": [
+    "Registry defines policy principals, not authenticated identities; GitHub permissions enforce write authority.",
+    "Human-only actions require explicit human approval.",
+    "No delivery credentials or external adapter are configured."
+  ]
+}

@@ -47,9 +47,10 @@ Studio production acts on instructions from the American publishing operation. T
 - No separate human, AI, department, or regional boards.
 - Messages use ordinary language and one message identity and status across Markdown and JSON representations.
 - The message schema now requires business function, decision owner, plain-language subject, action, and next step.
-- Board rules: `ops/message-routing/BOARD.md`.
+- Generated board view: `ops/message-routing/BOARD.md`.
+- Human board rules: `ops/message-routing/BOARD_RULES.md`.
 - Routing rules: `ops/message-routing/ROUTING_CONTRACT.md`.
-- The live board interface and automatic delivery service are not yet implemented or tested.
+- AT-MSG-001 implementation is in progress on branch feat/at-msg-001-control-plane. The first slice adds workers.json, engine.py, events.jsonl, a generated BOARD.md, tests, and GitHub Actions validation/reconciliation. CI run 50428376289 (push) passed compilation, 11 unit tests, and generated-board verification; PR validation run 50428380465 passed the same tests plus base-branch queue/event transition checks. The PR remains open; no automatic external delivery is claimed.
 
 ## Shared board signal-quality rule
 
@@ -107,7 +108,7 @@ Studio production acts on instructions from the American publishing operation. T
 ## Current operating priorities
 
 1. **AT-CURR-PAYLOAD-001 — BLOCKED:** ingest and verify the canonical K–12 curriculum archive. One bounded search across the checked GitHub repositories and Library did not surface the payload; Google Drive is administrator-disabled. The current manifest is still a zero-byte placeholder and has not been changed. Single unblock action: make the archive available through one authorized source location. Do not re-request separate metadata if the archive itself is accessible.
-2. **AT-MSG-001 — READY, not active:** build the working shared message board and delivery process for all three clocks and every authorized worker.
+2. **AT-MSG-001 — IN_PROGRESS:** validate and harden the first GitHub-controlled message-routing implementation slice; then add authenticated operator controls and a separately authorized delivery adapter.
 3. Connect American publishing instructions to studio production requests and verified YouTube delivery packages.
 4. Close the standalone-versus-container-bound Apps Script discovery gap.
 5. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.

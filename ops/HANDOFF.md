@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Worker Handoff
 
 **Last handoff update:** 2026-12-19  
-**Current phase:** Real Curriculum Payload discovery and ingestion; the live shared board remains queued, not active.
+**Current phase:** AT-MSG-001 controlled message board implementation; AT-CURR-PAYLOAD-001 remains parked as BLOCKED.
 
 ## Boot contract
 
@@ -28,7 +28,7 @@ Then:
 - For missing inputs: perform one bounded search of authorized sources, record results, then either verify and proceed or issue one blocker with the exact missing item and one owner/action. Do not repeat requests or unchanged searches.
 - Humans and AI workers use the same rules. Detailed analysis and logs stay in linked records; update existing message IDs rather than creating duplicates.
 - Bulletin notice: ops/message-routing/notices/2026-12-19-board-signal-rule.md.
-- The live board display and automatic delivery remain unimplemented; this commit establishes operating rules and the bulletin notice only.
+- The first executable board slice is committed on feat/at-msg-001-control-plane. Push CI run 50428376289 passed; PR validation run 50428380465 passed 11 unit tests and base-branch queue/event checks. The PR remains open; automatic dispatch is not live.
 
 ## Global operating model now recorded
 
@@ -62,7 +62,9 @@ Then:
 
 ## Next action to resume
 
-**AT-CURR-PAYLOAD-001 — Resume only when an authorized source location for the canonical K–12 curriculum archive is available.**
+**AT-MSG-001 — Complete CI verification and harden the transition/event enforcement before building the operator interface or delivery adapter.**
+
+AT-CURR-PAYLOAD-001 remains BLOCKED and parked. Resume it only when the actual archive becomes accessible through one authorized source location.
 
 One bounded discovery pass completed on 2026-12-19:
 - Inspected the recursive `main` tree of `mikehosley/atomic-estate` (7,721 paths; no curriculum archive, ZIP, or source-library payload present).
@@ -75,7 +77,7 @@ Current manifest `curriculum/manifests/k12-english-core.manifest.json` still poi
 
 **Single unblock action:** the operator must make the canonical archive available through one authorized source location (for example, an accessible GitHub path or enabled storage connection). Once available, the next worker must ingest the actual bytes, calculate SHA-256 and byte size, record canonical URI/version, update the manifest, and run curriculum validation plus cross-pipeline provenance CI. Do not ask separately for hash, size, and URI when the actual archive can be read.
 
-AT-MSG-001 remains READY but is not the active lane. AssetOS remains PRESERVE_DO_NOT_RETIRE and untouched.
+AT-MSG-001 is IN_PROGRESS on feat/at-msg-001-control-plane. The initial commit series does not touch AssetOS; AssetOS remains PRESERVE_DO_NOT_RETIRE. No automatic delivery is live.
 
 ## Close contract
 
