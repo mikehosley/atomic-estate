@@ -79,6 +79,8 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   if eid in event_ids: errors.append(f"duplicate event_id: {eid}")
   event_ids.add(eid)
   et=event.get("event_type")
+  if et=="ARTIFACT_SUBMITTED" and event.get("action")!="submit_artifact": errors.append(f"{eid}: ARTIFACT_SUBMITTED requires submit_artifact action")
+  if et=="QUALITY_AUDIT_PASSED" and (event.get("action")!="audit_pass" or event.get("verdict")!="PASS" or event.get("role_id")!="quality_auditor"): errors.append(f"{eid}: QUALITY_AUDIT_PASSED requires quality_auditor audit_pass PASS")
   if et not in {"ENQUEUED","LEASED","ACKNOWLEDGED","RETRY_SCHEDULED","RETRY_RELEASED","FAILED","DEAD_LETTERED","CANCELLED"}: errors.append(f"{eid}: invalid event_type")
   actor=registry.get(event.get("actor"),{})
   principal_id=event.get("principal_id"); role_id=event.get("role_id")
@@ -124,6 +126,10 @@ def require_independent_quality_pass(events,message_id,completion_evidence,compl
  submit_role=submission.get("role_id")
  artifact_ref=submission.get("artifact_ref") or submission.get("evidence_ref") or submission.get("commit_sha")
  artifact_version=submission.get("artifact_version") or submission.get("commit_sha")
+ if artifact_ref and completion_evidence!=artifact_ref:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: completion evidence does not match latest submission")
+ if completion_version is not None and artifact_version!=completion_version:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: completion version does not match latest submission")
  if not artifact_ref and not artifact_version:
   raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: submission lacks artifact/version reference")
  try:
