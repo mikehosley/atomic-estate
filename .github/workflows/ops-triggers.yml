@@ -37,9 +37,6 @@ jobs:
           AUTHENTICATED_ACTOR: ${{ github.actor }}
           EVENT_SENDER: ${{ github.event.sender.login || github.actor }}
           EVIDENCE_REF: commit:${{ github.sha }};run:${{ github.run_id }}
-          AUTHENTICATED_ACTOR: ${{ github.actor }}
-          EVENT_SENDER: ${{ github.event.sender.login || github.actor }}
-          EVIDENCE_REF: commit:${{ github.sha }};run:${{ github.run_id }}
         run: |
           python -c "import json,os; p=json.load(open(os.environ['EVENT_PATH'])); open('/tmp/payload.json','w').write(json.dumps(p.get('client_payload',{})))"
           python ops/triggers/dispatcher.py dispatch "$EVENT_TYPE" --payload @/tmp/payload.json --authenticated-actor "$AUTHENTICATED_ACTOR" --event-sender "$EVENT_SENDER" --evidence "$EVIDENCE_REF"
@@ -47,6 +44,9 @@ jobs:
         if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure'
         env:
           EVENT_PATH: ${{ github.event_path }}
+          AUTHENTICATED_ACTOR: ${{ github.actor }}
+          EVENT_SENDER: ${{ github.event.sender.login || github.actor }}
+          EVIDENCE_REF: commit:${{ github.sha }};run:${{ github.run_id }}
         run: |
           python -c "import json,os; w=json.load(open(os.environ['EVENT_PATH']))['workflow_run']; p={'run_id':str(w['id']),'subject':'CI failure: '+w['name'],'summary':'Workflow run failed: '+w['html_url'],'event_id':str(w['id'])}; open('/tmp/payload.json','w').write(json.dumps(p))"
           python ops/triggers/dispatcher.py dispatch CI_FAILED --payload @/tmp/payload.json --authenticated-actor "$AUTHENTICATED_ACTOR" --event-sender "$EVENT_SENDER" --evidence "$EVIDENCE_REF"
@@ -63,7 +63,7 @@ jobs:
                   if expiry < now:
                       p={'task_id':m['message_id'],'lease_expires_at':lease['lease_expires_at'],'subject':'Expired worker lease: '+m['message_id'],'summary':'Scheduled reconciliation detected an expired lease.'}
                       pathlib.Path('/tmp/payload.json').write_text(json.dumps(p))
-                      subprocess.run([sys.executable,'ops/triggers/dispatcher.py','dispatch','TASK_OVERDUE','--payload','@/tmp/payload.json'],check=True)
+                      subprocess.run([sys.executable,'ops/triggers/dispatcher.py','dispatch','TASK_OVERDUE','--payload','@/tmp/payload.json','--authenticated-actor',__import__('os').environ['GITHUB_ACTOR'],'--event-sender',__import__('os').environ['GITHUB_ACTOR'],'--evidence','commit:'+__import__('os').environ['GITHUB_SHA']+';run:'+__import__('os').environ['GITHUB_RUN_ID']],check=True)
           PY
       - name: Validate and regenerate board
         run: python ops/message-routing/engine.py
