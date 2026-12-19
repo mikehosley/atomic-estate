@@ -1,46 +1,63 @@
-# Atomic Taxonomy — Message Board
+# Atomic Taxonomy — Shared Message Board
 
-**Purpose:** One place for the operator and every AI worker to send, receive, and follow messages that move work forward.
+**Purpose:** One place for the operator, publishing operation, holding company, studio, Asia operations desk, and every AI worker to send, receive, and follow messages that move work forward.
 
 ## How the board works
 
-- There is one board for people and AI workers. Nobody uses a separate human or AI message board.
+- Everyone uses the same board. There is no separate board for people, AI workers, regions, or departments.
 - Every message is written in ordinary language. Do not use unexplained technical terms, abbreviations, shorthand, slogans, or decorative descriptions.
 - Each message states who sent it, who must act, what action is required, its current status, and what happens next.
-- Questions, approvals, blockers, instructions, acknowledgements, and results all appear on this same board.
-- A message may be stored as Markdown or JSON. These are two ways to represent the same message. They must not become separate records or conversations.
-- The board displays the message in a readable form. Structured fields support routing, status changes, retries, and reporting.
-- Work instructions and project decisions stay in their authoritative project files. A board message points to those files instead of creating another copy.
+- The board carries instructions, questions, approvals, acknowledgements, blockers, failures, and completed results.
+- A message may be displayed as Markdown or stored as JSON. These are two forms of the same message. They must share one message identifier and one status.
+- Work instructions and company decisions stay in their authoritative project files. A message points to those files instead of making another copy.
 
-## What a message must say
+## The three business clocks
 
-1. **From:** the person or worker sending the message.
-2. **To:** the person or worker expected to act.
-3. **Action:** the specific work required, written as a direct instruction.
-4. **Status:** waiting, accepted, in progress, needs approval, blocked, completed, failed, or cancelled.
-5. **Next step:** the next action and who is responsible.
-6. **Evidence:** a link to the result when work is reported complete.
+1. **Publishing clock — Eastern Time:** New York and Detroit. Owns editorial direction, publishing priorities, studio instructions, YouTube release priorities, and acceptance of publishing deliverables.
+2. **Holding company clock — Pacific Time:** Los Angeles. Owns holding company oversight, advisory board matters, subsidiary reporting, business performance, and strategic decisions.
+3. **Asia operative and clearinghouse desk — Asia operations time:** Receives and routes instructions, coordinates execution, tracks work, checks outputs, manages handoffs, and prepares the two daily reports.
 
-Include a due time only when one is genuinely required. Explain any blocker in plain language and say exactly what is needed to clear it.
+The Asia desk coordinates execution. It does not take publishing or holding company decisions away from their authorized owners.
+
+## What every message must say
+
+1. **From:** the person, team, or worker sending it.
+2. **To:** the person, team, or worker expected to act.
+3. **Business function:** publishing, holding company, studio, or Asia operations.
+4. **Action:** the specific work required, written as a direct instruction.
+5. **Status:** waiting, accepted, in progress, needs approval, blocked, completed, failed, or cancelled.
+6. **Next step:** the next action and who is responsible.
+7. **Due time:** include when one applies, displayed in the sender's and recipient's business clocks.
+8. **Evidence:** a link to the result when work is reported complete.
+
+## The two daily reports
+
+- **4:00 AM Asia operations desk report — American evening wrap.** Summarizes instructions received, work completed, production outputs, deliveries, open work, blockers, decisions needed, and the next authorized priorities.
+- **4:00 PM Asia operations desk report — American morning orientation.** Summarizes completed studio work, YouTube pipeline outputs ready for review or release, quality checks, missed deliveries, decisions needed, and the next authorized work.
+
+These are reporting handoffs, not limits on working hours. Urgent issues are raised immediately. Routine authorized work continues between reports.
+
+The reports show the equivalent local time for the Eastern publishing clock and Pacific holding company clock. Daylight saving changes are calculated automatically.
 
 ## Board rules
 
 - A message is not complete just because it was sent or read.
-- The receiving worker confirms that the work has been accepted.
-- The worker reports completion with a link to evidence, such as a GitHub commit or successful test.
-- If the worker cannot proceed, the worker posts the reason and the exact help or decision needed.
-- Approval requests remain visible until the operator approves or declines them.
+- The receiving person or worker confirms acceptance.
+- Completion requires a link to evidence, such as a GitHub commit, production file, delivery package, or successful test.
+- If work cannot proceed, the responsible worker states the reason and the exact help or decision needed.
+- Approval requests remain visible until the authorized decision-maker approves or declines them.
 - Failed messages remain visible. They are not silently discarded.
-- Updates change the status of the existing message. Do not create competing copies of the same request.
-- Routine work continues between the 4 AM and 4 PM reports. Those times are reporting checkpoints, not working hours.
-- The board does not grant permission to spend money, change access, release production work, take irreversible action, or alter protected systems. Those actions require the operator's approval.
+- Updates change the existing message's status. Do not create competing copies of the same request.
+- The board does not grant permission to spend money, change access, release production work, take irreversible action, or alter protected systems. Those actions require the authorized person's approval.
+- A production output marked ready for review is not automatically approved for publication.
 
 ## Current implementation status
 
-The message format, queue records, and routing rules have been committed to GitHub. The live board display and automatic delivery service have not yet been built. Until they are built and tested, messages are stored in the GitHub records and must not be described as automatically delivered.
+The shared board rules and message records are committed to GitHub. The three-clock operating model and report definitions are being recorded. The live board display and automatic delivery service have not yet been built and tested. Do not claim messages are automatically delivered until that work is complete.
 
 ## Source records
 
+- Global publishing operating model: `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md`
 - Current message queue: `ops/message-routing/queue.json`
 - Message format: `ops/message-routing/message.schema.json`
 - Queue format: `ops/message-routing/queue.schema.json`
