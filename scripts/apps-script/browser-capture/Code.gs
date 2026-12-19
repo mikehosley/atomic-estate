@@ -83,6 +83,7 @@ function runAtomicTaxonomyCapture() {
         file.getId() + ".json";
       folder.createFile(outputName, payload, MimeType.PLAIN_TEXT);
       failedIds = failedIds.filter(function (id) { return id !== file.getId(); });
+      atomicTrashCaptureFile(folder, atomicSafeName(file.getName()) + "__" + file.getId() + ".error.json");
       captured++;
     } catch (err) {
       project.source_capture = "FAILED";
@@ -105,6 +106,7 @@ function runAtomicTaxonomyCapture() {
   const hasMore = iterator.hasNext();
   const summary = {
     organization: "Atomic Taxonomy",
+    enumeration_scope: "Standalone Apps Script Drive files only; container-bound projects are not discovered by this Drive MIME-type scan.",
     capture_folder_id: folderId,
     capture_folder_url: folder.getUrl(),
     batch_started_at: new Date(started).toISOString(),
@@ -131,6 +133,11 @@ function runAtomicTaxonomyCapture() {
 
   Logger.log(JSON.stringify(summary, null, 2));
   return summary;
+}
+
+function atomicTrashCaptureFile(folder, name) {
+  const existing = folder.getFilesByName(name);
+  while (existing.hasNext()) existing.next().setTrashed(true);
 }
 
 function atomicWriteCaptureFile(folder, name, payload) {
