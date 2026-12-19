@@ -1,0 +1,33 @@
+policy_version: "USAS-001-SOURCE-SELECTION-1.0"
+rights_gate:
+  approved_statuses: ["public_domain", "open_license"]
+  metadata_only_statuses: ["restricted_reference"]
+  quarantine_statuses: ["unverified", "conflicting", "unknown"]
+  require_evidence: true
+  require_jurisdiction: true
+  require_exact_edition: true
+weights:
+  rights_clarity_and_redistribution: 30
+  completeness_and_collection_integrity: 15
+  authority_and_edition_quality: 15
+  toc_index_and_searchability: 15
+  scholarly_or_editorial_annotations: 10
+  ocr_and_machine_readability: 8
+  provenance_and_catalogue_quality: 4
+  preservation_quality: 3
+target_types:
+  complete_collection: {description: "Whole coherent collection with original structure and supporting files.", preference: 100}
+  annotated_edition: {description: "Scholarly edition with apparatus, notes, and commentary.", preference: 95}
+  indexed_volume: {description: "Complete volume with useful contents, index, or searchable structure.", preference: 90}
+  complete_volume: {description: "Complete volume where collection acquisition is unavailable.", preference: 80}
+  toc_or_index: {description: "Discovery aid; never a substitute for source content.", preference: 45}
+  individual_atom: {description: "Single unit only when a complete source package is unavailable or disproportionate.", preference: 20}
+  isolated_page: {description: "Last-resort locator; never proves complete coverage.", preference: 5}
+selection_rules:
+  - "Rights are a hard gate and cannot be compensated by quality scores."
+  - "Compare alternate scans and editions of the same work before intake."
+  - "Prefer the exact edition with strongest lawful redistribution rights and best TOC, index, annotations, and OCR."
+  - "Acquire complete eligible source packages and preserve structure, TOC, index, OCR, metadata, and scans together."
+  - "TOC and index files are discovery aids and coverage controls, not substitutes for source content."
+  - "Restricted-reference material remains metadata-only; do not download or redistribute restricted content."
+  - "Record why the selected target beats each material alternative."

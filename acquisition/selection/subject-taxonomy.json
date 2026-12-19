@@ -1,0 +1,153 @@
+{
+  "version": "1.0.0",
+  "principle": "Subject codes are extensible. Source language is an attribute, not a subject boundary or acquisition exclusion.",
+  "subjects": [
+    {
+      "code": "mathematics",
+      "label": "Mathematics",
+      "domains": [
+        "number",
+        "algebra",
+        "geometry",
+        "measurement",
+        "statistics",
+        "probability"
+      ]
+    },
+    {
+      "code": "sciences",
+      "label": "Sciences",
+      "domains": [
+        "biology",
+        "chemistry",
+        "physics",
+        "earth-science",
+        "environmental-science"
+      ]
+    },
+    {
+      "code": "english",
+      "label": "English",
+      "domains": [
+        "language",
+        "literature",
+        "composition",
+        "reading",
+        "speaking",
+        "listening"
+      ]
+    },
+    {
+      "code": "history",
+      "label": "History",
+      "domains": [
+        "world-history",
+        "regional-history",
+        "primary-sources",
+        "historiography"
+      ]
+    },
+    {
+      "code": "geography",
+      "label": "Geography",
+      "domains": [
+        "physical-geography",
+        "human-geography",
+        "cartography",
+        "geospatial"
+      ]
+    },
+    {
+      "code": "languages",
+      "label": "Languages",
+      "domains": [
+        "grammar",
+        "lexicon",
+        "phonology",
+        "pragmatics",
+        "translation"
+      ]
+    },
+    {
+      "code": "computing",
+      "label": "Computing",
+      "domains": [
+        "computer-science",
+        "software-engineering",
+        "data",
+        "networks",
+        "cybersecurity"
+      ]
+    },
+    {
+      "code": "arts",
+      "label": "Arts",
+      "domains": [
+        "visual-art",
+        "music",
+        "theatre",
+        "design",
+        "media"
+      ]
+    },
+    {
+      "code": "economics",
+      "label": "Economics",
+      "domains": [
+        "microeconomics",
+        "macroeconomics",
+        "finance",
+        "business"
+      ]
+    },
+    {
+      "code": "technology",
+      "label": "Technology",
+      "domains": [
+        "engineering",
+        "manufacturing",
+        "applied-technology"
+      ]
+    },
+    {
+      "code": "social-sciences",
+      "label": "Social Sciences",
+      "domains": [
+        "psychology",
+        "sociology",
+        "anthropology",
+        "political-science",
+        "civics"
+      ]
+    },
+    {
+      "code": "health",
+      "label": "Health and Physical Education",
+      "domains": [
+        "anatomy",
+        "public-health",
+        "physical-education",
+        "nutrition"
+      ]
+    },
+    {
+      "code": "philosophy",
+      "label": "Philosophy and Ethics",
+      "domains": [
+        "logic",
+        "ethics",
+        "epistemology",
+        "metaphysics"
+      ]
+    },
+    {
+      "code": "interdisciplinary",
+      "label": "Interdisciplinary",
+      "domains": [
+        "integrated-studies",
+        "research-methods",
+        "systems-thinking"
+      ]
+    }
+  ]
+}

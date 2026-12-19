@@ -1,0 +1,34 @@
+name: USAS-001 Acquisition Gate
+
+on:
+  pull_request:
+    paths:
+      - "acquisition/**"
+      - "atoms/**/*.md"
+  push:
+    branches: ["main"]
+    paths:
+      - "acquisition/**"
+      - "atoms/**/*.md"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: usas-001-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install validator dependencies
+        run: python -m pip install --disable-pip-version-check jsonschema PyYAML
+      - name: Validate acquisition manifests and Atom rights records
+        run: python acquisition/acquisition-validator.py
+      - name: Test source candidate ranking and hard rights gates
+        run: python -m unittest discover -s acquisition/tests -v
