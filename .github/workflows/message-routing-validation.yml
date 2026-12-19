@@ -3,7 +3,7 @@ on:
   push:
     paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml"]
   pull_request:
-    paths: ["ops/message-routing/**", ".github/workflows/message-routing-validation.yml"]
+    paths: ["ops/message-routing/**", "ops/triggers/**", ".github/workflows/message-routing-validation.yml"]
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
