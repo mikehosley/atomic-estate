@@ -2,7 +2,7 @@
 from construction_packets import batch
 from construction_monitor import assess
 from forecast_switch import decide
-def cycle(packets,lanes,records,completed=(),active_packets=(),active_lanes=(),capacity=15):
+def cycle(packets,lanes,records,completed=(),active_packets=(),active_lanes=(),capacity=3):
     route=decide(lanes,active_lanes)
     lane=route["selection"]["lane"]
     candidates=[p for p in packets if p.get("lane")==lane] if lane else []
