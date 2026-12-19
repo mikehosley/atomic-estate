@@ -68,14 +68,14 @@ These are planning entries in the existing execution queue, not a second runtime
 |---|---|---|---|---|---|
 | P0 | AT-ORG-001 | Enterprise atomic operating standard | Studio operating directive | PARTIAL | Policy committed at 3b6408c; runtime adoption remains unverified |
 | P0 | AT-ORG-002 | Shared atom identity and interface contract | Existing curriculum manifest and packet contracts | NOT_STARTED | Stable IDs, typed inputs/outputs, provenance, risk, dependencies, recovery; reject malformed atoms |
-| P1 | AT-ORG-003 | SCSA requirement decomposition | AT-CURR-001; authorized source access | NOT_STARTED | Source-versioned requirements with exact locators and coverage; no fabricated source text |
-| P1 | AT-ORG-004 | Cambridge objective decomposition | AT-CURR-001; authorized source access | NOT_STARTED | Source-versioned objectives with exact locators and coverage; no fabricated source text |
+| P1 | AT-ORG-003 | SCSA requirement decomposition | AT-CURR-001; reuse existing ingested source assets | NOT_STARTED | Source-versioned requirements with exact locators and coverage; no fabricated source text |
+| P1 | AT-ORG-004 | Cambridge objective decomposition | AT-CURR-001; reuse existing ingested source assets | NOT_STARTED | Source-versioned objectives with exact locators and coverage; no fabricated source text |
 | P1 | AT-ORG-005 | Teachable/learnable atom pairing | AT-ORG-002; eligible source atoms | NOT_STARTED | Explicit pair, prerequisite edges, assessment evidence and retained source mapping |
 | P1 | AT-ORG-006 | Compound composition | AT-ORG-005; existing publishing and voice pipelines | NOT_STARTED | Compose without duplicating source atoms; validate interfaces and rights |
 | P0 | AT-NET-009 | Existing BI atom-level measurement refinement | Existing AT-NET-009 entry, not a new job | NOT_STARTED | Quality and accepted value separate from construction, fixture and CI throughput |
 | P1 | AT-STUDIO-003 | Existing institutional knowledge refinement | Existing AT-STUDIO-003 entry, not a new job | NOT_STARTED | Localized repair and reusable evidence; risk-proportionate verification |
 
-Independent source lanes may proceed concurrently when authorized source evidence is available. The blocked K–12 archive does not imply that other source lanes are blocked or available. Do not reopen archive discovery without new evidence. Reporting remains on the existing 04:00/16:00 cycle; dependent work unlocks on relevant evidence, not the reporting clock.
+Owner correction 2026-12-19: SCSA and Cambridge source material has already been ingested; atomic decomposition remains outstanding. Do not treat acquisition or ingestion as a prerequisite task again. Resolve existing asset identifiers and provenance from the current inventory as part of decomposition; independent source lanes may proceed concurrently. This owner-reported ingestion status is not an independent inventory audit. The blocked K–12 archive does not imply that other source lanes are blocked or available. Do not reopen archive discovery without new evidence. Reporting remains on the existing 04:00/16:00 cycle; dependent work unlocks on relevant evidence, not the reporting clock.
 
 ## Superseded / stale item handling
 
