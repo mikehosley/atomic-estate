@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Worker Handoff
 
 **Last handoff update:** 2026-12-19  
-**Current phase:** Build the shared operating board for the global publishing operation.
+**Current phase:** Real Curriculum Payload discovery and ingestion; the live shared board remains queued, not active.
 
 ## Boot contract
 
@@ -62,17 +62,20 @@ Then:
 
 ## Next action to resume
 
-**AT-MSG-001 — Build the working shared message board.**
+**AT-CURR-PAYLOAD-001 — Resume only when an authorized source location for the canonical K–12 curriculum archive is available.**
 
-Execution:
-1. Implement the board view against the canonical message records so people and AI workers see the same messages and statuses.
-2. Display the sender, recipient, business function, decision owner, requested action, status, next step, due time in the relevant business clocks, and evidence.
-3. Support posting, acceptance, status updates, approval requests, blockers, completion, and failure.
-4. Validate that the readable board and structured records cannot disagree.
-5. Test the board with the three business clocks and daylight-saving-aware time display.
-6. Do not claim automatic delivery until the delivery service is implemented and tested.
+One bounded discovery pass completed on 2026-12-19:
+- Inspected the recursive `main` tree of `mikehosley/atomic-estate` (7,721 paths; no curriculum archive, ZIP, or source-library payload present).
+- Inspected the `curriculum/` paths: only the manifest, schema, validator, and workflow are present; no payload file is present.
+- Searched the `mikehosley/atomic-estate` and `mikehosley/atomic-estate-workshop` GitHub code indexes for the K–12 English archive, curriculum ZIP, English atom bank, and curriculum source library; no results were returned.
+- Searched the user's Library for the K–12 curriculum archive and source package; no relevant archive was surfaced.
+- The current state record says Google Drive connector access is administrator-disabled. No Drive contents were inspected.
 
-After the board, execute **AT-STUDIO-001** to connect American publishing instructions to studio production requests and verified YouTube delivery packages.
+Current manifest `curriculum/manifests/k12-english-core.manifest.json` still points to `external/curriculum/k12-english-core-v0.1.0.zip` with `size_bytes: 0` and the SHA-256 of an empty file. This is a placeholder, not a verified payload. It was not altered.
+
+**Single unblock action:** the operator must make the canonical archive available through one authorized source location (for example, an accessible GitHub path or enabled storage connection). Once available, the next worker must ingest the actual bytes, calculate SHA-256 and byte size, record canonical URI/version, update the manifest, and run curriculum validation plus cross-pipeline provenance CI. Do not ask separately for hash, size, and URI when the actual archive can be read.
+
+AT-MSG-001 remains READY but is not the active lane. AssetOS remains PRESERVE_DO_NOT_RETIRE and untouched.
 
 ## Close contract
 
