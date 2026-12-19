@@ -21,7 +21,8 @@
     "remaining",
     "blockers",
     "next_action",
-    "evidence"
+    "evidence",
+    "intended_output"
   ],
   "properties": {
     "contract_id": {
@@ -121,6 +122,10 @@
       "items": {
         "type": "string"
       }
+    },
+    "intended_output": {
+      "type": "string",
+      "minLength": 1
     }
   }
 }
