@@ -13,6 +13,7 @@ def forecast(lessons, completed_video_lesson_ids=()):
             "completed_primary_videos": len(completed),
             "outstanding_primary_videos": len(ids-completed),
             "outstanding_lesson_ids": sorted(ids-completed),
-            "relative_cost_target": 0.01,
+            "relative_cost_target": None,
+            "cost_comparison_basis": "verified comparable fully loaded unit costs",
             "cost_advantage_verified": False,
             "release_authorized": False}
