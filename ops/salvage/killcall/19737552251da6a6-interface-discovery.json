@@ -1,0 +1,16 @@
+{
+  "status": "candidate-extraction",
+  "source": "https://mail.google.com/mail/u/0/#all/19737552251da6a6",
+  "atoms": [
+    {
+      "candidate_id": "KC-IF-001",
+      "bank": "knowledge-bank",
+      "statement": "Discover whether a supplier supports event callbacks or request APIs before selecting integration transport."
+    }
+  ],
+  "knowledge_base": [],
+  "skills_bank": [],
+  "limitations": [
+    "Question only; no affirmative capability evidence. Quoted test library already processed."
+  ]
+}
