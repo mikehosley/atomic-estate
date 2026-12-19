@@ -6,8 +6,23 @@
   "silos": [
     {
       "id": "acquisition",
-      "tools": [],
-      "status": "unconfigured"
+      "tools": [
+        {
+          "name": "acquisition.github.discover",
+          "silo": "acquisition",
+          "description": "Isolated beta runner capability",
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "authorization_scope": "synthetic_beta",
+          "adapter": "ops/studio/beta_runner.py",
+          "evidence": "ops/studio/test_beta_runner.py"
+        }
+      ],
+      "status": "beta_configured"
     },
     {
       "id": "curriculum",
@@ -46,8 +61,23 @@
     },
     {
       "id": "engineering",
-      "tools": [],
-      "status": "unconfigured"
+      "tools": [
+        {
+          "name": "studio.echo",
+          "silo": "engineering",
+          "description": "Isolated beta runner capability",
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "authorization_scope": "synthetic_beta",
+          "adapter": "ops/studio/beta_runner.py",
+          "evidence": "ops/studio/test_beta_runner.py"
+        }
+      ],
+      "status": "beta_configured"
     },
     {
       "id": "quality",
@@ -56,8 +86,23 @@
     },
     {
       "id": "onboarding",
-      "tools": [],
-      "status": "unconfigured"
+      "tools": [
+        {
+          "name": "studio.discover",
+          "silo": "onboarding",
+          "description": "Isolated beta runner capability",
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "authorization_scope": "synthetic_beta",
+          "adapter": "ops/studio/beta_runner.py",
+          "evidence": "ops/studio/test_beta_runner.py"
+        }
+      ],
+      "status": "beta_configured"
     },
     {
       "id": "executive",
