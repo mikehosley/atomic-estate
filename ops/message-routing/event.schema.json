@@ -111,6 +111,39 @@
         "IRREVERSIBLE_ACTION",
         "ASSETOS_CHANGE"
       ]
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "submit_artifact",
+        "audit_pass",
+        "other"
+      ]
+    },
+    "artifact_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    },
+    "artifact_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "commit_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,64}$"
+    },
+    "verdict": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "CHALLENGE"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
     }
   },
   "allOf": [
