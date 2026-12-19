@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   intake:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'failure'
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.id == github.event.repository.id && (github.event.workflow_run.event == 'push' || github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch')))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -38,11 +38,11 @@ jobs:
           python -c "import json,os; p=json.load(open(os.environ['EVENT_PATH'])); open('/tmp/payload.json','w').write(json.dumps(p.get('client_payload',{})))"
           python ops/triggers/dispatcher.py dispatch "$EVENT_TYPE" --payload @/tmp/payload.json
       - name: Convert failed workflow to exception task
-        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'failure'
+        if: github.event_name == 'workflow_run'
         env:
           EVENT_PATH: ${{ github.event_path }}
         run: |
-          python -c "import json,os; w=json.load(open(os.environ['EVENT_PATH']))['workflow_run']; p={'run_id':str(w['id']),'subject':'CI failure: '+w['name'],'summary':'Workflow run failed: '+w['html_url'],'event_id':str(w['id'])}; open('/tmp/payload.json','w').write(json.dumps(p))"
+          python ops/triggers/ci_scope.py "$EVENT_PATH" /tmp/payload.json
           python ops/triggers/dispatcher.py dispatch CI_FAILED --payload @/tmp/payload.json
       - name: Convert expired leases to reconciliation tasks
         if: github.event_name == 'schedule'
