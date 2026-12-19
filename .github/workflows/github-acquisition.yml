@@ -40,6 +40,25 @@ jobs:
         if: always() && !cancelled()
         run: python3 ops/studio/voice_smoke.py
 
+  continuity-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify canonical continuation independently
+        run: |
+          python3 -m unittest discover -s ops/studio -p 'test_beta_continuous_pull.py'
+          python3 -m unittest discover -s ops/studio -p 'test_beta_canonical_adapter.py'
+      - name: Record GitHub execution provenance
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          print(json.dumps({"run_id":os.environ["GITHUB_RUN_ID"],
+              "sha":os.environ["GITHUB_SHA"],"actor":os.environ["GITHUB_ACTOR"],
+              "timestamp":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "mode":"fixture","live_claims":False}))
+          PY
   production-channel:
     runs-on: ubuntu-latest
     timeout-minutes: 5
