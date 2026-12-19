@@ -44,7 +44,10 @@ class ControlPlaneTests(unittest.TestCase):
         self.assertEqual(leased["messages"][0]["status"],"LEASED")
         with self.assertRaisesRegex(ValueError,"durable evidence"):
             transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1)
-        done,ack=transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,evidence_ref="commit:abc123")
+        with self.assertRaisesRegex(ValueError,"missing independent quality_auditor PASS event for ATMSG-TEST-0001"):
+            transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,evidence_ref="commit:abc123",events=[])
+        events=[{"message_id":"ATMSG-TEST-0001","action":"submit_artifact","role_id":"technical_engineer","occurred_at":"2026-12-19T00:10:00Z","artifact_ref":"commit:abc123","artifact_version":"v1"},{"message_id":"ATMSG-TEST-0001","action":"audit_pass","role_id":"quality_auditor","verdict":"PASS","occurred_at":"2026-12-19T00:11:00Z","artifact_ref":"commit:abc123","artifact_version":"v1"}]
+        done,ack=transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,evidence_ref="commit:abc123",events=events,artifact_version="v1")
         self.assertEqual(done["messages"][0]["result_ref"],"commit:abc123")
         self.assertEqual(ack["event_type"],"ACKNOWLEDGED")
         self.assertEqual(ack["principal_id"],"at-ai-worker-01")
@@ -66,6 +69,22 @@ class ControlPlaneTests(unittest.TestCase):
         q["messages"][0]["lease"]={"worker_id":"ai-worker","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z"}
         event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker","principal_id":"at-ai-worker-01","role_id":"technical_engineer","evidence":"task_ref:README.md"}
         self.assertEqual(validate(q,w,[event],old,[]),[])
+
+    def test_quality_pass_must_follow_submission_and_match_version(self):
+        from engine import require_independent_quality_pass
+        submission={"message_id":"ATMSG-TEST-0001","action":"submit_artifact","role_id":"technical_engineer","occurred_at":"2026-12-19T00:10:00Z","artifact_ref":"commit:new","artifact_version":"v2"}
+        stale={"message_id":"ATMSG-TEST-0001","action":"audit_pass","role_id":"quality_auditor","verdict":"PASS","occurred_at":"2026-12-19T00:09:00Z","artifact_ref":"commit:new","artifact_version":"v2"}
+        with self.assertRaisesRegex(ValueError,"missing independent quality_auditor PASS"):
+            require_independent_quality_pass([submission,stale],"ATMSG-TEST-0001","commit:new","v2")
+        wrong_version=dict(stale,occurred_at="2026-12-19T00:12:00Z",artifact_version="v1")
+        with self.assertRaisesRegex(ValueError,"missing independent quality_auditor PASS"):
+            require_independent_quality_pass([submission,wrong_version],"ATMSG-TEST-0001","commit:new","v2")
+
+    def test_author_cannot_quality_approve_own_submission(self):
+        from engine import require_independent_quality_pass
+        events=[{"message_id":"ATMSG-TEST-0001","action":"submit_artifact","role_id":"quality_auditor","occurred_at":"2026-12-19T00:10:00Z","artifact_ref":"commit:x","artifact_version":"v1"},{"message_id":"ATMSG-TEST-0001","action":"audit_pass","role_id":"quality_auditor","verdict":"PASS","occurred_at":"2026-12-19T00:11:00Z","artifact_ref":"commit:x","artifact_version":"v1"}]
+        with self.assertRaisesRegex(ValueError,"missing independent quality_auditor PASS"):
+            require_independent_quality_pass(events,"ATMSG-TEST-0001","commit:x","v1")
 
     def test_principal_role_pairing_rejects_unassigned_role(self):
         w,q=fixture()
