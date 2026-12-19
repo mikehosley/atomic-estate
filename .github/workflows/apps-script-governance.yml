@@ -21,6 +21,8 @@ jobs:
           python-version: '3.x'
       - name: Compile Apps Script capture tooling
         run: python -m py_compile scripts/apps-script/bulk_capture.py scripts/apps-script/validate_manifest.py
+      - name: Syntax-check browser capture utility
+        run: cp scripts/apps-script/browser-capture/Code.gs /tmp/browser-capture.js && node --check /tmp/browser-capture.js
       - name: Test inventory parser
         run: python -m unittest discover -s scripts/apps-script -p 'test_*.py'
       - name: Validate project register and preservation controls
