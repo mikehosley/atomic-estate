@@ -1,0 +1,28 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/196a7e6ac222b12b",
+  "status": "candidate-extraction",
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Define responsibilities before combining partner resources",
+      "source": "https://mail.google.com/mail/u/0/#all/196a7e6ac222b12b"
+    },
+    {
+      "statement": "Circulate draft agreements for stakeholder redlines",
+      "source": "https://mail.google.com/mail/u/0/#all/196a7e6ac222b12b"
+    },
+    {
+      "statement": "Obtain legal review before executing financing instruments",
+      "source": "https://mail.google.com/mail/u/0/#all/196a7e6ac222b12b"
+    },
+    {
+      "statement": "Separate domain registration from corporate formation and financing",
+      "source": "https://mail.google.com/mail/u/0/#all/196a7e6ac222b12b"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical tax and SAFE claims not validated; no legal or investment action authorized."
+  ],
+  "integration": "pending-reconciliation"
+}
