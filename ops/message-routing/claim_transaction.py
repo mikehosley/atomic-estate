@@ -26,7 +26,7 @@ def remote_head(repo):
         raise ClaimConflict("cannot establish remote main")
     return result[0]
 
-def prepare(repo, base, message_id, target, actor, **kwargs):
+def prepare(repo, base, message_id, target, actor, *, identity=None, verification=None, **kwargs):
     """Create one local commit; it is NOT a successful claim."""
     repo = pathlib.Path(repo)
     if git(repo, "status", "--porcelain", "--untracked-files=no"):
@@ -38,6 +38,16 @@ def prepare(repo, base, message_id, target, actor, **kwargs):
     w = engine.load_json(qpath.with_name("workers.json"))
     ev = engine.read_events(epath)
     updated, event = engine.transition(q, w, message_id, target, actor, q["revision"], **kwargs)
+    if identity is not None:
+        event["authenticated_identity"] = identity
+        if target != "LEASED":
+            prior = next((e for e in reversed(ev) if e.get("message_id")==message_id and e.get("event_type")=="LEASED"), None)
+            if not prior or prior.get("authenticated_identity") != identity:
+                raise ValueError("authenticated claim session mismatch")
+    if verification is not None:
+        if target != "ACKNOWLEDGED" or identity is None:
+            raise ValueError("verification requires authenticated completion")
+        event["verification"] = verification
     errors = engine.validate(updated, w, ev + [event], q, ev)
     if errors:
         raise ValueError("; ".join(errors))
