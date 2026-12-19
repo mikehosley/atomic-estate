@@ -50,3 +50,41 @@ def balance(tasks, limits, active_ids=()):
     chosen=repairs[:reserved]+ordinary[:slots-reserved]
     chosen_ids={t["message_id"] for t in chosen}
     return chosen+[t for t in supply if t["message_id"] not in chosen_ids][:slots-len(chosen)]
+
+
+def recovery_decision(status):
+    """Redistribute capacity, never transfer an unconfirmed or active lease."""
+    decisions = {
+        "CLAIM_CONFLICT": ("REFRESH", True),
+        "INTERRUPTED": ("CHECKPOINT", False),
+        "CHECKPOINT_CONFIRMED": ("SELECT_NEXT", True),
+        "CHECKPOINT_UNCERTAIN": ("RECONCILE", False),
+        "VERIFICATION_PENDING": ("SELECT_INDEPENDENT", True),
+        "VERIFICATION_FAILED": ("REPAIR", True),
+        "LEASE_EXPIRED": ("RECONCILE", False),
+        "COMPLETED": ("SELECT_NEXT", True),
+    }
+    if status not in decisions:
+        raise ValueError("unknown capacity event")
+    action, release = decisions[status]
+    return {"action":action,"release_slot":release}
+
+
+def feedback(events):
+    """Compute observed friction metrics without counting duplicate events."""
+    seen=set()
+    counts={}
+    elapsed={}
+    for event in events:
+        key=event["event_id"]
+        if key in seen:
+            raise ValueError("duplicate capacity evidence")
+        seen.add(key)
+        status=event["status"]
+        recovery_decision(status)
+        seconds=event.get("seconds",0)
+        if type(seconds) not in (int,float) or not 0 <= seconds < float("inf"):
+            raise ValueError("invalid elapsed time")
+        counts[status]=counts.get(status,0)+1
+        elapsed[status]=elapsed.get(status,0)+seconds
+    return {"events":len(seen),"counts":counts,"elapsed_seconds":elapsed}
