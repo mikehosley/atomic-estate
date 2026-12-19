@@ -1,0 +1,21 @@
+{
+  "job_id": "AT-NET-012",
+  "status": "UNVERIFIED",
+  "objective": "Reconcile existing continuity and connection records so workers resume from verified capabilities rather than repeat discovery.",
+  "evidence": {
+    "github_write_commit": "289801254f3f681b7f0d12459b0fa5fa4759697f",
+    "github_validation_runs": [
+      50464006788,
+      50464006795,
+      50464006797
+    ]
+  },
+  "acceptance_criteria": [
+    "Read existing continuity record and connection registry before declaring access unavailable.",
+    "Distinguish previously verified capability from current session availability.",
+    "Test available authorized alternative routes before escalating.",
+    "Record exact failed operation and observed error; never infer repository-wide denial from unrelated startup failure.",
+    "Resume from last verified job checkpoint without requesting repeated owner authorization for unchanged scope."
+  ],
+  "next_action": "Reconcile existing continuity validator and connection registry against these acceptance criteria; do not introduce parallel authority or new managerial scope."
+}
