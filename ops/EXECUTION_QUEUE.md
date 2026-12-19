@@ -35,6 +35,8 @@ The Los Angeles holding company clock remains available for approximately three 
 | P2 | AT-CONT-002 | Add machine-readable schemas/validation for continuity records and stale/superseded task detection | GitHub CI | NOT_STARTED | Tests reject malformed records, duplicate IDs, stale open superseded work, and missing handoff fields |
 | P2 | AT-VOICE-001 | Establish versioned voice ingestion manifest, zero-dependency provenance validator, unit tests, and automated CI validation | GitHub + GitHub Actions | DONE | Schema cf92168f538d8026f61db72c8d244fbbc362808a; validator 4ebf267423d2d4ed30d935473db750812132c1c4; example d86b64d76f912d84fec865017a3cc5c0e989e7b3; workflow 908b55ef145ccab247a9b1f6c4120f519d5b1370; tests f021fec477041b371f5d32312cf63c09039c88c9; Voice Ingestion Validation run 50426291041 SUCCESS (compile, unit tests, manifest validation); external audio placeholders remain unverified |
 
+| P1 | AT-PROV-001 | Enforce exact curriculum package identity resolution from voice manifests | GitHub + GitHub Actions | DONE | Validator 13951e74d1f200b4103241a167c3e51709c3d1a6; tests 18888567a0d99ba4770fa36e666177a69087e033; workflow e2d5dae556adcdbffd39ecfdd3f2add62c6b758e; Cross-Pipeline Provenance run 50426487477 SUCCESS (compile, 4 unit tests, live manifest link check) |
+
 ## Superseded / stale item handling
 
 - **W1-VERIFY-001:** User reports this as superseded and a prior example of stale state persisting in another assistant's history. Treat it as **SUPERSEDED / NOT ACTIVE** for operational reporting. The exact replacement ID is not yet verified here; reconcile against repository evidence before recording a replacement link. Do not reopen it from conversation history alone.
