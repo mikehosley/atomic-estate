@@ -8,6 +8,12 @@ def plan(queue, bindings, now):
         if mid in seen: raise ValueError("duplicate message")
         seen.add(mid)
         tool=bindings.get(mid)
+        if m.get("board_signal") in {"BLOCKED","NEEDS_APPROVAL"}:
+            continue
+        if m.get("expires_at") and m["expires_at"] <= now:
+            continue
+        if m.get("max_attempts") is not None and m.get("attempt_count",0) >= m["max_attempts"]:
+            continue
         if tool in TOOLS and m.get("status")=="READY" and m.get("approval_required") is False and m.get("action_class")=="ORDINARY" and m.get("not_before","")<=now and m.get("task_ref",{}).get("repository")== "mikehosley/atomic-estate":
             ready.append({"message_id":mid,"command_id":TOOLS[tool]})
     return ready
