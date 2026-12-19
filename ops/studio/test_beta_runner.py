@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import patch
 from beta_runner import run
 
 class BetaRunnerTests(unittest.TestCase):
@@ -11,6 +12,14 @@ class BetaRunnerTests(unittest.TestCase):
         self.assertEqual(result["actor"], "mock")
     def test_discovery(self):
         self.assertIsInstance(run(self.request("studio.discover"))["output"], list)
+    @patch("beta_runner.acquire")
+    def test_acquisition(self, acquire):
+        acquire.return_value = [{"repository": "example/tool"}]
+        result = run(self.request("acquisition.github.discover", payload="plugin framework", allow_public_read=True))
+        self.assertEqual(result["status"], "completed")
+        acquire.assert_called_once_with("plugin framework", limit=5)
+    def test_acquisition_opt_in(self):
+        self.assertEqual(run(self.request("acquisition.github.discover", payload="test"))["status"], "rejected")
     def test_unknown(self):
         self.assertEqual(run(self.request("unknown"))["status"], "rejected")
     def test_live_denied(self):
