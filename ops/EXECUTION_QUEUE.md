@@ -12,7 +12,7 @@
 - AI workers may execute authorized, reversible repository work. Ask for approval before irreversible actions, external spending, legal commitments, production releases, permission changes, or changes to protected systems.
 - Record commits, CI run IDs, test results, and other evidence on completion.
 - Queue updates are durable GitHub changes, not chat-only status.
-- Messages for the operator and AI workers use one shared board defined in `ops/message-routing/BOARD.md`. Do not create separate boards.
+- The operator, publishing operation, holding company, studio, Asia operations desk, and AI workers use one shared message board. Do not create separate boards.
 
 ## Active queue
 
@@ -20,7 +20,9 @@
 |---|---|---|---|---|---|
 | P0 | AT-CONT-001 | Adopt five-record AI continuity boot/close contract | GitHub | DONE | Five canonical records committed; see commits acb01ea8, e05e4b23, a19c994b, c7316e7f, 8a6ed74c |
 | P0 | AT-APPS-001 | Verify CI for latest Apps Script browser-capture changes | GitHub Actions | DONE | Commit 14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f; run 50415225529 (Apps Script Governance #17), all 7 validation steps passed |
-| P1 | AT-MSG-001 | Build one shared message board for the operator and all AI workers, with readable messages and matching structured records | GitHub-backed board view and message routing | READY | A person and an AI worker can read and post to the same board; messages have one ID and one status; changes are visible to both; no duplicate human/AI boards |
+| P0 | AT-GLOBAL-001 | Establish the three-clock global publishing operating model and two American-facing daily report formats | GitHub + scheduled reports | DONE | Operating model commit 0f878927; board commit 3bdb9570; 4 AM report f041f28f; 4 PM report 6eae3de1; both scheduled report instructions updated successfully |
+| P0 | AT-MSG-001 | Build the working shared message board and delivery process for the operator, American publishing, holding company, studio, Asia desk, and AI workers | GitHub-backed board view and message routing | READY | All parties can read and post to the same messages; one message ID and status; plain-language display; business function and decision owner recorded; deadlines shown in the relevant clocks; posting, acknowledgement, approval, blocker, and completion flows tested |
+| P1 | AT-STUDIO-001 | Connect American publishing instructions to studio production requests and verified YouTube delivery packages | Shared board + production records | NOT_STARTED | Each production output traces to an authorized publishing request and includes actual files, quality checks, and delivery status |
 | P1 | AT-APPS-002 | Design and implement container-bound Apps Script discovery/capture path | Research + Apps Script API + browser utility | BLOCKED_PENDING_VERIFICATION | Verified API scope and tested discovery/capture evidence; no completeness claim before then |
 | P1 | AT-APPS-003 | Run operator-authorized standalone Apps Script source capture | Google Apps Script browser editor | WAITING_ON_OPERATOR_AUTHORIZATION | Export summary reports capture_complete=true and zero outstanding failures |
 | P1 | AT-APPS-004 | Reconcile captured Script IDs, project manifest, source hashes, and duplicate candidates | GitHub + captured export | BLOCKED_ON_CAPTURE | Every discovered Script ID represented exactly once; source hashes and exceptions recorded |
