@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "USAS-001 Atom Rights and Provenance Record",
+  "description": "A rights/provenance sidecar for an existing canonical Atomic Estate Atom. This record does not create or replace Atom identity or atom content.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["atom_id", "subject", "domain", "authorship_type", "atom_license", "source_trace"],
+  "properties": {
+    "atom_id": { "type": "string", "minLength": 1, "description": "Exact existing Atom ID from the canonical atom record; no new identity namespace." },
+    "subject": { "type": "string", "minLength": 1 },
+    "domain": { "type": "string", "minLength": 1 },
+    "authorship_type": { "type": "string", "enum": ["direct_pd_extract", "adapted_open_license", "independently_authored"] },
+    "atom_license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["license_id", "license_uri", "attribution_required", "share_alike"],
+      "properties": {
+        "license_id": { "type": "string", "minLength": 1 },
+        "license_uri": { "type": "string", "format": "uri" },
+        "attribution_required": { "type": "boolean" },
+        "attribution_text": { "type": "string" },
+        "share_alike": { "type": "boolean" },
+        "downstream_compatibility_tag": { "type": "string" }
+      },
+      "allOf": [
+        { "if": { "properties": { "attribution_required": { "const": true } }, "required": ["attribution_required"] }, "then": { "required": ["attribution_text"] } },
+        { "if": { "properties": { "share_alike": { "const": true } }, "required": ["share_alike"] }, "then": { "required": ["downstream_compatibility_tag"] } }
+      ]
+    },
+    "source_trace": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["collection_id", "locator_type", "locator"],
+        "properties": {
+          "collection_id": { "type": "string", "minLength": 1 },
+          "volume": { "type": "string" },
+          "chapter": { "type": "string" },
+          "section": { "type": "string" },
+          "page": { "type": "string" },
+          "proposition": { "type": "string" },
+          "locator_type": { "type": "string", "enum": ["page", "section", "volume", "proposition", "chapter"] },
+          "locator": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "curriculum_links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["framework", "grade_band", "code"],
+        "properties": {
+          "framework": { "type": "string" },
+          "grade_band": { "type": "string" },
+          "code": { "type": "string" }
+        }
+      }
+    }
+  }
+}
