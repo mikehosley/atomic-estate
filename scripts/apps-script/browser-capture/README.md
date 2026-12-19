@@ -20,9 +20,10 @@ The ChatGPT Google Drive connection is unavailable in this environment, and the 
 - Run `runAtomicTaxonomyCapture` repeatedly until the log says `more_projects_remaining: false`.
 - The utility creates a Drive folder named `AtomicTaxonomy-AppsScript-Capture-...`.
 - It writes one JSON source bundle per discovered Apps Script project, including the exact Script ID, title, file names, file types, source text, and per-file SHA-256.
-- It writes a run summary after each batch. Failed projects are recorded as `.error.json` files; they are not silently omitted.
+- It writes a run summary after each batch. Failed projects are recorded as `.error.json` files and retained in a persistent failure ledger; they are not silently omitted.
+- `capture_complete` is true only when the full scan is finished and the outstanding failure ledger is empty. A scan that reaches the end with failed projects is **not complete**.
 - Batches stop before the Apps Script execution limit and persist a cursor in the **capture utility's own** Script Properties. Running the function again continues from the next project.
-- `resetAtomicTaxonomyCapture` resets the cursor only. It does not delete any export folder.
+- `resetAtomicTaxonomyCapture` clears the cursor and failure ledger so a full rescan can retry failures. It retains the export folder and replaces same-named project export files rather than accumulating duplicate copies.
 
 When complete, download the capture folder from Google Drive as a ZIP and attach that ZIP to the Atomic Taxonomy conversation. The captured source can then be normalized into the repository's `apps-script-snapshots/` structure, reconciled against `project-manifest.json`, and committed through the GitHub connection.
 
@@ -38,4 +39,4 @@ When complete, download the capture folder from Google Drive as a ZIP and attach
 
 ## Failure handling
 
-If the Apps Script API returns HTTP 403, check that the Apps Script API is enabled in the utility's associated Cloud project and that the account has source access. If a project fails individually, its error is preserved in the export folder; other projects continue. Do not mark the inventory complete while any project has a failed capture.
+If the Apps Script API returns HTTP 403, check that the Apps Script API is enabled in the utility's associated Cloud project and that the account has source access. If a project fails individually, its error is preserved in the export folder and its Script ID remains in the failure ledger; other projects continue. The summary reports `capture_complete: false` until all projects have been captured successfully. To retry, run `resetAtomicTaxonomyCapture`, then run `runAtomicTaxonomyCapture` repeatedly until the final summary reports `capture_complete: true` and `more_projects_remaining: false`.
