@@ -1,0 +1,103 @@
+{
+  "source": "195da27aeabba52f",
+  "attachment": "FastCast KYC Questionaire-DialEdge signed.xlsx",
+  "atoms": [
+    {
+      "id": "KC-EXH-KYC-01",
+      "key": "legal-entity",
+      "purpose": "Verify counterparty legal identity",
+      "acceptance": "Unverified identity cannot be promoted.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-02",
+      "key": "registration",
+      "purpose": "Verify registration against authoritative source",
+      "acceptance": "Record issuer, status and verification date.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-03",
+      "key": "signing-authority",
+      "purpose": "Verify authority to bind entity",
+      "acceptance": "Contact role alone insufficient.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-04",
+      "key": "incident-contact",
+      "purpose": "Route incidents to designated operational contact",
+      "acceptance": "Test escalation and fallback.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-05",
+      "key": "billing-contact",
+      "purpose": "Separate billing and operational contacts",
+      "acceptance": "Scope access by responsibility.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-06",
+      "key": "credit-review",
+      "purpose": "Schedule counterparty exposure reassessment",
+      "acceptance": "Review evidence and expiry independently.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-07",
+      "key": "trade-reference",
+      "purpose": "Verify commercial references",
+      "acceptance": "Record independent confirmation, not supplied assertion.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-08",
+      "key": "incident-response",
+      "purpose": "Assess historical incident response",
+      "acceptance": "Distinguish count, response latency and exposure.",
+      "bank": "knowledge-base",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-09",
+      "key": "workload-profile",
+      "purpose": "Classify expected workload by type and volume",
+      "acceptance": "Units and period mandatory.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-10",
+      "key": "billing-unit",
+      "purpose": "Normalize billing units and rounding",
+      "acceptance": "Test equivalent usage across pricing models.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-11",
+      "key": "interop-config",
+      "purpose": "Validate connection configuration",
+      "acceptance": "Separate endpoint, protocol and capacity; keep secrets private.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate"
+    },
+    {
+      "id": "KC-EXH-KYC-12",
+      "key": "test-qualification",
+      "purpose": "Gate production on interoperability test evidence",
+      "acceptance": "No promotion without approved exact configuration evidence.",
+      "bank": "knowledge-bank",
+      "maturity": "derived candidate"
+    }
+  ],
+  "limitations": "Field structure inspected; no personal, banking, counterparty-specific values or contractual text copied. Legal claims not certified. Semantic reconciliation pending."
+}
