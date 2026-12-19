@@ -66,7 +66,7 @@ Studio production acts on instructions from the American publishing operation. T
 - Structured, machine-validated handoff: `ops/continuity/handoff.current.json`; schema and validator live beside it.
 - Each AI provider must independently verify its GitHub connection and permissions. No provider inherits another provider's access, memory, or claims.
 - Work must use a separate task branch; verify the starting and resulting commit SHAs; close with a committed handoff packet. No direct-main writes by default.
-- AT-CONT-002 implementation is in progress on `feat/ai-provider-continuity-contract`; PR #31 remains draft and unmerged. Governance Contract Audit run `50448498691` passed against head `b05d57763d508a2e9fd5c1ed1b70667ad9ac156d`.
+- AT-CONT-002 v1.0.0 is merged into `main` by PR #31, merge commit `1143e688ccc25afbf7ed4ad4a6e25dd171f646d0`. Governance Contract Audit run `50450682621` passed on PR head `c5952d44cd9f025b6e5b4ebbfc9d5591ae48a7cd`. Remaining follow-up: authenticated worker identity and atomic/concurrent task-claim controls are not yet implemented.
 
 - AI workers must boot from current GitHub records, not reconstruct project state from long conversation histories.
 - Work products and decisions must be written back to GitHub before a worker considers a session handed off.
