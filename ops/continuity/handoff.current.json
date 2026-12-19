@@ -1,7 +1,7 @@
 {
   "contract_id": "AT-CONT-002",
   "schema_version": "1.0.0",
-  "status": "COMPLETE",
+  "status": "DONE",
   "task_id": "AT-CONT-002",
   "owner": "Atomic Taxonomy operator",
   "worker": {
