@@ -1,0 +1,22 @@
+import unittest
+from beta_runner import run
+
+class BetaRunnerTests(unittest.TestCase):
+    def request(self, tool, **kwargs):
+        return dict(mode="synthetic", canonical_task_id="DOGFOOD-001", tool=tool, **kwargs)
+    def test_echo(self):
+        result = run(self.request("studio.echo", payload={"ok": True}))
+        self.assertEqual(result["status"], "completed")
+        self.assertEqual(result["output"], {"ok": True})
+        self.assertEqual(result["actor"], "mock")
+    def test_discovery(self):
+        self.assertIsInstance(run(self.request("studio.discover"))["output"], list)
+    def test_unknown(self):
+        self.assertEqual(run(self.request("unknown"))["status"], "rejected")
+    def test_live_denied(self):
+        self.assertEqual(run({"mode": "live"})["status"], "rejected")
+    def test_missing_task(self):
+        self.assertEqual(run({"mode": "synthetic", "tool": "studio.echo"})["status"], "rejected")
+
+if __name__ == "__main__":
+    unittest.main()
