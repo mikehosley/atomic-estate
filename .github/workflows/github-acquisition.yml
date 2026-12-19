@@ -35,3 +35,7 @@ jobs:
       - name: Execute native Studio worker
         if: always() && !cancelled()
         run: python3 ops/studio/native_worker.py
+
+      - name: Voice PCM integrated dogfood
+        if: always() && !cancelled()
+        run: python3 ops/studio/voice_smoke.py
