@@ -168,3 +168,7 @@ A report must distinguish **ready for review** from **approved for publication**
 One company. Three clocks. One shared board. One current record of work.
 
 American publishing directs what is to be published. The holding company provides oversight. The Asia desk coordinates and clears execution. The studio produces against authorized American inputs. The two daily reports connect these functions without requiring people to reconstruct work from separate conversations.
+
+## 9. Managerial intelligence extension
+
+AT-MGMT-001 (`governance/MANAGERIAL_INTELLIGENCE_OPERATING_STANDARD.md`) governs hybrid management, human acceleration, protected beneficiaries, competitive deliberation, throughput independence, and executive metadata. The three clocks, decision owners, existing promotion gates and single board remain authoritative. Both reporting cycles include evidence-only managerial metadata; unmeasured outcomes remain unknown. This extension grants no new execution authority.
