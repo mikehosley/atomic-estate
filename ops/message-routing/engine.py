@@ -22,7 +22,13 @@ def read_events(path=E):
    rows.append(row)
  return rows
 def load_base(ref,path):
- raw=subprocess.check_output(["git","show",f"{ref}:{path}"],cwd=ROOT,text=True)
+ result=subprocess.run(["git","show",f"{ref}:{path}"],cwd=ROOT,text=True,capture_output=True)
+ if result.returncode:
+  if path.endswith(".jsonl"): return []
+  raise ValueError(f"cannot load base file {path} from {ref}: {result.stderr.strip()}")
+ raw=result.stdout
+ if path.endswith(".jsonl"):
+  return [json.loads(line) for line in raw.splitlines() if line.strip()]
  return json.loads(raw)
 def event_type_for(before,after):
  if after=="READY" and before=="RETRY_WAIT": return "RETRY_RELEASED"
