@@ -1,0 +1,20 @@
+name: Acquisition and Studio Dogfood
+on:
+  pull_request:
+    paths:
+      - 'ops/acquisition/**'
+      - 'ops/studio/**'
+      - '.github/workflows/github-acquisition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dogfood:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquisition regression tests
+        run: python3 -m unittest discover -s ops/acquisition -p 'test_*.py'
+      - name: Studio beta regression tests
+        run: python3 -m unittest discover -s ops/studio -p 'test_beta_runner.py'
