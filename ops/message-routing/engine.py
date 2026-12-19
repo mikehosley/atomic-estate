@@ -151,7 +151,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
  updated["revision"]=expected_revision+1
  updated["updated_at"]=occurred_at or utcnow()
  et=event_type_for(before,target)
- event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor,"principal_id":principal_id,"role_id":role_id,"evidence":evidence_ref or "task_ref:"+message.get("task_ref",{}).get("path","unspecified")}
+ event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor,"principal_id":principal_id,"role_id":role_id,"evidence":evidence_ref or "task_ref:"+message.get("task_ref",{}).get("path","unspecified"),"action_class":message.get("action_class")}
  if target=="ACKNOWLEDGED": event.update({"acknowledgement":"COMPLETED","evidence_ref":evidence_ref})
  if target in {"FAILED","RETRY_WAIT","DEAD_LETTER"}: event.update({"error_code":error_code or "WORKER_REPORTED_FAILURE","error_summary":error_summary or evidence_ref,"evidence_ref":evidence_ref})
  return updated,event
