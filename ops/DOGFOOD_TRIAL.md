@@ -9,3 +9,7 @@ Use existing state, task references, packets, queue, claims, validation and evid
 Use existing 4 AM and 4 PM reports to summarize verified completed work, defects repaired, exceptions, human interventions and available measured throughput. Do not infer speedup or savings. At trial end assess actual results before further direction changes.
 
 This record documents the trial; it does not itself enable unattended execution or alter permissions.
+
+## Activation
+
+Owner endorsed immediate start on 2026-12-19, including founder participation. Trial status: ACTIVE by owner direction; automated enforcement remains unverified. First use: direct GitHub connector read and update of this authoritative trial record. Existing authorized build continues; discretionary managerial and external changes remain frozen.
