@@ -114,3 +114,7 @@ PR #33 merged at `c15b7f536a8d8b99c8b0cecbb3d22e02ac2c5fb5`; exact-head Governan
 ## Atomic claims slice
 
 AT-CONT-002: `ops/message-routing/claim_transaction.py` atomically publishes queue, ledger and board with a pinned expected ref. Claim fencing and race tests are in the routing suite. Verify exact-head CI before promotion; then implement authenticated actor binding and wire trusted execution adapter. No external side effects or live claims authorized by this slice.
+
+## Atomic claims closeout
+
+PR #35 merged at `17092a1b484908bf44564cdf9956d96bf0742ac4`; Message Routing Validation 50457378219 and Governance Contract Audit 50457378199 passed on exact PR head. Next: authenticated actor binding and trusted execution adapter; scope non-main CI failure intake to avoid production exception pollution. Post-merge routing validation run 50457434421 must be checked. Preserve existing queue entry and AssetOS.
