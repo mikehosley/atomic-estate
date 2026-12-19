@@ -25,7 +25,7 @@ Then:
 
 - Three business clocks are defined in `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md`:
   - American publishing clock — Eastern Time, New York and Detroit.
-  - Holding company clock — Pacific Time, Los Angeles.
+  - Holding company clock — Pacific Time, Los Angeles. It is an extended executive decision window, remaining active for approximately three additional business hours after the New York publishing day closes on most business days. It closes open New York business and handles escalated executive decisions.
   - Asia operative and clearinghouse desk — Asia operations time.
 - The 4:00 AM Asia operations desk report is the American evening wrap.
 - The 4:00 PM Asia operations desk report is the American morning orientation, led by verified studio and YouTube outputs.
