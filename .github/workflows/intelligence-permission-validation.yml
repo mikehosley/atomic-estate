@@ -11,9 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Enforce authenticated actor for AssetOS and reserved actions
+        run: python ops/intelligence/validate_github_actor.py
       - name: Validate paired permission registry
         run: python ops/intelligence/validate_permissions.py
       - name: Run separation-of-duties tests
