@@ -32,3 +32,12 @@ def project_canonical(queue):
             continue
         ready.append(dict(mode="synthetic",status="READY",canonical_task_id=mid,tool="studio.echo",payload={"task_ref":ref,"idempotency_key":item.get("idempotency_key"),"intent":"assignment_preview"}))
     return {"queue_revision":queue.get("revision"),"preview":assign(ready),"deferred_message_ids":deferred,"live_assignment":False}
+
+def capacity_preview(queue, limits, active_ids=()):
+    """Apply resource-bounded dispatch to canonical messages without claiming them."""
+    from scale_capacity import select_ready
+    if queue.get("queue_id")!="atomic-taxonomy-primary":
+        raise ValueError("invalid canonical queue")
+    eligible=[m for m in queue["messages"] if m.get("action_class")=="ORDINARY" and m.get("task_ref",{}).get("repository")=="mikehosley/atomic-estate"]
+    selected=select_ready(eligible,limits,active_ids)
+    return project_canonical(dict(queue,messages=selected))
