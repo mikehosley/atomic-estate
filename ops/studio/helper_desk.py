@@ -41,3 +41,13 @@ def capacity_preview(queue, limits, active_ids=()):
     eligible=[m for m in queue["messages"] if m.get("action_class")=="ORDINARY" and m.get("task_ref",{}).get("repository")=="mikehosley/atomic-estate"]
     selected=select_ready(eligible,limits,active_ids)
     return project_canonical(dict(queue,messages=selected))
+
+def recovery_cycle(queue, incidents, limits, active_ids=()):
+    """Execute independent synthetic work while recording recovery decisions."""
+    from recovery_policy import next_action, independent_ready
+    if queue.get("queue_id") != "atomic-taxonomy-primary":
+        raise ValueError("invalid canonical queue")
+    decisions = [{"message_id":i["message_id"],"action":next_action(i["status"],i.get("attempts",0),i.get("max_attempts",2))} for i in incidents]
+    blocked = [i["message_id"] for i in incidents]
+    ready = independent_ready(queue["messages"],blocked,active_ids)
+    return {"recovery_decisions":decisions,"execution":capacity_preview(dict(queue,messages=ready),limits,active_ids),"live_assignment":False}
