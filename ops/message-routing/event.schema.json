@@ -9,7 +9,10 @@
     "event_type",
     "occurred_at",
     "message_id",
-    "actor"
+    "actor",
+    "principal_id",
+    "role_id",
+    "evidence"
   ],
   "properties": {
     "event_id": {
@@ -72,6 +75,28 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 512
+    },
+    "principal_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "role_id": {
+      "type": "string",
+      "enum": [
+        "strategic_analyst",
+        "technical_engineer",
+        "research_analyst",
+        "quality_auditor",
+        "operations_controller",
+        "financial_analyst",
+        "human_operator"
+      ]
+    },
+    "evidence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
     }
   },
   "allOf": [
