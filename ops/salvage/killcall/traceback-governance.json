@@ -1,0 +1,41 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/1963650ceff7b5ef"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-TRACEBACK-GOVERNANCE-1",
+      "statement": "Preserve upstream and downstream provenance for transaction traceback",
+      "source": "https://mail.google.com/mail/u/0/#all/1963650ceff7b5ef",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-TRACEBACK-GOVERNANCE-2",
+      "statement": "Distinguish immediate-source identity attestation from content legitimacy",
+      "source": "https://mail.google.com/mail/u/0/#all/1963650ceff7b5ef",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-TRACEBACK-GOVERNANCE-3",
+      "statement": "Normalize incident counts by relevant exposure volume",
+      "source": "https://mail.google.com/mail/u/0/#all/1963650ceff7b5ef",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Maintain documented counterparty due diligence and incident response evidence",
+      "source": "https://mail.google.com/mail/u/0/#all/1963650ceff7b5ef"
+    },
+    {
+      "statement": "Distinguish intermediary and originator responsibilities using applicable law rather than assumed exemptions",
+      "source": "https://mail.google.com/mail/u/0/#all/1963650ceff7b5ef"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical correspondence, not independently verified; repeated quoted alerts excluded. No private transcripts, endpoints, personal identifiers, confidential deal terms or third-party code reproduced. No external action authorized."
+  ],
+  "integration": "pending-reconciliation"
+}
