@@ -6,7 +6,7 @@ import sys
 
 TASKS = {
     "acquisition-tests": ["-m","unittest","discover","-s","ops/acquisition","-p","test_*.py"],
-    "studio-tests": ["-m","unittest","discover","-s","ops/studio","-p","test_beta*.py"],
+    "studio-tests": ["-m","unittest","discover","-s","ops/studio","-p","test_*.py"],
     "studio-smoke": ["ops/studio/beta_smoke.py"],
 }
 def run():
