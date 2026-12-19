@@ -1,0 +1,27 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/1968ce556bf5a382",
+    "https://mail.google.com/mail/u/0/#all/1968ce85bf6026db"
+  ],
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Inventory existing system modification rights before proposing integration",
+      "source": "https://mail.google.com/mail/u/0/#all/1968ce556bf5a382"
+    },
+    {
+      "statement": "Separate historical sunk costs from future integration costs",
+      "source": "https://mail.google.com/mail/u/0/#all/1968ce556bf5a382"
+    },
+    {
+      "statement": "Check contractual non-circumvention obligations before negotiating with individuals",
+      "source": "https://mail.google.com/mail/u/0/#all/1968ce85bf6026db"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical correspondence, not independently verified; repeated quoted alerts excluded. No private transcripts, endpoints, personal identifiers, confidential deal terms or third-party code reproduced. No external action authorized."
+  ],
+  "integration": "pending-reconciliation"
+}
