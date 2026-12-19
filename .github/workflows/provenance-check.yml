@@ -1,0 +1,33 @@
+name: Cross-Pipeline Provenance
+
+on:
+  push:
+    paths:
+      - "curriculum/manifests/**"
+      - "voice-ingestion/manifests/**"
+      - "pipeline/provenance/**"
+      - ".github/workflows/provenance-check.yml"
+  pull_request:
+    paths:
+      - "curriculum/manifests/**"
+      - "voice-ingestion/manifests/**"
+      - "pipeline/provenance/**"
+      - ".github/workflows/provenance-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  cross-pipeline-provenance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile provenance validator
+        run: python3 -m py_compile pipeline/provenance/validate_cross_pipeline.py
+      - name: Run provenance unit tests
+        run: python3 -m unittest discover -s pipeline/provenance/tests -v
+      - name: Validate curriculum-to-voice references
+        run: python3 pipeline/provenance/validate_cross_pipeline.py
