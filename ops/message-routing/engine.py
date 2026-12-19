@@ -90,7 +90,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   if event.get("actor")=="ai-worker" and principal_id!="at-ai-worker-01": errors.append(f"{eid}: AI principal mismatch")
   if not actor or not actor.get("enabled"): errors.append(f"{eid}: actor is not an enabled registered worker")
   target={"ENQUEUED":"READY","RETRY_RELEASED":"READY","LEASED":"LEASED","ACKNOWLEDGED":"ACKNOWLEDGED","RETRY_SCHEDULED":"RETRY_WAIT","FAILED":"FAILED","DEAD_LETTERED":"DEAD_LETTER","CANCELLED":"CANCELLED"}.get(et)
-  if actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
+  if target is not None and actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
   if et=="ACKNOWLEDGED" and (not event.get("evidence_ref") or event.get("acknowledgement")!="COMPLETED"): errors.append(f"{eid}: completion event requires evidence_ref and COMPLETED acknowledgement")
   if et=="FAILED" and not all(event.get(k) for k in ("error_code","error_summary")): errors.append(f"{eid}: FAILED event requires error_code and error_summary")
  if old_events is not None and events[:len(old_events)]!=old_events: errors.append("events.jsonl history was rewritten or reordered")
@@ -107,6 +107,9 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
     target=after.get("status"); expected=event_type_for(before.get("status"),target)
     if target not in TRANSITIONS.get(before.get("status"),set()): errors.append(f"{mid}: illegal transition {before.get('status')} -> {target}")
     if not any(e.get("message_id")==mid and e.get("event_type")==expected for e in added): errors.append(f"{mid}: state change missing matching event {expected}")
+   if target=="ACKNOWLEDGED":
+    try: require_independent_quality_pass(events,mid,after.get("result_ref"))
+    except ValueError as exc: errors.append(str(exc))
   for mid,after in new.items():
    if mid not in old and not any(e.get("message_id")==mid and e.get("event_type")=="ENQUEUED" for e in added): errors.append(f"{mid}: new message requires ENQUEUED event")
   changed=queue!=old_queue
