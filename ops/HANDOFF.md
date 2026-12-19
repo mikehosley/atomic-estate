@@ -5,7 +5,7 @@
 
 ## Cross-provider continuity contract
 
-All AI providers follow `ops/continuity/WORKER_CONTINUITY_CONTRACT.md` and validate `ops/continuity/handoff.current.json` before work. Each provider verifies its own GitHub access; no provider inherits another provider's permissions or memory. Use a separate task branch, record a worker claim, verify the branch head before writing, and close with a committed structured handoff. The machine-readable packet is validated by `.github/workflows/continuity-contract.yml`.
+All AI providers follow `ops/continuity/WORKER_CONTINUITY_CONTRACT.md` and validate `ops/continuity/handoff.current.json` before work. Each provider verifies its own GitHub access; no provider inherits another provider's permissions or memory. Use a separate task branch, record a worker claim, verify the branch head before writing, and close with a committed structured handoff. The machine-readable packet is validated by `.github/workflows/governance-contract-audit.yml`.
 
 ## Boot contract
 
