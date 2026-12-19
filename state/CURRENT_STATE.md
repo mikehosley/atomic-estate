@@ -16,6 +16,9 @@ Atomic Taxonomy is the operating organization. Atomic Estate is its content, kno
 - AI providers are replaceable workers. No provider, conversation, MCP connection, or personal account history is the authoritative project database.
 - The 4:00 AM and 4:00 PM Asia/Phnom_Penh reports are user-facing checkpoints, not limits on when the user may initiate work or make decisions.
 - Routine authorized work should proceed between checkpoints. Escalate urgent blockers and approval-required actions without waiting for a scheduled report.
+- The operator and all AI workers use one shared message board. There are no separate human and AI boards. Board messages use ordinary language and have one shared identity and status, whether displayed as Markdown or represented as JSON.
+- The board rules are recorded in `ops/message-routing/BOARD.md`; the routing rules are in `ops/message-routing/ROUTING_CONTRACT.md`.
+- The board definition and message records are committed. A live board interface and automatic delivery service are not yet implemented.
 
 ## Protected systems and boundaries
 
@@ -42,6 +45,7 @@ Atomic Taxonomy is the operating organization. Atomic Estate is its content, kno
 - Browser capture utility and fail-closed capture/failure-ledger behavior are present.
 - CI was previously verified green for commit `3222d483014219514836930c06e87a3c26ad088b` (workflow run `50414959407`).
 - Later browser-capture hardening commits are recorded in repository history: `f8dae707`, `a24bd426`, `03e7fdb`, and `14d56257`. CI was verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17), including compile, browser utility syntax check, parser tests, and manifest/preservation validation.
+- The message board definition is committed at `ops/message-routing/BOARD.md`; the shared-board routing contract is committed at `ops/message-routing/ROUTING_CONTRACT.md`. This is a design baseline, not a live board or automatic delivery service.
 - Workspace inventory, container-bound discovery, source export completion, and runtime parity remain **PENDING / NOT VERIFIED**.
 
 ## Known integration boundaries
@@ -53,8 +57,8 @@ Atomic Taxonomy is the operating organization. Atomic Estate is its content, kno
 
 ## Current operating priorities
 
-1. Make these five records the boot/close contract for every AI worker.
-2. Verify current GitHub head and CI after the latest browser-capture changes.
+1. Build the shared message board so the operator and AI workers can read and post to the same messages.
+2. Add the board view and routing validation; ensure readable messages and structured records always show the same content and status.
 3. Close the standalone-versus-container-bound Apps Script discovery gap.
 4. Obtain an operator-authorized source capture, then reconcile IDs, source hashes, and project manifest.
 5. Preserve AssetOS independently throughout.
