@@ -1,0 +1,23 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/196a1078eb77660e",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-HOSTING-1",
+      "statement": "Benchmark compute throughput separately from retained record capacity",
+      "source": "https://mail.google.com/mail/u/0/#all/196a1078eb77660e",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Compare network-adjacent colocation against managed hosting using latency and total cost evidence",
+      "source": "https://mail.google.com/mail/u/0/#all/196a1078eb77660e"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Quoted MCP and GPU estimates already processed; no verified benchmark."
+  ],
+  "integration": "pending-reconciliation"
+}
