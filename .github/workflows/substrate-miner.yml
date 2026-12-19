@@ -1,0 +1,80 @@
+name: Substrate miner (bounded public-domain discovery)
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "One subject per line"
+        required: true
+        type: string
+      limit:
+        description: "Maximum candidates per source/query (1-50)"
+        required: true
+        default: "10"
+        type: string
+      acquire_text:
+        description: "Download eligible Project Gutenberg plain text into quarantine"
+        required: true
+        default: false
+        type: boolean
+  schedule:
+    - cron: "20 4 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  mine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install miner dependency
+        run: python -m pip install -r acquisition/substrate-miner/requirements.txt
+      - name: Run bounded discovery
+        env:
+          INPUT_QUERIES: ${{ inputs.queries }}
+          INPUT_LIMIT: ${{ inputs.limit }}
+          INPUT_ACQUIRE: ${{ inputs.acquire_text }}
+          EVENT_NAME: ${{ github.event_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == "schedule" ]]; then
+            queries=$'arithmetic\ngeometry\nalgebra\nmathematics\nArabic mathematics\nEnglish grammar\nphonics'
+            limit="10"
+            acquire="false"
+          else
+            queries="$INPUT_QUERIES"
+            limit="$INPUT_LIMIT"
+            acquire="$INPUT_ACQUIRE"
+          fi
+          if [[ ! "$limit" =~ ^[0-9]+$ ]] || (( limit < 1 || limit > 50 )); then
+            echo "Limit must be an integer from 1 to 50" >&2
+            exit 2
+          fi
+          args=()
+          while IFS= read -r query; do
+            [[ -z "$query" ]] && continue
+            args+=(--query "$query")
+          done <<< "$queries"
+          if [[ ${#args[@]} -eq 0 ]]; then
+            echo "No search queries supplied" >&2
+            exit 2
+          fi
+          args+=(--limit "$limit")
+          if [[ "$acquire" == "true" ]]; then
+            args+=(--acquire-text --source gutendex-public-domain-us)
+          fi
+          python acquisition/substrate-miner/scripts/mine.py "${args[@]}" --out substrate-miner-output
+      - name: Upload quarantined candidates and manifests
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: substrate-miner-${{ github.run_id }}
+          path: substrate-miner-output/
+          if-no-files-found: warn
+          retention-days: 30

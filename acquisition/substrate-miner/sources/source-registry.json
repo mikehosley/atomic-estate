@@ -1,0 +1,50 @@
+{
+  "registry_version": "AE-SOURCE-REGISTRY-1.0",
+  "policy": "allowlisted_sources_only",
+  "sources": [
+    {
+      "source_id": "gutendex-public-domain-us",
+      "name": "Project Gutenberg catalog via Gutendex",
+      "adapter": "gutendex",
+      "base_url": "https://gutendex.com/books/",
+      "discovery": true,
+      "full_text_acquisition": true,
+      "rights_gate": "copyright_false_and_public_domain_us_declared",
+      "jurisdiction": "US",
+      "notes": "Use only catalog records with copyright=false and plain-text UTF-8 format. This is a US public-domain declaration, not a universal worldwide clearance. Do not retain Project Gutenberg branding or assume its trademark/license terms transfer to the underlying work."
+    },
+    {
+      "source_id": "en-wikisource-discovery",
+      "name": "English Wikisource",
+      "adapter": "mediawiki",
+      "base_url": "https://en.wikisource.org/w/api.php",
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_gate": "manual_work_and_transcription_rights_review",
+      "jurisdiction": "review_required",
+      "notes": "Discovery only. Underlying work and Wikisource transcription may have different rights. No automatic full-text ingestion."
+    },
+    {
+      "source_id": "ar-wikisource-discovery",
+      "name": "Arabic Wikisource",
+      "adapter": "mediawiki",
+      "base_url": "https://ar.wikisource.org/w/api.php",
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_gate": "manual_work_and_transcription_rights_review",
+      "jurisdiction": "review_required",
+      "notes": "Discovery only. Arabic historical mathematics and science sources are priority candidates; no automatic full-text ingestion."
+    },
+    {
+      "source_id": "wikibooks-discovery",
+      "name": "Wikibooks",
+      "adapter": "mediawiki",
+      "base_url": "https://en.wikibooks.org/w/api.php",
+      "discovery": true,
+      "full_text_acquisition": false,
+      "rights_gate": "manual_page_license_review",
+      "jurisdiction": "review_required",
+      "notes": "Discovery only. Many works are openly licensed but not public domain; never mislabel them."
+    }
+  ]
+}

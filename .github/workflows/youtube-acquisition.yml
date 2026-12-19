@@ -1,0 +1,73 @@
+name: YouTube acquisition (metadata only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      queries:
+        description: "One YouTube search phrase per line"
+        required: true
+        type: string
+      limit:
+        description: "Maximum videos per query (1-100)"
+        required: true
+        default: "25"
+        type: string
+      captions:
+        description: "Fetch available English/Arabic subtitles only (no media)"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install acquisition dependency
+        run: python -m pip install -r acquisition/youtube/requirements.txt
+      - name: Compile and test acquisition contract
+        run: |
+          python -m py_compile acquisition/youtube/scripts/youtube_acquire.py
+          python -m unittest discover -s acquisition/youtube/tests -v
+      - name: Run bounded metadata acquisition
+        env:
+          QUERIES: ${{ inputs.queries }}
+          LIMIT: ${{ inputs.limit }}
+          CAPTIONS: ${{ inputs.captions }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          while IFS= read -r query; do
+            [[ -z "$query" ]] && continue
+            args+=(--query "$query")
+          done <<< "$QUERIES"
+          if [[ ${#args[@]} -eq 0 ]]; then
+            echo "At least one non-empty query is required" >&2
+            exit 2
+          fi
+          if [[ ! "$LIMIT" =~ ^[0-9]+$ ]] || (( LIMIT < 1 || LIMIT > 100 )); then
+            echo "Limit must be an integer from 1 to 100" >&2
+            exit 2
+          fi
+          if [[ "$CAPTIONS" == "true" ]]; then
+            args+=(--captions)
+          fi
+          python acquisition/youtube/scripts/youtube_acquire.py "${args[@]}" --limit "$LIMIT" --out acquisition-output
+      - name: Preserve acquisition output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: youtube-acquisition-${{ github.run_id }}
+          path: acquisition-output/
+          if-no-files-found: warn
+          retention-days: 30
