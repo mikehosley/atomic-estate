@@ -13,12 +13,12 @@ REGISTRY_KEYS={'schema_version','registry_id','default_deny','human_only_actions
 WORKER_KEYS={'worker_id','kind','enabled','business_functions','allowed_transitions','may_approve','may_execute_human_only_actions'}
 TRANSITIONS=STATUSES
 
-def utc(v): return isinstance(v,str) and re.fullmatch(r'\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?Z',v) is not None
+def utc(v): return isinstance(v,str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?Z',v) is not None
 
 def valid_task_ref(v):
  if not isinstance(v,dict) or set(v)!={'repository','path'} or v.get('repository')!='mikehosley/atomic-estate': return False
  p=v.get('path')
- return isinstance(p,str) and bool(p) and not p.startswith('/') and '\\\\' not in p and not PurePosixPath(p).is_absolute() and all(x not in {'','.','..'} for x in p.split('/'))
+ return isinstance(p,str) and bool(p) and not p.startswith('/') and '\\' not in p and not PurePosixPath(p).is_absolute() and all(x not in {'','.','..'} for x in p.split('/'))
 
 def validate_workers(w):
  e=[]
@@ -100,12 +100,12 @@ def validate_schema_parity(s):
  if t.get('additionalProperties') is not False or set(t.get('required',[]))!={'repository','path'} or t.get('properties',{}).get('repository',{}).get('const')!='mikehosley/atomic-estate': e.append('task_ref schema must lock repository and path')
  if set(props.get('status',{}).get('enum',[]))!=STATUSES: e.append('status enum differs from validator')
  if set(props.get('business_function',{}).get('enum',[]))!=BUSINESS: e.append('business_function enum differs from validator')
- if r'\\Z' in json.dumps(s): e.append('ECMA-262 schema patterns must not use \\\\Z')
+ if r'\Z' in json.dumps(s): e.append('ECMA-262 schema patterns must not use \\Z')
  return e
 
 def main():
  s=json.loads(SCHEMA_PATH.read_text()); w=json.loads(WORKERS_PATH.read_text())
  errors=validate_schema_parity(s)+validate_workers(w)
- if errors: print('\\n'.join('ERROR: '+x for x in errors)); return 1
+ if errors: print('\n'.join('ERROR: '+x for x in errors)); return 1
  print('Packet schema and worker registry validation passed.'); return 0
 if __name__=='__main__': raise SystemExit(main())
