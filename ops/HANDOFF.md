@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Worker Handoff
 
 **Last handoff update:** 2026-12-19  
-**Current phase:** Build one shared message board for the operator and all AI workers.
+**Current phase:** Build the shared operating board for the global publishing operation.
 
 ## Boot contract
 
@@ -11,6 +11,8 @@ Every AI worker must read these records before acting:
 3. `ops/HANDOFF.md`
 4. `governance/DECISION_REGISTER.md`
 5. `ops/CONNECTION_REGISTRY.md`
+6. `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md)
+7. `ops/message-routing/BOARD.md)
 
 Then:
 - Verify the current repository head and inspect relevant files/workflows.
@@ -19,17 +21,31 @@ Then:
 - Do not treat conversation history as current project truth.
 - Do not repeat a previously attempted inaccessible route when the Connection Registry records it as unavailable.
 
-## Current verified position
+## Global operating model now recorded
 
-- The five continuity records have been created as the canonical boot/close layer.
+- Three business clocks are defined in `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md`:
+  - American publishing clock — Eastern Time, New York and Detroit.
+  - Holding company clock — Pacific Time, Los Angeles.
+  - Asia operative and clearinghouse desk — Asia operations time.
+- The 4:00 AM Asia operations desk report is the American evening wrap.
+- The 4:00 PM Asia operations desk report is the American morning orientation, led by verified studio and YouTube outputs.
+- The studio acts on American publishing instructions. It does not invent publishing priorities or release decisions.
+- The shared board serves the operator, publishing operation, holding company, studio, Asia desk, and AI workers.
+- The message schema requires business function, decision owner, plain-language subject, action, and next step.
+- Both scheduled report instructions were updated successfully:
+  - `6b25ca55a92c8191874f88aff4d7ef8c` — 4:00 AM American evening wrap.
+  - `6b25ca4f26648191bbede59f06669dee` — 4:00 PM American morning orientation.
+- The report templates are in `ops/reports/`.
+- The board interface and automatic delivery service are not yet implemented or tested. Do not claim that messages are automatically delivered.
+
+## Other current verified position
+
 - Apps Script governance standard, project manifest, local bulk-capture tooling, and browser-based standalone capture utility exist in the repository.
 - Browser capture has explicit failure tracking and does not report completion while outstanding failures remain.
 - Browser capture scope is standalone Apps Script projects visible to the authorized account. Container-bound Apps Script projects attached to Sheets or Docs remain outside its discovery scope.
 - No live Workspace capture, complete Workspace script inventory, trigger/deployment audit, or runtime parity is claimed.
 - AssetOS remains **PRESERVE_DO_NOT_RETIRE** and is excluded from forced migration or retirement.
-- CI is verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17). All seven substantive workflow steps passed.
-- One shared message board is now the required design for the operator and all AI workers. Its plain-language rules are in `ops/message-routing/BOARD.md`; its structured message and routing records are in `ops/message-routing/`.
-- The board definition is committed, but the live board display and automatic message delivery are not built or tested. Do not claim messages are automatically routed.
+- CI is verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529`.
 
 ## Supersession check
 
@@ -37,15 +53,17 @@ Then:
 
 ## Next action to resume
 
-**AT-MSG-001 — Build the shared message board.**
+**AT-MSG-001 — Build the working shared message board.**
 
 Execution:
-1. Choose the simplest GitHub-backed interface that lets the operator and every authorized AI worker read and post to the same board.
-2. Make each message appear in ordinary language, with sender, recipient, requested action, status, next step, and evidence.
-3. Keep one message identity and one status across the readable board and structured records. Do not create separate human and AI versions.
-4. Add validation so the board view and stored message records cannot disagree.
-5. Test posting, accepting, updating, completing, requesting approval, and reporting a blocker.
-6. Only then implement automatic delivery. Do not describe a board display as a delivery service.
+1. Implement the board view against the canonical message records so people and AI workers see the same messages and statuses.
+2. Display the sender, recipient, business function, decision owner, requested action, status, next step, due time in the relevant business clocks, and evidence.
+3. Support posting, acceptance, status updates, approval requests, blockers, completion, and failure.
+4. Validate that the readable board and structured records cannot disagree.
+5. Test the board with the three business clocks and daylight-saving-aware time display.
+6. Do not claim automatic delivery until the delivery service is implemented and tested.
+
+After the board, execute **AT-STUDIO-001** to connect American publishing instructions to studio production requests and verified YouTube delivery packages.
 
 ## Close contract
 
