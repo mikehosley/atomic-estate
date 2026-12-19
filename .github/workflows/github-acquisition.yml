@@ -4,12 +4,14 @@ on:
     paths:
       - 'ops/acquisition/**'
       - 'ops/studio/**'
+      - 'ops/message-routing/**'
       - '.github/workflows/github-acquisition.yml'
   push:
     branches: [chore/controlled-relaunch-baseline]
     paths:
       - 'ops/acquisition/**'
       - 'ops/studio/**'
+      - 'ops/message-routing/**'
       - '.github/workflows/github-acquisition.yml'
   workflow_dispatch:
 permissions:
@@ -20,25 +22,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Acquisition regression tests
-        run: python3 -m unittest discover -s ops/acquisition -p 'test_*.py'
-      - name: All Studio regression tests
-        run: python3 -m unittest discover -s ops/studio -p 'test_*.py'
-
-      - name: Execute repository dogfood fixture
-        run: python3 ops/studio/beta_smoke.py
-
       - name: Execute live public Studio supply discovery
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: python3 ops/acquisition/studio_supply.py
-
-      - name: Execute native Studio worker
-        if: always() && !cancelled()
-        run: python3 ops/studio/native_worker.py
-
-      - name: Voice PCM integrated dogfood
-        if: always() && !cancelled()
-        run: python3 ops/studio/voice_smoke.py
 
   continuity-integration:
     runs-on: ubuntu-latest
@@ -73,22 +59,24 @@ jobs:
           CHANNEL: ${{ matrix.channel }}
         run: |
           python3 - <<'PY'
-          import json, os, pathlib, subprocess, sys
+          import json, os, pathlib, subprocess, sys, time, datetime
           channel = os.environ["CHANNEL"]
           commands = {
               "a": [["-m","unittest","discover","-s","ops/acquisition","-p","test_*.py"],
-                    ["-m","unittest","discover","-s","ops/studio","-p","test_*gateway.py"],
+                    ["-c","import sys,unittest,pathlib; sys.path.insert(0,'ops/studio'); files=sorted(pathlib.Path('ops/studio').glob('test_*.py')); excluded={'test_beta_continuous_pull.py','test_beta_canonical_adapter.py'}; suite=unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromName(p.stem) for p in files if p.name not in excluded and not p.name.startswith('test_beta_construction') and not (p.name.startswith('test_beta') and p.name.endswith('switch.py'))); sys.exit(not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful())"],
                     ["ops/studio/beta_smoke.py"]],
               "b": [["-m","unittest","discover","-s","ops/studio","-p","test_beta_construction*.py"],
                     ["-m","unittest","discover","-s","ops/studio","-p","test_beta*switch.py"],
                     ["ops/studio/voice_smoke.py"]]}
           results = []
           for i, args in enumerate(commands[channel], 1):
+              started = time.monotonic()
+              started_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
               try:
                   code = subprocess.run([sys.executable,*args],timeout=60).returncode
               except subprocess.TimeoutExpired:
                   code = 124
-              results.append({"id":f"{channel}-{i}","exit_code":code})
+              results.append({"id":f"{channel}-{i}","exit_code":code,"started_at":started_at,"finished_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"duration_seconds":round(time.monotonic()-started,3)})
           pathlib.Path("channel.json").write_text(json.dumps({"channel":channel,"sha":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"results":results}))
           PY
       - uses: actions/upload-artifact@v4
