@@ -1,0 +1,53 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-DNS-1",
+      "statement": "Verify domain administrative authority before delegation",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-DNS-2",
+      "statement": "Distinguish authoritative DNS from cached recursive resolution",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-DNS-3",
+      "statement": "Verify propagation across independent resolvers",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-DNS-4",
+      "statement": "Separate public release assets from private storage",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-DNS-5",
+      "statement": "Test default and missing-resource responses",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-DNS-6",
+      "statement": "Require supported stable endpoint mapping and TLS for production",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Treat billing, identity and DNS readiness as explicit deployment dependencies",
+      "source": "https://mail.google.com/mail/u/0/#all/19765d715f2274ac"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical public bucket and apex IP workaround not approved; preserve existing mail records and DNSSEC during migration. No changes made."
+  ],
+  "integration": "pending-reconciliation"
+}

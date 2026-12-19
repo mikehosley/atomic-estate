@@ -1,0 +1,78 @@
+{
+  "status": "source-inspected-candidates",
+  "atoms": [
+    {
+      "id": "KB-REC-013",
+      "source": "knowledge-bank/arsenal/documents/biblio_step1_match.py#parse_eald",
+      "purpose": "Extract syllabus units, organizers and requirements",
+      "acceptance": "Fixture with section transitions, bullets and footer noise; preserve source offsets."
+    },
+    {
+      "id": "KB-REC-014",
+      "source": "knowledge-bank/arsenal/documents/biblio_step1_match.py#classify_g10",
+      "purpose": "Classify source documentation completeness",
+      "acceptance": "Distinguish missing, incomplete and documented; marker presence is not rights verification."
+    },
+    {
+      "id": "KB-REC-015",
+      "source": "knowledge-bank/arsenal/documents/split-toolkit/segments.py#raw_cell_paras",
+      "purpose": "Extract styled table-cell paragraphs",
+      "acceptance": "Preserve paragraph order and style; reject invalid coordinates."
+    },
+    {
+      "id": "KB-REC-016",
+      "source": "knowledge-bank/arsenal/documents/split-toolkit/segments.py#seg",
+      "purpose": "Register segment provenance",
+      "acceptance": "Stable source revision and exact source span required; reject duplicate segment IDs."
+    },
+    {
+      "id": "KB-REC-017",
+      "source": "knowledge-bank/arsenal/documents/split-toolkit/segments.py#src_counts_range",
+      "purpose": "Compare source marker counts across splits",
+      "acceptance": "Missing or extra markers fail; counts alone do not establish textual equality."
+    },
+    {
+      "id": "KB-REC-018",
+      "source": "knowledge-bank/arsenal/documents/sweep_common.py#attribute",
+      "purpose": "Associate document rows with lesson IDs",
+      "acceptance": "Preserve preamble as unassigned; detect malformed or duplicate headers."
+    },
+    {
+      "id": "KB-REC-019",
+      "source": "knowledge-bank/arsenal/documents/sweep_common.py#_paren_minutes",
+      "purpose": "Extract duration from explicit minutes or clock range",
+      "acceptance": "Reject negative ranges and ambiguous units; distinguish recurring durations."
+    },
+    {
+      "id": "KB-REC-020",
+      "source": "knowledge-bank/arsenal/documents/sweep_common.py#body_steps_form_b",
+      "purpose": "Exclude nested substep timings from total",
+      "acceptance": "Only step headings count; flag unparsed headings rather than silently omit."
+    },
+    {
+      "id": "KB-REC-021",
+      "source": "knowledge-bank/arsenal/documents/sweep_common.py#body_steps_form_a",
+      "purpose": "Validate sequential step numbering",
+      "acceptance": "Missing, duplicate and out-of-order steps fail."
+    },
+    {
+      "id": "KB-REC-022",
+      "source": "knowledge-bank/arsenal/documents/corroboration_pass.py#is_claim",
+      "purpose": "Flag candidate factual claims",
+      "acceptance": "Evaluate precision and recall; regex flags are not proof."
+    },
+    {
+      "id": "KB-REC-023",
+      "source": "knowledge-bank/arsenal/documents/corroboration_pass.py#main",
+      "purpose": "Detect attribution and footnote markers",
+      "acceptance": "Distinguish marker presence from verified evidence; test unresolved references."
+    },
+    {
+      "id": "KB-REC-024",
+      "source": "knowledge-bank/arsenal/documents/corroboration_pass.py#main",
+      "purpose": "Register claims missing attribution and footnotes",
+      "acceptance": "Stable claim IDs, source spans and unresolved status; never mark verified automatically."
+    }
+  ],
+  "limitations": "No semantic deduplication against canonical implementations, runtime tests or deployment claimed. No original source copied."
+}

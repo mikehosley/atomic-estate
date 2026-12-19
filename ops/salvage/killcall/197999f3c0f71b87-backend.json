@@ -1,0 +1,59 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-BACKEND-1",
+      "statement": "Bind workload identity to narrowly scoped database access",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-BACKEND-2",
+      "statement": "Scope event publication permission to the destination topic",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-BACKEND-3",
+      "statement": "Separate public ingress from private processing",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-BACKEND-4",
+      "statement": "Verify DNS resolution before end-to-end tests",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-BACKEND-5",
+      "statement": "Calculate workload from concurrency and operating duration",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-BACKEND-6",
+      "statement": "Separate persistent storage costs from runtime costs",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-BACKEND-7",
+      "statement": "Measure total cost per processed unit using actual billing",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Verify credentials and permissions independently of application deployment",
+      "source": "https://mail.google.com/mail/u/0/#all/197999f3c0f71b87"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical pricing and capacity estimates unverified; no resources provisioned."
+  ],
+  "integration": "pending-reconciliation"
+}

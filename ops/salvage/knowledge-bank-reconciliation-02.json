@@ -1,0 +1,50 @@
+{
+  "status": "candidate-reconciliation",
+  "atoms": [
+    {
+      "id": "KB-REC-006",
+      "source": "arsenal/verify_print_set.py",
+      "purpose": "Reopen final PDF and verify expected marker counts",
+      "acceptance": "Missing or duplicated markers fail; inspect delivered PDF, not builder input."
+    },
+    {
+      "id": "KB-REC-007",
+      "source": "arsenal/verify_print_set.py#sample_para",
+      "purpose": "Compare source paragraph samples against extracted final artifact",
+      "acceptance": "Missing sample fails; sampling is not full coverage."
+    },
+    {
+      "id": "KB-REC-008",
+      "source": "arsenal/verify_print_set.py",
+      "purpose": "Decode QR payloads from rendered final sheet",
+      "acceptance": "Compare payload multiset including duplicates; missing and extra codes fail."
+    },
+    {
+      "id": "KB-REC-009",
+      "source": "arsenal/documents/check_tag_index.py",
+      "purpose": "Independently reconcile expected and observed identifier sets",
+      "acceptance": "Reject missing, extra and duplicate identifiers; checker does not import builder."
+    },
+    {
+      "id": "KB-REC-010",
+      "source": "arsenal/documents/check_tag_index.py",
+      "purpose": "Verify adjacent progression links against independently derived ordered ladder",
+      "acceptance": "Check endpoints and every predecessor/successor."
+    },
+    {
+      "id": "KB-REC-011",
+      "source": "arsenal/documents/record_result.py",
+      "purpose": "Reject ambiguous assessment record identity",
+      "acceptance": "Zero or multiple matches fail without mutation."
+    },
+    {
+      "id": "KB-REC-012",
+      "source": "arsenal/documents/record_result.py",
+      "purpose": "Reopen mastery after failed retest",
+      "target": "ops/studio/learning_composition.py",
+      "acceptance": "Latest failed retest supersedes earlier mastery; use explicit outcome enum, not startswith pass; preserve prior evidence in append-only history.",
+      "disposition": "complement; current compose consumes mastery but does not maintain its history"
+    }
+  ],
+  "limitations": "Source inspection only. Historical paths and fixed counts must be parameterized. No source copied, tests or deployment claimed."
+}

@@ -1,0 +1,97 @@
+name: Acquisition and Studio Dogfood
+on:
+  pull_request:
+    paths:
+      - 'ops/acquisition/**'
+      - 'ops/studio/**'
+      - '!ops/studio/**/*.md'
+      - '!ops/studio/*.md'
+      - 'ops/message-routing/**'
+      - '.github/workflows/github-acquisition.yml'
+  push:
+    branches: [chore/controlled-relaunch-baseline]
+    paths:
+      - 'ops/acquisition/**'
+      - 'ops/studio/**'
+      - '!ops/studio/**/*.md'
+      - '!ops/studio/*.md'
+      - 'ops/message-routing/**'
+      - '.github/workflows/github-acquisition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dogfood:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute live public Studio supply discovery
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 ops/acquisition/studio_supply.py
+
+  continuity-integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify canonical continuation independently
+        run: |
+          python3 -m unittest discover -s ops/studio -p 'test_beta_continuous_pull.py'
+          python3 -m unittest discover -s ops/studio -p 'test_beta_canonical_adapter.py'
+      - name: Record GitHub execution provenance
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          print(json.dumps({"run_id":os.environ["GITHUB_RUN_ID"],
+              "sha":os.environ["GITHUB_SHA"],"actor":os.environ["GITHUB_ACTOR"],
+              "timestamp":datetime.datetime.now(datetime.timezone.utc).isoformat(),
+              "mode":"fixture","live_claims":False}))
+          PY
+  production-channel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [a, b]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute three bounded fixture blocks
+        env:
+          CHANNEL: ${{ matrix.channel }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, subprocess, sys, time, datetime
+          channel = os.environ["CHANNEL"]
+          commands = {
+              "a": [["-m","unittest","discover","-s","ops/acquisition","-p","test_*.py"],
+                    ["-c","import sys,unittest,pathlib; sys.path.insert(0,'ops/studio'); files=sorted(pathlib.Path('ops/studio').glob('test_*.py')); excluded={'test_beta_continuous_pull.py','test_beta_canonical_adapter.py'}; suite=unittest.TestSuite(unittest.defaultTestLoader.loadTestsFromName(p.stem) for p in files if p.name not in excluded and not p.name.startswith('test_beta_construction') and not (p.name.startswith('test_beta') and p.name.endswith('switch.py'))); sys.exit(not unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful())"],
+                    ["ops/studio/beta_smoke.py"]],
+              "b": [["-m","unittest","discover","-s","ops/studio","-p","test_beta_construction*.py"],
+                    ["-m","unittest","discover","-s","ops/studio","-p","test_beta*switch.py"],
+                    ["ops/studio/voice_smoke.py"]]}
+          results = []
+          for i, args in enumerate(commands[channel], 1):
+              started = time.monotonic()
+              started_at = datetime.datetime.now(datetime.timezone.utc).isoformat()
+              try:
+                  code = subprocess.run([sys.executable,*args],timeout=60).returncode
+              except subprocess.TimeoutExpired:
+                  code = 124
+              results.append({"id":f"{channel}-{i}","exit_code":code,"started_at":started_at,"finished_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),"duration_seconds":round(time.monotonic()-started,3)})
+          record={"channel":channel,"sha":os.environ["GITHUB_SHA"],"run":os.environ["GITHUB_RUN_ID"],"attempt":os.environ["GITHUB_RUN_ATTEMPT"],"results":results}
+          assert {x["id"] for x in results}=={f"{channel}-{i}" for i in range(1,4)}
+          assert len(results)==3
+          pathlib.Path("channel.json").write_text(json.dumps(record))
+          print(json.dumps(record))
+          sys.exit(int(any(x["exit_code"] for x in results)))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always() && !cancelled()
+        with:
+          name: production-channel-${{ matrix.channel }}
+          path: channel.json
+          if-no-files-found: error

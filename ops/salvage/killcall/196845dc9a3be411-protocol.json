@@ -1,0 +1,73 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-PRO-1",
+      "key": "post-event-transcript",
+      "statement": "Associate a completed interaction transcript with its transaction record",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+      "bank": "knowledge-bank",
+      "maturity": "historical-proposal"
+    },
+    {
+      "candidate_id": "KC-PRO-2",
+      "key": "phrase-library-version",
+      "statement": "Evaluate transcripts against a maintained phrase library",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+      "bank": "knowledge-bank",
+      "maturity": "historical-proposal"
+    },
+    {
+      "candidate_id": "KC-PRO-3",
+      "key": "evidence-bundle",
+      "statement": "Bind recording reference, transcript and assessment to one review record",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+      "bank": "knowledge-bank",
+      "maturity": "historical-proposal"
+    },
+    {
+      "candidate_id": "KC-PRO-4",
+      "key": "sample-routing",
+      "statement": "Route authorized sample traffic to an isolated evaluation path",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+      "bank": "knowledge-bank",
+      "maturity": "historical-proposal"
+    },
+    {
+      "candidate_id": "KC-PRO-5",
+      "key": "identity-evidence",
+      "statement": "Treat voice identity signals as separately governed evidence requiring consent and validation",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+      "bank": "knowledge-bank",
+      "maturity": "historical-proposal"
+    },
+    {
+      "candidate_id": "KC-PRO-6",
+      "key": "intervention-review",
+      "statement": "Require independently validated policy and authorized intervention rather than treating model confidence as certainty",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411",
+      "bank": "knowledge-bank",
+      "maturity": "historical-proposal"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Seek independent supplier engineering review and load validation before commissioning.",
+      "source": "https://mail.google.com/mail/u/0/#all/196845dc9a3be411"
+    }
+  ],
+  "skills_bank": [],
+  "reconciliation": {
+    "overlap": [
+      "KC-SOW-006",
+      "KC-SOW-009",
+      "KC-SOW-010"
+    ],
+    "target": "shared-intelligence and operational evidence contracts",
+    "status": "proposed mapping only"
+  },
+  "limitations": [
+    "Supplier capabilities unverified; attached code not examined; no live intervention or biometric processing authorized."
+  ]
+}

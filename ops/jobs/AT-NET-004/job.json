@@ -1,0 +1,32 @@
+{
+  "job_id": "AT-NET-004",
+  "objective": "Verify bidirectional API-mediated communication and establish a bounded production handoff using existing routing contracts",
+  "status": "PARTIAL",
+  "evidence": [
+    "ops/message-routing/ROUTING_CONTRACT.md#14-autonomous-communication-guardrails-at-mgmt-001",
+    "ops/DOGFOOD_TRIAL.md",
+    "0147eac4e707919c8d02be1f46cf0f56016ec1dd"
+  ],
+  "observations": [
+    "GitHub connector authenticated account and repository reads verified; existing board revision 2 has one READY job.",
+    "Internal mailbox outbound notice and matching return message independently retrieved through Gmail connector. Return self-reports human-initiated retrieval, not automated polling.",
+    "Return reports no direct GitHub access in that provider session. Shared mailbox identity does not authenticate a provider principal.",
+    "No direct Gemini or Drive connector exposed in this execution session. Existing routing contract requires authenticated binding before live claims; no route or permission changes made.",
+    "2026-12-19T09:19:32Z: matching RETURN — AT-NET-004 received via Gmail API. Return reports two restricted Drive assets (23,885 and 3,749 bytes); no attachments, no verified payload bytes, no provider-authenticated execution acknowledgement. Mailbox receipt is transport evidence only.",
+    "Owner authorized direct connector deployment. Gmail receipt message ID 1a28d996f43485da corresponds to the existing 09:19:32Z observation; use this immutable ID for deduplication. Scheduled relay configuration uses bounded batches of 20, maximum two conflict retries, deferred rate-limit recovery and acknowledgement after durable commit. Runtime enforcement and private byte retrieval remain unverified.",
+    "2026-12-19: authorized direct Drive connector retrieved both restricted K-6 assets, 23885 and 3749 bytes; local MD5 matched provider metadata for both. Local SHA-256 computed for both; private digests and bytes retained outside Git. Inspected validator before isolated Python execution; exit 0, 44 spine entries, 13 families, 4 records (3 populated, 1 sentinel), zero reported errors. Legacy validator hardcodes 13 families and does not establish current floating-family contract, rights or curriculum completeness. This is a bounded retrieval/validation test, not authenticated Gemini execution or production ingestion. Existing receipt deduplicated; no new return."
+  ],
+  "next_action": "Verify authenticated provider binding and reconcile legacy validator against current governance before any ingestion; retain private payloads outside Git. Continue bounded relay.",
+  "acceptance": [
+    "Provider-authenticated task receipt without human relay",
+    "Verified private payload access and integrity",
+    "Evidence-backed execution result linked to canonical job",
+    "No duplicate delivery, protected disclosure or new expenditure"
+  ],
+  "constraints": {
+    "incremental_budget_usd": 0,
+    "protected_enterprise_changes": false,
+    "production_release": false
+  },
+  "execution_authorized_by_record": false
+}

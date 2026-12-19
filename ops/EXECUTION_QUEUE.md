@@ -41,6 +41,42 @@ The Los Angeles holding company clock remains available for approximately three 
 
 | P0 | AT-MGMT-001 | Memorialize hybrid managerial intelligence and integrate evidence-only executive metadata into existing BI | GitHub + existing Packet Validation and BI Reporting Cycle | DONE | PR #33 merged at `c15b7f536a8d8b99c8b0cecbb3d22e02ac2c5fb5`; exact-head Governance Contract Audit 50456768554 and Packet Validation 50456768555 passed. Further runtime instrumentation remains separate. |
 
+## Studio construction backlog — owner-directed focus
+
+Use the existing claim and routing mechanism before execution. This section orders existing job IDs and fills gaps; it does not grant live execution authorization. Non-Studio items above are parked for selection purposes, retaining their historical status. Check current job evidence before claiming; do not duplicate work. NOT_STARTED means queued, not necessarily dependency-ready.
+
+| Priority | ID | Action / expected outcome | Execution route / dependencies | Status | Acceptance evidence |
+|---|---|---|---|---|---|
+| P0 | AT-NET-003 | Authenticated actor binding and routing trigger isolation | Existing AT-CONT-002 and AT-MSG-001; AT-NET-002 validated | NOT_STARTED | Reject forged actors and non-production failure intake; existing routing regression suite green |
+| P0 | AT-NET-004 | Bidirectional provider transport | Existing job record; AT-NET-003 for live claims | PARTIAL | Existing job acceptance gates; no human relay or duplicate delivery |
+| P0 | AT-NET-005 | Durable receipt and acknowledgement | Existing mailbox relay; AT-NET-004 | NOT_STARTED | Replay same receipt twice; one durable acknowledgement; interrupted acknowledgement resumes |
+| P1 | AT-NET-006 | Reliable trigger and dispatch | Existing routing and workflows; AT-NET-003/005 | NOT_STARTED | Authorized dispatch succeeds; unauthorized dispatch rejected; bounded retry |
+| P1 | AT-NET-007 | Recovery and self-repair | Existing claims and handoff; AT-NET-003 | NOT_STARTED | Interrupted worker resumes or safely releases claim; exact blocker recorded |
+| P1 | AT-NET-008 | Concurrency and capacity | Existing atomic claims and capacity governor; AT-NET-003/007 | NOT_STARTED | Concurrent workers cannot double claim; bounded workload and backoff tested |
+| P0 | AT-NET-009 | Verified Studio block throughput and health metrics | Existing BI cycle; Studio operating directive; no live transport dependency for fixture tests | NOT_STARTED | Unique verified blocks counted once per 04:00/16:00 window; unknown evidence excluded; autonomy, recovery and friction derived only from recorded evidence; tests green |
+| P1 | AT-NET-010 | End-to-end business cycle and Virtual Studio Desk | Existing AT-MSG-001 and AT-STUDIO-001; AT-NET-004/005/006/009 | NOT_STARTED | One authorized request traced to verified output or explicit failure; desk uses canonical state |
+| P2 | AT-STUDIO-002 | Tool onboarding and retention | Existing connection registry and worker continuity contract; reconcile existing inventory first | NOT_STARTED | Tool admission, scope, capability test, failure recovery and retirement criteria documented and tested without new spending |
+| P2 | AT-STUDIO-003 | Institutional knowledge and quality review | Existing continuity and promotion gates; reconcile existing tests first | NOT_STARTED | Reusable verified procedure linked to a completed block; independent review rejects unsupported completion |
+
+Queue replenishment — just-in-time pull: at each claim, completion, blocker or existing reporting cycle, reconcile current evidence and prepare the next eligible block's inputs, dependencies and acceptance checks before the current block finishes. Maintain a small protective buffer of one to three independently actionable blocks across available workers where dependencies permit, not a fixed minimum or speculative inventory. Limit work in progress to one active claim per worker within the existing capacity governor. If a dependency stalls, record the blocker once and pull an eligible reserve block; resume blocked work only when its dependency changes. Replenish on consumption, not merely on the reporting clock. Track verified throughput, lead time, blocked time and rework from existing evidence; never fabricate readiness or completion. Do not bypass claims, quality gates or reserved approvals. Prioritize AT-NET-009 fixture implementation and AT-NET-003 hardening in separate claims; continue existing AT-NET-004 relay within its authorized scope.
+
+## Enterprise atomic reorganization — owner-authorized construction batches
+
+These are planning entries in the existing execution queue, not a second runtime queue. Reconcile existing job records and use canonical claims before live execution. Batches organize independent deliverables, not stop conditions. Preserve historical statuses and protected boundaries.
+
+| Priority | ID | Atomic outcome | Dependency / existing route | Status | Acceptance |
+|---|---|---|---|---|---|
+| P0 | AT-ORG-001 | Enterprise atomic operating standard | Studio operating directive | PARTIAL | Policy committed at 3b6408c; runtime adoption remains unverified |
+| P0 | AT-ORG-002 | Shared atom identity and interface contract | Existing curriculum manifest and packet contracts | NOT_STARTED | Stable IDs, typed inputs/outputs, provenance, risk, dependencies, recovery; reject malformed atoms |
+| P1 | AT-ORG-003 | SCSA requirement decomposition | AT-CURR-001; reuse existing ingested source assets | NOT_STARTED | Source-versioned requirements with exact locators and coverage; no fabricated source text |
+| P1 | AT-ORG-004 | Cambridge objective decomposition | AT-CURR-001; reuse existing ingested source assets | NOT_STARTED | Source-versioned objectives with exact locators and coverage; no fabricated source text |
+| P1 | AT-ORG-005 | Teachable/learnable atom pairing | AT-ORG-002; eligible source atoms | NOT_STARTED | Explicit pair, prerequisite edges, assessment evidence and retained source mapping |
+| P1 | AT-ORG-006 | Compound composition | AT-ORG-005; existing publishing and voice pipelines | NOT_STARTED | Compose without duplicating source atoms; validate interfaces and rights |
+| P0 | AT-NET-009 | Existing BI atom-level measurement refinement | Existing AT-NET-009 entry, not a new job | NOT_STARTED | Quality and accepted value separate from construction, fixture and CI throughput |
+| P1 | AT-STUDIO-003 | Existing institutional knowledge refinement | Existing AT-STUDIO-003 entry, not a new job | NOT_STARTED | Localized repair and reusable evidence; risk-proportionate verification |
+
+Owner correction 2026-12-19: SCSA and Cambridge source material has already been ingested; atomic decomposition remains outstanding. Do not treat acquisition or ingestion as a prerequisite task again. Resolve existing asset identifiers and provenance from the current inventory as part of decomposition; independent source lanes may proceed concurrently. This owner-reported ingestion status is not an independent inventory audit. The blocked K–12 archive does not imply that other source lanes are blocked or available. Do not reopen archive discovery without new evidence. Reporting remains on the existing 04:00/16:00 cycle; dependent work unlocks on relevant evidence, not the reporting clock.
+
 ## Superseded / stale item handling
 
 - **W1-VERIFY-001:** User reports this as superseded and a prior example of stale state persisting in another assistant's history. Treat it as **SUPERSEDED / NOT ACTIVE** for operational reporting. The exact replacement ID is not yet verified here; reconcile against repository evidence before recording a replacement link. Do not reopen it from conversation history alone.
@@ -55,3 +91,10 @@ When an item is completed:
 5. Rewrite `ops/HANDOFF.md` with the next executable action.
 
 When blocked, state the exact missing capability, permission, input, or decision. Do not disguise a human authorization requirement as technical completion.
+
+
+### Owner-directed iterative enterprise improvement — 2026-12-19
+
+Apply to existing AT-ORG-001/002/006 and AT-STUDIO-003; no parallel runtime queue. The current owner-directed recovery and ground-up architecture reconciliation take precedence over new Studio construction, without bypassing existing authorized transport duties or claim gates. GitHub is the operating authority for iterative improvements: record rationale, affected capability, implementation disposition, acceptance evidence and unresolved blockers. Reconcile existing jobs rather than duplicate them.
+
+Governing records: [exhaustive recovery](salvage/EXHAUSTION_PASS.md), [enterprise scope](salvage/ENTERPRISE_SCOPE.md), [enterprise retooling](salvage/ENTERPRISE_RETOOLING.md), [ground-up reconstruction](salvage/GROUND_UP_RECONSTRUCTION.md), [strategic adaptability](salvage/STRATEGIC_ADAPTABILITY.md). Product streams, production streams and audiences must be independently recomposable; preserve unaffected verified capabilities. Status: policy recorded, source exhaustion and architecture compliance not yet verified. Acceptance: source coverage, canonical capability mappings, tested affected implementations, and evidence of change cost/lead time and regression scope. Preserve existing protected boundaries.

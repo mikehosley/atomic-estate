@@ -1,0 +1,171 @@
+{
+  "status": "candidate-extraction",
+  "records": [
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/19646e0c213ce049",
+      "disposition": "Repeated SIP implementation guidance"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/19640fb2a694b7e4",
+      "disposition": "Executive proposal"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1962587d24bbcf7b",
+      "disposition": "Repeated vendor marketing"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1961104084aea57d",
+      "disposition": "Coordination and quoted analytics"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/19603ce4c44454b2",
+      "disposition": "Analytics methodology"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/195ddff619674c6e",
+      "disposition": "Preliminary counterparty assessment"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/195da27aeabba52f",
+      "disposition": "Representation proposal"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/195b47add19c090a",
+      "disposition": "Repeated adjacent GigShot thread"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1959fd017f0c67cc",
+      "disposition": "Customer onboarding"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "disposition": "Adjacent GigShot managed network proposal"
+    }
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-FINAL-B-1",
+      "statement": "Define missing-value handling as an explicit preprocessing policy",
+      "source": "https://mail.google.com/mail/u/0/#all/19603ce4c44454b2",
+      "bank": "knowledge-bank",
+      "origin": "killcall"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-2",
+      "statement": "Encode categorical features consistently across training and inference",
+      "source": "https://mail.google.com/mail/u/0/#all/19603ce4c44454b2",
+      "bank": "knowledge-bank",
+      "origin": "killcall"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-3",
+      "statement": "Use regularization and cross-validation to control model overfitting",
+      "source": "https://mail.google.com/mail/u/0/#all/19603ce4c44454b2",
+      "bank": "knowledge-bank",
+      "origin": "killcall"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-4",
+      "statement": "Capture human review feedback as versioned model improvement evidence",
+      "source": "https://mail.google.com/mail/u/0/#all/19640fb2a694b7e4",
+      "bank": "knowledge-bank",
+      "origin": "killcall"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-5",
+      "statement": "Select transport paths using measured performance",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-6",
+      "statement": "Prioritize latency-sensitive workloads using explicit service classes",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-7",
+      "statement": "Segment network access by trust boundary",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-8",
+      "statement": "Automate repeatable provisioning with authenticated configuration",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-9",
+      "statement": "Measure failover recovery independently of normal throughput",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-10",
+      "statement": "Create a stable customer account identifier upon accepted onboarding",
+      "source": "https://mail.google.com/mail/u/0/#all/1959fd017f0c67cc",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "candidate_id": "KC-FINAL-B-11",
+      "statement": "Generate a fulfillment order from a validated service agreement and payment authorization",
+      "source": "https://mail.google.com/mail/u/0/#all/1959fd017f0c67cc",
+      "bank": "knowledge-bank",
+      "origin": "adjacent-gigshot"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Require proof-of-concept evidence before substantial budget allocation",
+      "source": "https://mail.google.com/mail/u/0/#all/19640fb2a694b7e4",
+      "origin": "killcall"
+    },
+    {
+      "statement": "Evaluate open-source distribution separately from paid managed service monetization",
+      "source": "https://mail.google.com/mail/u/0/#all/19640fb2a694b7e4",
+      "origin": "killcall"
+    },
+    {
+      "statement": "Verify collaborator identity before bridging communication channels",
+      "source": "https://mail.google.com/mail/u/0/#all/1961104084aea57d",
+      "origin": "killcall"
+    },
+    {
+      "statement": "Treat public professional profiles as preliminary evidence, not completed counterparty diligence",
+      "source": "https://mail.google.com/mail/u/0/#all/195ddff619674c6e",
+      "origin": "killcall"
+    },
+    {
+      "statement": "Verify jurisdictional and contractual requirements before accepting representation roles",
+      "source": "https://mail.google.com/mail/u/0/#all/195da27aeabba52f",
+      "origin": "killcall"
+    },
+    {
+      "statement": "Define measurable service-level commitments for availability, latency and support",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "statement": "Package repeatable self-service onboarding independently of regional delivery",
+      "source": "https://mail.google.com/mail/u/0/#all/1959ab7271742b8e",
+      "origin": "adjacent-gigshot"
+    },
+    {
+      "statement": "Separate recurring payment authorization from fulfillment execution",
+      "source": "https://mail.google.com/mail/u/0/#all/1959fd017f0c67cc",
+      "origin": "adjacent-gigshot"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Adjacent GigShot correspondence separately attributed; private details excluded; no vendor claims or payment actions verified; diagram attachment pending."
+  ],
+  "integration": "pending-reconciliation"
+}

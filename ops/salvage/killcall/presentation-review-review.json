@@ -1,0 +1,14 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/1969dfea7d7741cf",
+    "https://mail.google.com/mail/u/0/#all/19696f27b999ba50"
+  ],
+  "atoms": [],
+  "knowledge_base": [],
+  "skills_bank": [],
+  "limitations": [
+    "Acknowledgment and reported domain acquisition only; no independently verified ownership; no new atom."
+  ],
+  "integration": "pending-reconciliation"
+}

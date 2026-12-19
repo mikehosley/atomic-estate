@@ -1,0 +1,49 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/1969ec862ae4430f",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-MCP-001",
+      "bank": "knowledge-bank",
+      "statement": "Evaluate load-aware routing against measured capacity and network conditions.",
+      "source": "https://mail.google.com/mail/u/0/#all/1969ec862ae4430f"
+    },
+    {
+      "candidate_id": "KC-MCP-002",
+      "bank": "knowledge-bank",
+      "statement": "Evaluate evolutionary optimization as an offline candidate-generation method using held-out false-positive and detection metrics.",
+      "source": "https://mail.google.com/mail/u/0/#all/1969ec862ae4430f"
+    },
+    {
+      "candidate_id": "KC-MCP-003",
+      "bank": "knowledge-bank",
+      "statement": "Size compute and storage from measured workload, processing rate and retention requirements.",
+      "source": "https://mail.google.com/mail/u/0/#all/1969ec862ae4430f"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Deploy capacity incrementally and compare managed versus owned infrastructure using measured requirements.",
+      "source": "https://mail.google.com/mail/u/0/#all/1969ec862ae4430f"
+    }
+  ],
+  "skills_bank": [],
+  "reconciliation": {
+    "target": [
+      "ops/studio/scale_capacity.py",
+      "shared-intelligence/README.md"
+    ],
+    "status": "proposed mapping only",
+    "conflicts": [
+      "MCP is a tool interoperability protocol, not itself a SIP media switch or proven real-time call controller.",
+      "Historical GPU estimates are unsupported and do not supersede CPU-first policy."
+    ],
+    "overlap": [
+      "KC-ARCH-005",
+      "KC-SOW-008"
+    ]
+  },
+  "limitations": [
+    "No benchmark or deployment evidence; no infrastructure procurement authorized."
+  ]
+}

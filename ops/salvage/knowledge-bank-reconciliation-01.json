@@ -1,0 +1,46 @@
+{
+  "status": "source-inspected-not-certified",
+  "atoms": [
+    {
+      "id": "KB-REC-001",
+      "source": "arsenal/documents/content_crosscheck.py#tokens",
+      "purpose": "Normalize expected and observed text for comparison",
+      "target": "ops/studio/voice_acceptance.py",
+      "disposition": "complement",
+      "acceptance": "Test number normalization and preserve meaningful distinctions; explicitly scope language support."
+    },
+    {
+      "id": "KB-REC-002",
+      "source": "arsenal/documents/content_crosscheck.py#levenshtein",
+      "purpose": "Bounded edit-distance screening",
+      "target": "ops/studio/voice_analysis.py",
+      "disposition": "repair-before-reuse",
+      "acceptance": "Document bounded semantics or implement exact distance; test strings with length difference greater than two."
+    },
+    {
+      "id": "KB-REC-003",
+      "source": "arsenal/cards-and-vendors/vendor_capacity_estimator.py#estimate_lane",
+      "purpose": "Aggregate observed throughput and distinguish lower bounds from ceilings",
+      "target": "ops/studio/scale_capacity.py",
+      "disposition": "repair-before-reuse",
+      "acceptance": "Submitted but uncompleted packets never count as verified throughput; unknown measurements remain unknown."
+    },
+    {
+      "id": "KB-REC-004",
+      "source": "arsenal/chumreap/failover-detector.py#entry_age_s",
+      "purpose": "Calculate queue age",
+      "target": "ops/studio/recovery_policy.py",
+      "disposition": "repair-before-reuse",
+      "acceptance": "Handle malformed and timezone-incompatible timestamps explicitly."
+    },
+    {
+      "id": "KB-REC-005",
+      "source": "arsenal/chumreap/failover-detector.py#red_due",
+      "purpose": "Select overdue unconfirmed critical work",
+      "target": "ops/studio/recovery_policy.py",
+      "disposition": "complement",
+      "acceptance": "Deadline boundary, confirmed completion and durable duplicate escalation tests."
+    }
+  ],
+  "limitations": "No proprietary source copied; no execution or equivalence certification. Candidate mappings require target behavior inspection."
+}

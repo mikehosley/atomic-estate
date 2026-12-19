@@ -1,0 +1,72 @@
+{
+  "source": "196394cd0d0b6132",
+  "attachment": "FastCast - Secured Call for BOYD (DEMO pp draft).pptx",
+  "atoms": [
+    {
+      "id": "KC-EXH-GW-1",
+      "key": "multi-channel-ingress",
+      "purpose": "Normalize ingress while retaining original transport provenance",
+      "acceptance": "Equivalent inputs normalize consistently; retain source.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-2",
+      "key": "format-before-processing",
+      "purpose": "Validate syntax before expensive analysis",
+      "acceptance": "Malformed request never invokes costly stage.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-3",
+      "key": "registration-verification",
+      "purpose": "Verify registration independently of format",
+      "acceptance": "Valid syntax with absent registration is distinct from verified registration.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-4",
+      "key": "graduated-intervention",
+      "purpose": "Distinguish throttle from reject",
+      "acceptance": "Throttle preserves eligible retry; rejection has explicit reason.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-5",
+      "key": "policy-overlay",
+      "purpose": "Apply scoped customer policy independently of global policy",
+      "acceptance": "Scope isolation and explicit conflict precedence tested.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-6",
+      "key": "capacity-admission",
+      "purpose": "Separate concurrency from arrival rate",
+      "acceptance": "Fixtures independently exceed each limit.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-7",
+      "key": "decision-reason",
+      "purpose": "Record reason separately from outcome code",
+      "acceptance": "Same outcome with different reasons remains distinguishable.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    },
+    {
+      "id": "KC-EXH-GW-8",
+      "key": "long-session",
+      "purpose": "Flag unexpectedly long sessions for review",
+      "acceptance": "Long duration alone does not establish wrongdoing or authorize termination.",
+      "maturity": "historical proposal; derived candidate",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "overlap": "Compare existing routing, schema validation, capacity and decision-code atoms before promotion.",
+  "limitations": "No private identifiers, customer data or original presentation copied. Historical claims not certified. Screenshot from 196b3a9eb0afdac7 retrieved but image decoding failed."
+}

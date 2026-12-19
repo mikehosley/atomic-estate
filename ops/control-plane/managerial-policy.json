@@ -37,5 +37,59 @@
     "assets_usd": 50000000000,
     "annual_overhead_usd": 1000000,
     "spending_authority": false
+  },
+  "operational_authority": {
+    "automatic": [
+      "internal_ai_communication",
+      "authorized_gmail_dispatch",
+      "board_update",
+      "task_routing",
+      "scheduled_execution",
+      "event_driven_execution",
+      "approved_acquisition",
+      "asset_recovery",
+      "controlled_software_repair",
+      "independent_deliberation",
+      "bi_aggregation",
+      "performance_optimization",
+      "exception_reporting"
+    ],
+    "conditional": [
+      "merge",
+      "deploy",
+      "distribute",
+      "commercialize"
+    ],
+    "reserved": [
+      "new_expenditure",
+      "ownership_change",
+      "permission_change",
+      "unauthorized_disclosure",
+      "consequential_commitment",
+      "irreversible_action",
+      "production_release",
+      "protected_enterprise_change"
+    ],
+    "mandatory_controls": [
+      "identity",
+      "scope",
+      "confidentiality",
+      "ownership",
+      "economics",
+      "integrity",
+      "concurrency",
+      "communication",
+      "duplication",
+      "validation",
+      "reversibility",
+      "security",
+      "capacity",
+      "independence",
+      "intervention"
+    ],
+    "incremental_budget_usd": 0,
+    "unknown_action": "RESERVED",
+    "classification_grants_execution": false,
+    "reporting_throttles_execution": false
   }
 }

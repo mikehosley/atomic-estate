@@ -1,0 +1,24 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/19625b62631fd962",
+  "status": "candidate-extraction",
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Carry the previous specification into the next engineering iteration",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b62631fd962"
+    },
+    {
+      "statement": "Resolve open technology choices explicitly before code generation",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b62631fd962"
+    },
+    {
+      "statement": "Execute generated code in an isolated runtime and capture test results before acceptance",
+      "source": "https://mail.google.com/mail/u/0/#all/19625b62631fd962"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Quoted scope and marketing already processed; no execution evidence in this message."
+  ],
+  "integration": "pending-reconciliation"
+}

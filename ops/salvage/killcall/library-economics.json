@@ -1,0 +1,39 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196a10152e1834e8"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-LIBRARY-ECONOMICS-1",
+      "statement": "Size reference storage from clip count, duration and encoding",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196a10152e1834e8"
+    },
+    {
+      "candidate_id": "KC-LIBRARY-ECONOMICS-2",
+      "statement": "Budget network transfer separately from inference and storage",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196a10152e1834e8"
+    },
+    {
+      "candidate_id": "KC-LIBRARY-ECONOMICS-3",
+      "statement": "Apply record-level retention clocks to expiring evidence",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196a10152e1834e8"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Distinguish standalone operating costs from partnership-dependent costs",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196a10152e1834e8"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical proposed volumes and costs not accepted as measured."
+  ],
+  "integration": "pending-reconciliation"
+}

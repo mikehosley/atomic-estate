@@ -1,0 +1,42 @@
+{
+  "status": "candidate-extraction",
+  "source": "https://mail.google.com/mail/u/0/#all/1962fa274bc8c2b3",
+  "atoms": [
+    {
+      "candidate_id": "KC-VF-001",
+      "bank": "knowledge-bank",
+      "statement": "Associate observed risk evidence with media endpoint identifiers.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962fa274bc8c2b3"
+    },
+    {
+      "candidate_id": "KC-VF-002",
+      "bank": "knowledge-bank",
+      "statement": "Evaluate detection coverage on previously unseen identifiers separately from known-list matches.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962fa274bc8c2b3"
+    },
+    {
+      "candidate_id": "KC-VF-003",
+      "bank": "knowledge-bank",
+      "statement": "Measure service capacity and supplier pricing using calls per second where applicable.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962fa274bc8c2b3"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Historical blocking alone does not establish protection against novel threats.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962fa274bc8c2b3"
+    },
+    {
+      "statement": "Use actual customer and supplier feedback to identify gaps in existing services.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962fa274bc8c2b3"
+    }
+  ],
+  "skills_bank": [],
+  "maturity": "historical-correspondent-report",
+  "integration": "pending-reconciliation",
+  "duplicate_source": "1962671f64cca8aa",
+  "limitations": [
+    "Supplier capabilities and pricing model are historical correspondent reports, not independently verified.",
+    "Quoted architecture excluded as previously processed."
+  ]
+}

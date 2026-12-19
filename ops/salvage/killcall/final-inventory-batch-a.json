@@ -1,0 +1,86 @@
+{
+  "status": "candidate-extraction",
+  "records": [
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/197999bdb7d289f3",
+      "disposition": "Subject-only provisioning duplicate; attachment check pending"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1976998b03e0ae69",
+      "disposition": "Historical AI economics excerpt"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1973c77d29cf8c12",
+      "disposition": "Link-only application reference"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/197374455d8cec48",
+      "disposition": "Signature-only; attachment check pending"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/197226acdf63a57c",
+      "disposition": "Unverified cost estimate; linked analysis pending"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/19721ea37fe26fe2",
+      "disposition": "Meeting invitation only"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/196f9adc04138256",
+      "disposition": "Meeting coordination only"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/196f47fa3aed8d63",
+      "disposition": "Duplicate hosting migration"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/196f41cbff845534",
+      "disposition": "Shared conversation link pending"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/196f41bc4eaf340d",
+      "disposition": "Email smoke test duplicate"
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1967b44d1bb98937",
+      "disposition": "Conceptual speech analysis example; unsafe sentiment proxy rejected"
+    }
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-FINAL-A-1",
+      "statement": "Handle empty recognition results explicitly before downstream analysis",
+      "source": "https://mail.google.com/mail/u/0/#all/1967b44d1bb98937",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-FINAL-A-2",
+      "statement": "Do not use sentiment alone as a proxy for fraud or other consequential classifications",
+      "source": "https://mail.google.com/mail/u/0/#all/1967b44d1bb98937",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-FINAL-A-3",
+      "statement": "Validate audio transport and encoding independently of signaling",
+      "source": "https://mail.google.com/mail/u/0/#all/1967b44d1bb98937",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-FINAL-A-4",
+      "statement": "Evaluate classification against labeled task-specific examples",
+      "source": "https://mail.google.com/mail/u/0/#all/1967b44d1bb98937",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Rebenchmark inference cost at equivalent measured quality before making capacity commitments",
+      "source": "https://mail.google.com/mail/u/0/#all/1976998b03e0ae69"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "No live links or attachments recovered; historical pricing not verified; no executable intervention retained."
+  ],
+  "integration": "pending-reconciliation"
+}

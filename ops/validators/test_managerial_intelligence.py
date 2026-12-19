@@ -28,3 +28,17 @@ class ManagerialIntelligenceTests(unittest.TestCase):
         self.assertIsNone(result["actual_cost_usd"])
         self.assertEqual(result["verified_revenue_usd"], 13)
         self.assertEqual(result["exception_count"], 1)
+
+    def test_operational_authority_never_overrides_reserved_action(self):
+        workers={"human_only_actions":["PRODUCTION_RELEASE","SPENDING","ASSETOS_CHANGE"]}
+        for action in workers["human_only_actions"]:
+            self.assertEqual(mi.classify_authority("authorized_gmail_dispatch",action,workers),"RESERVED")
+        self.assertEqual(mi.classify_authority("authorized_gmail_dispatch","ORDINARY",workers),"AUTOMATIC")
+        self.assertEqual(mi.classify_authority("deploy","ORDINARY",workers),"CONDITIONAL")
+        self.assertEqual(mi.classify_authority("unrecognized","ORDINARY",workers),"RESERVED")
+        self.assertEqual(mi.classify_authority("authorized_gmail_dispatch","ORDINARY",{}),"RESERVED")
+    def test_authority_policy_cannot_grant_execution_or_spending(self):
+        for key,value in (("classification_grants_execution",True),("incremental_budget_usd",1),("reporting_throttles_execution",True)):
+            p=copy.deepcopy(mi.EXPECTED)
+            p["operational_authority"][key]=value
+            with self.assertRaises(ValueError): mi.validate_policy(p)

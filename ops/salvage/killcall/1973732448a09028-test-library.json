@@ -1,0 +1,60 @@
+{
+  "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028",
+  "status": "candidate-extraction",
+  "atoms": [
+    {
+      "candidate_id": "KC-TEST-1",
+      "key": "category-fixtures",
+      "statement": "Partition test fixtures by expected response category",
+      "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028",
+      "bank": "knowledge-bank",
+      "maturity": "historical-requirement"
+    },
+    {
+      "candidate_id": "KC-TEST-2",
+      "key": "decision-lookup",
+      "statement": "Expose a versioned reference-library lookup independently of downstream execution",
+      "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028",
+      "bank": "knowledge-bank",
+      "maturity": "historical-requirement"
+    },
+    {
+      "candidate_id": "KC-TEST-3",
+      "key": "response-contract",
+      "statement": "Define explicit machine-readable decision response codes",
+      "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028",
+      "bank": "knowledge-bank",
+      "maturity": "historical-requirement"
+    },
+    {
+      "candidate_id": "KC-TEST-4",
+      "key": "transaction-enrichment",
+      "statement": "Attach lookup response to the originating transaction record",
+      "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028",
+      "bank": "knowledge-bank",
+      "maturity": "historical-requirement"
+    },
+    {
+      "candidate_id": "KC-TEST-5",
+      "key": "external-test-report",
+      "statement": "Collect independent downstream test reports",
+      "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028",
+      "bank": "knowledge-bank",
+      "maturity": "historical-requirement"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Commission deterministic reference-library behavior before adding probabilistic identity recognition.",
+      "source": "https://mail.google.com/mail/u/0/#all/1973732448a09028"
+    }
+  ],
+  "skills_bank": [],
+  "reconciliation": {
+    "target": "ops/message-routing and ops/validators",
+    "status": "proposed mapping only"
+  },
+  "limitations": [
+    "Five categories mentioned but not enumerated in email body; attachment not recovered; no switch integration verified."
+  ]
+}

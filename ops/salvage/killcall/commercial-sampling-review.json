@@ -1,0 +1,54 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132",
+    "https://mail.google.com/mail/u/0/#all/1963b3e85cb2bee6"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-COMMERCIAL-SAMPLING-1",
+      "statement": "Attach explicit expiration policy to reference-library entries",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132"
+    },
+    {
+      "candidate_id": "KC-COMMERCIAL-SAMPLING-2",
+      "statement": "Select authorized sampling cohorts independently of total traffic",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132"
+    },
+    {
+      "candidate_id": "KC-COMMERCIAL-SAMPLING-3",
+      "statement": "Measure sampling coverage against eligible population",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132"
+    },
+    {
+      "candidate_id": "KC-COMMERCIAL-SAMPLING-4",
+      "statement": "Distinguish post-event reporting from live intervention",
+      "bank": "knowledge-bank",
+      "source": "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Compare per-site subscription with usage-based pricing using measured service demand",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132",
+        "https://mail.google.com/mail/u/0/#all/1963b3e85cb2bee6"
+      ]
+    },
+    {
+      "statement": "Translate incumbent product limitations into testable customer requirements",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196394cd0d0b6132",
+        "https://mail.google.com/mail/u/0/#all/1963b3e85cb2bee6"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical pricing and customer volumes unverified; no customer identities, credentials or intervention thresholds retained."
+  ],
+  "integration": "pending-reconciliation"
+}

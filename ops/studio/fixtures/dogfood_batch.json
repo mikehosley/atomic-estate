@@ -1,0 +1,15 @@
+[
+  {
+    "mode": "synthetic",
+    "canonical_task_id": "DOGFOOD-001",
+    "tool": "studio.discover"
+  },
+  {
+    "mode": "synthetic",
+    "canonical_task_id": "DOGFOOD-002",
+    "tool": "studio.echo",
+    "payload": {
+      "purpose": "onboarding smoke test"
+    }
+  }
+]

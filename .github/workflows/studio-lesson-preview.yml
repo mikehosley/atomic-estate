@@ -1,0 +1,44 @@
+name: Studio Lesson Preview
+on:
+  push:
+    branches: [chore/controlled-relaunch-baseline]
+    paths: ['.github/workflows/studio-lesson-preview.yml', 'ops/studio/fixtures/lesson-division-zero.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render independent visual preview
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          mkdir -p output
+          python - <<'PY'
+          import subprocess
+          from pathlib import Path
+          scenes=[("WHY CAN'T YOU DIVIDE BY ZERO?", "Atomic Taxonomy | Lesson 001"),("6 / 2 = 3","Because 2 x 3 = 6"),("0 x 3 = 0","Zero times any real number is zero."),("6 / 0 = ?","No number times zero equals six."),("0 / 0 = ?","Every real number times zero equals zero."),("UNDEFINED","Division requires a unique quotient."),("YOUR TURN","Why is 8 / 0 undefined?")]
+          for i,(headline,caption) in enumerate(scenes):
+              Path("output/head.txt").write_text(headline)
+              Path("output/caption.txt").write_text(caption)
+              vf="drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:textfile=output/head.txt:fontsize=48:fontcolor=white:x=(w-tw)/2:y=250,drawtext=fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf:textfile=output/caption.txt:fontsize=32:fontcolor=0x80e5db:x=(w-tw)/2:y=370"
+              subprocess.run(["ffmpeg","-v","error","-y","-f","lavfi","-i","color=c=0x102337:s=1280x720:r=24:d=7","-vf",vf,"-c:v","libx264","-pix_fmt","yuv420p",f"output/scene{i}.mp4"],check=True)
+          Path("output/concat.txt").write_text("".join(f"file 'scene{i}.mp4'\n" for i in range(len(scenes))))
+          subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","output/concat.txt","-c","copy","output/lesson-001-visual-preview.mp4"],check=True)
+          subprocess.run(["ffmpeg","-v","error","-y","-i","output/scene0.mp4","-frames:v","1","output/thumbnail.jpg"],check=True)
+          PY
+          ffprobe -v error -show_format -show_streams -of json output/lesson-001-visual-preview.mp4 > output/probe.json
+          sha256sum output/lesson-001-visual-preview.mp4 output/thumbnail.jpg > output/checksums.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lesson-001-visual-preview
+          path: |
+            output/lesson-001-visual-preview.mp4
+            output/thumbnail.jpg
+            output/probe.json
+            output/checksums.txt
+          if-no-files-found: error
+          retention-days: 3

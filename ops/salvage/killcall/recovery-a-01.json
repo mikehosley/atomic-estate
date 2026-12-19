@@ -1,0 +1,29 @@
+{
+  "status": "partial-recovery",
+  "attachment_bearing_messages": 23,
+  "assets": [
+    {
+      "source": "1973732448a09028",
+      "name": "Test Block list for KillCall Library.xlsx",
+      "bytes": 18735,
+      "recovered": true,
+      "description": "Five ordered reference categories, effective/expiry dates, creation metadata, response mapping. Contains sensitive third-party identifiers; retain original privately."
+    },
+    {
+      "source": "19696cd8d900b7a3",
+      "name": "KillCall_Presentation.pptx",
+      "bytes": 42011,
+      "recovered": true,
+      "description": "Product architecture, scoring, integration and reporting proposal; claims unverified."
+    },
+    {
+      "source": "196845dc9a3be411",
+      "name": "Only you on the email.eml",
+      "bytes": 22314,
+      "recovered": true,
+      "description": "Original nested correspondence; private headers and content excluded from repository."
+    }
+  ],
+  "next": "Inspect remaining attachment-bearing messages, deduplicate assets, recover linked scripts and verify durable private custody. Batch B decomposition pending.",
+  "limitations": "Original files retrieved into session only; not copied into public repository. No executable source certified."
+}

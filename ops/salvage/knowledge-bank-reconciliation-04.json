@@ -1,0 +1,89 @@
+{
+  "atoms": [
+    {
+      "id": "KB-REC-025",
+      "source": "knowledge-bank/arsenal/documents/check_skills_routing.py",
+      "purpose": "Extract declared references within bounded document sections",
+      "acceptance": "References outside section excluded; empty sections reported.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-026",
+      "source": "knowledge-bank/arsenal/documents/check_skills_routing.py",
+      "purpose": "Invert dependency links into reverse usage index",
+      "acceptance": "Each source-to-target edge appears in reverse index.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-027",
+      "source": "knowledge-bank/arsenal/documents/check_skills_routing.py",
+      "purpose": "Detect unused registered capabilities",
+      "acceptance": "Registered but unreferenced targets reported separately.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-028",
+      "source": "knowledge-bank/arsenal/documents/check_skills_routing.py",
+      "purpose": "Detect dangling references",
+      "acceptance": "Unknown targets reported with source locations.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-029",
+      "source": "knowledge-bank/arsenal/documents/check_remedial_containers.py",
+      "purpose": "Validate tier-specific artifact requirements",
+      "acceptance": "Different tiers require explicit versioned marker sets.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-030",
+      "source": "knowledge-bank/arsenal/documents/check_remedial_containers.py",
+      "purpose": "Detect unresolved template placeholders",
+      "acceptance": "Placeholder fixtures fail without treating legitimate prose as placeholders.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-031",
+      "source": "knowledge-bank/arsenal/documents/check_remedial_containers.py",
+      "purpose": "Trace diagnostic probes to source examples",
+      "acceptance": "Source fragment evidence required; lexical overlap alone not semantic fidelity.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-032",
+      "source": "knowledge-bank/arsenal/documents/check_remedial_containers.py",
+      "purpose": "Separate build state from placement state",
+      "acceptance": "Placement transitions do not invalidate previously certified build substance.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-033",
+      "source": "knowledge-bank/arsenal/documents/verify_estate.py#run_checker",
+      "purpose": "Aggregate independent checker verdicts",
+      "acceptance": "Nonzero exit or explicit failure fails aggregate; missing verdict must also fail.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-034",
+      "source": "knowledge-bank/arsenal/documents/verify_estate.py#main",
+      "purpose": "Reconcile registration against artifact existence",
+      "acceptance": "Missing files and wrong destination mapping fail; add actual destination readback.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-035",
+      "source": "knowledge-bank/arsenal/documents/verify_estate.py#main",
+      "purpose": "Distinguish documented structural exceptions from defects",
+      "acceptance": "Exception must be explicit, scoped and evidence-backed.",
+      "maturity": "source-inspected candidate"
+    },
+    {
+      "id": "KB-REC-036",
+      "source": "knowledge-bank/arsenal/documents/verify_estate.py#main",
+      "purpose": "Report real planned and gap separately",
+      "acceptance": "Derive actual counts from artifacts; avoid hardcoded planned zero.",
+      "maturity": "source-inspected candidate"
+    }
+  ],
+  "limitations": "Original scripts inspected without execution. Hardcoded paths and counts, regex-based verdicts, and missing destination readback require repair. Semantic reconciliation pending."
+}

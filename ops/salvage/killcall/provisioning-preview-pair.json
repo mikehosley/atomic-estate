@@ -1,0 +1,19 @@
+{
+  "status": "body-reviewed",
+  "records": [
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/197997a2e44693c4",
+      "disposition": "Repeated provisioning and cost material already captured in backend and capacity-plan records."
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/19799faab1f4394f",
+      "disposition": "Historical development preview link; endpoint omitted from repository; access and code recovery pending."
+    }
+  ],
+  "atoms": [],
+  "knowledge_base": [],
+  "skills_bank": [],
+  "limitations": [
+    "No new independently useful atom established; no live endpoint accessed."
+  ]
+}

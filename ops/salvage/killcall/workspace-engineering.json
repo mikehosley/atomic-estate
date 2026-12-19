@@ -1,0 +1,33 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196abd07185d3587",
+    "https://mail.google.com/mail/u/0/#all/196b3a9eb0afdac7"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-WORKSPACE-ENGINEERING-1",
+      "statement": "Separate collaborative development tools from production runtime dependencies",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196abd07185d3587",
+        "https://mail.google.com/mail/u/0/#all/196b3a9eb0afdac7"
+      ]
+    },
+    {
+      "candidate_id": "KC-WORKSPACE-ENGINEERING-2",
+      "statement": "Use code assistance for explanation and refactoring as distinct review activities",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196abd07185d3587",
+        "https://mail.google.com/mail/u/0/#all/196b3a9eb0afdac7"
+      ]
+    }
+  ],
+  "knowledge_base": [],
+  "skills_bank": [],
+  "limitations": [
+    "Screenshot body contains signature only; image recovery pending. Hosting alternatives already captured."
+  ],
+  "integration": "pending-reconciliation"
+}

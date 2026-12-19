@@ -1,0 +1,24 @@
+{
+  "job_id": "AT-NET-011",
+  "status": "UNVERIFIED",
+  "objective": "Reconcile stated operational principles with committed policy, executable behavior and verified outcomes.",
+  "checks": [
+    "Inventory rationale against existing canonical policy and runtime; reuse existing records.",
+    "Classify each principle as undocumented, documented, machine-readable, enforced, tested or live-verified with evidence.",
+    "Prioritize protection, recovery, activation and authorized monetization.",
+    "Repair bounded discrepancies and certify exact commits before reporting.",
+    "Treat conventional annual service expenditure as a hypothetical capability benchmark, not revenue or verified savings.",
+    "Distinguish owned intellectual assets from licensed or provider-dependent capabilities.",
+    "Verify routing, receipt reconciliation, credential scope, recovery and independent custody without exposing protected material."
+  ],
+  "acceptance_criteria": [
+    "Evidence-backed gap register",
+    "Verified repairs and remaining exceptions",
+    "No unsupported readiness claims"
+  ],
+  "constraints": {
+    "incremental_budget_usd": 0,
+    "protected_enterprise_changes": false,
+    "production_release": false
+  }
+}

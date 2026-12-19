@@ -1,0 +1,22 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196aafdc92097740",
+    "https://mail.google.com/mail/u/0/#all/196ab3cb72fe7a4d"
+  ],
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Verify intended recipient identity and delivery before treating an agreement as circulated",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196aafdc92097740",
+        "https://mail.google.com/mail/u/0/#all/196ab3cb72fe7a4d"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Repeated equity negotiation excluded; agreement attachment not inspected."
+  ],
+  "integration": "pending-reconciliation"
+}

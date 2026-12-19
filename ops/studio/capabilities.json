@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "authority": "mikehosley/atomic-estate",
+  "routing": "ops/message-routing/queue.json",
+  "default_policy": "deny",
+  "silos": [
+    {
+      "id": "acquisition",
+      "tools": [
+        {
+          "name": "acquisition.github.discover",
+          "silo": "acquisition",
+          "description": "Isolated beta runner capability",
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "authorization_scope": "synthetic_beta",
+          "adapter": "ops/studio/beta_runner.py",
+          "evidence": "ops/studio/test_beta_runner.py"
+        }
+      ],
+      "status": "beta_configured"
+    },
+    {
+      "id": "curriculum",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "editorial",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "audio",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "visual",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "video",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "publishing",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "commercial",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "engineering",
+      "tools": [
+        {
+          "name": "studio.echo",
+          "silo": "engineering",
+          "description": "Isolated beta runner capability",
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "authorization_scope": "synthetic_beta",
+          "adapter": "ops/studio/beta_runner.py",
+          "evidence": "ops/studio/test_beta_runner.py"
+        }
+      ],
+      "status": "beta_configured"
+    },
+    {
+      "id": "quality",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "onboarding",
+      "tools": [
+        {
+          "name": "studio.discover",
+          "silo": "onboarding",
+          "description": "Isolated beta runner capability",
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "authorization_scope": "synthetic_beta",
+          "adapter": "ops/studio/beta_runner.py",
+          "evidence": "ops/studio/test_beta_runner.py"
+        }
+      ],
+      "status": "beta_configured"
+    },
+    {
+      "id": "executive",
+      "tools": [],
+      "status": "unconfigured"
+    }
+  ],
+  "tool_contract": {
+    "required": [
+      "name",
+      "silo",
+      "description",
+      "input_schema",
+      "output_schema",
+      "authorization_scope",
+      "adapter",
+      "evidence"
+    ],
+    "invocation_requires": [
+      "authenticated_actor",
+      "canonical_task_id",
+      "idempotency_key",
+      "verified_scope"
+    ],
+    "feedback": [
+      "accepted",
+      "rejected",
+      "blocked",
+      "completed"
+    ],
+    "completion_requires": "verified_evidence"
+  },
+  "constraints": {
+    "incremental_budget_usd": 0,
+    "protected_enterprise_changes": false,
+    "production_release": false
+  }
+}

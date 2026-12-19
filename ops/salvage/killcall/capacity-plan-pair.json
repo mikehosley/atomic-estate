@@ -1,0 +1,39 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/197950294bc2e825",
+    "https://mail.google.com/mail/u/0/#all/19794f918e15cba6"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-CAP-1",
+      "bank": "knowledge-bank",
+      "statement": "Isolate project-level billing and security boundaries"
+    },
+    {
+      "candidate_id": "KC-CAP-2",
+      "bank": "knowledge-bank",
+      "statement": "Separate signaling from media processing capacity measurements"
+    },
+    {
+      "candidate_id": "KC-CAP-3",
+      "bank": "knowledge-bank",
+      "statement": "Track overlap overhead when chunking continuous audio"
+    },
+    {
+      "candidate_id": "KC-CAP-4",
+      "bank": "knowledge-bank",
+      "statement": "Account for idle storage and reserved resource charges separately"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Require measured capacity and complete unit economics before commissioning."
+    }
+  ],
+  "skills_bank": [],
+  "overlap": "Backend cost calculation already captured; do not count repeated quoted figures as new evidence.",
+  "limitations": [
+    "Historical estimates not validated; media forwarding requires appropriate media infrastructure; idle cost estimate omits possible retained charges."
+  ]
+}

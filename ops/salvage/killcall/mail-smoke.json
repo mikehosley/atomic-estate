@@ -1,0 +1,22 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196f3f0a134c6c10",
+    "https://mail.google.com/mail/u/0/#all/196f3f3fcbba6bb3"
+  ],
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Distinguish successful message delivery from authenticated application integration",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196f3f0a134c6c10",
+        "https://mail.google.com/mail/u/0/#all/196f3f3fcbba6bb3"
+      ]
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Test messages only; receipt does not prove API access."
+  ],
+  "integration": "pending-reconciliation"
+}

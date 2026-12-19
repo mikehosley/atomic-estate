@@ -9,6 +9,8 @@ All AI providers follow `ops/continuity/WORKER_CONTINUITY_CONTRACT.md` and valid
 
 ## Boot contract
 
+**Studio-only owner directive (2026-12-19):** `ops/STUDIO_OPERATING_DIRECTIVE.md` governs current work selection and verified block throughput. It supersedes unrelated project priorities below without deleting their records. Use the existing queue and claims; no parallel execution systems.
+
 Every AI worker must read these records before acting:
 1. `state/CURRENT_STATE.md`
 2. `ops/EXECUTION_QUEUE.md`
@@ -19,6 +21,7 @@ Every AI worker must read these records before acting:
 7. `ops/message-routing/BOARD.md`
 8. `ops/continuity/WORKER_CONTINUITY_CONTRACT.md`
 9. `ops/continuity/handoff.current.json`
+10. `ops/STUDIO_OPERATING_DIRECTIVE.md`
 
 Then:
 - Verify the current repository head and inspect relevant files/workflows.

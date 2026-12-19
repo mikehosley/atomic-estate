@@ -112,6 +112,9 @@ def build_report(policy: Any, raw: str, now: datetime | None = None) -> dict:
 def main() -> int:
     report=build_report(json.loads(POLICY_PATH.read_text()),EVENTS_PATH.read_text())
     report["managerial_intelligence"]=executive_metadata(report)
+    sys.path.insert(0, str(ROOT / "ops/message-routing"))
+    from communication_guard import snapshot_report
+    report["communication_guardrails"]=snapshot_report()
     rendered=json.dumps(report,indent=2,sort_keys=True)
     print(rendered)
     summary=os.environ.get("GITHUB_STEP_SUMMARY")

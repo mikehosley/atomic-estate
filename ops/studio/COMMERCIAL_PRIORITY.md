@@ -1,0 +1,3 @@
+# Commercial production priority
+
+Owner direction, 2026-12-19: English first. Mathematics remains an active product line but receives secondary discretionary production capacity. Recover and reconcile the existing production schedule and canonical lesson identities before modifying queue records; do not create a competing queue. Prioritize English lessons by verified demand, readiness, time to revenue, remaining cost and prerequisite dependencies. Preserve mathematics assets and in-flight work. Use shared portable production infrastructure; no new spending or public release authorization. Report actual accepted outputs and realized revenue separately from forecasts. Reassess allocation using evidence, not arbitrary batch limits.

@@ -1,0 +1,56 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985",
+    "https://mail.google.com/mail/u/0/#all/19646e3b4e1b4f88"
+  ],
+  "duplicate_disposition": "Second email repeats conceptual code; attachment not inspected.",
+  "atoms": [
+    {
+      "candidate_id": "KC-SIP-1",
+      "key": "signaling-parser",
+      "statement": "Use protocol-aware parsing rather than raw string assumptions",
+      "source": "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-SIP-2",
+      "key": "dialog-state",
+      "statement": "Distinguish pending transactions from established sessions",
+      "source": "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-SIP-3",
+      "key": "vendor-adapter",
+      "statement": "Bind external controls to documented vendor interfaces",
+      "source": "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-SIP-4",
+      "key": "parse-error-state",
+      "statement": "Distinguish parsing failure from a valid negative assessment",
+      "source": "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-SIP-5",
+      "key": "signaling-identity",
+      "statement": "Treat claimed signaling identities as unverified until authenticated",
+      "source": "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Commission observation and parsing before enabling external intervention.",
+      "source": "https://mail.google.com/mail/u/0/#all/19646d9f23e4b985"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Conceptual pseudocode only; hypothetical libraries and unsafe error defaults; no executable intervention copied.",
+    "Canonical integration pending."
+  ]
+}

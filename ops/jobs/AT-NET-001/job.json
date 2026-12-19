@@ -1,0 +1,34 @@
+{
+  "job_id": "AT-NET-001",
+  "objective": "Activate existing packet network incrementally",
+  "status": "PARTIAL",
+  "evidence": [
+    "ops/packets/packet.schema.json",
+    "ops/message-routing/queue.json",
+    "ops/message-routing/workers.json",
+    "ops/message-routing/ROUTING_CONTRACT.md"
+  ],
+  "observations": [
+    "Packet schema defines HUMAN intake; provider execution must use existing routing contracts.",
+    "Existing READY workflow-failure assignment preserved.",
+    "Generic AI principal is not authenticated provider identity."
+  ],
+  "next_action": "Inspect packet validator and routing tests; verify existing CI before modifying runtime.",
+  "follow_on_batches": [
+    "AT-NET-002 packet validation",
+    "AT-NET-003 routing and claims",
+    "AT-NET-004 transport",
+    "AT-NET-005 receipts",
+    "AT-NET-006 triggers",
+    "AT-NET-007 recovery",
+    "AT-NET-008 concurrency",
+    "AT-NET-009 BI",
+    "AT-NET-010 business cycle"
+  ],
+  "constraints": {
+    "incremental_budget_usd": 0,
+    "protected_enterprise_changes": false,
+    "production_release": false
+  },
+  "execution_authorized_by_record": false
+}

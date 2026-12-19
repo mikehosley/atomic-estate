@@ -1,0 +1,49 @@
+{
+  "status": "draft_review_required",
+  "title": "Why Can't You Divide by Zero?",
+  "atoms": [
+    {
+      "id": "DZ-01",
+      "statement": "Division by a nonzero number reverses multiplication.",
+      "example": "6 ÷ 2 = 3 because 2 × 3 = 6",
+      "depends": []
+    },
+    {
+      "id": "DZ-02",
+      "statement": "Zero multiplied by any real number equals zero.",
+      "example": "0 × 3 = 0",
+      "depends": []
+    },
+    {
+      "id": "DZ-03",
+      "statement": "A nonzero real number divided by zero is undefined because no real quotient satisfies the multiplication equation.",
+      "example": "6 ÷ 0 is undefined",
+      "depends": [
+        "DZ-01",
+        "DZ-02"
+      ]
+    },
+    {
+      "id": "DZ-04",
+      "statement": "Zero divided by zero is undefined because every real number satisfies the corresponding multiplication equation, so there is no unique quotient.",
+      "example": "0 × q = 0",
+      "depends": [
+        "DZ-01",
+        "DZ-02"
+      ]
+    }
+  ],
+  "assessment": {
+    "question": "Why is 8 ÷ 0 undefined?",
+    "answer": "No real number multiplied by zero equals eight."
+  },
+  "voice": {
+    "preferred": "owner existing VOICE-001",
+    "status": "asset_and_runtime_verification_required"
+  },
+  "destination": {
+    "channel_id": "UCUbgqKX56AQXunOBPEf_XxQ",
+    "privacy": "private",
+    "release_authorized": false
+  }
+}

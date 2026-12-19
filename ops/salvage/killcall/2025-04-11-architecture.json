@@ -1,0 +1,248 @@
+{
+  "status": "candidate-extraction",
+  "source_date": "2025-04-11",
+  "atoms": [
+    {
+      "candidate_id": "KC-ARCH-001",
+      "key": "relational-storage",
+      "statement": "Persist structured records with relational integrity",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-002",
+      "key": "document-storage",
+      "statement": "Persist semi-structured records independently",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-003",
+      "key": "event-broker",
+      "statement": "Decouple producers from consumers using durable messages",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-004",
+      "key": "event-trigger",
+      "statement": "Invoke processing upon arrival of an event",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-005",
+      "key": "scale-to-zero",
+      "statement": "Release compute capacity when no work exists",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-006",
+      "key": "stream-processing",
+      "statement": "Process continuous high-volume event streams",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-007",
+      "key": "feature-extraction",
+      "statement": "Transform raw observations into scoring inputs",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-008",
+      "key": "model-serving",
+      "statement": "Expose versioned prediction capability",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-009",
+      "key": "rules-engine",
+      "statement": "Evaluate explicit policies independently of prediction",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-010",
+      "key": "action-adapter",
+      "statement": "Isolate authorized external actions behind an interface",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-011",
+      "key": "api-gateway",
+      "statement": "Enforce request quotas and access policy",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-012",
+      "key": "static-frontend",
+      "statement": "Separate presentation from execution",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-013",
+      "key": "central-logging",
+      "statement": "Collect operational evidence",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-014",
+      "key": "metrics-monitoring",
+      "statement": "Observe service health and capacity",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-015",
+      "key": "actor-authentication",
+      "statement": "Verify actor identity",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-016",
+      "key": "role-authorization",
+      "statement": "Check permission before action",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-017",
+      "key": "secret-resolution",
+      "statement": "Resolve credentials outside source code",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-018",
+      "key": "container-build",
+      "statement": "Package reproducible runtime dependencies",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-019",
+      "key": "artifact-registry",
+      "statement": "Retain versioned deployable images",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-020",
+      "key": "deployment-pipeline",
+      "statement": "Test and deploy versioned services",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-021",
+      "key": "schema-validation",
+      "statement": "Reject malformed inputs",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-022",
+      "key": "retry-policy",
+      "statement": "Distinguish transient failures from invalid requests",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-023",
+      "key": "backup-recovery",
+      "statement": "Restore durable state",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-024",
+      "key": "budget-alert",
+      "statement": "Notify on resource expenditure thresholds",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "candidate_id": "KC-ARCH-025",
+      "key": "acceptance-report",
+      "statement": "Compare delivered functionality against requirements",
+      "bank": "knowledge-bank",
+      "maturity": "historical-design",
+      "integration": "pending-reconciliation",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "statement": "Prefer simpler managed runtimes before complex orchestration when requirements permit.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    },
+    {
+      "statement": "Commission modules iteratively and verify security, integration and performance before production.",
+      "source": "https://mail.google.com/mail/u/0/#all/1962671f64cca8aa"
+    }
+  ],
+  "skills_bank": [],
+  "limitations": [
+    "Historical design, not deployment evidence",
+    "Illustrative code contains placeholder authentication and scoring; not approved for execution",
+    "No credentials or original private correspondence copied",
+    "Canonical atom reconciliation pending"
+  ]
+}

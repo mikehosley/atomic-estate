@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "source": "github",
+  "eligible_for_review": [
+    "MIT",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "0BSD",
+    "CC0-1.0",
+    "Unlicense"
+  ],
+  "default": "manual_review",
+  "requirements": [
+    "verify upstream license text",
+    "pin commit",
+    "retain notices",
+    "review dependencies"
+  ],
+  "automatic_install": false
+}
