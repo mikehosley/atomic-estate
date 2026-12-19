@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "policy_id": "AT-MGMT-001-COMMUNICATION",
+  "default_deny": true,
+  "transport": "GMAIL_INTERNAL",
+  "recipient_alias": "OWNER_MAILBOX",
+  "incremental_budget_usd": 0,
+  "protected_boundary": "PRESERVE_DO_NOT_RETIRE",
+  "execution_authority": false,
+  "release_authority": false,
+  "notice_routes": {}
+}
