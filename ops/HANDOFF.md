@@ -28,7 +28,7 @@ Then:
 - For missing inputs: perform one bounded search of authorized sources, record results, then either verify and proceed or issue one blocker with the exact missing item and one owner/action. Do not repeat requests or unchanged searches.
 - Humans and AI workers use the same rules. Detailed analysis and logs stay in linked records; update existing message IDs rather than creating duplicates.
 - Bulletin notice: ops/message-routing/notices/2026-12-19-board-signal-rule.md.
-- The live board display and automatic delivery remain unimplemented; this commit establishes operating rules and the bulletin notice only.
+- The first executable board slice is now being implemented on feat/at-msg-001-control-plane: worker policy registry, zero-dependency validator, append-only event file, generated board, unit tests, and GitHub Actions validation/reconciliation. Await CI evidence before calling it operational.
 
 ## Global operating model now recorded
 
