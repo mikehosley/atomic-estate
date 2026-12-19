@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "job_id": "voice-sample-001",
+  "package_ref": "k12-english-core@0.1.0",
+  "status": "queued",
+  "retry_count": 0,
+  "max_retries": 3,
+  "generated_at": "2026-12-19T01:35:00Z",
+  "source_commit": "37e57bb51356fe45aaf8c60acefb245c0c876f4c",
+  "provider": {
+    "name": "unassigned",
+    "model_id": "pending",
+    "voice_id": "pending"
+  },
+  "source_audio": {
+    "asset_id": "sample-source-placeholder",
+    "path": "external/voice/source/sample-lesson-001.wav",
+    "storage": "external",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "output_audio": {
+    "path": "external/voice/output/sample-lesson-001.mp3",
+    "storage": "external",
+    "format": "mp3",
+    "sample_rate_hz": 44100,
+    "duration_sec": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "usage": {
+    "characters_processed": 0,
+    "cost_usd": 0.0,
+    "currency": "USD"
+  },
+  "release_approval": {
+    "approved": false,
+    "approved_by": null,
+    "approved_at": null
+  }
+}
