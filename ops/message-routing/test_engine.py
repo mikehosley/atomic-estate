@@ -61,6 +61,13 @@ class ControlPlaneTests(unittest.TestCase):
         errors=validate(q,w,[],old,[])
         self.assertTrue(any("missing matching event ACKNOWLEDGED" in x for x in errors))
 
+    def test_ledger_validation_rejects_ack_without_audit_pass(self):
+        w,q=fixture(); old=copy.deepcopy(q)
+        q["revision"]=1; q["messages"][0]["status"]="ACKNOWLEDGED"; q["messages"][0]["result_ref"]="commit:sha"
+        ack={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"ACKNOWLEDGED","occurred_at":"2026-12-19T00:12:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker","principal_id":"at-ai-worker-01","role_id":"technical_engineer","evidence":"commit:sha","evidence_ref":"commit:sha","acknowledgement":"COMPLETED"}
+        submit={"event_id":"EVT-SUBMIT-0001","event_type":"ARTIFACT_SUBMITTED","occurred_at":"2026-12-19T00:10:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker","principal_id":"at-ai-worker-01","role_id":"technical_engineer","evidence":"commit:sha","action":"submit_artifact","artifact_ref":"commit:sha","artifact_version":"v1"}
+        self.assertTrue(any("missing independent quality_auditor PASS event" in x for x in validate(q,w,[submit,ack],old,[])))
+
     def test_legal_transition_with_event_and_revision_passes(self):
         w,q=fixture()
         old=copy.deepcopy(q)
