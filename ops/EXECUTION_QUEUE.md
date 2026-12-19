@@ -41,6 +41,25 @@ The Los Angeles holding company clock remains available for approximately three 
 
 | P0 | AT-MGMT-001 | Memorialize hybrid managerial intelligence and integrate evidence-only executive metadata into existing BI | GitHub + existing Packet Validation and BI Reporting Cycle | DONE | PR #33 merged at `c15b7f536a8d8b99c8b0cecbb3d22e02ac2c5fb5`; exact-head Governance Contract Audit 50456768554 and Packet Validation 50456768555 passed. Further runtime instrumentation remains separate. |
 
+## Studio construction backlog — owner-directed focus
+
+Use the existing claim and routing mechanism before execution. This section orders existing job IDs and fills gaps; it does not grant live execution authorization. Non-Studio items above are parked for selection purposes, retaining their historical status. Check current job evidence before claiming; do not duplicate work. NOT_STARTED means queued, not necessarily dependency-ready.
+
+| Priority | ID | Action / expected outcome | Execution route / dependencies | Status | Acceptance evidence |
+|---|---|---|---|---|---|
+| P0 | AT-NET-003 | Authenticated actor binding and routing trigger isolation | Existing AT-CONT-002 and AT-MSG-001; AT-NET-002 validated | NOT_STARTED | Reject forged actors and non-production failure intake; existing routing regression suite green |
+| P0 | AT-NET-004 | Bidirectional provider transport | Existing job record; AT-NET-003 for live claims | PARTIAL | Existing job acceptance gates; no human relay or duplicate delivery |
+| P0 | AT-NET-005 | Durable receipt and acknowledgement | Existing mailbox relay; AT-NET-004 | NOT_STARTED | Replay same receipt twice; one durable acknowledgement; interrupted acknowledgement resumes |
+| P1 | AT-NET-006 | Reliable trigger and dispatch | Existing routing and workflows; AT-NET-003/005 | NOT_STARTED | Authorized dispatch succeeds; unauthorized dispatch rejected; bounded retry |
+| P1 | AT-NET-007 | Recovery and self-repair | Existing claims and handoff; AT-NET-003 | NOT_STARTED | Interrupted worker resumes or safely releases claim; exact blocker recorded |
+| P1 | AT-NET-008 | Concurrency and capacity | Existing atomic claims and capacity governor; AT-NET-003/007 | NOT_STARTED | Concurrent workers cannot double claim; bounded workload and backoff tested |
+| P0 | AT-NET-009 | Verified Studio block throughput and health metrics | Existing BI cycle; Studio operating directive; no live transport dependency for fixture tests | NOT_STARTED | Unique verified blocks counted once per 04:00/16:00 window; unknown evidence excluded; autonomy, recovery and friction derived only from recorded evidence; tests green |
+| P1 | AT-NET-010 | End-to-end business cycle and Virtual Studio Desk | Existing AT-MSG-001 and AT-STUDIO-001; AT-NET-004/005/006/009 | NOT_STARTED | One authorized request traced to verified output or explicit failure; desk uses canonical state |
+| P2 | AT-STUDIO-002 | Tool onboarding and retention | Existing connection registry and worker continuity contract; reconcile existing inventory first | NOT_STARTED | Tool admission, scope, capability test, failure recovery and retirement criteria documented and tested without new spending |
+| P2 | AT-STUDIO-003 | Institutional knowledge and quality review | Existing continuity and promotion gates; reconcile existing tests first | NOT_STARTED | Reusable verified procedure linked to a completed block; independent review rejects unsupported completion |
+
+Queue replenishment: at each existing reporting cycle, reconcile completed and blocked items, identify distinct eligible gaps from observed Studio failures, and maintain at least three independently actionable blocks where dependencies permit. Never fabricate readiness to meet this target. Prioritize AT-NET-009 fixture implementation and AT-NET-003 hardening in separate claims; continue existing AT-NET-004 relay within its authorized scope.
+
 ## Superseded / stale item handling
 
 - **W1-VERIFY-001:** User reports this as superseded and a prior example of stale state persisting in another assistant's history. Treat it as **SUPERSEDED / NOT ACTIVE** for operational reporting. The exact replacement ID is not yet verified here; reconcile against repository evidence before recording a replacement link. Do not reopen it from conversation history alone.
