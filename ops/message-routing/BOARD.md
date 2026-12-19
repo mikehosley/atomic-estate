@@ -11,6 +11,48 @@
 - A message may be displayed as Markdown or stored as JSON. These are two forms of the same message. They must share one message identifier and one status.
 - Work instructions and company decisions stay in their authoritative project files. A message points to those files instead of making another copy.
 
+## Front page: signal over volume
+
+The board is an action and decision interface, not a transcript archive.
+
+**Every active message must answer five things:** owner, requested action, current status, next step, and evidence or exact blocker. Keep the visible summary short; put detailed instructions, analysis, logs, and history in linked task files.
+
+### What belongs on the board
+- A new instruction requiring action or a decision.
+- A material status change, approval request, blocker, failure, or verified completion.
+- A handoff that changes ownership or the next action.
+
+### What does not belong on the board
+- Repeated acknowledgements, conversational back-and-forth, copied project documents, raw logs, speculative updates, or routine progress that changes no decision or next action.
+- Do not post the same request as a new message. Update the existing message ID.
+
+### Required message shape
+1. **Owner / recipient** — one accountable actor; name supporting parties only when necessary.
+2. **Action** — one verb-led, testable next action.
+3. **Status** — one current state, not a narrative.
+4. **Next step** — one action and its responsible actor.
+5. **Evidence / blocker** — a durable link, or the exact missing capability/input/approval and the one action that would clear it.
+
+Use a short subject. Put background and detailed steps in the linked task record. One message should not bundle unrelated work.
+
+### Blocker rule: no waiting loops
+When an input, permission, or dependency is missing:
+1. Search the authorized connected sources and repositories once, using recorded access boundaries.
+2. Record exactly what was searched, when, and what was found or not found.
+3. If found, verify it and continue execution.
+4. If not found or access is denied, mark **BLOCKED** and state the exact missing item, the access/acquisition action required, and who owns that action.
+5. Do not ask for the same input again unless new evidence changes the request. Do not poll or repeat a failed route without a changed condition.
+6. After one clear blocker notice, stop. Resume only when the input, permission, or decision changes.
+
+A blocked item is not a reason to keep posting status messages. It stays as one open message with its evidence and next action.
+
+### Board hygiene and reading order
+- Show, in order: decisions/approvals needed; active blockers; actions due next; verified completions.
+- Keep completed messages out of the active view. Retain their evidence and history in the canonical record.
+- Consolidate multiple updates into the existing message. Post only when the owner, action, status, next step, or evidence materially changes.
+- Every AI worker reads this front page and the active queue before posting. Humans use the same rules.
+- The queue and linked task records remain authoritative. This Markdown page is the board's operating rule, not a second task database.
+
 ## The three business clocks
 
 1. **Publishing clock — Eastern Time:** New York and Detroit. Owns editorial direction, publishing priorities, studio instructions, YouTube release priorities, and acceptance of publishing deliverables.
