@@ -112,7 +112,37 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   changed=queue!=old_queue
   if rev!=old_queue.get("revision",0)+(1 if changed else 0): errors.append("revision must increment exactly once for changed queue")
  return errors
-def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None,role_id=None):
+def require_independent_quality_pass(events,message_id,completion_evidence,completion_version=None):
+ submissions=[e for e in events if e.get("message_id")==message_id and e.get("action")=="submit_artifact"]
+ if not submissions:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: no submit_artifact event")
+ submission=max(submissions,key=lambda e:e.get("occurred_at",e.get("timestamp","")))
+ submit_time=submission.get("occurred_at",submission.get("timestamp",""))
+ submit_role=submission.get("role_id")
+ artifact_ref=submission.get("artifact_ref") or submission.get("evidence_ref") or submission.get("commit_sha")
+ artifact_version=submission.get("artifact_version") or submission.get("commit_sha")
+ if not artifact_ref and not artifact_version:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: submission lacks artifact/version reference")
+ try:
+  submit_dt=dt.datetime.fromisoformat(submit_time.replace("Z","+00:00"))
+ except (ValueError,AttributeError):
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: submission timestamp is invalid")
+ passes=[]
+ for event in events:
+  if event.get("message_id")!=message_id or event.get("action")!="audit_pass": continue
+  audit_time=event.get("occurred_at",event.get("timestamp",""))
+  try: audit_dt=dt.datetime.fromisoformat(audit_time.replace("Z","+00:00"))
+  except (ValueError,AttributeError): continue
+  audit_ref=event.get("artifact_ref") or event.get("evidence_ref") or event.get("commit_sha")
+  audit_version=event.get("artifact_version") or event.get("commit_sha")
+  same_ref=(audit_ref==artifact_ref) if artifact_ref else True
+  same_version=(audit_version==artifact_version) if artifact_version else True
+  if event.get("role_id")=="quality_auditor" and event.get("verdict","PASS")=="PASS" and event.get("role_id")!=submit_role and audit_dt>=submit_dt and same_ref and same_version:
+   passes.append(event)
+ if not passes:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}")
+ return max(passes,key=lambda e:e.get("occurred_at",e.get("timestamp","")))
+def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None,role_id=None,events=None,artifact_version=None):
  if queue.get("revision")!=expected_revision: raise ValueError(f"stale queue version: expected {expected_revision}, current {queue.get('revision')}")
  registry={w["worker_id"]:w for w in workers.get("workers",[])}
  principal=registry.get(actor)
@@ -142,6 +172,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
   message["attempt_count"]+=1
  if target=="ACKNOWLEDGED":
   if not evidence_ref: raise ValueError("completion requires durable evidence_ref")
+  require_independent_quality_pass(events or [],message_id,evidence_ref,artifact_version)
   message["result_ref"]=evidence_ref
  if target in {"RETRY_WAIT","FAILED","DEAD_LETTER"}:
   if not evidence_ref: raise ValueError("failure/retry requires error evidence reference")
