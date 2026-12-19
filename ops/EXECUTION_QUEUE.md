@@ -39,7 +39,7 @@ The Los Angeles holding company clock remains available for approximately three 
 
 | P1 | AT-PROV-001 | Enforce exact curriculum package identity resolution from voice manifests | GitHub + GitHub Actions | DONE | Validator 13951e74d1f200b4103241a167c3e51709c3d1a6; tests 18888567a0d99ba4770fa36e666177a69087e033; workflow e2d5dae556adcdbffd39ecfdd3f2add62c6b758e; Cross-Pipeline Provenance run 50426487477 SUCCESS (compile, 4 unit tests, live manifest link check) |
 
-| P0 | AT-MGMT-001 | Memorialize hybrid managerial intelligence and integrate evidence-only executive metadata into existing BI | GitHub + existing Packet Validation and BI Reporting Cycle | IN_PROGRESS | Policy, standard, report projection and tests; require exact-head CI before promotion; further runtime instrumentation remains separate |
+| P0 | AT-MGMT-001 | Memorialize hybrid managerial intelligence and integrate evidence-only executive metadata into existing BI | GitHub + existing Packet Validation and BI Reporting Cycle | DONE | PR #33 merged at `c15b7f536a8d8b99c8b0cecbb3d22e02ac2c5fb5`; exact-head Governance Contract Audit 50456768554 and Packet Validation 50456768555 passed. Further runtime instrumentation remains separate. |
 
 ## Superseded / stale item handling
 
