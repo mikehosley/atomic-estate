@@ -1,7 +1,7 @@
 {
   "contract_id": "AT-CONT-002",
   "schema_version": "1.0.0",
-  "status": "IN_PROGRESS",
+  "status": "COMPLETE",
   "task_id": "AT-CONT-002",
   "owner": "Atomic Taxonomy operator",
   "worker": {
@@ -9,11 +9,11 @@
     "session_label": "continuity-contract-bootstrap"
   },
   "repository": "mikehosley/atomic-estate",
-  "branch": "feat/at-cont-002-identity-claims",
-  "source_commit": "1143e688ccc25afbf7ed4ad4a6e25dd171f646d0",
+  "branch": "main",
+  "source_commit": "de62c0096502150bb99fbf46e604229f3bd02eae",
   "started_at": "2026-12-19T05:19:39Z",
-  "updated_at": "2026-12-19T20:00:00+07:00",
-  "stop_point": "AT-CONT-002 v1.0.0 merged into main; baseline contract is active.",
+  "updated_at": "2026-12-19T20:30:00+07:00",
+  "stop_point": "AT-CONT-002 and AT-OPS-001 foundation increments are merged into main; the next active task is AT-CONT-003 authenticated runtime actor binding.",
   "completed": [
     "Read five canonical continuity records and connection registry.",
     "Verified AT-MSG-001 runtime commit states authenticated actor binding is still next.",
@@ -22,13 +22,16 @@
     "Continuity-specific GitHub Actions run 50448233169 passed packet validation and unit tests.",
     "Integrated Governance Contract Audit run 50448263934 passed governance checks, handoff validation, and continuity tests.",
     "Merged PR #31 after explicit Owner authorization; merge commit 1143e688ccc25afbf7ed4ad4a6e25dd171f646d0.",
-    "Verified Governance Contract Audit run 50450682621 passed on the exact PR head."
+    "Verified Governance Contract Audit run 50450682621 passed on the exact PR head.",
+    "PR #30 merged into main at de62c0096502150bb99fbf46e604229f3bd02eae after explicit Owner authorization; Packet Validation run 50451566631 passed on exact pre-merge head 991c29856b4bcbe6e6b10510890ec68f260f6669."
   ],
   "remaining": [
-    "Implement authenticated worker identity and atomic/concurrent task-claim controls as a separately scoped follow-up."
+    "Implement AT-CONT-003 authenticated runtime actor binding from a verifiable runtime identity source; do not trust self-reported worker labels.",
+    "After AT-CONT-003, implement AT-CONT-004 machine-enforced task leases and atomic collision prevention.",
+    "Then define formal, versioned Compendium surface API contracts under AT-SURFACE-API-001; architecture remains PROPOSED until separately approved."
   ],
   "blockers": [],
-  "next_action": "Implement authenticated worker identity and collision-safe atomic task claims on feat/at-cont-002-identity-claims.",
+  "next_action": "Implement AT-CONT-003: identify and verify the runtime-authenticated initiating actor, define the trust boundary, bind actor/provider/session identity, add fail-closed spoofing/missing/mismatch tests, and validate through CI.",
   "evidence": [
     "main@ac7a839ca99eba05120bef493f8184501252c82f",
     "ops/HANDOFF.md",
@@ -37,7 +40,10 @@
     "ops/EXECUTION_QUEUE.md",
     "https://github.com/mikehosley/atomic-estate/pull/31",
     "https://github.com/mikehosley/atomic-estate/commit/1143e688ccc25afbf7ed4ad4a6e25dd171f646d0",
-    "https://github.com/mikehosley/atomic-estate/actions/runs/50450682621"
+    "https://github.com/mikehosley/atomic-estate/actions/runs/50450682621",
+    "https://github.com/mikehosley/atomic-estate/pull/30",
+    "https://github.com/mikehosley/atomic-estate/commit/de62c0096502150bb99fbf46e604229f3bd02eae",
+    "https://github.com/mikehosley/atomic-estate/actions/runs/50451566631"
   ],
   "intended_output": "Close the remaining AT-CONT-002 identity and concurrency-control gaps with schema, validator, tests, and CI evidence."
 }
