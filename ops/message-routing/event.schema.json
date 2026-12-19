@@ -97,6 +97,20 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 1024
+    },
+    "action_class": {
+      "type": "string",
+      "enum": [
+        "SPENDING",
+        "BUDGET_APPROVAL",
+        "PURCHASE",
+        "HIRING",
+        "LEGAL_COMMITMENT",
+        "PERMISSION_CHANGE",
+        "PRODUCTION_RELEASE",
+        "IRREVERSIBLE_ACTION",
+        "ASSETOS_CHANGE"
+      ]
     }
   },
   "allOf": [
