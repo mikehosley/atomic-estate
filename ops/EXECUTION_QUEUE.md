@@ -91,3 +91,10 @@ When an item is completed:
 5. Rewrite `ops/HANDOFF.md` with the next executable action.
 
 When blocked, state the exact missing capability, permission, input, or decision. Do not disguise a human authorization requirement as technical completion.
+
+
+### Owner-directed iterative enterprise improvement — 2026-12-19
+
+Apply to existing AT-ORG-001/002/006 and AT-STUDIO-003; no parallel runtime queue. The current owner-directed recovery and ground-up architecture reconciliation take precedence over new Studio construction, without bypassing existing authorized transport duties or claim gates. GitHub is the operating authority for iterative improvements: record rationale, affected capability, implementation disposition, acceptance evidence and unresolved blockers. Reconcile existing jobs rather than duplicate them.
+
+Governing records: [exhaustive recovery](salvage/EXHAUSTION_PASS.md), [enterprise scope](salvage/ENTERPRISE_SCOPE.md), [enterprise retooling](salvage/ENTERPRISE_RETOOLING.md), [ground-up reconstruction](salvage/GROUND_UP_RECONSTRUCTION.md), [strategic adaptability](salvage/STRATEGIC_ADAPTABILITY.md). Product streams, production streams and audiences must be independently recomposable; preserve unaffected verified capabilities. Status: policy recorded, source exhaustion and architecture compliance not yet verified. Acceptance: source coverage, canonical capability mappings, tested affected implementations, and evidence of change cost/lead time and regression scope. Preserve existing protected boundaries.
