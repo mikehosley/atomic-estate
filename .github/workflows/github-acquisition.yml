@@ -27,3 +27,7 @@ jobs:
 
       - name: Execute repository dogfood fixture
         run: python3 ops/studio/beta_smoke.py
+
+      - name: Execute live public Studio supply discovery
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: python3 ops/acquisition/studio_supply.py
