@@ -91,3 +91,10 @@ This register records durable operating decisions. Add new entries; do not silen
 ## Change control
 
 Append new decisions below with a unique ID, status, date, decision, rationale, supersedes/superseded-by links, and implementation consequences. Do not change the meaning of an active decision without a superseding entry.
+
+## DEC-AT-010 — Hybrid managerial intelligence and protected beneficiary value
+
+- **Status:** ACTIVE; owner-directed, 2026-12-19.
+- **Decision:** Adopt AT-MGMT-001 as an extension of the global operating model: programmable management, competitive independent deliberation, cooperative authorized execution, human acceleration and teachable metadata, founder legacy, family succession, humanity and client benefit, protected substrate and multigenerational stewardship.
+- **Rationale:** Remove avoidable serial communication and administrative bottlenecks while preserving ultimate human authority and evidence-based oversight.
+- **Consequences:** Integrate the machine-readable policy and executive metadata into existing BI and report cycles. No new board, financial authorization, public disclosure of private succession records or AssetOS changes. Runtime capabilities beyond the initial reporting slice require separate verification.
