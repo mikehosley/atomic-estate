@@ -1,0 +1,163 @@
+{
+  "schema": "USAS-001-ALTERNATE-SOURCE-REGISTER-1.0",
+  "validation_id": "MATH-VALIDATION-001",
+  "selection_rule": "Use the exact selected edition where possible. A later or revised edition is an alternate candidate, not an automatic substitute. Preserve source identity and edition metadata.",
+  "providers": [
+    {
+      "provider": "Wilbour Hall",
+      "provider_type": "curated digitized mathematics library",
+      "base_url": "https://wilbourhall.org/",
+      "notes": "Maintainer states that Heath scans were repaired against multiple copies and local-library scans. Verify exact edition from title pages and inspect completeness before use."
+    },
+    {
+      "provider": "Zenodo",
+      "provider_type": "research repository",
+      "base_url": "https://zenodo.org/",
+      "notes": "Repository record exposes a 69.1 MB PDF for Heath Volume I; use its record-level metadata and file checksum as acquisition evidence."
+    },
+    {
+      "provider": "Google Books",
+      "provider_type": "digitized library platform",
+      "base_url": "https://books.google.com/",
+      "notes": "Full-view records provide bibliographic metadata, TOC/index evidence and an alternate retrieval route where a lawful PDF download is offered by the platform. Do not scrape page images or bypass access controls."
+    }
+  ],
+  "alternate_items": [
+    {
+      "alternate_id": "HEATH-1908-VOL-I-WILBOUR",
+      "work": "The Thirteen Books of Euclid's Elements",
+      "volume": "I",
+      "edition_year": 1908,
+      "provider": "Wilbour Hall",
+      "file_url": "https://www.wilbourhall.org/pdfs/heath_euclid_i.pdf",
+      "evidence_url": "https://www.wilbourhall.org/pdfs/heath_euclid_i.pdf",
+      "verification": "Search-indexed PDF title page identifies Volume I, Introduction and Books I-II, Cambridge 1908.",
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "alternate direct PDF route for selected Heath Volume I"
+    },
+    {
+      "alternate_id": "HEATH-1908-VOL-II-WILBOUR",
+      "work": "The Thirteen Books of Euclid's Elements",
+      "volume": "II",
+      "edition_year": 1908,
+      "provider": "Wilbour Hall",
+      "file_url": "https://www.wilbourhall.org/pdfs/Heath_Euclid_II.pdf",
+      "evidence_url": "https://www.wilbourhall.org/pdfs/Heath_Euclid_II.pdf",
+      "verification": "Search-indexed PDF title page identifies Volume II, Books III-IX, Cambridge 1908.",
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "alternate direct PDF route for selected Heath Volume II"
+    },
+    {
+      "alternate_id": "HEATH-1908-VOL-III-WILBOUR",
+      "work": "The Thirteen Books of Euclid's Elements",
+      "volume": "III",
+      "edition_year": 1908,
+      "provider": "Wilbour Hall",
+      "file_url": "https://www.wilbourhall.org/pdfs/Heath_Euclid_III.pdf",
+      "evidence_url": "https://www.wilbourhall.org/pdfs/Heath_Euclid_III.pdf",
+      "verification": "Search-indexed PDF title page identifies Volume III, Books X-XIII and Appendix, Cambridge 1908.",
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "alternate direct PDF route for selected Heath Volume III"
+    },
+    {
+      "alternate_id": "HEATH-1908-VOL-I-ZENODO",
+      "work": "The Thirteen Books of the Elements",
+      "volume": "I",
+      "edition_year": 1908,
+      "provider": "Zenodo",
+      "record_url": "https://zenodo.org/records/5983970",
+      "file_name": "Euclid_Elements_Book_I_IIa.pdf",
+      "file_size_bytes": 69100000,
+      "provider_md5": "63179e56ec951c6dc880106e4e39d318",
+      "verification": "Zenodo record lists 69.1 MB PDF. MD5 is provider-supplied and must not be substituted for locally computed SHA-256.",
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "independent alternate for Heath Volume I; compare scan quality against Wilbour Hall and selected IA item"
+    },
+    {
+      "alternate_id": "WALSH-1894-ELEMENTARY-GOOGLE",
+      "work": "An Elementary Arithmetic",
+      "author": "John Henry Walsh",
+      "publisher": "D.C. Heath",
+      "edition_year": 1894,
+      "provider": "Google Books",
+      "record_url": "https://books.google.com/books/about/An_Elementary_Arithmetic.html?id=OHz-dJKlweMC",
+      "google_books_id": "OHz-dJKlweMC",
+      "page_count": 212,
+      "features": [
+        "full-view edition listed",
+        "table of contents",
+        "index"
+      ],
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "alternate full-view route for selected Walsh Elementary Arithmetic"
+    },
+    {
+      "alternate_id": "WALSH-1893-INTERMEDIATE-GOOGLE",
+      "work": "Intermediate Arithmetic: Including Exercises in Solving Simple Algebraic Equations Containing One Unknown Quantity",
+      "author": "John Henry Walsh",
+      "publisher": "D.C. Heath & Company",
+      "edition_year": 1893,
+      "provider": "Google Books",
+      "record_url": "https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC",
+      "google_books_id": "oG_Snwr2qakC",
+      "page_count": 458,
+      "features": [
+        "full-view edition listed",
+        "table of contents",
+        "index"
+      ],
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "alternate full-view route for selected Walsh Intermediate Arithmetic"
+    },
+    {
+      "alternate_id": "WALSH-1900-PRIMARY-GOOGLE",
+      "work": "Mathematics for Common Schools: A Primary Arithmetic",
+      "author": "John Henry Walsh",
+      "publisher": "D.C. Heath & Company",
+      "edition_year": 1900,
+      "provider": "Google Books",
+      "record_url": "https://books.google.com/books?hl=en&id=QLQXAAAAIAAJ",
+      "google_books_id": "QLQXAAAAIAAJ",
+      "features": [
+        "title page",
+        "table of contents",
+        "index",
+        "full-view alternate editions listed"
+      ],
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "later-edition fallback candidate for selected 1895 A Primary Arithmetic; do not substitute until contents and edition lineage are compared"
+    },
+    {
+      "alternate_id": "WALSH-1895-MANUAL-GOOGLE",
+      "work": "Mathematics for Common Schools: A Manual for Teachings, Including Definitions, Principles, and Rules and Solutions of the More Difficult Problems",
+      "author": "John Henry Walsh",
+      "publisher": "D.C. Heath & Company",
+      "edition_year": 1895,
+      "provider": "Google Books",
+      "record_url": "https://books.google.com/books?hl=en&id=645JAAAAIAAJ",
+      "google_books_id": "645JAAAAIAAJ",
+      "page_count": 312,
+      "features": [
+        "title page",
+        "table of contents",
+        "index",
+        "supplement"
+      ],
+      "rights_state": "provisional_public_domain_candidate",
+      "role": "supplemental teacher/reference source; not a replacement for the pupil-facing primary arithmetic"
+    }
+  ],
+  "network_attempts": {
+    "container_dns": "failed_temporarily_unavailable_name_resolution",
+    "wilbourhall_pdf_download": "not_completed",
+    "google_books_pdf_download": "not_completed",
+    "web_search_verification": "completed"
+  },
+  "hard_stops": [
+    "No alternate source is acquired until its bytes are downloaded and locally verified.",
+    "Do not claim Google Books full-view metadata proves PDF download availability.",
+    "Do not substitute the 1900 Walsh primary arithmetic for the 1895 selected edition until title-page, contents and lineage comparison is complete.",
+    "Do not use provider MD5 in place of a locally computed SHA-256.",
+    "Keep all scans, OCR and source archives in private storage."
+  ]
+}

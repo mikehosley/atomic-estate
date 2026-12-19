@@ -1,0 +1,130 @@
+{
+  "schema": "USAS-001-SOURCE-ROUTE-REGISTER-1.0",
+  "validation_id": "MATH-VALIDATION-001",
+  "status": "discovered_routes_pending_private_download",
+  "heath_1908": {
+    "work": "The Thirteen Books of Euclid's Elements",
+    "translator": "Thomas Little Heath",
+    "publisher": "Cambridge, The University Press",
+    "edition_year": 1908,
+    "source_route": "Wikimedia Commons original file download via Commons API",
+    "volumes": [
+      {
+        "volume": "I",
+        "contents": "Introduction and Books I-II",
+        "commons_file_title": "File:The thirteen books of Euclid's Elements Volume I.pdf",
+        "file_page": "https://commons.wikimedia.org/wiki/File:The_thirteen_books_of_Euclid%27s_Elements_Volume_I.pdf",
+        "wikisource_file_page": "https://en.wikisource.org/wiki/File:The_thirteen_books_of_Euclid%27s_Elements_Volume_I.pdf",
+        "listed_pages": 456,
+        "listed_bytes": 8050000,
+        "ia_identifier": "thirteenbookseu00heibgoog",
+        "rights_evidence": "Public Domain Mark 1.0 on Commons file record; verify API extmetadata and source edition before promotion",
+        "state": "discovered"
+      },
+      {
+        "volume": "II",
+        "contents": "Books III-IX",
+        "commons_file_title": "File:The thirteen books of Euclid's Elements Volume II.pdf",
+        "file_page": "https://commons.wikimedia.org/wiki/File:The_thirteen_books_of_Euclid%27s_Elements_Volume_II.pdf",
+        "wikisource_file_page": "https://en.wikisource.org/wiki/File:The_thirteen_books_of_Euclid%27s_Elements_Volume_II.pdf",
+        "listed_pages": 575,
+        "listed_bytes": 8580000,
+        "ia_identifier": "thirteenbookseu01heibgoog",
+        "rights_evidence": "Public Domain Mark 1.0 on Commons file record; verify API extmetadata and source edition before promotion",
+        "state": "discovered"
+      },
+      {
+        "volume": "III",
+        "contents": "Books X-XIII and Appendix",
+        "commons_file_title": "File:The thirteen books of Euclid's Elements Volume III.pdf",
+        "file_page": "https://commons.wikimedia.org/wiki/File:The_thirteen_books_of_Euclid%27s_Elements_Volume_III.pdf",
+        "listed_pages": 449,
+        "listed_bytes": 16000000,
+        "rights_evidence": "Commons category lists the exact PDF; fetch individual file page/API metadata and verify license before download",
+        "state": "discovered"
+      }
+    ],
+    "bibliographic_control": "https://openlibrary.org/books/OL7010624M/The_thirteen_books_of_Euclid%27s_Elements",
+    "cross_check": "https://www.maths.tcd.ie/~dwilkins/Courses/MA232A/tmp/EditionsOfEuclid.php"
+  },
+  "walsh": {
+    "author": "John Henry Walsh",
+    "selected_items": [
+      {
+        "title": "A Primary Arithmetic",
+        "year": 1895,
+        "ia_identifier": "aprimaryarithme00walsgoog",
+        "ndl_record": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/aprimaryarithme00walsgoog",
+        "alternate_ia_catalogue_record": "https://www.ndl.iitkgp.ac.in/ch_document/internet_archive/ia_books/aprimaryarithme01walsgoog",
+        "state": "discovered_exact_edition_download_not_verified"
+      },
+      {
+        "title": "An Elementary Arithmetic",
+        "year": 1894,
+        "ia_identifier": "anelementaryari02walsgoog",
+        "google_books_record": "https://books.google.com/books/about/An_Elementary_Arithmetic.html?id=OHz-dJKlweMC",
+        "features": [
+          "title page",
+          "table of contents",
+          "index",
+          "212 pages"
+        ],
+        "state": "discovered_full_view_download_control_only"
+      },
+      {
+        "title": "Intermediate Arithmetic: Including Exercises in Solving Simple Algebraic Equations Containing One Unknown Quantity",
+        "year": 1893,
+        "ia_identifier": "intermediateari01walsgoog",
+        "google_books_record": "https://books.google.com/books/about/Intermediate_Arithmetic.html?id=oG_Snwr2qakC",
+        "features": [
+          "table of contents",
+          "index",
+          "458 pages"
+        ],
+        "state": "discovered_full_view_download_control_only"
+      }
+    ],
+    "supplemental_candidates": [
+      {
+        "title": "Mathematics for Common Schools: A Manual for Teachings",
+        "year": 1895,
+        "google_books_record": "https://books.google.com/books?hl=en&id=645JAAAAIAAJ",
+        "features": [
+          "title page",
+          "table of contents",
+          "index",
+          "312 pages"
+        ],
+        "role": "teacher/reference supplement"
+      },
+      {
+        "title": "Mathematics for Common Schools: A primary arithmetic",
+        "year": 1900,
+        "google_books_record": "https://books.google.com/books?hl=en&id=QLQXAAAAIAAJ",
+        "features": [
+          "title page",
+          "table of contents",
+          "index"
+        ],
+        "role": "later-edition fallback only; not equivalent to 1895 until compared"
+      },
+      {
+        "title": "Mathematics for Common Schools, Part 1",
+        "year": 1899,
+        "google_books_record": "https://books.google.com/books?hl=en&id=y8c2AAAAMAAJ",
+        "features": [
+          "title page",
+          "table of contents",
+          "index"
+        ],
+        "role": "later-edition fallback only"
+      }
+    ]
+  },
+  "discovery_only_source_library": {
+    "role": "discovery, TOC/index/passage research and provenance navigation",
+    "policy": "Do not bulk acquire its OCR/translations or crawl its pages for commercial Atomic Estate TDM without license. Follow each book's provenance to the original holding institution and verify that institution's license.",
+    "terms": "https://sourcelibrary.org/llms.txt",
+    "faq": "https://sourcelibrary.org/about/faq"
+  }
+}
