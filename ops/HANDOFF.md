@@ -1,7 +1,7 @@
 # Atomic Taxonomy — Worker Handoff
 
 **Last handoff update:** 2026-12-19  
-**Current phase:** Real Curriculum Payload discovery and ingestion; the live shared board remains queued, not active.
+**Current phase:** AT-MSG-001 controlled message board implementation; AT-CURR-PAYLOAD-001 remains parked as BLOCKED.
 
 ## Boot contract
 
