@@ -4,38 +4,150 @@
   "title": "Atomic Taxonomy Message Routing Event",
   "type": "object",
   "additionalProperties": false,
-  "required": ["event_id", "event_type", "occurred_at", "message_id", "actor"],
+  "required": [
+    "event_id",
+    "event_type",
+    "occurred_at",
+    "message_id",
+    "actor"
+  ],
   "properties": {
-    "event_id": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9._:-]{7,127}$" },
-    "event_type": {
-      "enum": ["ENQUEUED", "LEASED", "ACKNOWLEDGED", "RETRY_SCHEDULED", "FAILED", "DEAD_LETTERED", "CANCELLED", "LEASE_EXPIRED"]
+    "event_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9._:-]{7,127}$"
     },
-    "occurred_at": { "type": "string", "format": "date-time" },
-    "message_id": { "type": "string", "minLength": 8, "maxLength": 128 },
-    "actor": { "type": "string", "minLength": 1, "maxLength": 128 },
-    "attempt": { "type": "integer", "minimum": 0 },
-    "acknowledgement": { "enum": ["ACCEPTED", "COMPLETED", "REJECTED"] },
-    "retry_at": { "type": "string", "format": "date-time" },
-    "error_code": { "type": "string", "minLength": 1, "maxLength": 128 },
-    "error_summary": { "type": "string", "minLength": 1, "maxLength": 2000 },
-    "evidence_ref": { "type": "string", "minLength": 1, "maxLength": 512 }
+    "event_type": {
+      "enum": [
+        "ENQUEUED",
+        "LEASED",
+        "ACKNOWLEDGED",
+        "RETRY_SCHEDULED",
+        "FAILED",
+        "DEAD_LETTERED",
+        "CANCELLED",
+        "LEASE_EXPIRED",
+        "RETRY_RELEASED"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "message_id": {
+      "type": "string",
+      "minLength": 8,
+      "maxLength": 128
+    },
+    "actor": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "acknowledgement": {
+      "enum": [
+        "ACCEPTED",
+        "COMPLETED",
+        "REJECTED"
+      ]
+    },
+    "retry_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "error_code": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "error_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "evidence_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    }
   },
   "allOf": [
     {
-      "if": { "properties": { "event_type": { "const": "ACKNOWLEDGED" } }, "required": ["event_type"] },
-      "then": { "required": ["acknowledgement", "evidence_ref"] }
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ACKNOWLEDGED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "acknowledgement",
+          "evidence_ref"
+        ]
+      }
     },
     {
-      "if": { "properties": { "event_type": { "const": "RETRY_SCHEDULED" } }, "required": ["event_type"] },
-      "then": { "required": ["attempt", "retry_at", "error_code"] }
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "RETRY_SCHEDULED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "attempt",
+          "retry_at",
+          "error_code"
+        ]
+      }
     },
     {
-      "if": { "properties": { "event_type": { "const": "FAILED" } }, "required": ["event_type"] },
-      "then": { "required": ["attempt", "error_code", "error_summary"] }
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "FAILED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "attempt",
+          "error_code",
+          "error_summary"
+        ]
+      }
     },
     {
-      "if": { "properties": { "event_type": { "const": "DEAD_LETTERED" } }, "required": ["error_code", "evidence_ref"] },
-      "then": { "required": ["attempt"] }
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "DEAD_LETTERED"
+          }
+        },
+        "required": [
+          "error_code",
+          "evidence_ref"
+        ]
+      },
+      "then": {
+        "required": [
+          "attempt"
+        ]
+      }
     }
   ]
 }
