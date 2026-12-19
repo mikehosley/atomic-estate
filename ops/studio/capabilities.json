@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0.0",
+  "authority": "mikehosley/atomic-estate",
+  "routing": "ops/message-routing/queue.json",
+  "default_policy": "deny",
+  "silos": [
+    {
+      "id": "acquisition",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "curriculum",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "editorial",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "audio",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "visual",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "video",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "publishing",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "commercial",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "engineering",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "quality",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "onboarding",
+      "tools": [],
+      "status": "unconfigured"
+    },
+    {
+      "id": "executive",
+      "tools": [],
+      "status": "unconfigured"
+    }
+  ],
+  "tool_contract": {
+    "required": [
+      "name",
+      "silo",
+      "description",
+      "input_schema",
+      "output_schema",
+      "authorization_scope",
+      "adapter",
+      "evidence"
+    ],
+    "invocation_requires": [
+      "authenticated_actor",
+      "canonical_task_id",
+      "idempotency_key",
+      "verified_scope"
+    ],
+    "feedback": [
+      "accepted",
+      "rejected",
+      "blocked",
+      "completed"
+    ],
+    "completion_requires": "verified_evidence"
+  },
+  "constraints": {
+    "incremental_budget_usd": 0,
+    "protected_enterprise_changes": false,
+    "production_release": false
+  }
+}
