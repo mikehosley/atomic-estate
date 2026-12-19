@@ -79,11 +79,20 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   if eid in event_ids: errors.append(f"duplicate event_id: {eid}")
   event_ids.add(eid)
   et=event.get("event_type")
+  if et=="ARTIFACT_SUBMITTED" and event.get("action")!="submit_artifact": errors.append(f"{eid}: ARTIFACT_SUBMITTED requires submit_artifact action")
+  if et=="QUALITY_AUDIT_PASSED" and (event.get("action")!="audit_pass" or event.get("verdict")!="PASS" or event.get("role_id")!="quality_auditor"): errors.append(f"{eid}: QUALITY_AUDIT_PASSED requires quality_auditor audit_pass PASS")
   if et not in {"ENQUEUED","LEASED","ACKNOWLEDGED","RETRY_SCHEDULED","RETRY_RELEASED","FAILED","DEAD_LETTERED","CANCELLED"}: errors.append(f"{eid}: invalid event_type")
   actor=registry.get(event.get("actor"),{})
+  principal_id=event.get("principal_id"); role_id=event.get("role_id")
+  identities={p["principal_id"]:p for p in workers.get("principals",[])}
+  identity=identities.get(principal_id,{})
+  if not principal_id or not role_id or not event.get("evidence"): errors.append(f"{eid}: principal_id, role_id, and evidence are required")
+  if not identity or identity.get("status")!="active" or role_id not in identity.get("allowed_roles",[]): errors.append(f"{eid}: principal is not authorized for role_id")
+  if event.get("actor")=="operator" and principal_id!="mike-hosley": errors.append(f"{eid}: operator principal mismatch")
+  if event.get("actor")=="ai-worker" and principal_id!="at-ai-worker-01": errors.append(f"{eid}: AI principal mismatch")
   if not actor or not actor.get("enabled"): errors.append(f"{eid}: actor is not an enabled registered worker")
   target={"ENQUEUED":"READY","RETRY_RELEASED":"READY","LEASED":"LEASED","ACKNOWLEDGED":"ACKNOWLEDGED","RETRY_SCHEDULED":"RETRY_WAIT","FAILED":"FAILED","DEAD_LETTERED":"DEAD_LETTER","CANCELLED":"CANCELLED"}.get(et)
-  if actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
+  if target is not None and actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
   if et=="ACKNOWLEDGED" and (not event.get("evidence_ref") or event.get("acknowledgement")!="COMPLETED"): errors.append(f"{eid}: completion event requires evidence_ref and COMPLETED acknowledgement")
   if et=="FAILED" and not all(event.get(k) for k in ("error_code","error_summary")): errors.append(f"{eid}: FAILED event requires error_code and error_summary")
  if old_events is not None and events[:len(old_events)]!=old_events: errors.append("events.jsonl history was rewritten or reordered")
@@ -100,16 +109,58 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
     target=after.get("status"); expected=event_type_for(before.get("status"),target)
     if target not in TRANSITIONS.get(before.get("status"),set()): errors.append(f"{mid}: illegal transition {before.get('status')} -> {target}")
     if not any(e.get("message_id")==mid and e.get("event_type")==expected for e in added): errors.append(f"{mid}: state change missing matching event {expected}")
+    if target=="ACKNOWLEDGED":
+     try: require_independent_quality_pass(events,mid,after.get("result_ref"))
+     except ValueError as exc: errors.append(str(exc))
   for mid,after in new.items():
    if mid not in old and not any(e.get("message_id")==mid and e.get("event_type")=="ENQUEUED" for e in added): errors.append(f"{mid}: new message requires ENQUEUED event")
   changed=queue!=old_queue
   if rev!=old_queue.get("revision",0)+(1 if changed else 0): errors.append("revision must increment exactly once for changed queue")
  return errors
-def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None):
+def require_independent_quality_pass(events,message_id,completion_evidence,completion_version=None):
+ submissions=[e for e in events if e.get("message_id")==message_id and e.get("action")=="submit_artifact"]
+ if not submissions:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: no submit_artifact event")
+ submission=max(submissions,key=lambda e:e.get("occurred_at",e.get("timestamp","")))
+ submit_time=submission.get("occurred_at",submission.get("timestamp",""))
+ submit_role=submission.get("role_id")
+ artifact_ref=submission.get("artifact_ref") or submission.get("evidence_ref") or submission.get("commit_sha")
+ artifact_version=submission.get("artifact_version") or submission.get("commit_sha")
+ if artifact_ref and completion_evidence!=artifact_ref:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: completion evidence does not match latest submission")
+ if completion_version is not None and artifact_version!=completion_version:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: completion version does not match latest submission")
+ if not artifact_ref and not artifact_version:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: submission lacks artifact/version reference")
+ try:
+  submit_dt=dt.datetime.fromisoformat(submit_time.replace("Z","+00:00"))
+ except (ValueError,AttributeError):
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}: submission timestamp is invalid")
+ passes=[]
+ for event in events:
+  if event.get("message_id")!=message_id or event.get("action")!="audit_pass": continue
+  audit_time=event.get("occurred_at",event.get("timestamp",""))
+  try: audit_dt=dt.datetime.fromisoformat(audit_time.replace("Z","+00:00"))
+  except (ValueError,AttributeError): continue
+  audit_ref=event.get("artifact_ref") or event.get("evidence_ref") or event.get("commit_sha")
+  audit_version=event.get("artifact_version") or event.get("commit_sha")
+  same_ref=(audit_ref==artifact_ref) if artifact_ref else True
+  same_version=(audit_version==artifact_version) if artifact_version else True
+  if event.get("role_id")=="quality_auditor" and event.get("verdict","PASS")=="PASS" and event.get("role_id")!=submit_role and audit_dt>=submit_dt and same_ref and same_version:
+   passes.append(event)
+ if not passes:
+  raise ValueError(f"missing independent quality_auditor PASS event for {message_id}")
+ return max(passes,key=lambda e:e.get("occurred_at",e.get("timestamp","")))
+def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None,role_id=None,events=None,artifact_version=None):
  if queue.get("revision")!=expected_revision: raise ValueError(f"stale queue version: expected {expected_revision}, current {queue.get('revision')}")
  registry={w["worker_id"]:w for w in workers.get("workers",[])}
  principal=registry.get(actor)
  if not principal or not principal.get("enabled"): raise ValueError(f"unauthorized or disabled worker: {actor}")
+ principal_id=principal.get("principal_id")
+ role_id=role_id or ("human_operator" if principal.get("kind")=="HUMAN" else "technical_engineer")
+ identities={p["principal_id"]:p for p in workers.get("principals",[])}
+ identity=identities.get(principal_id,{})
+ if not identity or identity.get("status")!="active" or role_id not in identity.get("allowed_roles",[]): raise ValueError("principal is not authorized for role_id")
  updated=copy.deepcopy(queue)
  message=next((m for m in updated.get("messages",[]) if m.get("message_id")==message_id),None)
  if message is None: raise ValueError(f"unknown message_id: {message_id}")
@@ -130,6 +181,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
   message["attempt_count"]+=1
  if target=="ACKNOWLEDGED":
   if not evidence_ref: raise ValueError("completion requires durable evidence_ref")
+  require_independent_quality_pass(events or [],message_id,evidence_ref,artifact_version)
   message["result_ref"]=evidence_ref
  if target in {"RETRY_WAIT","FAILED","DEAD_LETTER"}:
   if not evidence_ref: raise ValueError("failure/retry requires error evidence reference")
@@ -139,7 +191,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
  updated["revision"]=expected_revision+1
  updated["updated_at"]=occurred_at or utcnow()
  et=event_type_for(before,target)
- event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor}
+ event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor,"principal_id":principal_id,"role_id":role_id,"evidence":evidence_ref or "task_ref:"+message.get("task_ref",{}).get("path","unspecified"),"action_class":message.get("action_class")}
  if target=="ACKNOWLEDGED": event.update({"acknowledgement":"COMPLETED","evidence_ref":evidence_ref})
  if target in {"FAILED","RETRY_WAIT","DEAD_LETTER"}: event.update({"error_code":error_code or "WORKER_REPORTED_FAILURE","error_summary":error_summary or evidence_ref,"evidence_ref":evidence_ref})
  return updated,event

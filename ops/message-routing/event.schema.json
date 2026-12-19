@@ -9,7 +9,10 @@
     "event_type",
     "occurred_at",
     "message_id",
-    "actor"
+    "actor",
+    "principal_id",
+    "role_id",
+    "evidence"
   ],
   "properties": {
     "event_id": {
@@ -26,7 +29,9 @@
         "DEAD_LETTERED",
         "CANCELLED",
         "LEASE_EXPIRED",
-        "RETRY_RELEASED"
+        "RETRY_RELEASED",
+        "ARTIFACT_SUBMITTED",
+        "QUALITY_AUDIT_PASSED"
       ]
     },
     "occurred_at": {
@@ -72,6 +77,75 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 512
+    },
+    "principal_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "role_id": {
+      "type": "string",
+      "enum": [
+        "strategic_analyst",
+        "technical_engineer",
+        "research_analyst",
+        "quality_auditor",
+        "operations_controller",
+        "financial_analyst",
+        "human_operator"
+      ]
+    },
+    "evidence": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    },
+    "action_class": {
+      "type": "string",
+      "enum": [
+        "SPENDING",
+        "BUDGET_APPROVAL",
+        "PURCHASE",
+        "HIRING",
+        "LEGAL_COMMITMENT",
+        "PERMISSION_CHANGE",
+        "PRODUCTION_RELEASE",
+        "IRREVERSIBLE_ACTION",
+        "ASSETOS_CHANGE"
+      ]
+    },
+    "action": {
+      "type": "string",
+      "enum": [
+        "submit_artifact",
+        "audit_pass",
+        "other"
+      ]
+    },
+    "artifact_ref": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024
+    },
+    "artifact_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "commit_sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,64}$"
+    },
+    "verdict": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "CHALLENGE"
+      ]
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
     }
   },
   "allOf": [
@@ -146,6 +220,45 @@
       "then": {
         "required": [
           "attempt"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "ARTIFACT_SUBMITTED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "action",
+          "artifact_ref",
+          "artifact_version"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "QUALITY_AUDIT_PASSED"
+          }
+        },
+        "required": [
+          "event_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "action",
+          "artifact_ref",
+          "artifact_version",
+          "verdict"
         ]
       }
     }

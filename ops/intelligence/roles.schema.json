@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikehosley/atomic-estate/blob/main/ops/intelligence/roles.schema.json",
+  "title": "Atomic Taxonomy Intelligence Role Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "registry_id",
+    "permission_contract",
+    "shared_memory_records",
+    "roles",
+    "mandatory_review",
+    "human_only_approval",
+    "isolation",
+    "limitations",
+    "governance_rule",
+    "canonical_memory",
+    "human_operator"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "registry_id": {
+      "const": "atomic-taxonomy-intelligence-roles"
+    },
+    "permission_contract": {
+      "const": "../message-routing/workers.json"
+    },
+    "shared_memory_records": {
+      "type": "array",
+      "minItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "role_id",
+          "worker_id",
+          "read_scope",
+          "authorized_outputs",
+          "queue_write",
+          "review_only",
+          "hard_boundary",
+          "principal_id"
+        ],
+        "properties": {
+          "role_id": {
+            "enum": [
+              "strategic_analyst",
+              "technical_engineer",
+              "research_analyst",
+              "quality_auditor",
+              "operations_controller",
+              "financial_analyst"
+            ]
+          },
+          "worker_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "read_scope": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "authorized_outputs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "queue_write": {
+            "type": "boolean"
+          },
+          "review_only": {
+            "type": "boolean"
+          },
+          "hard_boundary": {
+            "type": "string",
+            "minLength": 10
+          },
+          "principal_id": {
+            "const": "at-ai-worker-01"
+          }
+        }
+      }
+    },
+    "mandatory_review": {
+      "type": "object",
+      "required": [
+        "roles",
+        "reviewer_role",
+        "required_evidence",
+        "record_in"
+      ],
+      "properties": {
+        "roles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "reviewer_role": {
+          "const": "quality_auditor"
+        },
+        "required_evidence": {
+          "const": true
+        },
+        "record_in": {
+          "const": "AT-MSG-001"
+        }
+      }
+    },
+    "human_only_approval": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "isolation": {
+      "type": "object",
+      "required": [
+        "assetos",
+        "excluded"
+      ],
+      "properties": {
+        "assetos": {
+          "const": "PRESERVE_DO_NOT_RETIRE"
+        },
+        "excluded": {
+          "const": true
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "governance_rule": {
+      "type": "string",
+      "minLength": 20
+    },
+    "canonical_memory": {
+      "type": "array",
+      "minItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "human_operator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "principal_id",
+        "can_modify_repo",
+        "can_self_approve"
+      ],
+      "properties": {
+        "authority": {
+          "type": "string"
+        },
+        "principal_id": {
+          "const": "mike-hosley"
+        },
+        "can_modify_repo": {
+          "type": "boolean"
+        },
+        "can_self_approve": {
+          "const": false
+        }
+      }
+    }
+  }
+}

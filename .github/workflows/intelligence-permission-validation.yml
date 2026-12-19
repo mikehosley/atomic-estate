@@ -1,0 +1,34 @@
+name: Intelligence Permission Contract
+on:
+  push:
+    paths: ["ops/intelligence/**", "ops/message-routing/**", ".github/workflows/intelligence-permission-validation.yml"]
+  pull_request:
+    paths: ["ops/intelligence/**", "ops/message-routing/workers.json", ".github/workflows/intelligence-permission-validation.yml"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enforce authenticated actor for AssetOS and reserved actions
+        run: python ops/intelligence/validate_github_actor.py
+      - name: Validate paired permission registry
+        run: python ops/intelligence/validate_permissions.py
+      - name: Run intelligence separation-of-duties tests
+        working-directory: ops/intelligence
+        run: python -m unittest -v
+      - name: Run message-routing control-plane tests
+        working-directory: ops/message-routing
+        run: python -m unittest -v
+
+# Audit prerequisite is enforced in the routing engine and tested in CI.
+
+# Revalidate the corrected audit-gate indentation.
+
+# Verify submitted artifact and completion evidence identity.
