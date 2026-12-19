@@ -27,7 +27,7 @@ Then:
 - Browser capture scope is standalone Apps Script projects visible to the authorized account. Container-bound Apps Script projects attached to Sheets or Docs remain outside its discovery scope.
 - No live Workspace capture, complete Workspace script inventory, trigger/deployment audit, or runtime parity is claimed.
 - AssetOS remains **PRESERVE_DO_NOT_RETIRE** and is excluded from forced migration or retirement.
-- A prior green CI run is recorded for commit `3222d483014219514836930c06e87a3c26ad088b`, run `50414959407`. Later hardening commits exist; the latest CI status must be checked before claiming the current head is green.
+- CI is verified green on latest browser-capture change `14d56257bb4949ee04d39cdcbf9b6ae9a029ff2f`: Apps Script Governance run `50415225529` (#17). All seven substantive workflow steps passed: compile tooling, syntax-check browser capture utility, test inventory parser, and validate manifest/preservation controls (plus setup/teardown).
 
 ## Supersession check
 
@@ -35,14 +35,12 @@ Then:
 
 ## Next action to resume
 
-**AT-APPS-001 — Verify CI for the latest Apps Script browser-capture changes.**
+**AT-APPS-002 — Verify a safe discovery route for container-bound Apps Script projects.**
 
 Execution:
-1. Read the latest repository commit on the default branch.
-2. Query workflow runs for the latest relevant Apps Script capture commit(s).
-3. Inspect job results, not just run metadata.
-4. Update `state/CURRENT_STATE.md` and `ops/EXECUTION_QUEUE.md` with exact commit SHA, run ID, and pass/fail result.
-5. Then proceed to AT-APPS-002: verify a safe discovery route for container-bound projects.
+1. Verify the Apps Script API's supported discovery behavior for container-bound projects and what identifiers can be enumerated from parent Sheets/Docs.
+2. Design a read-only, operator-authorized discovery path that records parent container IDs and bound Script IDs without modifying production projects.
+3. Test the approach on a controlled sample before broad inventory.
 
 ## Close contract
 
