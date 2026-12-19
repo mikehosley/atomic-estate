@@ -73,14 +73,16 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   if m.get("action_class") in HUMAN_ONLY and m["status"] in {"LEASED","ACKNOWLEDGED"} and not (worker and worker.get("may_execute_human_only_actions")): errors.append(f"{mid}: human-only action assigned to unauthorized worker")
  event_ids=set()
  for event in events:
-  for key in ("event_id","event_type","occurred_at","message_id","actor"):
+  for key in ("event_id","event_type","occurred_at","message_id","actor","authenticated_actor","principal_id","role_id","authorized_scope","evidence"):
    if not event.get(key): errors.append(f"event missing {key}")
   eid=event.get("event_id")
   if eid in event_ids: errors.append(f"duplicate event_id: {eid}")
   event_ids.add(eid)
   et=event.get("event_type")
   if et not in {"ENQUEUED","LEASED","ACKNOWLEDGED","RETRY_SCHEDULED","RETRY_RELEASED","FAILED","DEAD_LETTERED","CANCELLED"}: errors.append(f"{eid}: invalid event_type")
-  actor=registry.get(event.get("actor"),{})
+  if event.get("actor") != event.get("principal_id"): errors.append(f"{eid}: actor/principal_id mismatch")
+  if not isinstance(event.get("evidence"),dict) or not event["evidence"]: errors.append(f"{eid}: evidence object required")
+  actor=registry.get(event.get("principal_id"),{})
   if not actor or not actor.get("enabled"): errors.append(f"{eid}: actor is not an enabled registered worker")
   target={"ENQUEUED":"READY","RETRY_RELEASED":"READY","LEASED":"LEASED","ACKNOWLEDGED":"ACKNOWLEDGED","RETRY_SCHEDULED":"RETRY_WAIT","FAILED":"FAILED","DEAD_LETTERED":"DEAD_LETTER","CANCELLED":"CANCELLED"}.get(et)
   if actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
@@ -105,7 +107,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   changed=queue!=old_queue
   if rev!=old_queue.get("revision",0)+(1 if changed else 0): errors.append("revision must increment exactly once for changed queue")
  return errors
-def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None):
+def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None,authenticated_actor=None,principal_id=None,role_id=None,authorized_scope=None):
  if queue.get("revision")!=expected_revision: raise ValueError(f"stale queue version: expected {expected_revision}, current {queue.get('revision')}")
  registry={w["worker_id"]:w for w in workers.get("workers",[])}
  principal=registry.get(actor)
@@ -139,7 +141,7 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
  updated["revision"]=expected_revision+1
  updated["updated_at"]=occurred_at or utcnow()
  et=event_type_for(before,target)
- event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor}
+ event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor,"authenticated_actor":authenticated_actor,"principal_id":principal_id,"role_id":role_id,"authorized_scope":authorized_scope,"evidence":{"reference":evidence_ref} if evidence_ref else None}
  if target=="ACKNOWLEDGED": event.update({"acknowledgement":"COMPLETED","evidence_ref":evidence_ref})
  if target in {"FAILED","RETRY_WAIT","DEAD_LETTER"}: event.update({"error_code":error_code or "WORKER_REPORTED_FAILURE","error_summary":error_summary or evidence_ref,"evidence_ref":evidence_ref})
  return updated,event
