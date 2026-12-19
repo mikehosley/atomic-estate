@@ -1,0 +1,39 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/19684727eb121514",
+    "https://mail.google.com/mail/u/0/#all/1968b233684c2512"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-ALERT-EVIDENCE-1",
+      "statement": "Record the matched rule identifier alongside an alert",
+      "source": "https://mail.google.com/mail/u/0/#all/19684727eb121514",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-ALERT-EVIDENCE-2",
+      "statement": "Represent reversal of an authorized intervention as a separately auditable operation",
+      "source": "https://mail.google.com/mail/u/0/#all/19684727eb121514",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-ALERT-EVIDENCE-3",
+      "statement": "Distinguish source-language recognition from translated output",
+      "source": "https://mail.google.com/mail/u/0/#all/1968b233684c2512",
+      "bank": "knowledge-bank"
+    },
+    {
+      "candidate_id": "KC-ALERT-EVIDENCE-4",
+      "statement": "Evaluate contextual meaning separately from keyword matches",
+      "source": "https://mail.google.com/mail/u/0/#all/1968b233684c2512",
+      "bank": "knowledge-bank"
+    }
+  ],
+  "knowledge_base": [],
+  "skills_bank": [],
+  "limitations": [
+    "Historical correspondence, not independently verified; repeated quoted alerts excluded. No private transcripts, endpoints, personal identifiers, confidential deal terms or third-party code reproduced. No external action authorized."
+  ],
+  "integration": "pending-reconciliation"
+}
