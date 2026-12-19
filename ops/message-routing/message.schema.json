@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikehosley/atomic-estate/blob/main/ops/message-routing/message.schema.json",
+  "title": "Atomic Taxonomy Routed Message",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "message_id", "created_at", "source", "destination", "task_ref",
+    "idempotency_key", "priority", "status", "attempt_count",
+    "max_attempts", "not_before", "approval_required"
+  ],
+  "properties": {
+    "message_id": { "type": "string", "pattern": "^[A-Z0-9][A-Z0-9._:-]{7,127}$" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "source": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "destination": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "task_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repository", "path"],
+      "properties": {
+        "repository": { "const": "mikehosley/atomic-estate" },
+        "path": { "type": "string", "pattern": "^(?!/)(?!.*\\.\\.)(?!.*//)[A-Za-z0-9._/-]+$" },
+        "commit_sha": { "type": "string", "pattern": "^[0-9a-f]{40}$" }
+      }
+    },
+    "correlation_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "idempotency_key": { "type": "string", "minLength": 8, "maxLength": 200 },
+    "priority": { "enum": ["P0", "P1", "P2", "P3"] },
+    "status": {
+      "enum": ["READY", "LEASED", "ACKNOWLEDGED", "RETRY_WAIT", "FAILED", "DEAD_LETTER", "CANCELLED"]
+    },
+    "attempt_count": { "type": "integer", "minimum": 0 },
+    "max_attempts": { "type": "integer", "minimum": 1, "maximum": 20 },
+    "not_before": { "type": "string", "format": "date-time" },
+    "expires_at": { "type": "string", "format": "date-time" },
+    "lease": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["worker_id", "leased_at", "lease_expires_at"],
+      "properties": {
+        "worker_id": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "leased_at": { "type": "string", "format": "date-time" },
+        "lease_expires_at": { "type": "string", "format": "date-time" }
+      }
+    },
+    "approval_required": { "type": "boolean" },
+    "approval_ref": { "type": "string", "minLength": 1, "maxLength": 512 },
+    "last_error_ref": { "type": "string", "minLength": 1, "maxLength": 512 },
+    "result_ref": { "type": "string", "minLength": 1, "maxLength": 512 }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "LEASED" } }, "required": ["status"] },
+      "then": { "required": ["lease"] }
+    },
+    {
+      "if": { "properties": { "approval_required": { "const": true } }, "required": ["approval_required"] },
+      "then": { "required": ["approval_ref"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "ACKNOWLEDGED" } }, "required": ["status"] },
+      "then": { "required": ["result_ref"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "FAILED" } }, "required": ["status"] },
+      "then": { "required": ["last_error_ref"] }
+    },
+    {
+      "if": { "properties": { "status": { "const": "DEAD_LETTER" } }, "required": ["status"] },
+      "then": { "required": ["last_error_ref"] }
+    }
+  ]
+}
