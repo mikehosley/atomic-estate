@@ -33,6 +33,7 @@ The Los Angeles holding company clock remains available for approximately three 
 | P2 | AT-APPS-005 | Audit triggers, deployments, libraries, scopes, bound containers, and runtime parity | Workspace + evidence records | NOT_STARTED | Per-project evidence; unknowns remain explicitly unknown |
 | P1 | AT-CURR-001 | Establish versioned curriculum package manifest contract, standard-library provenance validator, external-asset baseline, and automated CI validation | GitHub + GitHub Actions | DONE | Files committed in 00554a786f8f423db2788d0f29b79d68085229bf, 401dcbc9153503376399367cbc3aa530eb5e1f3e, 6b8141d9fdda229bcef094208d6228bd3b7c7d14, and 043bed03073f744c3e3c091cc55efbc70b5b063b; Curriculum Validation run 50426068065 SUCCESS (compile and manifest validation passed) |
 | P2 | AT-CONT-002 | Add machine-readable schemas/validation for continuity records and stale/superseded task detection | GitHub CI | NOT_STARTED | Tests reject malformed records, duplicate IDs, stale open superseded work, and missing handoff fields |
+| P2 | AT-VOICE-001 | Establish versioned voice ingestion manifest, zero-dependency provenance validator, unit tests, and automated CI validation | GitHub + GitHub Actions | CI_RUNNING | Schema, validator, queued example, tests, and workflow committed; workflow must pass before DONE; external audio placeholders remain unverified |
 
 ## Superseded / stale item handling
 
