@@ -1,0 +1,29 @@
+name: Voice Ingestion Validation
+
+on:
+  push:
+    paths:
+      - "voice-ingestion/**"
+      - ".github/workflows/voice-ingestion-validation.yml"
+  pull_request:
+    paths:
+      - "voice-ingestion/**"
+      - ".github/workflows/voice-ingestion-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-voice-ingestion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile validator
+        run: python3 -m py_compile voice-ingestion/validation/validate_manifest.py
+      - name: Run voice ingestion unit tests
+        run: python3 -m unittest discover -s voice-ingestion/tests -v
+      - name: Validate voice manifests
+        run: python3 voice-ingestion/validation/validate_manifest.py
