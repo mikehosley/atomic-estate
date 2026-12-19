@@ -49,7 +49,7 @@ Studio production acts on instructions from the American publishing operation. T
 - The message schema now requires business function, decision owner, plain-language subject, action, and next step.
 - Board rules: `ops/message-routing/BOARD.md`.
 - Routing rules: `ops/message-routing/ROUTING_CONTRACT.md`.
-- The live board interface and automatic delivery service are not yet implemented or tested.
+- AT-MSG-001 implementation is in progress on branch feat/at-msg-001-control-plane. The first slice adds workers.json, engine.py, events.jsonl, a generated BOARD.md, tests, and GitHub Actions validation/reconciliation. CI has not yet been verified; no automatic external delivery is claimed.
 
 ## Shared board signal-quality rule
 
