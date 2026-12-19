@@ -47,6 +47,8 @@ class ControlPlaneTests(unittest.TestCase):
         done,ack=transition(leased,w,"ATMSG-TEST-0001","ACKNOWLEDGED","ai-worker",1,evidence_ref="commit:abc123")
         self.assertEqual(done["messages"][0]["result_ref"],"commit:abc123")
         self.assertEqual(ack["event_type"],"ACKNOWLEDGED")
+        self.assertEqual(ack["principal_id"],"at-ai-worker-01")
+        self.assertEqual(ack["role_id"],"technical_engineer")
     def test_state_change_requires_matching_append_event(self):
         w,q=fixture()
         old=copy.deepcopy(q)
@@ -62,8 +64,13 @@ class ControlPlaneTests(unittest.TestCase):
         q["revision"]=1
         q["messages"][0]["status"]="LEASED"
         q["messages"][0]["lease"]={"worker_id":"ai-worker","leased_at":"2026-12-19T00:00:00Z","lease_expires_at":"2026-12-19T01:00:00Z"}
-        event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker"}
+        event={"event_id":"EVT-00000001-ATMSG-TEST-0001","event_type":"LEASED","occurred_at":"2026-12-19T00:00:00Z","message_id":"ATMSG-TEST-0001","actor":"ai-worker","principal_id":"at-ai-worker-01","role_id":"technical_engineer","evidence":"task_ref:README.md"}
         self.assertEqual(validate(q,w,[event],old,[]),[])
+
+    def test_principal_role_pairing_rejects_unassigned_role(self):
+        w,q=fixture()
+        with self.assertRaisesRegex(ValueError,"not authorized for role_id"):
+            transition(q,w,"ATMSG-TEST-0001","LEASED","ai-worker",0,lease_expires_at="2026-12-19T01:00:00Z",role_id="human_operator")
 
     def test_human_only_action_denied_to_ai(self):
         w,q=fixture(); q["messages"][0]["action_class"]="SPENDING"
