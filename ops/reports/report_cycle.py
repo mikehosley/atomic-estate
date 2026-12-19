@@ -35,8 +35,8 @@ def generate(cycle, now=None):
     OUT.mkdir(parents=True,exist_ok=True); stamp=local.strftime("%Y%m%d-%H%M")
     (OUT/f"{stamp}-{cycle.replace(':','')}.json").write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     (OUT/f"{stamp}-{cycle.replace(':','')}.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
-    (OUT/"latest.json").write_text(json.dumps(data,indent=2,sort_keys=True)+"\\n",encoding="utf-8")
-    (OUT/f"latest-{cycle.replace(':','')}.json").write_text(json.dumps(data,indent=2,sort_keys=True)+"\\n",encoding="utf-8")
+    (OUT/"latest.json").write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+    (OUT/f"latest-{cycle.replace(':','')}.json").write_text(json.dumps(data,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     (OUT/"latest.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(data,indent=2,sort_keys=True))
     return data
