@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "k12-english-core",
+  "version": "0.1.0",
+  "status": "draft",
+  "generated_at": "2026-12-19T01:30:00Z",
+  "source_commit": "2d3bf80ba01377254acad9327da79d09f989129d",
+  "assets": [
+    {
+      "asset_id": "k12-english-foundation-placeholder",
+      "path": "external/curriculum/k12-english-core-v0.1.0.zip",
+      "storage": "external",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    }
+  ],
+  "release_approval": {
+    "approved": false,
+    "approved_by": null,
+    "approved_at": null
+  }
+}
