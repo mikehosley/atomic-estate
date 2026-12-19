@@ -9,13 +9,13 @@
 |---|---|---|---|
 | GitHub: `mikehosley/atomic-estate` | Authoritative source, governance, task records, commits, CI evidence | CONNECTED in this ChatGPT environment | Use repository tools. Verify commit and workflow results; do not infer CI success from a commit alone. |
 | GitHub Actions | Validation and CI | Repository workflows exist; latest run status requires verification | A green workflow proves the checks it ran, not Workspace runtime parity. |
-| Google Drive connector | Workspace file access | UNAVAILABLE here; administrator-disabled per current project context | Do not assume Drive search/read/write access. Do not repeatedly ask the user to reconnect it unless availability changes. |
+| Google Drive connector | Workspace file access | Direct access not verified in this environment | Do not assume Drive search/read/write access. Do not repeatedly ask the user to reconnect it unless availability changes. |
 | Google Apps Script browser editor | Operator-authorized source capture/runtime | AVAILABLE TO OPERATOR; not directly controlled by this assistant | User must sign in, enable the Apps Script API in the utility's Cloud project, authorize the utility, and initiate capture. |
 | Apps Script API | Source retrieval for browser capture | REQUIRES OPERATOR ENABLEMENT/AUTHORIZATION | Current utility's documented scope covers visible standalone projects. Container-bound projects are not covered by that discovery pass. |
 | Local `clasp` | Bulk inventory and source capture | NOT AVAILABLE TO THIS CHAT SESSION | Requires the user's authenticated local environment. Do not claim local commands have run or ask for repeated terminal work as the only path. |
 | Google Workspace runtime | Apps Script execution, Sheets, Docs, Forms | EXTERNAL RUNTIME; no direct live session in this assistant context | Runtime state, triggers, deployments, and parity require explicit evidence from Workspace. |
-| ChatGPT scheduled automations | 4 AM morning check and 4 PM daily brief, Asia/Phnom_Penh | CONFIGURED; two daily jobs | These are scheduled reporting/check tasks, not a continuously running background worker or guaranteed GitHub commit agent. |
-| Gmail connector | Search and read email context | INSTALLED / available when relevant | Use only when an email record is needed; email is not the authoritative project state. |
+| ChatGPT scheduled automations | 4 AM morning check and 4 PM daily brief, Asia/Phnom_Penh | CONFIGURED; daily reporting and hourly execution specialist | These are scheduled reporting/check tasks, not a continuously running background worker or guaranteed GitHub commit agent. |
+| Gmail connector | Search, read and authorized internal transport | Search and self-mail delivery previously verified; provider acknowledgement unverified | Use only when an email record is needed; email is not the authoritative project state. |
 | Other AI providers (Gemini, Claude, Grok, Muse) | Optional specialist/failover workers | PROVIDER-DEPENDENT; not assumed connected | Each worker must use the same GitHub boot/close contract. Do not assume shared MCP access, credentials, memory, or permissions. |
 
 ## Worker preflight
@@ -34,3 +34,10 @@ If a connection is unavailable, do not loop on it. Choose a supported route, rec
 - Record scopes and permission state, not secret values.
 - Do not broaden access or change account permissions without explicit approval.
 - Distinguish tool availability in this ChatGPT session from availability to another AI provider or from the user's local environment.
+
+## Verified capability continuity
+
+- GitHub direct connector read and write verified by commit `f70f0d17ccc77f476e44d1f534d3564d0b944be8`; packet, routing and governance checks verified at `6fb7edb39b6196ec5f5ce39a2da8305284f37554`.
+- Computer startup failure is not GitHub access failure. Test the direct connector first when available.
+- Preserve prior successful evidence; distinguish current session availability, exact operation failure and authorization scope. Do not request passwords or repeat unchanged authorization.
+- Use the existing continuity record and job checkpoints before rediscovery. Record a precise exception only after authorized alternatives are exhausted.
