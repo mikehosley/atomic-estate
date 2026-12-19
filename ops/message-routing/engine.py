@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Zero-dependency Atomic Taxonomy message-routing control plane."""
-import argparse, copy, datetime as dt, json, pathlib, subprocess, sys
+import argparse, copy, datetime as dt, json, pathlib, re, subprocess, sys
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 BASE=ROOT/"ops/message-routing"
 Q=BASE/"queue.json"; W=BASE/"workers.json"; E=BASE/"events.jsonl"; B=BASE/"BOARD.md"
@@ -47,10 +47,13 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   missing=REQUIRED-set(m)
   if missing: errors.append(f"{m.get('message_id','?')}: missing fields {sorted(missing)}"); continue
   mid=m["message_id"]
+  if not re.fullmatch(r"[A-Z0-9][A-Z0-9._:-]{7,127}",mid): errors.append(f"{mid}: invalid permanent message_id format")
   if mid in ids: errors.append(f"duplicate permanent message_id: {mid}")
   ids.add(mid)
   if m["idempotency_key"] in keys: errors.append(f"duplicate idempotency_key: {m['idempotency_key']}")
   keys.add(m["idempotency_key"])
+  if not isinstance(m["idempotency_key"],str) or len(m["idempotency_key"])<8: errors.append(f"{mid}: idempotency_key must be at least 8 characters")
+  if m["priority"] not in {"P0","P1","P2","P3"}: errors.append(f"{mid}: invalid priority")
   if m["status"] not in TRANSITIONS: errors.append(f"{mid}: invalid status")
   if m["business_function"] not in {"PUBLISHING","HOLDING_COMPANY","STUDIO","ASIA_OPERATIONS"}: errors.append(f"{mid}: invalid business_function")
   if not isinstance(m["attempt_count"],int) or not isinstance(m["max_attempts"],int) or not 0<=m["attempt_count"]<=m["max_attempts"]<=20: errors.append(f"{mid}: invalid attempt bounds")
@@ -80,7 +83,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   actor=registry.get(event.get("actor"),{})
   if not actor or not actor.get("enabled"): errors.append(f"{eid}: actor is not an enabled registered worker")
   target={"ENQUEUED":"READY","RETRY_RELEASED":"READY","LEASED":"LEASED","ACKNOWLEDGED":"ACKNOWLEDGED","RETRY_SCHEDULED":"RETRY_WAIT","FAILED":"FAILED","DEAD_LETTERED":"DEAD_LETTER","CANCELLED":"CANCELLED"}.get(et)
-  if actor and target not in actor.get("allowed_transitions",[]) and et!="ENQUEUED": errors.append(f"{eid}: actor is not authorized for transition {target}")
+  if actor and target not in actor.get("allowed_transitions",[]): errors.append(f"{eid}: actor is not authorized for transition {target}")
   if et=="ACKNOWLEDGED" and (not event.get("evidence_ref") or event.get("acknowledgement")!="COMPLETED"): errors.append(f"{eid}: completion event requires evidence_ref and COMPLETED acknowledgement")
   if et=="FAILED" and not all(event.get(k) for k in ("error_code","error_summary")): errors.append(f"{eid}: FAILED event requires error_code and error_summary")
  if old_events is not None and events[:len(old_events)]!=old_events: errors.append("events.jsonl history was rewritten or reordered")
