@@ -1,0 +1,38 @@
+{
+  "status": "candidate-extraction",
+  "sources": [
+    "https://mail.google.com/mail/u/0/#all/196f3f9ae2655544"
+  ],
+  "atoms": [
+    {
+      "candidate_id": "KC-HOSTING-MIGRATION-1",
+      "statement": "Back up site assets and DNS configuration before migration",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196f3f9ae2655544"
+      ]
+    },
+    {
+      "candidate_id": "KC-HOSTING-MIGRATION-2",
+      "statement": "Validate deployment on a staging endpoint before domain cutover",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196f3f9ae2655544"
+      ]
+    },
+    {
+      "candidate_id": "KC-HOSTING-MIGRATION-3",
+      "statement": "Define routing and rewrite behavior as versioned deployment configuration",
+      "bank": "knowledge-bank",
+      "sources": [
+        "https://mail.google.com/mail/u/0/#all/196f3f9ae2655544"
+      ]
+    }
+  ],
+  "knowledge_base": [],
+  "skills_bank": [],
+  "limitations": [
+    "Staging validation is a derived safeguard, not demonstrated historical execution. No migration performed."
+  ],
+  "integration": "pending-reconciliation"
+}
