@@ -27,7 +27,11 @@ jobs:
       - name: Unit tests
         working-directory: ops/message-routing
         run: python -m unittest -v
-      - name: Validate queue and generated board
+      - name: Validate queue, event history, transitions, and generated board
+        if: github.event_name == 'pull_request'
+        run: python ops/message-routing/engine.py --check-board --base-ref origin/main
+      - name: Validate queue and generated board on scheduled or push run
+        if: github.event_name != 'pull_request'
         run: python ops/message-routing/engine.py --check-board
       - name: Scheduled reconciliation
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
