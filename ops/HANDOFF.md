@@ -3,6 +3,10 @@
 **Last handoff update:** 2026-12-19  
 **Current phase:** AT-MSG-001 controlled message board implementation; AT-CURR-PAYLOAD-001 remains parked as BLOCKED.
 
+## Cross-provider continuity contract
+
+All AI providers follow `ops/continuity/WORKER_CONTINUITY_CONTRACT.md` and validate `ops/continuity/handoff.current.json` before work. Each provider verifies its own GitHub access; no provider inherits another provider's permissions or memory. Use a separate task branch, record a worker claim, verify the branch head before writing, and close with a committed structured handoff. The machine-readable packet is validated by `.github/workflows/continuity-contract.yml`.
+
 ## Boot contract
 
 Every AI worker must read these records before acting:
@@ -11,8 +15,10 @@ Every AI worker must read these records before acting:
 3. `ops/HANDOFF.md`
 4. `governance/DECISION_REGISTER.md`
 5. `ops/CONNECTION_REGISTRY.md`
-6. `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md)
-7. `ops/message-routing/BOARD.md)
+6. `governance/GLOBAL_PUBLISHING_OPERATING_MODEL.md`
+7. `ops/message-routing/BOARD.md`
+8. `ops/continuity/WORKER_CONTINUITY_CONTRACT.md`
+9. `ops/continuity/handoff.current.json`
 
 Then:
 - Verify the current repository head and inspect relevant files/workflows.
@@ -80,6 +86,8 @@ Current manifest `curriculum/manifests/k12-english-core.manifest.json` still poi
 AT-MSG-001 is IN_PROGRESS on feat/at-msg-001-control-plane. The initial commit series does not touch AssetOS; AssetOS remains PRESERVE_DO_NOT_RETIRE. No automatic delivery is live.
 
 ## Close contract
+
+The structured handoff packet at `ops/continuity/handoff.current.json` is mandatory. Do not declare a provider switch complete while the next action, source commit, branch, remaining work, or blockers exist only in chat.
 
 Before ending a work session:
 - Commit all completed repository changes.

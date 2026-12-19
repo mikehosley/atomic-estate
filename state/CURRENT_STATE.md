@@ -62,6 +62,12 @@ Studio production acts on instructions from the American publishing operation. T
 
 ## AI continuity and work controls
 
+- Cross-provider contract: `ops/continuity/WORKER_CONTINUITY_CONTRACT.md` (AT-CONT-002).
+- Structured, machine-validated handoff: `ops/continuity/handoff.current.json`; schema and validator live beside it.
+- Each AI provider must independently verify its GitHub connection and permissions. No provider inherits another provider's access, memory, or claims.
+- Work must use a separate task branch; verify the starting and resulting commit SHAs; close with a committed handoff packet. No direct-main writes by default.
+- AT-CONT-002 implementation is in progress on `feat/ai-provider-continuity-contract`; it is not yet merged or CI-verified.
+
 - AI workers must boot from current GitHub records, not reconstruct project state from long conversation histories.
 - Work products and decisions must be written back to GitHub before a worker considers a session handed off.
 - AI providers are replaceable workers. No provider, conversation, MCP connection, or personal account history is the authoritative project database.

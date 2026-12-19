@@ -1,0 +1,35 @@
+{
+  "contract_id": "AT-CONT-002",
+  "schema_version": "1.0.0",
+  "status": "IN_PROGRESS",
+  "task_id": "AT-CONT-002",
+  "owner": "Atomic Taxonomy operator",
+  "worker": {
+    "provider": "ChatGPT",
+    "session_label": "continuity-contract-bootstrap"
+  },
+  "repository": "mikehosley/atomic-estate",
+  "branch": "feat/ai-provider-continuity-contract",
+  "source_commit": "ac7a839ca99eba05120bef493f8184501252c82f",
+  "started_at": "2026-12-19T04:00:00Z",
+  "updated_at": "2026-12-19T04:00:00Z",
+  "stop_point": "Cross-provider continuity contract and structured handoff packet being introduced; not yet merged.",
+  "completed": [
+    "Read five canonical continuity records and connection registry.",
+    "Verified AT-MSG-001 runtime commit states authenticated actor binding is still next.",
+    "Confirmed PR #30 is draft and must remain unmerged."
+  ],
+  "remaining": [
+    "Add schema validation and CI tests.",
+    "Review generated draft PR and reconcile the handoff against the final commit."
+  ],
+  "blockers": [],
+  "next_action": "Complete schema validator and CI, then review the draft PR without merging.",
+  "evidence": [
+    "main@ac7a839ca99eba05120bef493f8184501252c82f",
+    "ops/HANDOFF.md",
+    "ops/CONNECTION_REGISTRY.md",
+    "state/CURRENT_STATE.md",
+    "ops/EXECUTION_QUEUE.md"
+  ]
+}
