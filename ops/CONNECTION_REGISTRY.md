@@ -1,0 +1,36 @@
+# Atomic Taxonomy — Connection Registry
+
+**Last reviewed:** 2026-12-19  
+**Purpose:** Record actual integration availability and boundaries so workers do not repeatedly propose inaccessible routes.
+
+## Connection and capability register
+
+| System / connection | Role | Current availability | Known boundary / required evidence |
+|---|---|---|---|
+| GitHub: `mikehosley/atomic-estate` | Authoritative source, governance, task records, commits, CI evidence | CONNECTED in this ChatGPT environment | Use repository tools. Verify commit and workflow results; do not infer CI success from a commit alone. |
+| GitHub Actions | Validation and CI | Repository workflows exist; latest run status requires verification | A green workflow proves the checks it ran, not Workspace runtime parity. |
+| Google Drive connector | Workspace file access | UNAVAILABLE here; administrator-disabled per current project context | Do not assume Drive search/read/write access. Do not repeatedly ask the user to reconnect it unless availability changes. |
+| Google Apps Script browser editor | Operator-authorized source capture/runtime | AVAILABLE TO OPERATOR; not directly controlled by this assistant | User must sign in, enable the Apps Script API in the utility's Cloud project, authorize the utility, and initiate capture. |
+| Apps Script API | Source retrieval for browser capture | REQUIRES OPERATOR ENABLEMENT/AUTHORIZATION | Current utility's documented scope covers visible standalone projects. Container-bound projects are not covered by that discovery pass. |
+| Local `clasp` | Bulk inventory and source capture | NOT AVAILABLE TO THIS CHAT SESSION | Requires the user's authenticated local environment. Do not claim local commands have run or ask for repeated terminal work as the only path. |
+| Google Workspace runtime | Apps Script execution, Sheets, Docs, Forms | EXTERNAL RUNTIME; no direct live session in this assistant context | Runtime state, triggers, deployments, and parity require explicit evidence from Workspace. |
+| ChatGPT scheduled automations | 4 AM morning check and 4 PM daily brief, Asia/Phnom_Penh | CONFIGURED; two daily jobs | These are scheduled reporting/check tasks, not a continuously running background worker or guaranteed GitHub commit agent. |
+| Gmail connector | Search and read email context | INSTALLED / available when relevant | Use only when an email record is needed; email is not the authoritative project state. |
+| Other AI providers (Gemini, Claude, Grok, Muse) | Optional specialist/failover workers | PROVIDER-DEPENDENT; not assumed connected | Each worker must use the same GitHub boot/close contract. Do not assume shared MCP access, credentials, memory, or permissions. |
+
+## Worker preflight
+
+Before attempting an action, confirm:
+1. The required service is listed and currently available.
+2. The current authorization supports the exact operation.
+3. The action's scope is within the user's approval and the protected-system boundaries.
+4. The result can be verified and recorded.
+
+If a connection is unavailable, do not loop on it. Choose a supported route, record the limitation, and identify only the specific operator action needed.
+
+## Security and permission rules
+
+- Never store OAuth tokens, API keys, refresh tokens, service-account credentials, or secret Script Properties in this registry or Git.
+- Record scopes and permission state, not secret values.
+- Do not broaden access or change account permissions without explicit approval.
+- Distinguish tool availability in this ChatGPT session from availability to another AI provider or from the user's local environment.
