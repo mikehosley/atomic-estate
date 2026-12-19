@@ -7,12 +7,14 @@ on:
       - "scripts/validation/validate_governance_contracts.py"
       - ".github/workflows/governance-contract-audit.yml"
       - "ops/continuity/**"
+      - "state/CURRENT_STATE.md"
   pull_request:
     paths:
       - "governance/**"
       - "scripts/validation/validate_governance_contracts.py"
       - ".github/workflows/governance-contract-audit.yml"
       - "ops/continuity/**"
+      - "state/CURRENT_STATE.md"
   workflow_dispatch:
 
 permissions:
