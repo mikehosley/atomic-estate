@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Zero-dependency Atomic Taxonomy message-routing control plane."""
-import argparse, copy, datetime as dt, json, pathlib, re, subprocess, sys
+import argparse, copy, datetime as dt, json, pathlib, re, subprocess, sys, uuid
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 BASE=ROOT/"ops/message-routing"
 Q=BASE/"queue.json"; W=BASE/"workers.json"; E=BASE/"events.jsonl"; B=BASE/"BOARD.md"
@@ -61,6 +61,11 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   if m["status"]=="LEASED":
    if not worker or not worker.get("enabled"): errors.append(f"{mid}: lease requires enabled registered worker")
    if not lease.get("leased_at") or not lease.get("lease_expires_at"): errors.append(f"{mid}: lease timestamps required")
+   if not re.fullmatch(r"[0-9a-f]{32}",str(lease.get("claim_id",""))): errors.append(f"{mid}: valid claim_id required")
+   try:
+    start,end=parse_time(lease.get("leased_at")),parse_time(lease.get("lease_expires_at"))
+    if not start<end<=start+dt.timedelta(hours=1): errors.append(f"{mid}: invalid lease interval")
+   except (ValueError,TypeError): errors.append(f"{mid}: invalid lease timestamps")
    if worker and m["business_function"] not in worker.get("business_functions",[]): errors.append(f"{mid}: worker outside business-function scope")
   if m["approval_required"]:
    approver=registry.get(m.get("approved_by"),{})
@@ -70,7 +75,7 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
   task=m.get("task_ref",{}); path=task.get("path","")
   if task.get("repository")!="mikehosley/atomic-estate" or not path or path.startswith("/") or ".." in pathlib.PurePosixPath(path).parts: errors.append(f"{mid}: invalid task_ref")
   if "assetos" in path.lower() or m.get("action_class")=="ASSETOS_CHANGE": errors.append(f"{mid}: AssetOS isolation violation")
-  if m.get("action_class") in HUMAN_ONLY and m["status"] in {"LEASED","ACKNOWLEDGED"} and not (worker and worker.get("may_execute_human_only_actions")): errors.append(f"{mid}: human-only action assigned to unauthorized worker")
+  if m.get("action_class") in HUMAN_ONLY and m["status"] in {"LEASED","ACKNOWLEDGED"} and not ((worker or registry.get(m.get("destination"),{})).get("may_execute_human_only_actions")): errors.append(f"{mid}: human-only action assigned to unauthorized worker")
  event_ids=set()
  for event in events:
   for key in ("event_id","event_type","occurred_at","message_id","actor"):
@@ -96,16 +101,35 @@ def validate(queue,workers,events,old_queue=None,old_events=None):
    if after is None: errors.append(f"{mid}: permanent message deleted"); continue
    for field in ("message_id","created_at","idempotency_key"):
     if before.get(field)!=after.get(field): errors.append(f"{mid}: immutable field changed: {field}")
+   if before.get("status")==after.get("status")=="LEASED" and before.get("lease")!=after.get("lease"): errors.append(f"{mid}: active lease cannot be rewritten")
    if before.get("status")!=after.get("status"):
     target=after.get("status"); expected=event_type_for(before.get("status"),target)
     if target not in TRANSITIONS.get(before.get("status"),set()): errors.append(f"{mid}: illegal transition {before.get('status')} -> {target}")
-    if not any(e.get("message_id")==mid and e.get("event_type")==expected for e in added): errors.append(f"{mid}: state change missing matching event {expected}")
+    matches=[e for e in added if e.get("message_id")==mid and e.get("event_type")==expected]
+    if len(matches)!=1: errors.append(f"{mid}: state change missing matching event {expected} or duplicate event")
+    elif target=="LEASED":
+     lease=after.get("lease",{})
+     if matches[0].get("claim_id")!=lease.get("claim_id") or matches[0].get("actor")!=lease.get("worker_id"): errors.append(f"{mid}: claim event does not match lease")
+     if after.get("attempt_count")!=before.get("attempt_count",0)+1: errors.append(f"{mid}: claim must increment attempt once")
+    elif before.get("status")=="LEASED":
+     lease=before.get("lease",{}); event=matches[0]
+     if event.get("claim_id")!=lease.get("claim_id"): errors.append(f"{mid}: stale claim event")
+     try:
+      expired=parse_time(event.get("occurred_at"))>=parse_time(lease.get("lease_expires_at"))
+      recovery=target=="RETRY_WAIT" and event.get("actor")=="operator" and event.get("error_code")=="LEASE_EXPIRED"
+      if (recovery and not expired) or (not recovery and (expired or event.get("actor")!=lease.get("worker_id"))): errors.append(f"{mid}: invalid lease owner or expiry")
+     except (ValueError,TypeError): errors.append(f"{mid}: invalid claim event timestamp")
   for mid,after in new.items():
    if mid not in old and not any(e.get("message_id")==mid and e.get("event_type")=="ENQUEUED" for e in added): errors.append(f"{mid}: new message requires ENQUEUED event")
   changed=queue!=old_queue
   if rev!=old_queue.get("revision",0)+(1 if changed else 0): errors.append("revision must increment exactly once for changed queue")
  return errors
-def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None):
+def parse_time(value):
+ if not isinstance(value,str): raise ValueError("timestamp required")
+ stamp=dt.datetime.fromisoformat(value.replace("Z","+00:00"))
+ if stamp.tzinfo is None: raise ValueError("timezone required")
+ return stamp
+def transition(queue,workers,message_id,target,actor,expected_revision,occurred_at=None,evidence_ref=None,approval_ref=None,lease_expires_at=None,error_code=None,error_summary=None,claim_id=None,expire=False):
  if queue.get("revision")!=expected_revision: raise ValueError(f"stale queue version: expected {expected_revision}, current {queue.get('revision')}")
  registry={w["worker_id"]:w for w in workers.get("workers",[])}
  principal=registry.get(actor)
@@ -114,6 +138,17 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
  message=next((m for m in updated.get("messages",[]) if m.get("message_id")==message_id),None)
  if message is None: raise ValueError(f"unknown message_id: {message_id}")
  before=message["status"]
+ stamp=occurred_at or utcnow()
+ now=parse_time(stamp)
+ if expire and (before!="LEASED" or target!="RETRY_WAIT" or actor!="operator"): raise ValueError("expiry recovery requires operator reconciliation")
+ if before=="LEASED":
+  lease=message.get("lease",{})
+  if not claim_id or claim_id!=lease.get("claim_id"): raise ValueError("stale or missing claim_id")
+  expired=now>=parse_time(lease.get("lease_expires_at"))
+  if expire:
+   if not expired: raise ValueError("lease is not expired")
+  elif actor!=lease.get("worker_id") or expired: raise ValueError("lease owner mismatch or expired lease")
+ elif claim_id is not None: raise ValueError("claim_id only applies to existing lease")
  if target not in TRANSITIONS.get(before,set()): raise ValueError(f"illegal transition: {before} -> {target}")
  if target not in principal.get("allowed_transitions",[]): raise ValueError(f"worker {actor} is not authorized for {target}")
  if message["business_function"] not in principal.get("business_functions",[]): raise ValueError(f"worker {actor} outside business-function scope")
@@ -125,8 +160,19 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
   if message.get("approved_by")==actor: raise ValueError("segregation of duties: approver cannot execute own approval")
   message["approval_ref"]=approval_ref or message["approval_ref"]
  if target=="LEASED":
-  if not lease_expires_at: raise ValueError("LEASED requires lease_expires_at")
-  message["lease"]={"worker_id":actor,"leased_at":occurred_at or utcnow(),"lease_expires_at":lease_expires_at}
+  if message["destination"]!=actor: raise ValueError("worker is not assigned destination")
+  if message.get("board_signal") in {"BLOCKED","NEEDS_APPROVAL"}: raise ValueError("task is blocked or needs approval")
+  if now<parse_time(message["not_before"]): raise ValueError("task is not yet eligible")
+  if message.get("expires_at") and now>=parse_time(message["expires_at"]): raise ValueError("task expired")
+  if message["attempt_count"]>=message["max_attempts"]: raise ValueError("attempt limit exhausted")
+  if not lease_expires_at or not now<parse_time(lease_expires_at)<=now+dt.timedelta(hours=1): raise ValueError("lease must expire within one hour in the future")
+  path=pathlib.PurePosixPath(message["task_ref"]["path"])
+  for other in updated["messages"]:
+   if other["message_id"]!=message_id and other["status"]=="LEASED":
+    other_path=pathlib.PurePosixPath(other["task_ref"]["path"])
+    if path==other_path or path in other_path.parents or other_path in path.parents: raise ValueError("overlapping task path already leased")
+  claim_id=uuid.uuid4().hex
+  message["lease"]={"worker_id":actor,"leased_at":stamp,"lease_expires_at":lease_expires_at,"claim_id":claim_id}
   message["attempt_count"]+=1
  if target=="ACKNOWLEDGED":
   if not evidence_ref: raise ValueError("completion requires durable evidence_ref")
@@ -134,14 +180,25 @@ def transition(queue,workers,message_id,target,actor,expected_revision,occurred_
  if target in {"RETRY_WAIT","FAILED","DEAD_LETTER"}:
   if not evidence_ref: raise ValueError("failure/retry requires error evidence reference")
   message["last_error_ref"]=evidence_ref
- if target=="RETRY_WAIT": message["not_before"]=lease_expires_at or message["not_before"]
+ if target=="RETRY_WAIT":
+  if not lease_expires_at or parse_time(lease_expires_at)<=now: raise ValueError("retry requires future not_before")
+  message["not_before"]=lease_expires_at
+ if target=="READY" and before=="RETRY_WAIT":
+  if now<parse_time(message["not_before"]) or message["attempt_count"]>=message["max_attempts"]: raise ValueError("retry not eligible or attempts exhausted")
+ if before=="LEASED" and target!="LEASED": message.pop("lease",None)
+ if target in {"READY","LEASED","RETRY_WAIT"}: message["board_signal"]=target
+ else: message.pop("board_signal",None)
  message["status"]=target
  updated["revision"]=expected_revision+1
  updated["updated_at"]=occurred_at or utcnow()
  et=event_type_for(before,target)
  event={"event_id":f"EVT-{updated['revision']:08d}-{message_id}","event_type":et,"occurred_at":occurred_at or utcnow(),"message_id":message_id,"actor":actor}
+ if claim_id: event["claim_id"]=claim_id
+ if target in {"LEASED","RETRY_WAIT","FAILED","DEAD_LETTER"}: event["attempt"]=message["attempt_count"]
+ if target=="RETRY_WAIT": event["retry_at"]=message["not_before"]
+ if expire: event["error_code"]="LEASE_EXPIRED"
  if target=="ACKNOWLEDGED": event.update({"acknowledgement":"COMPLETED","evidence_ref":evidence_ref})
- if target in {"FAILED","RETRY_WAIT","DEAD_LETTER"}: event.update({"error_code":error_code or "WORKER_REPORTED_FAILURE","error_summary":error_summary or evidence_ref,"evidence_ref":evidence_ref})
+ if target in {"FAILED","RETRY_WAIT","DEAD_LETTER"}: event.update({"error_code":("LEASE_EXPIRED" if expire else error_code or "WORKER_REPORTED_FAILURE"),"error_summary":error_summary or evidence_ref,"evidence_ref":evidence_ref})
  return updated,event
 def render(queue,events):
  messages=queue.get("messages",[]); active=[m for m in messages if m.get("status") not in TERMINAL]; done=[m for m in messages if m.get("status") in TERMINAL]
