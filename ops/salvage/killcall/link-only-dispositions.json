@@ -1,0 +1,25 @@
+{
+  "status": "body-reviewed-linked-content-pending",
+  "records": [
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/1972267ea785713a",
+      "subject": "576k calls",
+      "disposition": "Private Gemini conversation link only; workload claim not verified; recover linked source separately."
+    },
+    {
+      "source": "https://mail.google.com/mail/u/0/#all/19726f102bba0307",
+      "subject": "Need billing ID for killcall.ai not mine",
+      "disposition": "Startup application link only; institutional candidate: distinguish business billing ownership from personal billing; no application or account change authorized."
+    }
+  ],
+  "atoms": [],
+  "knowledge_base": [
+    {
+      "statement": "Establish business billing ownership separately from personal billing before provisioning.",
+      "source": "https://mail.google.com/mail/u/0/#all/19726f102bba0307",
+      "basis": "subject line",
+      "maturity": "candidate"
+    }
+  ],
+  "skills_bank": []
+}
