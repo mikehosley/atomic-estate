@@ -24,3 +24,18 @@ def replenish(queue, bindings, now, completed=(), active=()):
             "reserve": ready[6:9],
             "deferred_count": max(0, len(ready)-9),
             "requires_canonical_claim": True}
+
+
+def allocate(queue, bindings, now, limits, completed=(), active=()):
+    """Apply capacity and repair balancing to executable canonical assignments."""
+    from scale_capacity import balance
+    excluded = set(completed) | set(active)
+    planned = {p["message_id"]:p for p in plan(queue,bindings,now)
+               if p["message_id"] not in excluded}
+    candidates = [m for m in queue["messages"] if m["message_id"] in planned]
+    selected = balance(candidates, dict(limits,workers=min(6,limits["workers"])),active)
+    assignments = [planned[m["message_id"]] for m in selected]
+    chosen = {p["message_id"] for p in assignments}
+    reserve = [p for p in planned.values() if p["message_id"] not in chosen][:3]
+    return {"channels":{"a":assignments[:3],"b":assignments[3:]},
+            "reserve":reserve,"requires_canonical_claim":True}
