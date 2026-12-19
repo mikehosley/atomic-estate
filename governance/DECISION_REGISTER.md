@@ -1,0 +1,66 @@
+# Atomic Taxonomy — Decision Register
+
+**Register type:** Append-only decision history  
+**Authority:** Owner-approved decisions recorded here  
+**Last updated:** 2026-12-19
+
+This register records durable operating decisions. Add new entries; do not silently rewrite or delete prior decisions. If a decision changes, append a superseding entry that identifies the earlier decision and its effective date.
+
+## DEC-AT-001 — GitHub is authoritative project memory
+
+- **Status:** ACTIVE
+- **Decision:** GitHub is the authoritative source for Atomic Taxonomy project state, specifications, decisions, execution queues, connection boundaries, handoffs, source code, and audit evidence.
+- **Rationale:** Conversation history is not a reliable project database. It is costly to reconstruct, may be stale, and is not portable across AI providers.
+- **Consequences:** AI workers read current records at startup and write back durable changes before handoff.
+
+## DEC-AT-002 — AI workers are stateless and provider-independent
+
+- **Status:** ACTIVE
+- **Decision:** ChatGPT, Gemini, Claude, Grok, Muse, and future models are interchangeable workers, not owners of project memory. No provider-specific conversation history or token allocation is a system dependency.
+- **Rationale:** Prevent context lock-in, stale task state, and provider capacity bottlenecks.
+- **Consequences:** Tasks must contain sufficient context, inputs, expected outputs, execution route, and acceptance criteria in GitHub. A replacement worker must be able to resume from the durable records.
+
+## DEC-AT-003 — Five durable records define continuity
+
+- **Status:** ACTIVE
+- **Decision:** Maintain these five canonical records:
+  1. `state/CURRENT_STATE.md`
+  2. `governance/DECISION_REGISTER.md`
+  3. `ops/EXECUTION_QUEUE.md`
+  4. `ops/CONNECTION_REGISTRY.md`
+  5. `ops/HANDOFF.md`
+- **Rationale:** Separate current facts, durable decisions, executable work, integration capabilities, and session handoff.
+- **Consequences:** Every worker follows the boot and close sequences documented in the repository.
+
+## DEC-AT-004 — AssetOS preservation fence
+
+- **Status:** ACTIVE; owner-directed preservation constraint
+- **Decision:** AssetOS remains an independent system with disposition `PRESERVE_DO_NOT_RETIRE` and `retirement_eligible: false`.
+- **Rationale:** AssetOS must remain intact and independently operable. Shared utility extraction is not permission to migrate or retire it.
+- **Consequences:** No deletion, flattening, replacement, forced merge, or retirement. Any proposed change must preserve the independent system and undergo dependency review.
+
+## DEC-AT-005 — Continuous work; two consolidated reporting checkpoints
+
+- **Status:** ACTIVE
+- **Decision:** The user may initiate, redirect, or approve work at any time. Authorized automation and workers should advance tasks between the 4:00 AM and 4:00 PM Asia/Phnom_Penh reporting checkpoints.
+- **Rationale:** Reporting times should reduce interruption, not restrict operating hours.
+- **Consequences:** Consolidate routine reporting at the two checkpoints; surface urgent blockers or approvals promptly. Do not imply that scheduled reports alone provide a continuously running worker.
+
+## DEC-AT-006 — Evidence before status claims
+
+- **Status:** ACTIVE
+- **Decision:** Report completion, capture, inventory, CI health, and runtime parity only when supported by current evidence.
+- **Rationale:** Avoid false completion signals and stale status.
+- **Consequences:** Distinguish VERIFIED, PENDING, BLOCKED, SUPERSEDED, and UNKNOWN. A green CI run does not establish production runtime parity.
+
+## DEC-AT-007 — Superseded work must not remain operationally open
+
+- **Status:** ACTIVE
+- **Decision:** When a task or requirement is replaced, mark the old item SUPERSEDED, record the replacement identifier and evidence where known, and remove it from the active queue.
+- **Rationale:** Historical context must not be mistaken for current work. Example: W1-VERIFY-001 must not continue to be reported as open if it has been superseded.
+- **Evidence note:** The user identified W1-VERIFY-001 as a stale example. The exact replacement identifier and superseding evidence have not yet been verified in this repository; do not invent them.
+- **Consequences:** Queue reconciliation is required during worker boot. Old chat messages cannot reopen a superseded task.
+
+## Change control
+
+Append new decisions below with a unique ID, status, date, decision, rationale, supersedes/superseded-by links, and implementation consequences. Do not change the meaning of an active decision without a superseding entry.
