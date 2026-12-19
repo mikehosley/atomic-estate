@@ -83,6 +83,8 @@ class ControlPlaneTests(unittest.TestCase):
         stale={"message_id":"ATMSG-TEST-0001","action":"audit_pass","role_id":"quality_auditor","verdict":"PASS","occurred_at":"2026-12-19T00:09:00Z","artifact_ref":"commit:new","artifact_version":"v2"}
         with self.assertRaisesRegex(ValueError,"missing independent quality_auditor PASS"):
             require_independent_quality_pass([submission,stale],"ATMSG-TEST-0001","commit:new","v2")
+        with self.assertRaisesRegex(ValueError,"completion evidence does not match latest submission"):
+            require_independent_quality_pass([submission,dict(stale,occurred_at="2026-12-19T00:12:00Z")],"ATMSG-TEST-0001","commit:older","v2")
         wrong_version=dict(stale,occurred_at="2026-12-19T00:12:00Z",artifact_version="v1")
         with self.assertRaisesRegex(ValueError,"missing independent quality_auditor PASS"):
             require_independent_quality_pass([submission,wrong_version],"ATMSG-TEST-0001","commit:new","v2")
