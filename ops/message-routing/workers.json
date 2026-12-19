@@ -60,6 +60,32 @@
   "notes": [
     "Registry defines policy principals, not authenticated identities; GitHub permissions enforce write authority.",
     "Human-only actions require explicit human approval.",
-    "No delivery credentials or external adapter are configured."
+    "No delivery credentials or external adapter are configured.",
+    "Authenticated GitHub actor bindings are explicit allowlist entries; identity, principal, role, and scope are validated separately."
+  ],
+  "authenticated_identities": [
+    {
+      "github_login": "mikehosley",
+      "principal_id": "operator",
+      "role_ids": [
+        "operator"
+      ],
+      "scopes": [
+        "trigger:MESSAGE_RECEIVED",
+        "trigger:FILE_RECEIVED",
+        "trigger:ATOM_REQUESTED",
+        "trigger:VOICE_REQUESTED",
+        "trigger:CI_FAILED",
+        "trigger:TASK_OVERDUE",
+        "trigger:AUDIT_PASSED",
+        "trigger:PRODUCTION_COMPLETED",
+        "ack:LEASED",
+        "ack:ACKNOWLEDGED",
+        "ack:RETRY_WAIT",
+        "ack:FAILED",
+        "ack:CANCELLED"
+      ],
+      "enabled": true
+    }
   ]
 }
