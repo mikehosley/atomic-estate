@@ -11,9 +11,10 @@
     "GitHub connector authenticated account and repository reads verified; existing board revision 2 has one READY job.",
     "Internal mailbox outbound notice and matching return message independently retrieved through Gmail connector. Return self-reports human-initiated retrieval, not automated polling.",
     "Return reports no direct GitHub access in that provider session. Shared mailbox identity does not authenticate a provider principal.",
-    "No direct Gemini or Drive connector exposed in this execution session. Existing routing contract requires authenticated binding before live claims; no route or permission changes made."
+    "No direct Gemini or Drive connector exposed in this execution session. Existing routing contract requires authenticated binding before live claims; no route or permission changes made.",
+    "2026-12-19T09:19:32Z: matching RETURN — AT-NET-004 received via Gmail API. Return reports two restricted Drive assets (23,885 and 3,749 bytes); no attachments, no verified payload bytes, no provider-authenticated execution acknowledgement. Mailbox receipt is transport evidence only."
   ],
-  "next_action": "Use authorized internal mailbox API for one bounded private asset-transfer feasibility test: request K-6 source and validator classification, exact file identifiers and a permitted private transfer route; verify actual bytes and run validator only after authorized access. Do not publish payloads or treat receipt as execution acknowledgement.",
+  "next_action": "Automate bounded Gmail return retrieval and deduplication against this job; obtain authorized read-only Drive API access for private byte retrieval and integrity verification. No payload publication, permission changes or execution claim until verified.",
   "acceptance": [
     "Provider-authenticated task receipt without human relay",
     "Verified private payload access and integrity",
