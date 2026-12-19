@@ -34,5 +34,6 @@
     "ops/CONNECTION_REGISTRY.md",
     "state/CURRENT_STATE.md",
     "ops/EXECUTION_QUEUE.md"
-  ]
+  ],
+  "intended_output": "Complete and validate the AT-CONT-002 continuity contract, reconcile the claim schema and validator, verify CI, and stop for the Owner's explicit PR #31 merge decision."
 }
