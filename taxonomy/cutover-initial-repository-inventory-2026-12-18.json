@@ -1,0 +1,129 @@
+{
+  "record_type": "atomic_taxonomy_cutover_inventory",
+  "version": "1.0.0",
+  "generated_on": "2026-12-18",
+  "status": "initial_tree_inventory",
+  "working_repository": "mikehosley/atomic-estate",
+  "working_branch": "atomic-taxonomy-cutover",
+  "snapshot_branch": "snapshot/pre-atomic-taxonomy-cutover-2026-12-18",
+  "repositories": [
+    {
+      "repository": "mikehosley/atomic-estate",
+      "repository_id": "1498524401",
+      "default_branch": "main",
+      "snapshot_branch": "snapshot/pre-atomic-taxonomy-cutover-2026-12-18",
+      "snapshot_commit": "c75827cc09279f7d65ab567753864ba9ffd4a0a5",
+      "tree_sha": "e92d61a6fdaaaa4647e9ced234bfec079d853d81",
+      "tree_entries": 7663,
+      "top_level_counts": {
+        "canonical": 6670,
+        "atoms": 512,
+        "containers": 385,
+        "scripts": 15,
+        "governance": 10,
+        "docs": 9,
+        "product": 9,
+        "shared-intelligence": 9,
+        "audits": 8,
+        "architecture": 7,
+        "catalogue": 7,
+        "index": 7,
+        ".github": 6,
+        "tests": 4,
+        "research": 2
+      },
+      "notes": [
+        "canonical/ contains 6669 descendant entries, including canonical/atoms/ (642 entries).",
+        "atoms/ contains 511 descendant entries.",
+        "containers/ contains 384 descendant entries.",
+        "Current architecture documents one canonical Atom ID and forbids duplicate skill/node identity.",
+        "A sampled legacy Atom-path record and its corresponding container both use WA1ELAI1 in the id field; this is a curriculum-code label collision, not a canonical Atom-registry duplicate."
+      ],
+      "atom_registry_snapshot": {
+        "registry_path": "index/atom-address-registry-2026-12-17.json",
+        "unique_atom_ids": 1022,
+        "records": 1022,
+        "physical_record_counts": {
+          "source_native_markdown": 368,
+          "canonical_scsa_y10_markdown": 29,
+          "canonical_scsa_y1_y9_mirror_markdown": 275,
+          "structured_lexical_json": 627
+        },
+        "unresolved_identity_conflicts": [
+          "WA10ELAW1(a)",
+          "WA10ELAW1(b)"
+        ]
+      }
+    },
+    {
+      "repository": "mikehosley/atomic-estate-workshop",
+      "repository_id": "1494445775",
+      "default_branch": "master",
+      "snapshot_branch": "snapshot/pre-atomic-taxonomy-cutover-2026-12-18",
+      "snapshot_commit": "2bd415ec18e2591e2ced14210bcd44dd18f5fb9b",
+      "tree_sha": "5992c7c9545e4a94e08c39f0a73d1f7580ed427c",
+      "tree_entries": 9588,
+      "top_level_counts": {
+        "canonical": 6338,
+        "pipeline": 1977,
+        "atoms": 510,
+        "containers": 385,
+        "docs": 250,
+        "ingestion": 43,
+        "prototype": 20,
+        "bot": 17,
+        "scripts": 17,
+        "catalogue": 8,
+        "outlines": 8,
+        "lanes": 4,
+        "index": 3
+      },
+      "notes": [
+        "Workshop contains extensive production pipeline assets alongside mirrored knowledge structures.",
+        "The knowledge-bank-manifest.json reports a 3884-file, 3,447,752,113-byte manifest; this must be reconciled with the current Git tree and actual external Drive assets before migration."
+      ]
+    },
+    {
+      "repository": "mikehosley/what-in-the-world-happened-to-mathematics",
+      "repository_id": "1494445806",
+      "default_branch": "master",
+      "snapshot_branch": "snapshot/pre-atomic-taxonomy-cutover-2026-12-18",
+      "snapshot_commit": "3d5f9624f6657cb9e4ef8ba8246c41af7a72dc1a",
+      "tree_sha": "81e4ae07895582256fe1aa6db10c5b8e0c5ccb66",
+      "tree_entries": 234,
+      "top_level_counts": {
+        "skills-bank": 104,
+        "curriculum": 66,
+        "substrate": 24,
+        "community": 7,
+        "scaffolding": 7,
+        "scripts": 7,
+        "tests": 4,
+        ".github": 3,
+        "governance": 2,
+        "lanes": 2,
+        "outlines": 2,
+        "teacher-guides": 2
+      },
+      "notes": [
+        "Repository separates the historical book initiative from the original K-12 mathematics product; preserve that product boundary in the target classification.",
+        "The mathematics atom schema, curriculum mappings, history objects, and bilingual presentation contracts require mapping into the common object model without merging their distinct semantics."
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a Git tree inventory, not yet a complete blob-content or external asset inventory.",
+    "The workshop manifest includes assets outside the current Git tree; those must be separately reconciled.",
+    "The Atomic Taxonomy control-plane repository identity could not be resolved by the connected GitHub account during this pass.",
+    "No production paths have been changed."
+  ],
+  "next_required_artifacts": [
+    "complete_path_and_blob_manifest",
+    "atom_identity_reconciliation_ledger",
+    "container_identity_registry",
+    "cross_repository_reference_map",
+    "rights_and_provenance_reconciliation",
+    "deterministic_cutover_builder",
+    "cutover_acceptance_report"
+  ]
+}

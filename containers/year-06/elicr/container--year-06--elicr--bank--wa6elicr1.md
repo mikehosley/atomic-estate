@@ -1,5 +1,6 @@
 ---
-id: "WA6ELICR1"
+id: "CTN-000165"
+legacy_id: "WA6ELICR1"
 level: "Year 6"
 semester: 2
 family: "ELICR"

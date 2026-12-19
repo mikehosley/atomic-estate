@@ -1,5 +1,6 @@
 ---
-id: "WA7ELYC3"
+id: "CTN-000200"
+legacy_id: "WA7ELYC3"
 level: "Year 7"
 semester: 2
 family: "ELYC"

@@ -1,5 +1,6 @@
 ---
-id: "WA6ELYA2"
+id: "CTN-000170"
+legacy_id: "WA6ELYA2"
 level: "Year 6"
 semester: 2
 family: "ELYA"

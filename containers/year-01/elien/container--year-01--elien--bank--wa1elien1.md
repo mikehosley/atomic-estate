@@ -1,5 +1,6 @@
 ---
-id: "WA1ELIEN1"
+id: "CTN-000025"
+legacy_id: "WA1ELIEN1"
 level: "Year 1"
 semester: 2
 family: "ELIEN"

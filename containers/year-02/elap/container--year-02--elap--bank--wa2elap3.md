@@ -1,5 +1,6 @@
 ---
-id: "WA2ELAP3"
+id: "CTN-000046"
+legacy_id: "WA2ELAP3"
 parent: "WA2ELAP3"
 relationship: "REANCHORED"
 level: "Year 2"

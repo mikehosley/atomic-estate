@@ -1,0 +1,1184 @@
+{
+  "repository": "mikehosley/what-in-the-world-happened-to-mathematics",
+  "source_tree_sha": "81e4ae07895582256fe1aa6db10c5b8e0c5ccb66",
+  "generated_on": "2026-12-18",
+  "hash_type": "Git blob object SHA (not SHA-256)",
+  "entries": [
+    {
+      "path": ".github/workflows/math-core-teaching.yml",
+      "git_blob_sha": "6e76aad7929d115743cb736eaa52dcbae42fad82",
+      "size_bytes": 2870,
+      "mode": "100644"
+    },
+    {
+      "path": "CODEOWNERS",
+      "git_blob_sha": "f1cba29472b0dc19f6642dc1a09d9322351c0dd2",
+      "size_bytes": 108,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "264afd2c6e519f4388ed69477f0e1c3d13e3a05e",
+      "size_bytes": 7029,
+      "mode": "100644"
+    },
+    {
+      "path": "community/ARABIC-RTL.md",
+      "git_blob_sha": "7f28b9490b1b56dc3b2276ec127356f493cca610",
+      "size_bytes": 7783,
+      "mode": "100644"
+    },
+    {
+      "path": "community/CONTRIBUTING.md",
+      "git_blob_sha": "1fe947d6b9d83933b85c7189f063fa6d9bf30972",
+      "size_bytes": 5883,
+      "mode": "100644"
+    },
+    {
+      "path": "community/GLOSSARY.md",
+      "git_blob_sha": "e4fb099639fccbb551c98f58d9946e5363352cf8",
+      "size_bytes": 4884,
+      "mode": "100644"
+    },
+    {
+      "path": "community/GOVERNANCE.md",
+      "git_blob_sha": "14eb1298954d344b38fd9528494431fc8aaeb1a3",
+      "size_bytes": 5187,
+      "mode": "100644"
+    },
+    {
+      "path": "community/HISTORY-OF-MATHEMATICS.md",
+      "git_blob_sha": "b9e5e873f451a738a14bc8e3e9e3456700c46c36",
+      "size_bytes": 33086,
+      "mode": "100644"
+    },
+    {
+      "path": "community/README.md",
+      "git_blob_sha": "5a0b31d8a010773999436b4d2e13f6ea12113f70",
+      "size_bytes": 5677,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/ARABIC-MATHEMATICS-APPROVED-SUBSTRATE.json",
+      "git_blob_sha": "424369dd41ca5c41dc8fcfdadec12726240e9c3c",
+      "size_bytes": 35733,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/ARABIC-MATHEMATICS-TEN-WORK-SOURCE-SHELF.json",
+      "git_blob_sha": "91a29223fc606a71d9b482270820430bbec3739b",
+      "size_bytes": 43395,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/ATOMIC-MATHEMATICS-BUILD-CONTRACT.md",
+      "git_blob_sha": "97eaebec4eb91d2951d672e0ccb99538f4dca9e2",
+      "size_bytes": 3992,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/CAMBRIDGE-FRAMEWORK-SOURCE-ACCESS-AND-EDITION-AUDIT.md",
+      "git_blob_sha": "5c6dc10ef5fec9695eed8187f60c8d4c82483361",
+      "size_bytes": 5973,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/CAMBRIDGE-K12-MATHEMATICS-MAP.json",
+      "git_blob_sha": "8d6d8a8e6f21883b4af3fc990c143bddc1406d04",
+      "size_bytes": 9909,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/CAMBRIDGE-MATHEMATICS-SYLLABUS-SCOPE.json",
+      "git_blob_sha": "e6ff390596f4e26d4b5d1fcf96055536c74d4b0c",
+      "size_bytes": 8614,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/CAMBRIDGE-PATHWAY-SOURCE-REGISTER.md",
+      "git_blob_sha": "15cee5ba3fce397fea349e750043bdf7673d1666",
+      "size_bytes": 7775,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/DEFICIENCY-REGISTER.md",
+      "git_blob_sha": "031b9e8c09ab59d32fd4a0cf4e1605b2231ac67d",
+      "size_bytes": 15167,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/EXISTING-SKELETON-DISCOVERY-2026-12-17.md",
+      "git_blob_sha": "bead12dc11ffea0980e5e29f6c9def203b5dcbae",
+      "size_bytes": 3849,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-CAMBRIDGE-COVERAGE-FACTS-AND-GAPS.md",
+      "git_blob_sha": "4f07c17d5428d3501e649b681f1fac120fbd4754",
+      "size_bytes": 6578,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-FIRST-PASS-CONTENT-MAP-001.json",
+      "git_blob_sha": "3c07c64a9f72d74369df7a82538da6601379ddc7",
+      "size_bytes": 111350,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-FIRST-PASS-GRADE-REGISTER.json",
+      "git_blob_sha": "d996cf0a8fcde991a286260c4b199574f7a2a731",
+      "size_bytes": 30660,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-FIRST-PASS-STATUS-2026-12-17.md",
+      "git_blob_sha": "82c13dbfcd14e09836e0e4321dd30bbfcfccbfa6",
+      "size_bytes": 2824,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-OUTCOME-ATOM-CAMBRIDGE-ALIGNMENT-LEDGER-001.json",
+      "git_blob_sha": "9dd25264c8fa14aa1ef098f96cf93198cea791e0",
+      "size_bytes": 251386,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-OUTCOME-ATOMIZATION-QUEUE-001.json",
+      "git_blob_sha": "9747f9218d2f9c35050e9a2944e6d64e6c583edf",
+      "size_bytes": 236364,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/K12-TEACHER-LESSON-GUIDE-001.md",
+      "git_blob_sha": "771d964d5b7ec4aa70777249d8ebd126a56e17e5",
+      "size_bytes": 12106,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/MATHEMATICAL-SOURCE-FOUNDATION-AND-ACQUISITION-PLAN.md",
+      "git_blob_sha": "ac648c1160cd4ed149b59d6c1b62b91eadb3ba69",
+      "size_bytes": 19227,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/MATHEMATICS-PRODUCTION-ARCHITECTURE.md",
+      "git_blob_sha": "35ad269c43aaabf97ec4f0fe18c8d519d554a007",
+      "size_bytes": 5587,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/MATHEMATICS-SOURCE-DISCOVERY-REGISTER.json",
+      "git_blob_sha": "18b225c039715b1a902820c30ddac56301f532dc",
+      "size_bytes": 19001,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/cambridge-0580-2028-2030-atom-crosswalk-001.json",
+      "git_blob_sha": "f4cbe1a582e3e483542c02ce89c4f89f6e07d665",
+      "size_bytes": 45223,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/cambridge-objective-register.schema.json",
+      "git_blob_sha": "ccb2ec83798027bac9c439a84c8fa8349a3ba951",
+      "size_bytes": 2014,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/cambridge_requirements_register.json",
+      "git_blob_sha": "4bd3e22b693a47549f1ef26d01e8119746eea23e",
+      "size_bytes": 13636,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/K-COUNT-SMALL-SETS-001.md",
+      "git_blob_sha": "ee3928373280fddb3fa627de3a34a9cdb9ef2806",
+      "size_bytes": 8419,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/README.md",
+      "git_blob_sha": "e94b74eb97bb6755eb8e868fc8479580537978e8",
+      "size_bytes": 4822,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-1/MATH-LESSON-1-NUM-ORDER-001.md",
+      "git_blob_sha": "da7c2a0af7cb929c0a236cd8376f7041ce44df34",
+      "size_bytes": 4782,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-10/MATH-LESSON-10-PERCENTAGES-001.md",
+      "git_blob_sha": "f85754d3d47550695fc53bad9fdbf65e342492a5",
+      "size_bytes": 2203,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-10/MATH-LESSON-10-TRIG-001.md",
+      "git_blob_sha": "829f184b8bac07ba5d93dddd1ffa223d1a87c8d0",
+      "size_bytes": 2238,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-11/MATH-LESSON-11-DIFFERENTIATION-001.md",
+      "git_blob_sha": "9583f53d4ee55aab12dd6888e853c6952de264f2",
+      "size_bytes": 2223,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-11/MATH-LESSON-11-STATIONARY-001.md",
+      "git_blob_sha": "d13cebd7cb2534e3aba0e6c161fc2dc686f05633",
+      "size_bytes": 2069,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-12/MATH-LESSON-12-AREA-INTEGRAL-001.md",
+      "git_blob_sha": "27ae8151f83be945cb4b526eb77cf9659339118e",
+      "size_bytes": 2226,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-12/MATH-LESSON-12-INTEGRATION-001.md",
+      "git_blob_sha": "a4d206cea2dbb5c93d2d0bb8e1881449acd9d8be",
+      "size_bytes": 2277,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-2/MATH-LESSON-2-NUM-PLACE-VALUE-001.md",
+      "git_blob_sha": "4c6333652b44d6dc80ff1968824ffd95e52313cf",
+      "size_bytes": 4618,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-3/MATH-LESSON-3-MULTIPLICATION-001.md",
+      "git_blob_sha": "9e0fe92c276302883f93baf73b133e744384158a",
+      "size_bytes": 4603,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-4/MATH-LESSON-4-FACTORS-001.md",
+      "git_blob_sha": "1fa976e92e4988dbe7b19fb3e01bbda6b4890ebd",
+      "size_bytes": 4130,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-5/MATH-LESSON-5-FRACTIONS-001.md",
+      "git_blob_sha": "1b78999048e6a8c9a89214ec6d4886df39878972",
+      "size_bytes": 2256,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-5/MATH-LESSON-5-PERCENT-001.md",
+      "git_blob_sha": "6c5dbb246922de122d556b2f2f02031a30742bd5",
+      "size_bytes": 1967,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-6/MATH-LESSON-6-RATIO-001.md",
+      "git_blob_sha": "3455d79605c816f72715d33e2bb824c2cf094fa5",
+      "size_bytes": 2190,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-6/MATH-LESSON-6-UNIT-RATE-001.md",
+      "git_blob_sha": "74c1e879c57cbf36d14d0cc8f9cdfc46a4f965cf",
+      "size_bytes": 2020,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-7/MATH-LESSON-7-INTEGERS-001.md",
+      "git_blob_sha": "2acbefd7ea57782439557f9cdbfe7c40d9041ad8",
+      "size_bytes": 2187,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-7/MATH-LESSON-7-PERCENT-CHANGE-001.md",
+      "git_blob_sha": "3a25b07e8288b338073a2df26380b27b2d375b7f",
+      "size_bytes": 2053,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-8/MATH-LESSON-8-GRADIENT-001.md",
+      "git_blob_sha": "1a9fdecb54d0b1b74955439647f22641732b3716",
+      "size_bytes": 2003,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-8/MATH-LESSON-8-LINEAR-001.md",
+      "git_blob_sha": "bf7c4476adda0876078b31c3e747ae5dfb9a5082",
+      "size_bytes": 2161,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-9/MATH-LESSON-9-QUADRATIC-SOLVE-001.md",
+      "git_blob_sha": "e2a40c3766d00b0de3bcac9f7309b12b24a5ade7",
+      "size_bytes": 2033,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/grade-9/MATH-LESSON-9-QUADRATICS-001.md",
+      "git_blob_sha": "b30b42dc14e1dd4800e88bb45c915d1914169522",
+      "size_bytes": 2115,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/lessons/kindergarten/MATH-LESSON-K-NUM-SUBITISE-001.md",
+      "git_blob_sha": "3ac75053dcee51a600d731a1eac8aff5e040ef6b",
+      "size_bytes": 5801,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/reconciliation/0580-2028-2030-v2-reconciliation-pass-001.md",
+      "git_blob_sha": "792569d4f11941d3a2cc2aa6d659f9088e7b4c54",
+      "size_bytes": 13868,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/reconciliation_matrix.json",
+      "git_blob_sha": "4072825794af349790ab9c59feb242726ebbcb53",
+      "size_bytes": 12460,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/schemas/cambridge-reconciliation-matrix.schema.json",
+      "git_blob_sha": "bb724589496e8253bbcd31902e8f6ab942b02757",
+      "size_bytes": 3179,
+      "mode": "100644"
+    },
+    {
+      "path": "curriculum/schemas/cambridge-requirements-register.schema.json",
+      "git_blob_sha": "3a87c7db7720354461663f6bf3202e65e19525f9",
+      "size_bytes": 4476,
+      "mode": "100644"
+    },
+    {
+      "path": "governance/MATHEMATICS-HISTORY-FOUNDATIONAL-CHARTER.md",
+      "git_blob_sha": "19b92f2394932fd4a392006a23d698da7f09df62",
+      "size_bytes": 13672,
+      "mode": "100644"
+    },
+    {
+      "path": "lanes/.gitkeep",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "manifest.json",
+      "git_blob_sha": "6f80f0b9f97517cae43780ece671bc5ac0e59b3e",
+      "size_bytes": 2144,
+      "mode": "100644"
+    },
+    {
+      "path": "manuscript-DRAFT-2026-12-11.md",
+      "git_blob_sha": "4fb9773d9a2b0f276be641dc9d444eaac373158d",
+      "size_bytes": 45433,
+      "mode": "100644"
+    },
+    {
+      "path": "outlines/.gitkeep",
+      "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size_bytes": 0,
+      "mode": "100644"
+    },
+    {
+      "path": "scaffolding/00-initiative-note-2026-12-12.md",
+      "git_blob_sha": "0a303737fa55607661b8ad1789b859a11569eddc",
+      "size_bytes": 6979,
+      "mode": "100644"
+    },
+    {
+      "path": "scaffolding/01-book-outline-and-logic-2026-12-12.md",
+      "git_blob_sha": "ee4dfb1aa109ae614571fee5d4ca12609cd3852d",
+      "size_bytes": 6901,
+      "mode": "100644"
+    },
+    {
+      "path": "scaffolding/02-book-vs-cambridge-maths-coverage-2026-12-12.md",
+      "git_blob_sha": "cc0ba0a8896a7b3e027522472e24a4478c21121c",
+      "size_bytes": 8498,
+      "mode": "100644"
+    },
+    {
+      "path": "scaffolding/03-timeline-design-2026-12-12.md",
+      "git_blob_sha": "06ca1d613d979c4d95b06270cd5523772e874c57",
+      "size_bytes": 10367,
+      "mode": "100644"
+    },
+    {
+      "path": "scaffolding/04-timeline-landing-map-2026-12-12.md",
+      "git_blob_sha": "86ffa6ea4ce0bc873c68be27fc4857ea6762d5cf",
+      "size_bytes": 7147,
+      "mode": "100644"
+    },
+    {
+      "path": "scaffolding/06-gatekeepers-justifications-research-packet-2026-12-12.md",
+      "git_blob_sha": "74c8f4d052899f36eb9fe0e33906f6a88469a469",
+      "size_bytes": 18170,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/learner_diagnostics.py",
+      "git_blob_sha": "4d2c0de669f459cb5174fe7db785bed1a50485da",
+      "size_bytes": 7443,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/learner_interaction.py",
+      "git_blob_sha": "4255219a57b3543b2fbb963269b0ff42068f4415",
+      "size_bytes": 1760,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/math_core.py",
+      "git_blob_sha": "9563f656379a02cc3681801f47369a664bef1e0c",
+      "size_bytes": 3103,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/program_linter.py",
+      "git_blob_sha": "58f92b3a2742f59277a3ec477d22252808dd5426",
+      "size_bytes": 3729,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/teaching_runtime.py",
+      "git_blob_sha": "52fd528771d84e7a4a2c651846b3714d62af8ad1",
+      "size_bytes": 4807,
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/validate_math_estate.py",
+      "git_blob_sha": "ec831a95fda3c04cb82f4725057d0ce5d21a01ea",
+      "size_bytes": 10464,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/README.md",
+      "git_blob_sha": "ce1e230712ff6a098887f1373701d3663071c8ad",
+      "size_bytes": 5075,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/STAGE1-SEED-AUDIT-2026-12-17.md",
+      "git_blob_sha": "cce7dd3309aa624edfeb7c6e5cc7d0a32c62339d",
+      "size_bytes": 1913,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/algebra-foundations-batch-001.json",
+      "git_blob_sha": "1ba27d551433e0bca059cd13368a5b5f214a1834",
+      "size_bytes": 17631,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/algebra-patterns-functions-batch-001.json",
+      "git_blob_sha": "59b23ac24e265b777f156d526d67514368565f68",
+      "size_bytes": 18809,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-algebra-batch-001.json",
+      "git_blob_sha": "4f5f25a891c272cf3919e32d34c57bd601e69f48",
+      "size_bytes": 40080,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-coordinate-geometry-batch-001.json",
+      "git_blob_sha": "883ae6f6d508a69dd17639ea6fc97cfb7a5fc37d",
+      "size_bytes": 19002,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-geometry-batch-001.json",
+      "git_blob_sha": "5a92389aba761bc9e42a82e5699186f7e537e26f",
+      "size_bytes": 28345,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-mensuration-trigonometry-batch-001.json",
+      "git_blob_sha": "8123d7736cedc626c771aa900af2ec5c2e4367c6",
+      "size_bytes": 28701,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-number-batch-001.json",
+      "git_blob_sha": "bedc55b91c3e1f60837e7c0629ab5024de2b97ff",
+      "size_bytes": 39315,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-number-batch-002.json",
+      "git_blob_sha": "341a1d1930b7a8544370ea922a8d77c3e10c6815",
+      "size_bytes": 31903,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-core-transform-probability-statistics-batch-001.json",
+      "git_blob_sha": "b45f61e25edfebb41359a5645c4821f019865941",
+      "size_bytes": 38160,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-extended-algebra-batch-001.json",
+      "git_blob_sha": "fea87b493295697ac7af28916ac18dbf62ad2024",
+      "size_bytes": 43727,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/cambridge-0580-extended-number-batch-001.json",
+      "git_blob_sha": "d04cc7ffbf925a0da88bc9eaced448e402c92a51",
+      "size_bytes": 30517,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/entry-number-foundations-batch-001.json",
+      "git_blob_sha": "23d96d67ff27eb320b1ceebe8623086e3ff56dab",
+      "size_bytes": 18027,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/geometry-foundations-batch-001.json",
+      "git_blob_sha": "cf7b2f44f039dac762fee98ea4e3a5dd708505f4",
+      "size_bytes": 18057,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/k2-number-foundations-batch-002.json",
+      "git_blob_sha": "1793c87981cefbffb989f3f3ee84eeff723cba6e",
+      "size_bytes": 23170,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/k2-number-foundations-batch-003.json",
+      "git_blob_sha": "24b5612a759bed64b9d618e2664b6d9f513ef2b6",
+      "size_bytes": 15715,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-decimal-percent-ratio-batch-001.json",
+      "git_blob_sha": "264a867ab7cb4ca2b50c2d524df68f76b5d2c8fe",
+      "size_bytes": 20648,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-fraction-decimal-operations-batch-001.json",
+      "git_blob_sha": "8ee234e2c585a41c036d2fe084ab9c74dd178200",
+      "size_bytes": 19378,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-fraction-foundations-batch-001.json",
+      "git_blob_sha": "77e4b9bf20235e246ba1b9439e12b4f366e556a6",
+      "size_bytes": 20129,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-integer-foundations-batch-001.json",
+      "git_blob_sha": "3a71085e1289debaf68dce549d817e36c9a71246",
+      "size_bytes": 19089,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-multiplication-division-batch-001.json",
+      "git_blob_sha": "fcc182d712a9d8f5052a35252c1290d3b51c7e21",
+      "size_bytes": 20544,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-multiplicative-reasoning-batch-002.json",
+      "git_blob_sha": "18cc404cabd0d138b58170d11098fbe79b8ebcc5",
+      "size_bytes": 20469,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-powers-roots-batch-001.json",
+      "git_blob_sha": "9998cc8e3fec99a38fadb6a2dc98bbad10394e55",
+      "size_bytes": 19374,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/number-rational-operations-batch-001.json",
+      "git_blob_sha": "bc9bf6d0026eaea19b68b0c3060448002cfccb8a",
+      "size_bytes": 20409,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/primary-stage1.json",
+      "git_blob_sha": "a894429e7da93b904ddce82f7bd6a8846aebc765",
+      "size_bytes": 29160,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/atoms/statistics-probability-foundations-batch-001.json",
+      "git_blob_sha": "025b63f56deff7ce3a617c21c0841884e48de14f",
+      "size_bytes": 18926,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/diagnostics/foundation-diagnostic-bank-001.json",
+      "git_blob_sha": "22a8b2dd3beeee20b2ee233c5f7d70a9e1a72a12",
+      "size_bytes": 4876,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/diagnostics/fraction-readiness-001.json",
+      "git_blob_sha": "dca5ffdc8e30d8944710615082156eef4de4d1b4",
+      "size_bytes": 1106,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/fixtures/math-core-ratio-split-001.json",
+      "git_blob_sha": "b0941355a6a0dc418d06ebb43530593a243c97b2",
+      "size_bytes": 885,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-001.json",
+      "git_blob_sha": "bd4a4c3557263cf7de7c431594dd1e8598cf941a",
+      "size_bytes": 8132,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-002.json",
+      "git_blob_sha": "f06dca64391e5e65d6c1e5c4280b057bcab0bf7a",
+      "size_bytes": 7886,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-003.json",
+      "git_blob_sha": "bab28b397a1d4a3669de331f8973db6340044911",
+      "size_bytes": 8132,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-004.json",
+      "git_blob_sha": "7b74d9e42bc211a247b3c56f56a63f5bcf1db10e",
+      "size_bytes": 8152,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-005.json",
+      "git_blob_sha": "ddb290419bce93ce03f647fa0fe7f516340616d3",
+      "size_bytes": 8834,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-006.json",
+      "git_blob_sha": "476b043c6a0db5b985080982f683d879728f7519",
+      "size_bytes": 8507,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-007.json",
+      "git_blob_sha": "8d9dbe9f2ef05d9b46dc3acaf18882edb593d9fa",
+      "size_bytes": 8184,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-008.json",
+      "git_blob_sha": "7af4ad75d867a9d91788aa3f95f78764abb0c850",
+      "size_bytes": 8550,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-009.json",
+      "git_blob_sha": "158c9c4c04a7c8da7d62eaf06d31a4b8045be42b",
+      "size_bytes": 9080,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-010.json",
+      "git_blob_sha": "2f16b31646b78d9eea780436f4e9a8dbc2112762",
+      "size_bytes": 8445,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-011.json",
+      "git_blob_sha": "da8231a539ef5c1692e2df89ee70a7629c357919",
+      "size_bytes": 9344,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-012.json",
+      "git_blob_sha": "badc58fe71ba5bd9ba4d83b910b88eccbbe78a88",
+      "size_bytes": 9461,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g1-number-operations-lesson-013.json",
+      "git_blob_sha": "15dd4073d3af68f20700db3ca665b057ca3048eb",
+      "size_bytes": 10155,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g2-multiplication-division-lesson-001.json",
+      "git_blob_sha": "5445f4d51b7b42b0550d21a02f97c071458f5225",
+      "size_bytes": 10637,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g2-multiplication-division-lesson-002.json",
+      "git_blob_sha": "e41496b534083db46b6d5a7393e7f38fee827b33",
+      "size_bytes": 10009,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g2-multiplication-division-lesson-003.json",
+      "git_blob_sha": "b3facdd60a92b7dd3944fddf6d234a00b9c391bc",
+      "size_bytes": 10111,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g2-multiplication-division-lesson-004.json",
+      "git_blob_sha": "d8b788c37c4ff43d2c64d4f381c5ed24f562469c",
+      "size_bytes": 10063,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g3-fractions-lesson-001.json",
+      "git_blob_sha": "be62d58bfee8a13ba7e346320b8cac4b1c7a15a9",
+      "size_bytes": 9862,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g3-fractions-lesson-002.json",
+      "git_blob_sha": "98966508e328db181c7041651b4d926607cf0d99",
+      "size_bytes": 10311,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g3-multiplication-reasoning-lesson-001.json",
+      "git_blob_sha": "cd6347612006fb4b780b8b0e380734d7ab304d15",
+      "size_bytes": 9630,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g3-multiplication-reasoning-lesson-002.json",
+      "git_blob_sha": "ee8ee1c3c8b9931b1ad424808d532e9e5faf3f8d",
+      "size_bytes": 10939,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g3-multiplication-reasoning-lesson-003.json",
+      "git_blob_sha": "79eb6612e200e2ac6e7ac9280093d93694941852",
+      "size_bytes": 9551,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g4-divisibility-lesson-001.json",
+      "git_blob_sha": "32986d254c1f82f4c528aed8c8de398f68b19032",
+      "size_bytes": 10204,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/g4-fractions-lesson-003.json",
+      "git_blob_sha": "a810e0d476f605ef72e7d5fe461d85a671f821c0",
+      "size_bytes": 10162,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-001.json",
+      "git_blob_sha": "a95423a77ece892d1a8aafb373941e1f623f5163",
+      "size_bytes": 9390,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-002.json",
+      "git_blob_sha": "f15045f533142d6cdedc025ec522aaa5ca17bfc8",
+      "size_bytes": 8989,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-003.json",
+      "git_blob_sha": "cd8cc78e1d211038acca2ac9b22aef89dc4d349d",
+      "size_bytes": 8897,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-004.json",
+      "git_blob_sha": "6783e743d220b60bc01abb68b3be779f0b5ec514",
+      "size_bytes": 8317,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-005.json",
+      "git_blob_sha": "4ce2a0e2e87edc3d504697b87370a3e7536f4ac9",
+      "size_bytes": 8496,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-006.json",
+      "git_blob_sha": "44a7a2b36e66e6014a8c8b7c429cc7421861fbe7",
+      "size_bytes": 8155,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-007.json",
+      "git_blob_sha": "31fe49593a0d8a15a534c1d1f03e1a996af31046",
+      "size_bytes": 8376,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-008.json",
+      "git_blob_sha": "65151a76a19ccdb242d283f5ae7e3dca51272489",
+      "size_bytes": 8204,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/lessons/k-number-sense-lesson-009.json",
+      "git_blob_sha": "c2587bc7512eca4d47fc7ac8c39d1226ac499bff",
+      "size_bytes": 7730,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g1-number-operations-lesson-010-cartoon-video.md",
+      "git_blob_sha": "b27b5aa07c6bc40e1ba3436f9c5407205b4accf6",
+      "size_bytes": 4772,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g1-number-operations-lesson-011-voice-led-cartoon.md",
+      "git_blob_sha": "c8568a4847bea697c6c6711624f6ab78b93eab80",
+      "size_bytes": 9429,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g1-number-operations-lesson-012-voice-led-cartoon.md",
+      "git_blob_sha": "d3f03ad3d331cbfd0c32b6a4edcb236962e5f652",
+      "size_bytes": 8705,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g1-number-operations-lesson-013-voice-led-cartoon.md",
+      "git_blob_sha": "6231575971f7b5b8844814d7fd369688ad964af4",
+      "size_bytes": 10650,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g2-multiplication-division-lesson-001-voice-led-cartoon.md",
+      "git_blob_sha": "ba193ca3235a0d08e7722707c1486509eff16cdb",
+      "size_bytes": 9153,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g2-multiplication-division-lesson-002-voice-led-cartoon.md",
+      "git_blob_sha": "cd517aa408eb339fc8e68bc732a839bd38c7f43e",
+      "size_bytes": 8406,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g2-multiplication-division-lesson-003-voice-led-cartoon.md",
+      "git_blob_sha": "408df10fde3b6970e401bbc5e027d2ebe8806a68",
+      "size_bytes": 9315,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g2-multiplication-division-lesson-004-voice-led-cartoon.md",
+      "git_blob_sha": "1a9ab0d85e72dae8cc80b0101ab0c7a3e7154e29",
+      "size_bytes": 9299,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g3-fractions-lesson-001-voice-led-cartoon.md",
+      "git_blob_sha": "f53d84924b6613c39bfd936210f78c777e507372",
+      "size_bytes": 10300,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g3-fractions-lesson-002-voice-led-cartoon.md",
+      "git_blob_sha": "567d43fb8a4ec69621371882ca81e1d52d1e1d2f",
+      "size_bytes": 10142,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g3-multiplication-reasoning-lesson-001-voice-led-cartoon.md",
+      "git_blob_sha": "27f7f2f7944816f18f4dfc8ff9c52cb30523521a",
+      "size_bytes": 9337,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g3-multiplication-reasoning-lesson-002-voice-led-cartoon.md",
+      "git_blob_sha": "883747698b2de03ca74e9b3bd2a4c3d220106807",
+      "size_bytes": 11172,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g3-multiplication-reasoning-lesson-003-voice-led-cartoon.md",
+      "git_blob_sha": "8f3a1b83a293775a035f84b8c53db2ff74b02bf8",
+      "size_bytes": 10034,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/media-scripts/g4-divisibility-lesson-001-voice-led-cartoon.md",
+      "git_blob_sha": "3de10618e35d62d56021ba60a040b85e4722960d",
+      "size_bytes": 10874,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/README.md",
+      "git_blob_sha": "e6f9552f144e312be0eb29ad6c9a8a86058a0fc1",
+      "size_bytes": 2475,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/fraction-equivalence-001.json",
+      "git_blob_sha": "a0e51d7ba408eb733f6ff477fc1c8e965f0b7ff4",
+      "size_bytes": 5823,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/grade-1-order-numbers-001.json",
+      "git_blob_sha": "e969ad315efbc1acade869f5739a96bec7b24be2",
+      "size_bytes": 4868,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/grade-2-place-value-001.json",
+      "git_blob_sha": "afec06f65756c451ae6bb89bc58c3431fdb6f1fe",
+      "size_bytes": 5013,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/grade-3-multiplication-facts-001.json",
+      "git_blob_sha": "cd3b6851981d65e93497930d3cf6c5431d379af1",
+      "size_bytes": 6034,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/grade-4-factor-pairs-001.json",
+      "git_blob_sha": "4c9808e3ac1ead3f88781a7130ebcf852fa17f4c",
+      "size_bytes": 5731,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/k-count-small-sets-001.json",
+      "git_blob_sha": "0e1386258b89c2c0da013edfaba2e56b5005a4e8",
+      "size_bytes": 5275,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/k-subitise-small-sets-001.json",
+      "git_blob_sha": "260a7825cdfd7475ca8107c551313fafb86ac265",
+      "size_bytes": 6156,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/programs/ratio-part-whole-001.json",
+      "git_blob_sha": "1af4e32eb8b1ba21a5bfd3fef7ef0436f82e4a0c",
+      "size_bytes": 6256,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/schemas/atom.schema.json",
+      "git_blob_sha": "bc32619c36f4c57aa7f0cd3f62f97274374f2f8d",
+      "size_bytes": 7142,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/schemas/lesson-record.schema.json",
+      "git_blob_sha": "78ff4db708b257a8252883f482c9f67069ffdae7",
+      "size_bytes": 9664,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/schemas/math-core.schema.json",
+      "git_blob_sha": "568b18d470993c9795e8f8547cb26137535d68bb",
+      "size_bytes": 5241,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/schemas/math-source-discovery-lead.schema.json",
+      "git_blob_sha": "e13e641dc633064b0adc7d74c4cca02982d16fad",
+      "size_bytes": 2491,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/schemas/math-source-record.schema.json",
+      "git_blob_sha": "78b338f3c896ea375a4e8d0915e407dfa31cf32b",
+      "size_bytes": 5715,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/schemas/teaching-program.schema.json",
+      "git_blob_sha": "be703da68d4994e8fdd7c90b8cd13ba3c9321822",
+      "size_bytes": 3847,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/sources/OPEN-MATHEMATICS-SOURCE-POLICY.md",
+      "git_blob_sha": "92c8d8f64effb8d2819508570ffdb89551501f56",
+      "size_bytes": 8819,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/sources/open-mathematics-source-register.json",
+      "git_blob_sha": "0dc656e977f97e6001753d35980d941a9bf41443",
+      "size_bytes": 3322,
+      "mode": "100644"
+    },
+    {
+      "path": "skills-bank/sources/source-register.json",
+      "git_blob_sha": "c52b67922d408bb2b64ef9e0d02374f1e11c67ad",
+      "size_bytes": 3953,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/BUILD-AND-COMMIT-CADENCE.md",
+      "git_blob_sha": "44acca78f1b8d6f0a1f5eca6bc344826f42cef38",
+      "size_bytes": 4018,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/K12-LEARNER-ONRAMPS-AND-OFFRAMPS.md",
+      "git_blob_sha": "8a73be113ec32e9a0afd4896f67895d5d22a61f3",
+      "size_bytes": 6710,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/K12-VERTICAL-PROGRESSION-MATRIX.md",
+      "git_blob_sha": "871a7f34551428876bd74ede0afb765db4558bdb",
+      "size_bytes": 17197,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/LEARNER-INTERACTION-MODALITY-CONTRACT.md",
+      "git_blob_sha": "7ba440ca546959fd5f59be77f0b13b557171f646",
+      "size_bytes": 6552,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/MATH-CORE-LANGUAGE-INDEPENDENT-ARCHITECTURE.md",
+      "git_blob_sha": "12ca2b4e6c116943a4185cd9d5d3323cda1a0914",
+      "size_bytes": 2764,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/MATHEMATICS-CHANGE-CONTROL-AND-AUDIT.md",
+      "git_blob_sha": "cc4b9aba31f52242cb4c77daaaee57d1104bee1f",
+      "size_bytes": 7221,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/ONLINE-LEARNER-DIAGNOSTICS-AND-MODALITY.md",
+      "git_blob_sha": "5106c3c2b1dda8af386351119b6748b00514f1b8",
+      "size_bytes": 2442,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/VOLUME-AND-PLACEMENT-CONTRACT.md",
+      "git_blob_sha": "5f37bdf518343c0f5e41651e4ff5331ba8ac70ba",
+      "size_bytes": 7935,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/cambridge-0580-core-atomic-dag-001.json",
+      "git_blob_sha": "644b92cac9e033693a0c89361f3a90b0c2587ec8",
+      "size_bytes": 17098,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/cambridge-0580-core-extended-atomic-dag-002.json",
+      "git_blob_sha": "d00b11722de9fe7d2f2471413cc81e80e1dd66ab",
+      "size_bytes": 22667,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/cambridge-0580-core-number-atom-dag-001.json",
+      "git_blob_sha": "0752e3f934980dd5c2d4eede4b79eb52edbdf3ee",
+      "size_bytes": 4791,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/k12-prerequisite-graph.json",
+      "git_blob_sha": "072eb6dcfe3ca0f18641019b66ee2577261b7006",
+      "size_bytes": 14892,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/mathematics-source-coverage-matrix.json",
+      "git_blob_sha": "2e4c4a6065d3d4e674608383eba98b40d30e67b7",
+      "size_bytes": 51996,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/placement-register.json",
+      "git_blob_sha": "da0df8b5d667a6202e6356a3d736886d9421cfeb",
+      "size_bytes": 1301,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/schemas/assessment-event.schema.json",
+      "git_blob_sha": "2c4e38c6ad847d925a60d3766810c1af735564d6",
+      "size_bytes": 1927,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/schemas/bilingual-presentation.schema.json",
+      "git_blob_sha": "cedd62b1ed8921c78b880b2140a9820b2aa30792",
+      "size_bytes": 4072,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/schemas/historical-context.schema.json",
+      "git_blob_sha": "a0f13f93ae175af66c916c1d65e26d991706e622",
+      "size_bytes": 7675,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/schemas/learner-route-record.schema.json",
+      "git_blob_sha": "ba3fe33a1ef38200447baf6df52837a1712b49fe",
+      "size_bytes": 3535,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/schemas/math-change-record.schema.json",
+      "git_blob_sha": "667d8b9bfd0feefa24e81746c030c66124b66c29",
+      "size_bytes": 5553,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/schemas/source-coverage-matrix.schema.json",
+      "git_blob_sha": "8ddd6b17ad823b68c0e838c406d058de209ea6c7",
+      "size_bytes": 4133,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/source-reference-register.json",
+      "git_blob_sha": "dc0c719ec82618cc3e3c357238a1b6608f267644",
+      "size_bytes": 1370,
+      "mode": "100644"
+    },
+    {
+      "path": "substrate/volume-register.json",
+      "git_blob_sha": "2017562be13c1a04da8100c60d9c5638dfef0d05",
+      "size_bytes": 12926,
+      "mode": "100644"
+    },
+    {
+      "path": "teacher-guides/K12-TEACHER-GUIDE-MANUFACTURING-CONTRACT.md",
+      "git_blob_sha": "27d55b52f686afccee6ea34367ef23898d3c8910",
+      "size_bytes": 3055,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_learner_interaction.py",
+      "git_blob_sha": "8b4e4c97bfd2655b86c0b837f1fd35e53f7bb6af",
+      "size_bytes": 5376,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_math_core.py",
+      "git_blob_sha": "45d55ba40a0f8a7818c12f53668de7a86390d2d1",
+      "size_bytes": 1722,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_teaching_runtime.py",
+      "git_blob_sha": "9991648b21258cd08d90f4e1b2961018d15f3c1e",
+      "size_bytes": 2957,
+      "mode": "100644"
+    }
+  ]
+}

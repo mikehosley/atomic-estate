@@ -1,5 +1,6 @@
 ---
-id: "WA1ELAP6"
+id: "CTN-000018"
+legacy_id: "WA1ELAP6"
 parent: "WA1ELAP2"
 relationship: "RUNG"
 level: "Year 1"
