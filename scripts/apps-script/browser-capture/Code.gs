@@ -14,6 +14,7 @@ function runAtomicTaxonomyCapture() {
   let folderId = ATOMIC_STATE.getProperty("CAPTURE_FOLDER_ID");
   let nextIndex = Number(ATOMIC_STATE.getProperty("NEXT_INDEX") || "0");
   let folder;
+  let failedIds = JSON.parse(ATOMIC_STATE.getProperty("CAPTURE_FAILURE_IDS") || "[]");
 
   if (folderId) {
     folder = DriveApp.getFolderById(folderId);
@@ -81,6 +82,7 @@ function runAtomicTaxonomyCapture() {
       const outputName = atomicSafeName(file.getName()) + "__" +
         file.getId() + ".json";
       folder.createFile(outputName, payload, MimeType.PLAIN_TEXT);
+      failedIds = failedIds.filter(function (id) { return id !== file.getId(); });
       captured++;
     } catch (err) {
       project.source_capture = "FAILED";
@@ -88,10 +90,11 @@ function runAtomicTaxonomyCapture() {
       errors.push({script_id: file.getId(), display_name: file.getName(),
         error: String(err)});
       failed++;
-      folder.createFile(
+      if (failedIds.indexOf(file.getId()) === -1) failedIds.push(file.getId());
+      atomicWriteCaptureFile(
+        folder,
         atomicSafeName(file.getName()) + "__" + file.getId() + ".error.json",
-        JSON.stringify(project, null, 2),
-        MimeType.PLAIN_TEXT
+        JSON.stringify(project, null, 2)
       );
     }
 
@@ -110,21 +113,30 @@ function runAtomicTaxonomyCapture() {
     captured_this_run: captured,
     failed_this_run: failed,
     more_projects_remaining: hasMore,
-    errors: errors
+    errors: errors,
+    outstanding_failed_script_ids: failedIds.slice()
   };
-  folder.createFile(
+  ATOMIC_STATE.setProperty("CAPTURE_FAILURE_IDS", JSON.stringify(failedIds));
+  summary.capture_complete = !hasMore && failedIds.length === 0;
+  atomicWriteCaptureFile(
+    folder,
     "capture-run-" + new Date().getTime() + ".json",
-    JSON.stringify(summary, null, 2),
-    MimeType.PLAIN_TEXT
+    JSON.stringify(summary, null, 2)
   );
 
   if (!hasMore) {
-    ATOMIC_STATE.setProperty("CAPTURE_COMPLETE", "true");
+    ATOMIC_STATE.setProperty("CAPTURE_COMPLETE", summary.capture_complete ? "true" : "false");
     ATOMIC_STATE.deleteProperty("NEXT_INDEX");
   }
 
   Logger.log(JSON.stringify(summary, null, 2));
   return summary;
+}
+
+function atomicWriteCaptureFile(folder, name, payload) {
+  const existing = folder.getFilesByName(name);
+  while (existing.hasNext()) existing.next().setTrashed(true);
+  folder.createFile(name, payload, MimeType.PLAIN_TEXT);
 }
 
 function atomicSha256(value) {
@@ -146,5 +158,6 @@ function resetAtomicTaxonomyCapture() {
   ATOMIC_STATE.deleteProperty("CAPTURE_FOLDER_ID");
   ATOMIC_STATE.deleteProperty("NEXT_INDEX");
   ATOMIC_STATE.deleteProperty("CAPTURE_COMPLETE");
-  Logger.log("Capture cursor reset. Existing Drive export folder was not deleted.");
+  ATOMIC_STATE.deleteProperty("CAPTURE_FAILURE_IDS");
+  Logger.log("Capture cursor and failure ledger reset. A full rescan will replace same-named export files; the existing Drive export folder is retained.");
 }
