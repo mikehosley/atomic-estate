@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikehosley/atomic-estate/blob/main/ops/message-routing/queue.schema.json",
+  "title": "Atomic Taxonomy Durable Message Queue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "queue_id", "updated_at", "messages"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "queue_id": { "const": "atomic-taxonomy-primary" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "messages": {
+      "type": "array",
+      "items": { "$ref": "message.schema.json" }
+    }
+  }
+}
