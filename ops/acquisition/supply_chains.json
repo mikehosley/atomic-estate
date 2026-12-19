@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "authority": "ops/message-routing/queue.json",
+  "chains": {
+    "construction": {
+      "input": "blueprint component demand",
+      "output": "tested registered capability",
+      "stages": [
+        "demand",
+        "discover",
+        "review",
+        "acquire",
+        "integrate",
+        "test",
+        "deliver"
+      ]
+    },
+    "content": {
+      "input": "instructional asset demand",
+      "output": "verified publishing evidence",
+      "stages": [
+        "demand",
+        "discover",
+        "rights_review",
+        "acquire",
+        "atomize",
+        "produce",
+        "quality_review",
+        "publish",
+        "verify"
+      ]
+    }
+  },
+  "demand_required": [
+    "task_ref",
+    "chain",
+    "component_or_asset",
+    "consumer",
+    "needed_by",
+    "dependencies",
+    "acceptance_criteria"
+  ],
+  "delivery_required": [
+    "task_ref",
+    "source_ref",
+    "version",
+    "rights_or_license",
+    "evidence_ref"
+  ],
+  "rules": [
+    "Use canonical queue for assignments",
+    "Prioritize by dependency and needed_by",
+    "Do not block independent construction",
+    "Discovery is not delivery",
+    "No new spending or production release authorization"
+  ],
+  "status": "contract_only"
+}
