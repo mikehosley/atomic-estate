@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/mikehosley/atomic-estate/voice-ingestion/schemas/voice-manifest.schema.json",
+  "title": "Atomic Taxonomy Voice Ingestion Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "job_id", "package_ref", "status", "retry_count", "max_retries", "generated_at", "source_commit", "provider", "source_audio", "output_audio", "usage", "release_approval"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "job_id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "package_ref": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "enum": ["queued", "processing", "completed", "failed", "approved", "released"]},
+    "retry_count": {"type": "integer", "minimum": 0},
+    "max_retries": {"type": "integer", "minimum": 0},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "source_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+    "provider": {
+      "type": "object", "additionalProperties": false, "required": ["name", "model_id", "voice_id"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "model_id": {"type": "string", "minLength": 1},
+        "voice_id": {"type": "string", "minLength": 1}
+      }
+    },
+    "source_audio": {
+      "type": "object", "additionalProperties": false, "required": ["asset_id", "path", "storage", "sha256", "size_bytes"],
+      "properties": {
+        "asset_id": {"type": "string", "minLength": 1},
+        "path": {"type": "string", "minLength": 1},
+        "storage": {"type": "string", "enum": ["git", "external"]},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "size_bytes": {"type": "integer", "minimum": 0}
+      }
+    },
+    "output_audio": {
+      "type": "object", "additionalProperties": false, "required": ["path", "storage", "format", "sample_rate_hz", "duration_sec", "sha256", "size_bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "storage": {"type": "string", "enum": ["git", "external"]},
+        "format": {"type": "string", "enum": ["mp3", "wav", "flac", "ogg", "m4a"]},
+        "sample_rate_hz": {"type": "integer", "minimum": 8000},
+        "duration_sec": {"type": "number", "minimum": 0},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "size_bytes": {"type": "integer", "minimum": 0}
+      }
+    },
+    "usage": {
+      "type": "object", "additionalProperties": false, "required": ["characters_processed", "cost_usd", "currency"],
+      "properties": {
+        "characters_processed": {"type": "integer", "minimum": 0},
+        "cost_usd": {"type": "number", "minimum": 0},
+        "currency": {"type": "string", "const": "USD"}
+      }
+    },
+    "release_approval": {
+      "type": "object", "additionalProperties": false, "required": ["approved", "approved_by", "approved_at"],
+      "properties": {
+        "approved": {"type": "boolean"},
+        "approved_by": {"type": ["string", "null"]},
+        "approved_at": {"type": ["string", "null"], "format": "date-time"}
+      }
+    }
+  }
+}
